@@ -1,0 +1,265 @@
+{
+ "file": "EVENT119.EVD",
+ "rows": [
+  {
+   "id": "EVENT119:006F",
+   "indent": [
+    true
+   ],
+   "en": ".........!",
+   "note": "Rows 006F-0433 are Chirico's dream of Uoodo; Phantom Lady is Fyana (he shouts her name at 0308). No pronoun used for Phantom Lady (gender unknown in glossary)."
+  },
+  {
+   "id": "EVENT119:00C6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A Battling squad is coming!\nRun...!"
+  },
+  {
+   "id": "EVENT119:0102",
+   "indent": [
+    true
+   ],
+   "en": "Battling?!"
+  },
+  {
+   "id": "EVENT119:012E",
+   "indent": [
+    true
+   ],
+   "en": "Chirico."
+  },
+  {
+   "id": "EVENT119:0147",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If they're the ones we're up against,\nthis is going to get troublesome.\nThey're used to real combat."
+  },
+  {
+   "id": "EVENT119:01A0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "They may be thugs,\nbut they seem to know how to fight, at least."
+  },
+  {
+   "id": "EVENT119:020C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Chirico, together we're easy targets.\nLet's split up for now."
+  },
+  {
+   "id": "EVENT119:02A9",
+   "indent": [
+    true
+   ],
+   "en": "......?!"
+  },
+  {
+   "id": "EVENT119:02E5",
+   "indent": [
+    true
+   ],
+   "en": "Aaaah!"
+  },
+  {
+   "id": "EVENT119:0308",
+   "indent": [
+    true
+   ],
+   "en": "Fyana!"
+  },
+  {
+   "id": "EVENT119:0371",
+   "indent": [
+    true
+   ],
+   "en": "......!"
+  },
+  {
+   "id": "EVENT119:03C1",
+   "indent": [
+    true
+   ],
+   "en": "A dream... again......"
+  },
+  {
+   "id": "EVENT119:0433",
+   "indent": [
+    true
+   ],
+   "en": "......Fyana?!"
+  },
+  {
+   "id": "EVENT119:0620",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What's up?\n\"That blue AT showed up again!\"\n...You're not gonna say that, are ya?"
+  },
+  {
+   "id": "EVENT119:0671",
+   "indent": [
+    true
+   ],
+   "en": "...I am. That blue AT has shown up."
+  },
+  {
+   "id": "EVENT119:06A2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whaaat?!\nAgain...?"
+  },
+  {
+   "id": "EVENT119:06D8",
+   "indent": [
+    true
+   ],
+   "en": "Long-Long!"
+  },
+  {
+   "id": "EVENT119:0708",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...He's right!\nAT unit signal detected in Sector D-02!",
+   "note": "[unified with EVENT012:0BF0]"
+  },
+  {
+   "id": "EVENT119:074C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Just one AT reading...\n......No doubt about it."
+  },
+  {
+   "id": "EVENT119:07A5",
+   "indent": [
+    true
+   ],
+   "en": "What's it doing out there?"
+  },
+  {
+   "id": "EVENT119:07D7",
+   "indent": [
+    true
+   ],
+   "en": "...It looks like it's waiting for someone......"
+  },
+  {
+   "id": "EVENT119:081C",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT119:08D4",
+   "indent": [
+    true
+   ],
+   "en": "You're going all by yourself...?"
+  },
+  {
+   "id": "EVENT119:0900",
+   "indent": [
+    true
+   ],
+   "en": "The one it's waiting for is me."
+  },
+  {
+   "id": "EVENT119:0959",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So it wants a one-on-one showdown?\n...What a stickler for honor!"
+  },
+  {
+   "id": "EVENT119:099A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Long-Long! Open Hatch 2.\nLet's drop Chirico's AT\nright in front of it!"
+  },
+  {
+   "id": "EVENT119:0A04",
+   "indent": [
+    true
+   ],
+   "en": "Okaaay~~~!"
+  },
+  {
+   "id": "EVENT119:0A8C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Fyana!\nDon't you recognize me......?",
+   "note": "review: proofread: question needs a question mark (matches 0B83)"
+  },
+  {
+   "id": "EVENT119:0AFE",
+   "indent": [
+    true
+   ],
+   "en": "I knew it...!"
+  },
+  {
+   "id": "EVENT119:0B17",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Fyana...!\nYou're Fyana, aren't you?!"
+  },
+  {
+   "id": "EVENT119:0B83",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Wait, Fyana!\nIt's me...!\nDon't you recognize me...?!"
+  },
+  {
+   "id": "EVENT119:0BC3",
+   "indent": [
+    true
+   ],
+   "en": "Fyana!"
+  },
+  {
+   "id": "EVENT119:0BEC",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(In that instant, my doubt turned to certainty.\nThe one piloting that blue AT\nwas her, without a doubt......)"
+  },
+  {
+   "id": "EVENT119:0C3E",
+   "indent": [
+    false
+   ],
+   "en": "(My Fyana... whom I hadn't seen since Uoodo.)"
+  }
+ ]
+}

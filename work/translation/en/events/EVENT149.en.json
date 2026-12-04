@@ -1,0 +1,737 @@
+{
+ "file": "EVENT149.EVD",
+ "rows": [
+  {
+   "id": "EVENT149:0099",
+   "indent": [
+    true
+   ],
+   "en": "......That's strange.",
+   "note": "Opening: Ultra Raker/God Max searching for a Geister signal before the Geisters appear."
+  },
+  {
+   "id": "EVENT149:00C7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I could've sworn... we picked up\na Geister reading near here.\nCould our sensors be malfunctioning...?"
+  },
+  {
+   "id": "EVENT149:014C",
+   "indent": [
+    true
+   ],
+   "en": "You punks! What're you doin' here?!"
+  },
+  {
+   "id": "EVENT149:0190",
+   "indent": [
+    true
+   ],
+   "en": "This place belongs to us!"
+  },
+  {
+   "id": "EVENT149:01E0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa...?!\nI-it's those Kaiser guys!"
+  },
+  {
+   "id": "EVENT149:022F",
+   "indent": [
+    true
+   ],
+   "en": "Uh-oh! Uh-oh!"
+  },
+  {
+   "id": "EVENT149:026E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Villains of the Space Pirate Geisters!\nI will not allow you to do evil on this Earth!"
+  },
+  {
+   "id": "EVENT149:02C5",
+   "indent": [
+    true
+   ],
+   "en": "We, the Kaisers, will be your opponents!"
+  },
+  {
+   "id": "EVENT149:02F9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Today we're arresting you for sure!\nPrepare yourselves...!"
+  },
+  {
+   "id": "EVENT149:03CD",
+   "indent": [
+    true
+   ],
+   "en": "Oh no...!",
+   "note": "Rows 03CD-044C: one per Exkaiser form (branch variants); placed right before Ultra Raker/God Max retreat lines, read as the Kaiser reacting to an ally going down. Kept identical."
+  },
+  {
+   "id": "EVENT149:03F6",
+   "indent": [
+    true
+   ],
+   "en": "Oh no...!"
+  },
+  {
+   "id": "EVENT149:0422",
+   "indent": [
+    true
+   ],
+   "en": "Oh no...!"
+  },
+  {
+   "id": "EVENT149:044C",
+   "indent": [
+    true
+   ],
+   "en": "Oh no...!"
+  },
+  {
+   "id": "EVENT149:0475",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry! Please take care of the rest...!",
+   "note": "Ultra Raker (two brothers combined) retreat line; kept singular 'I'm sorry' as the unit speaks as one."
+  },
+  {
+   "id": "EVENT149:04A8",
+   "indent": [
+    true
+   ],
+   "en": "Forgive me, Exkaiser!"
+  },
+  {
+   "id": "EVENT149:04D6",
+   "indent": [
+    true
+   ],
+   "en": "Cr-crap...!",
+   "note": "[unified with EVENT133:0D07]"
+  },
+  {
+   "id": "EVENT149:0500",
+   "indent": [
+    true
+   ],
+   "en": "Just my rotten luck, seriously...!"
+  },
+  {
+   "id": "EVENT149:0530",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Dammit...!\nWe got caught again!"
+  },
+  {
+   "id": "EVENT149:0567",
+   "indent": [
+    true
+   ],
+   "en": "...I messed up again......"
+  },
+  {
+   "id": "EVENT149:0614",
+   "indent": [
+    true
+   ],
+   "en": "So you've finally made it this far, Exkaiser!",
+   "note": "Rows 0614-105D: four branch variants (Exkaiser/King/Dragon/Great), identical except the form name in the first line; translated word for word the same."
+  },
+  {
+   "id": "EVENT149:064C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That voice... Dino Geist...!\nWhere are you...?!\nStop hiding and show yourself...!"
+  },
+  {
+   "id": "EVENT149:0697",
+   "indent": [
+    true
+   ],
+   "en": "Nuhahahahahahaha!"
+  },
+  {
+   "id": "EVENT149:06E3",
+   "indent": [
+    true
+   ],
+   "en": "I've been waiting for you!"
+  },
+  {
+   "id": "EVENT149:0706",
+   "indent": [
+    true
+   ],
+   "en": "So you've shown yourself, Dino Geist...!"
+  },
+  {
+   "id": "EVENT149:0739",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I came all this way just to take\nmy revenge on you.\nAnd naturally... I'll take the \"treasure\" too!"
+  },
+  {
+   "id": "EVENT149:0794",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\"Treasure\"...?\nWhat are you after this time?!"
+  },
+  {
+   "id": "EVENT149:07D6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I've no need to tell someone who's about to die!\nNow...!\nToday, let us settle this once and for all!"
+  },
+  {
+   "id": "EVENT149:082C",
+   "indent": [
+    true
+   ],
+   "en": "Bring it on...!"
+  },
+  {
+   "id": "EVENT149:08C3",
+   "indent": [
+    true
+   ],
+   "en": "So you've finally made it this far, King Exkaiser!"
+  },
+  {
+   "id": "EVENT149:08FE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That voice... Dino Geist...!\nWhere are you...?!\nStop hiding and show yourself...!"
+  },
+  {
+   "id": "EVENT149:094C",
+   "indent": [
+    true
+   ],
+   "en": "Nuhahahahahahaha!"
+  },
+  {
+   "id": "EVENT149:0998",
+   "indent": [
+    true
+   ],
+   "en": "I've been waiting for you!"
+  },
+  {
+   "id": "EVENT149:09BB",
+   "indent": [
+    true
+   ],
+   "en": "So you've shown yourself, Dino Geist...!"
+  },
+  {
+   "id": "EVENT149:09F1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I came all this way just to take\nmy revenge on you.\nAnd naturally... I'll take the \"treasure\" too!"
+  },
+  {
+   "id": "EVENT149:0A4C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\"Treasure\"...?\nWhat are you after this time?!"
+  },
+  {
+   "id": "EVENT149:0A91",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I've no need to tell someone who's about to die!\nNow...!\nToday, let us settle this once and for all!"
+  },
+  {
+   "id": "EVENT149:0AE7",
+   "indent": [
+    true
+   ],
+   "en": "Bring it on...!"
+  },
+  {
+   "id": "EVENT149:0B81",
+   "indent": [
+    true
+   ],
+   "en": "So you've finally made it this far, Dragon Kaiser!"
+  },
+  {
+   "id": "EVENT149:0BBA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That voice... Dino Geist...!\nWhere are you...?!\nStop hiding and show yourself...!"
+  },
+  {
+   "id": "EVENT149:0C06",
+   "indent": [
+    true
+   ],
+   "en": "Nuhahahahahahaha!"
+  },
+  {
+   "id": "EVENT149:0C52",
+   "indent": [
+    true
+   ],
+   "en": "I've been waiting for you!"
+  },
+  {
+   "id": "EVENT149:0C75",
+   "indent": [
+    true
+   ],
+   "en": "So you've shown yourself, Dino Geist...!"
+  },
+  {
+   "id": "EVENT149:0CA9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I came all this way just to take\nmy revenge on you.\nAnd naturally... I'll take the \"treasure\" too!"
+  },
+  {
+   "id": "EVENT149:0D04",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\"Treasure\"...?\nWhat are you after this time?!"
+  },
+  {
+   "id": "EVENT149:0D47",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I've no need to tell someone who's about to die!\nNow...!\nToday, let us settle this once and for all!"
+  },
+  {
+   "id": "EVENT149:0D9D",
+   "indent": [
+    true
+   ],
+   "en": "Bring it on...!"
+  },
+  {
+   "id": "EVENT149:0E35",
+   "indent": [
+    true
+   ],
+   "en": "So you've finally made it this far, Great Exkaiser!"
+  },
+  {
+   "id": "EVENT149:0E71",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That voice... Dino Geist...!\nWhere are you...?!\nStop hiding and show yourself...!"
+  },
+  {
+   "id": "EVENT149:0EC0",
+   "indent": [
+    true
+   ],
+   "en": "Nuhahahahahahaha!"
+  },
+  {
+   "id": "EVENT149:0F0C",
+   "indent": [
+    true
+   ],
+   "en": "I've been waiting for you!"
+  },
+  {
+   "id": "EVENT149:0F2F",
+   "indent": [
+    true
+   ],
+   "en": "So you've shown yourself, Dino Geist...!"
+  },
+  {
+   "id": "EVENT149:0F66",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I came all this way just to take\nmy revenge on you.\nAnd naturally... I'll take the \"treasure\" too!"
+  },
+  {
+   "id": "EVENT149:0FC1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\"Treasure\"...?\nWhat are you after this time?!"
+  },
+  {
+   "id": "EVENT149:1007",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I've no need to tell someone who's about to die!\nNow...!\nToday, let us settle this once and for all!"
+  },
+  {
+   "id": "EVENT149:105D",
+   "indent": [
+    true
+   ],
+   "en": "Bring it on...!"
+  },
+  {
+   "id": "EVENT149:1108",
+   "indent": [
+    true
+   ],
+   "en": "Just... kill me... and get it over with...!"
+  },
+  {
+   "id": "EVENT149:1131",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I won't do that.\nNo matter how small, every life is a \"treasure.\""
+  },
+  {
+   "id": "EVENT149:1161",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Even if it is the life\nof a villain like you.\nUnder Space Police Law, you are under arrest!"
+  },
+  {
+   "id": "EVENT149:11B7",
+   "indent": [
+    true
+   ],
+   "en": "Nufufufufu, think you can...?!"
+  },
+  {
+   "id": "EVENT149:11E2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......!\nWait...!"
+  },
+  {
+   "id": "EVENT149:120D",
+   "indent": [
+    true
+   ],
+   "en": "Things won't go the way you want!"
+  },
+  {
+   "id": "EVENT149:123A",
+   "indent": [
+    true
+   ],
+   "en": "Dino Geist...!"
+  },
+  {
+   "id": "EVENT149:1262",
+   "indent": [
+    true
+   ],
+   "en": "Just... kill me... and get it over with...!"
+  },
+  {
+   "id": "EVENT149:128B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I won't do that.\nNo matter how small, every life is a \"treasure.\""
+  },
+  {
+   "id": "EVENT149:12BE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Even if it is the life\nof a villain like you.\nUnder Space Police Law, you are under arrest!"
+  },
+  {
+   "id": "EVENT149:1317",
+   "indent": [
+    true
+   ],
+   "en": "Nufufufufu, think you can...?!"
+  },
+  {
+   "id": "EVENT149:1342",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......!\nWait...!"
+  },
+  {
+   "id": "EVENT149:1370",
+   "indent": [
+    true
+   ],
+   "en": "Things won't go the way you want!"
+  },
+  {
+   "id": "EVENT149:139D",
+   "indent": [
+    true
+   ],
+   "en": "Dino Geist...!"
+  },
+  {
+   "id": "EVENT149:13C8",
+   "indent": [
+    true
+   ],
+   "en": "Just... kill me... and get it over with...!"
+  },
+  {
+   "id": "EVENT149:13F1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I won't do that.\nNo matter how small, every life is a \"treasure.\""
+  },
+  {
+   "id": "EVENT149:1422",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Even if it is the life\nof a villain like you.\nUnder Space Police Law, you are under arrest!"
+  },
+  {
+   "id": "EVENT149:1479",
+   "indent": [
+    true
+   ],
+   "en": "Nufufufufu, think you can...?!"
+  },
+  {
+   "id": "EVENT149:14A4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......!\nWait...!"
+  },
+  {
+   "id": "EVENT149:14D0",
+   "indent": [
+    true
+   ],
+   "en": "Things won't go the way you want!"
+  },
+  {
+   "id": "EVENT149:14FD",
+   "indent": [
+    true
+   ],
+   "en": "Dino Geist...!"
+  },
+  {
+   "id": "EVENT149:1526",
+   "indent": [
+    true
+   ],
+   "en": "Just... kill me... and get it over with...!"
+  },
+  {
+   "id": "EVENT149:154F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I won't do that.\nNo matter how small, every life is a \"treasure.\""
+  },
+  {
+   "id": "EVENT149:1583",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Even if it is the life\nof a villain like you.\nUnder Space Police Law, you are under arrest!"
+  },
+  {
+   "id": "EVENT149:15DD",
+   "indent": [
+    true
+   ],
+   "en": "Nufufufufu, think you can...?!"
+  },
+  {
+   "id": "EVENT149:1608",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......!\nWait...!"
+  },
+  {
+   "id": "EVENT149:1637",
+   "indent": [
+    true
+   ],
+   "en": "Things won't go the way you want!"
+  },
+  {
+   "id": "EVENT149:1664",
+   "indent": [
+    true
+   ],
+   "en": "Dino Geist...!"
+  },
+  {
+   "id": "EVENT149:16B4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Life is a \"treasure,\" you say...?\nThen... I'll never let my life\nfall into your hands...!",
+   "note": "Dino Geist refuses capture (likely self-destructs/escapes); kept literal without inventing the outcome."
+  },
+  {
+   "id": "EVENT149:16FB",
+   "indent": [
+    true
+   ],
+   "en": "Nufufufufufu, nuhahahahahaha...!"
+  },
+  {
+   "id": "EVENT149:17DE",
+   "indent": [
+    true
+   ],
+   "en": "Dino Geist..."
+  },
+  {
+   "id": "EVENT149:1834",
+   "indent": [
+    true
+   ],
+   "en": "Dino Geist..."
+  },
+  {
+   "id": "EVENT149:188D",
+   "indent": [
+    true
+   ],
+   "en": "Dino Geist..."
+  },
+  {
+   "id": "EVENT149:18E4",
+   "indent": [
+    true
+   ],
+   "en": "Dino Geist..."
+  },
+  {
+   "id": "EVENT149:194E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You finally beat Dino Geist!\nYou did it, Exkaiser!"
+  },
+  {
+   "id": "EVENT149:1996",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT149:19C2",
+   "indent": [
+    true
+   ],
+   "en": "And we managed to arrest the other Geisters too..."
+  },
+  {
+   "id": "EVENT149:1A03",
+   "indent": [
+    true
+   ],
+   "en": "Now all that's left is to defeat Bardot."
+  },
+  {
+   "id": "EVENT149:1A3B",
+   "indent": [
+    true
+   ],
+   "en": "Yeah...!",
+   "note": "Shunpei agreeing with Exkaiser."
+  },
+  {
+   "id": "EVENT149:1A61",
+   "indent": [
+    true
+   ],
+   "en": "Go for it, Exkaiser!"
+  },
+  {
+   "id": "EVENT149:1A96",
+   "indent": [
+    true
+   ],
+   "en": "I know, Kouta...!"
+  }
+ ]
+}

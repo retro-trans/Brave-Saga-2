@@ -1,0 +1,825 @@
+{
+ "file": "EVENT045.EVD",
+ "rows": [
+  {
+   "id": "EVENT045:004D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm... not really your kid,\nam I, Dad, Mom?",
+   "note": "Mamoru speaks to his adoptive parents Isamu and Ai (both present); 'your kid' addresses them directly."
+  },
+  {
+   "id": "EVENT045:0092",
+   "indent": [
+    true
+   ],
+   "en": "Mamoru..."
+  },
+  {
+   "id": "EVENT045:00CA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Mamoru...!\nYou are absolutely Daddy and Mommy's child!"
+  },
+  {
+   "id": "EVENT045:010C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That's right.\nIt's just... the way we were blessed with you\nwas a little different from other kids."
+  },
+  {
+   "id": "EVENT045:0156",
+   "indent": [
+    true
+   ],
+   "en": "Y-yeah......"
+  },
+  {
+   "id": "EVENT045:01B6",
+   "indent": [
+    true
+   ],
+   "en": "Don't worry about us. Go on, and come home safe."
+  },
+  {
+   "id": "EVENT045:01ED",
+   "indent": [
+    true
+   ],
+   "en": "Yeah... but......"
+  },
+  {
+   "id": "EVENT045:0217",
+   "indent": [
+    true
+   ],
+   "en": "Mamoru..."
+  },
+  {
+   "id": "EVENT045:024F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Every person has something\nthat's precious to them.\nI want you to be someone who can protect it..."
+  },
+  {
+   "id": "EVENT045:0295",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That was my wish when I gave you\nthe name Mamoru--it means \"to protect.\""
+  },
+  {
+   "id": "EVENT045:02D8",
+   "indent": [
+    true
+   ],
+   "en": "Dad..."
+  },
+  {
+   "id": "EVENT045:02FF",
+   "indent": [
+    true
+   ],
+   "en": "I'm... heading out now!"
+  },
+  {
+   "id": "EVENT045:03FF",
+   "indent": [
+    true
+   ],
+   "en": "Gravity field deflection rate rising!"
+  },
+  {
+   "id": "EVENT045:042D",
+   "indent": [
+    true
+   ],
+   "en": "What...?!"
+  },
+  {
+   "id": "EVENT045:044A",
+   "indent": [
+    true
+   ],
+   "en": "250 ahead of Orbit Base!",
+   "note": "Distance unit omitted in the Japanese (２５０); kept bare."
+  },
+  {
+   "id": "EVENT045:0472",
+   "indent": [
+    true
+   ],
+   "en": "It's an ES Window!"
+  },
+  {
+   "id": "EVENT045:049A",
+   "indent": [
+    true
+   ],
+   "en": "A Primeval...?!"
+  },
+  {
+   "id": "EVENT045:0587",
+   "indent": [
+    true
+   ],
+   "en": "Prepare to intercept...!"
+  },
+  {
+   "id": "EVENT045:05AA",
+   "indent": [
+    true
+   ],
+   "en": "...Easy for you to say!",
+   "note": "Hyuuma reacting to Taiga's 'prepare to intercept' order (no time); 'Easy for you to say!'."
+  },
+  {
+   "id": "EVENT045:05DA",
+   "indent": [
+    true
+   ],
+   "en": "The Protect Shade won't make it in time!"
+  },
+  {
+   "id": "EVENT045:0606",
+   "indent": [
+    true
+   ],
+   "en": "The ES Window is opening!"
+  },
+  {
+   "id": "EVENT045:0645",
+   "indent": [
+    true
+   ],
+   "en": "Hm! That's...!"
+  },
+  {
+   "id": "EVENT045:06BE",
+   "indent": [
+    true
+   ],
+   "en": "......And that's how it went.",
+   "note": "review: proofread: ………… = 6 dots (was 12)"
+  },
+  {
+   "id": "EVENT045:06EE",
+   "indent": [
+    true
+   ],
+   "en": "So that white battleship robot is..."
+  },
+  {
+   "id": "EVENT045:0714",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Whoops!\nI hadn't given you the official report yet..."
+  },
+  {
+   "id": "EVENT045:0743",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That battleship is called the J-Ark...\nIt's a super-dreadnought built on the Red Planet\nto wipe out the 31 Machine World Primevals."
+  },
+  {
+   "id": "EVENT045:07A2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I'm sending you the data now.\nTake a look at it for the details."
+  },
+  {
+   "id": "EVENT045:07E9",
+   "indent": [
+    true
+   ],
+   "en": "...Understood."
+  },
+  {
+   "id": "EVENT045:0812",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So...?\nDid you get any info\non the Primevals from the J-Ark...?"
+  },
+  {
+   "id": "EVENT045:0850",
+   "indent": [
+    true
+   ],
+   "en": "Yeah......"
+  },
+  {
+   "id": "EVENT045:087B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "According to the J-Ark main computer's records,\nthe enemy... the Primevals seem to have set a trap\nin Jupiter's orbit to guard against outside attack..."
+  },
+  {
+   "id": "EVENT045:08E8",
+   "indent": [
+    true
+   ],
+   "en": "Jupiter...?!"
+  },
+  {
+   "id": "EVENT045:0909",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "As you'll see from the data we sent,\nthe warriors of the Red Planet call\na purified Primeval core a Zonder Crystal."
+  },
+  {
+   "id": "EVENT045:0974",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Those 31 Zonder Crystals, all joined\ntogether, are the Primevals' true body...!"
+  },
+  {
+   "id": "EVENT045:09B7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The program system that controls\nevery Zonder and Zonderian\nin the universe: the Z-Master!"
+  },
+  {
+   "id": "EVENT045:0A59",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......And the power created\nto destroy the Z-Master is\nthe \"G-Stone\" and the \"J-Jewel\"......"
+  },
+  {
+   "id": "EVENT045:0AA7",
+   "indent": [
+    true
+   ],
+   "en": "That's right..."
+  },
+  {
+   "id": "EVENT045:0AD5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...For those reasons,\nwe will be departing for Jupiter."
+  },
+  {
+   "id": "EVENT045:0B13",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......I see,\nso it's finally showdown time for you too, huh..."
+  },
+  {
+   "id": "EVENT045:0B43",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Commander Taiga,\nwhat about Mamoru...?\nAre you taking him all the way to Jupiter...?"
+  },
+  {
+   "id": "EVENT045:0B88",
+   "indent": [
+    true
+   ],
+   "en": "...Mm. As a matter of fact......",
+   "note": "Taiga starts explaining; next rows are a flashback of Mamoru's conversation with Taiga."
+  },
+  {
+   "id": "EVENT045:0C65",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The last Primevals mean to strike back all at once.\nIf Kaidou and I don't go now, something awful\nwill happen. ......That's the feeling I get!"
+  },
+  {
+   "id": "EVENT045:0CD3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This may be a journey you never return from.\nWill you still go...?"
+  },
+  {
+   "id": "EVENT045:0D20",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I want to protect everyone......\nMy dad... my mom...\nand my friends!"
+  },
+  {
+   "id": "EVENT045:0D60",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I won't let us be wiped out like the other planets!\nIf my power can protect the Earth I love,\n...then I'll fight!",
+   "note": "review: accuracy/editorial: dangling forward 'it' (Earth named only on next line); restored subject 'us'"
+  },
+  {
+   "id": "EVENT045:0DC9",
+   "indent": [
+    true
+   ],
+   "en": "Mamoru..."
+  },
+  {
+   "id": "EVENT045:0DF4",
+   "indent": [
+    true
+   ],
+   "en": "Let's fight too, everyone!",
+   "note": "Guy addresses the GGG crew; 'everyone' added as listener."
+  },
+  {
+   "id": "EVENT045:0E1C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Right!\nIn 24 hours from this moment,\nOrbit Base will launch!"
+  },
+  {
+   "id": "EVENT045:0E6D",
+   "indent": [
+    true
+   ],
+   "en": "All hands, prepare to sortie!"
+  },
+  {
+   "id": "EVENT045:0E9E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I see.\nSo Mamoru said that..."
+  },
+  {
+   "id": "EVENT045:0ED0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yes.\nHe's still young, but he's a true Brave too...!"
+  },
+  {
+   "id": "EVENT045:0F54",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So, that's how things stand.\nI'm sorry, but......"
+  },
+  {
+   "id": "EVENT045:0F93",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We know, we know...!\nLeave the \"Bardot\" business to us!"
+  },
+  {
+   "id": "EVENT045:0FDB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's right!\nGGG has its own mission, after all...!"
+  },
+  {
+   "id": "EVENT045:101E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Or is it\nthat you'll feel lost without us~?",
+   "note": "Long-Long teasing GGG (Leo/Taiga); Hyuuma takes offence next row."
+  },
+  {
+   "id": "EVENT045:1051",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...What was that?!\nI sit here listenin' quiet, and you get cocky!"
+  },
+  {
+   "id": "EVENT045:1085",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...True enough,\nsaying goodbye to our trio of beauties\nis a wee bit lonesome...!"
+  },
+  {
+   "id": "EVENT045:10EB",
+   "indent": [
+    true
+   ],
+   "en": "That voice... it's Dr. Liger, isn't it...?"
+  },
+  {
+   "id": "EVENT045:11BE",
+   "indent": [
+    true
+   ],
+   "en": "Big Bro! When did you get here...?!"
+  },
+  {
+   "id": "EVENT045:11F4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You're broadcasting a message to all of Earth, right?\nEverything's ready, so I came to tell you!"
+  },
+  {
+   "id": "EVENT045:124A",
+   "indent": [
+    true
+   ],
+   "en": "Oh, is it that time already...!"
+  },
+  {
+   "id": "EVENT045:126F",
+   "indent": [
+    true
+   ],
+   "en": "Then we'll end the transmission here."
+  },
+  {
+   "id": "EVENT045:12A0",
+   "indent": [
+    true
+   ],
+   "en": "Yes, sorry to cut it short..."
+  },
+  {
+   "id": "EVENT045:12BE",
+   "indent": [
+    true
+   ],
+   "en": "We'll be sure to listen to the broadcast...!"
+  },
+  {
+   "id": "EVENT045:12FA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Alrighty!\nThat does it for the setup...!\nHere we go!"
+  },
+  {
+   "id": "EVENT045:134F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "To all members of the Gutsy Galaxy Guard,\nand... to all my fellow human beings\nlistening to this broadcast, I say this."
+  },
+  {
+   "id": "EVENT045:1425",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We humans are not powerless beings\nwho will just wait in silence\nto be hunted down...!"
+  },
+  {
+   "id": "EVENT045:1513",
+   "indent": [
+    true
+   ],
+   "en": "We are intelligent beings, rich in wisdom\nand overflowing with life!"
+  },
+  {
+   "id": "EVENT045:155A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "GGG will now set out for Jupiter,\nthe site of the final battle."
+  },
+  {
+   "id": "EVENT045:15D2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "And... at the same time as us,\nthere are courageous people setting out\nfor another final battleground.",
+   "note": "review: editorial: 'another site of a final battle' -> 'another final battleground'"
+  },
+  {
+   "id": "EVENT045:163F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Their fight, too, will surely be a harsh one.\n......But\nplease, never give up!"
+  },
+  {
+   "id": "EVENT045:180E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We declare it...!\nAs long as each one of us keeps our courage,\nthe ones who win in the end will be us, humankind!"
+  },
+  {
+   "id": "EVENT045:18FD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Gutsy Galaxy Guard!\nLaunch for Jupiter!"
+  },
+  {
+   "id": "EVENT045:198E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Aww,\nGGG went and took\nall the cool parts..."
+  },
+  {
+   "id": "EVENT045:1A5A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What are you talking about!\nWe're heading out too!"
+  },
+  {
+   "id": "EVENT045:1A93",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma! Are you ready...?"
+  },
+  {
+   "id": "EVENT045:1AB4",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT045:1AE4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Alright!\nGo all out!"
+  },
+  {
+   "id": "EVENT045:1B48",
+   "indent": [
+    true
+   ],
+   "en": "......Got it."
+  },
+  {
+   "id": "EVENT045:1BC2",
+   "indent": [
+    true
+   ],
+   "en": "Haaaaaaaaaaaaaaaaah!"
+  },
+  {
+   "id": "EVENT045:1E05",
+   "indent": [
+    true
+   ],
+   "en": "So you came...... Shizuma!",
+   "note": "review: proofread: missing space after ellipsis"
+  },
+  {
+   "id": "EVENT045:1EBA",
+   "indent": [
+    true
+   ],
+   "en": "......Are we... here?"
+  },
+  {
+   "id": "EVENT045:1EE7",
+   "indent": [
+    true
+   ],
+   "en": "Looks like we are..."
+  },
+  {
+   "id": "EVENT045:1F1B",
+   "indent": [
+    true
+   ],
+   "en": "Are you okay, Shizuma...?"
+  },
+  {
+   "id": "EVENT045:1F5B",
+   "indent": [
+    true
+   ],
+   "en": ".........He's here."
+  },
+  {
+   "id": "EVENT045:1F7A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...\"He\"?!\nW-wait! Hold on, Shizuma...!"
+  },
+  {
+   "id": "EVENT045:1FA9",
+   "indent": [
+    true
+   ],
+   "en": "Let's go, Varion......!"
+  },
+  {
+   "id": "EVENT045:1FCB",
+   "indent": [
+    true
+   ],
+   "en": "...Understood!"
+  },
+  {
+   "id": "EVENT045:203D",
+   "indent": [
+    true
+   ],
+   "en": "I got sick of waiting for you, Shizuma...!"
+  },
+  {
+   "id": "EVENT045:2065",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Out of my way...!\nI know that bastard Necro\nran off into the Demon Lair!"
+  },
+  {
+   "id": "EVENT045:20A9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What, you wanna get into the Demon Lair?!\n......Fine.\nBeat me, and I'll show you the way...!"
+  },
+  {
+   "id": "EVENT045:20F7",
+   "indent": [
+    true
+   ],
+   "en": "Don't you forget those words...!"
+  },
+  {
+   "id": "EVENT045:2180",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......",
+   "note": "Defeat quote; matches the majority rendering of this line elsewhere (also 21AA, 21D7)."
+  },
+  {
+   "id": "EVENT045:21AA",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT045:21D7",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT045:2208",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!"
+  },
+  {
+   "id": "EVENT045:222B",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma...!"
+  },
+  {
+   "id": "EVENT045:2255",
+   "indent": [
+    true
+   ],
+   "en": "You're pretty damn stubborn, aren't ya!"
+  },
+  {
+   "id": "EVENT045:227B",
+   "indent": [
+    true
+   ],
+   "en": "Now! Time for you to keep your promise!"
+  },
+  {
+   "id": "EVENT045:22A5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah, yeah, I know!\nNow, come on in...!"
+  },
+  {
+   "id": "EVENT045:2337",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That Gouma,\nacting on his own......!"
+  },
+  {
+   "id": "EVENT045:2383",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Everything he does is the will\nof the pure \"Dark Sword\",\nstriving for \"Complete Awakening\"..."
+  },
+  {
+   "id": "EVENT045:23D4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I see...!\nHe has no purpose other than that.\nEverything he does is pure instinct... is that it?"
+  },
+  {
+   "id": "EVENT045:242B",
+   "indent": [
+    true
+   ],
+   "en": "......Indeed."
+  },
+  {
+   "id": "EVENT045:244A",
+   "indent": [
+    true
+   ],
+   "en": "At last, the time has come for\nthe \"Dark Sword\" to awaken..."
+  }
+ ]
+}

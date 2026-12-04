@@ -1,0 +1,21 @@
+{
+ "file": "EVENT086.EVD",
+ "rows": [
+  {
+   "id": "EVENT086:0026",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "Episode 43 has been cleared,\nbut Episode 42 hasn't been.",
+   "head": true
+  },
+  {
+   "id": "EVENT086:0052",
+   "speaker": "",
+   "indent": [],
+   "en": "You shouldn't be able to get here.",
+   "head": true
+  }
+ ]
+}

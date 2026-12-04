@@ -1,0 +1,221 @@
+{
+ "file": "EVENT141.EVD",
+ "rows": [
+  {
+   "id": "EVENT141:007B",
+   "indent": [
+    true
+   ],
+   "en": "So you're going, Chirico..."
+  },
+  {
+   "id": "EVENT141:00AF",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah. I made a promise."
+  },
+  {
+   "id": "EVENT141:00F0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm scared......\nWhy do you two have to......"
+  },
+  {
+   "id": "EVENT141:012A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There's nothing for you to worry about.\nManami will take care of things."
+  },
+  {
+   "id": "EVENT141:0189",
+   "indent": [
+    true
+   ],
+   "en": "No! I don't want that......!"
+  },
+  {
+   "id": "EVENT141:01B4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ypsilon told me\nthat you're the only one of his kind.\n...He's alone right now."
+  },
+  {
+   "id": "EVENT141:0239",
+   "indent": [
+    true
+   ],
+   "en": "Don't go... Chirico."
+  },
+  {
+   "id": "EVENT141:0298",
+   "indent": [
+    true
+   ],
+   "en": "I don't know why... but I can't do that."
+  },
+  {
+   "id": "EVENT141:030F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Before we fight,\nthere's just one thing I want to ask you."
+  },
+  {
+   "id": "EVENT141:034A",
+   "indent": [
+    true
+   ],
+   "en": "......What?"
+  },
+  {
+   "id": "EVENT141:036D",
+   "indent": [
+    true
+   ],
+   "en": "Why is it that you fight?"
+  },
+  {
+   "id": "EVENT141:0397",
+   "indent": [
+    true
+   ],
+   "en": "Because you keep chasing me, I'd say."
+  },
+  {
+   "id": "EVENT141:03D4",
+   "indent": [
+    true
+   ],
+   "en": "So this is as far as my fate goes......",
+   "note": "Chirico's defeat quote (battle branch); 0405 onward is Ypsilon's defeat."
+  },
+  {
+   "id": "EVENT141:0405",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Chirico, I've lost.\nHeh heh heh, so you were one of my kind too..."
+  },
+  {
+   "id": "EVENT141:0445",
+   "indent": [
+    true
+   ],
+   "en": ".........?!",
+   "note": "review: proofread: ellipsis length (6 x … = 9 dots)"
+  },
+  {
+   "id": "EVENT141:0465",
+   "indent": [
+    true
+   ],
+   "en": "...There's no doubt. You're a PS too."
+  },
+  {
+   "id": "EVENT141:048D",
+   "indent": [
+    true
+   ],
+   "en": "I'm not...!"
+  },
+  {
+   "id": "EVENT141:04AB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You're a PS!\n......Otherwise,\nthe pride I'm dying with would be......"
+  },
+  {
+   "id": "EVENT141:050D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There's no way...\nthat I could lose... to some ordinary human......",
+   "note": "Japanese order is 'to an ordinary human... I could never... lose'; English reorders within the row to keep the trailing-off at the end."
+  },
+  {
+   "id": "EVENT141:0597",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ypsilon, you poor man...\nMaybe I'm the one who killed you."
+  },
+  {
+   "id": "EVENT141:05DC",
+   "indent": [
+    true
+   ],
+   "en": "Chirico, even you......",
+   "note": "Fyana's line trails off (implying Chirico is also PS / also kills); kept unfinished."
+  },
+  {
+   "id": "EVENT141:0646",
+   "indent": [
+    true
+   ],
+   "en": "...So it's finally settled, isn't it?"
+  },
+  {
+   "id": "EVENT141:067B",
+   "indent": [
+    true
+   ],
+   "en": "Yeah."
+  },
+  {
+   "id": "EVENT141:069D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So...?\nWhat are you two going to do now?"
+  },
+  {
+   "id": "EVENT141:06D9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "My fight isn't over with this.\nIf we're going to get back to our own world,\nwe'll have to defeat \"Dark Lord Bardot.\"",
+   "note": "review: proofread: period inside closing quote (as elsewhere)"
+  },
+  {
+   "id": "EVENT141:0732",
+   "indent": [
+    true
+   ],
+   "en": "Sorry, but we'll be tagging along a while longer.",
+   "note": "Chirico speaks for himself and Fyana ('we'), since 06D9 says 'we' return to our world and Fyana confirms next row."
+  },
+  {
+   "id": "EVENT141:076D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'll... fight together with Chirico too.\nI look forward to working with you all..."
+  },
+  {
+   "id": "EVENT141:07F1",
+   "indent": [
+    true
+   ],
+   "en": "Thank you, Chirico! Fyana!"
+  }
+ ]
+}

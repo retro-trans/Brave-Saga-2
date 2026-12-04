@@ -1,0 +1,1163 @@
+{
+ "file": "EVENT026.EVD",
+ "rows": [
+  {
+   "id": "EVENT026:0056",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Ahh.\nThe oasis of my heart...!{F6}\nMy precious little bluebirds...!"
+  },
+  {
+   "id": "EVENT026:009B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Curse them~~~! I won't forgive this!\nThose rotten Braves...!\nI'll pay this heartache back double!"
+  },
+  {
+   "id": "EVENT026:00E7",
+   "indent": [
+    true
+   ],
+   "en": "Hah! Look who's talking...!"
+  },
+  {
+   "id": "EVENT026:010A",
+   "indent": [
+    true
+   ],
+   "en": "Who's there...?!"
+  },
+  {
+   "id": "EVENT026:0187",
+   "indent": [
+    true
+   ],
+   "en": "You......!"
+  },
+  {
+   "id": "EVENT026:01AC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Heartache, you say...?\nDon't make me laugh...!"
+  },
+  {
+   "id": "EVENT026:01D9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Someone like you,\nwho can't understand other people's pain,\nhas no right to talk about the \"heart\"!"
+  },
+  {
+   "id": "EVENT026:0229",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What did you say?!\nShut your mouth, you damn brat!\nLike you could ever understand this pain!"
+  },
+  {
+   "id": "EVENT026:0288",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hoh... still running your mouth?!\nThen I'll beat you down until\nyou can't feel any pain at all!"
+  },
+  {
+   "id": "EVENT026:032C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Making a cool entrance like that,\nyou must be pretty sure of your skills, huh?\nJust so you know, I'm strong!"
+  },
+  {
+   "id": "EVENT026:037F",
+   "indent": [
+    true
+   ],
+   "en": "Now that I'm looking forward to!"
+  },
+  {
+   "id": "EVENT026:03A6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hmph......!\nAct tough while you still can!"
+  },
+  {
+   "id": "EVENT026:0419",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Finished already...?\nGuess you were all show after all!"
+  },
+  {
+   "id": "EVENT026:044E",
+   "indent": [
+    true
+   ],
+   "en": "Damn it...!"
+  },
+  {
+   "id": "EVENT026:04B1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...With power this feeble,\nyou'll never beat me~"
+  },
+  {
+   "id": "EVENT026:04EB",
+   "indent": [
+    true
+   ],
+   "en": "...What'd you say?!",
+   "note": "review: proofread: ja has 2 leaders (……) = '...', not '......'"
+  },
+  {
+   "id": "EVENT026:050D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Your attacks, little boy...\nfelt so nice, just like a massage~"
+  },
+  {
+   "id": "EVENT026:053E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Why don't you become mine and mine alone?\nI'll pet you real nice~!"
+  },
+  {
+   "id": "EVENT026:0577",
+   "indent": [
+    true
+   ],
+   "en": "Quit screwing with me!",
+   "note": "[unified with EVENT017:14A3]"
+  },
+  {
+   "id": "EVENT026:059B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ufufu...~\nOh, there's no need to be shy!\nYou're already my puppet, after all."
+  },
+  {
+   "id": "EVENT026:05E9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ngh...!\nWhat's going on? I can't move...?!"
+  },
+  {
+   "id": "EVENT026:0616",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Error in motion control function!\nCause unknown...!"
+  },
+  {
+   "id": "EVENT026:0659",
+   "indent": [
+    true
+   ],
+   "en": "You bastard~!"
+  },
+  {
+   "id": "EVENT026:067A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Why not resign yourself gracefully?\nYou're a \"Brave\" too, aren't you...?"
+  },
+  {
+   "id": "EVENT026:06BF",
+   "indent": [
+    true
+   ],
+   "en": "......Don't screw with me."
+  },
+  {
+   "id": "EVENT026:06E3",
+   "indent": [
+    true
+   ],
+   "en": "Oh? Did you say something...?"
+  },
+  {
+   "id": "EVENT026:070B",
+   "indent": [
+    true
+   ],
+   "en": "I said, don't screw with me!"
+  },
+  {
+   "id": "EVENT026:0756",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Are you trying to restore motion control\nby yourself? Doing that will only\nstrain your frame till it explodes."
+  },
+  {
+   "id": "EVENT026:07A7",
+   "indent": [
+    true
+   ],
+   "en": "Stop it right now...!"
+  },
+  {
+   "id": "EVENT026:07D6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm......\nI'm no \"Brave\"!"
+  },
+  {
+   "id": "EVENT026:081B",
+   "indent": [
+    true
+   ],
+   "en": "You're wa~ay stronger than I thought.",
+   "note": "Alternate branch (Shizuma fights well) of the 0419 line; rows 081B-0BB7 mirror 0419-07D6."
+  },
+  {
+   "id": "EVENT026:088F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...But with power this feeble,\nyou'll never beat me~"
+  },
+  {
+   "id": "EVENT026:08CC",
+   "indent": [
+    true
+   ],
+   "en": "...What'd you say?!",
+   "note": "review: proofread: same as 04EB (branch copy)"
+  },
+  {
+   "id": "EVENT026:08EE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Your attacks, little boy...\nfelt so nice, just like a massage~"
+  },
+  {
+   "id": "EVENT026:091F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Why don't you become mine and mine alone?\nI'll pet you real nice~!"
+  },
+  {
+   "id": "EVENT026:0958",
+   "indent": [
+    true
+   ],
+   "en": "Quit screwing with me!",
+   "note": "[unified with EVENT017:14A3]"
+  },
+  {
+   "id": "EVENT026:097C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ufufu...~\nOh, there's no need to be shy!\nYou're already my puppet, after all."
+  },
+  {
+   "id": "EVENT026:09CA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ngh...!\nWhat's going on? I can't move...?!"
+  },
+  {
+   "id": "EVENT026:09F7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Error in motion control function!\nCause unknown...!"
+  },
+  {
+   "id": "EVENT026:0A3A",
+   "indent": [
+    true
+   ],
+   "en": "You bastard~!"
+  },
+  {
+   "id": "EVENT026:0A5B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Why not resign yourself gracefully?\nYou're a \"Brave\" too, aren't you...?"
+  },
+  {
+   "id": "EVENT026:0AA0",
+   "indent": [
+    true
+   ],
+   "en": "......Don't screw with me."
+  },
+  {
+   "id": "EVENT026:0AC4",
+   "indent": [
+    true
+   ],
+   "en": "Oh? Did you say something...?"
+  },
+  {
+   "id": "EVENT026:0AEC",
+   "indent": [
+    true
+   ],
+   "en": "I said, don't screw with me!"
+  },
+  {
+   "id": "EVENT026:0B37",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Are you trying to restore motion control\nby yourself? Doing that will only\nstrain your frame till it explodes."
+  },
+  {
+   "id": "EVENT026:0B88",
+   "indent": [
+    true
+   ],
+   "en": "Stop it right now...!"
+  },
+  {
+   "id": "EVENT026:0BB7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm......\nI'm no \"Brave\"!"
+  },
+  {
+   "id": "EVENT026:0C8B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, wait...!\nWhat's with this warning light?!"
+  },
+  {
+   "id": "EVENT026:0D24",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...This is\nan alert that something's gone wrong\nwith Varion's motion control system!"
+  },
+  {
+   "id": "EVENT026:0D67",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "When we accessed Varion's data before,\nit must have flowed back into our system!"
+  },
+  {
+   "id": "EVENT026:0DA4",
+   "indent": [
+    true
+   ],
+   "en": "If something's gone wrong with Varion, then..."
+  },
+  {
+   "id": "EVENT026:0DEC",
+   "indent": [
+    true
+   ],
+   "en": "...Shizuma's in danger!"
+  },
+  {
+   "id": "EVENT026:0E1C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Where...?!\nWhere are you, Shizuma...!"
+  },
+  {
+   "id": "EVENT026:0E4C",
+   "indent": [
+    true
+   ],
+   "en": "I've got it, Manami!"
+  },
+  {
+   "id": "EVENT026:0E66",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It's where that amusement park was!\nMy Itako Antenna is reacting\nlike there's no tomorrow!"
+  },
+  {
+   "id": "EVENT026:0ECA",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma's in a place like that...?"
+  },
+  {
+   "id": "EVENT026:0F21",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The Ark, emergency launch!\nWe're going to get Shizuma and Varion!"
+  },
+  {
+   "id": "EVENT026:0F62",
+   "indent": [
+    true
+   ],
+   "en": "Roger!"
+  },
+  {
+   "id": "EVENT026:101B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Fufufu...\nYou've finally quieted down.\nBut... you're broken, so I don't want you!"
+  },
+  {
+   "id": "EVENT026:1104",
+   "indent": [
+    true
+   ],
+   "en": "In that case, you will return him to us!"
+  },
+  {
+   "id": "EVENT026:1145",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Tch...!\nThey're here already?!"
+  },
+  {
+   "id": "EVENT026:1175",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "He is our precious comrade!\nWe won't let him become your toy!"
+  },
+  {
+   "id": "EVENT026:131B",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT026:1343",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!",
+   "note": "[unified with EVENT002:1BE4]"
+  },
+  {
+   "id": "EVENT026:1364",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma...!"
+  },
+  {
+   "id": "EVENT026:139E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Cur-se-you~~~!\nHow dare you, how dare you, how dare you...!"
+  },
+  {
+   "id": "EVENT026:13CE",
+   "indent": [
+    true
+   ],
+   "en": "Now, I'll be taking my body back!"
+  },
+  {
+   "id": "EVENT026:140C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Now that I look closer,\nyou're actually quite a hunk, huh.\nAhh, what a waste that was..."
+  },
+  {
+   "id": "EVENT026:15F5",
+   "indent": [
+    true
+   ],
+   "en": "\"Afeta of Earth\" recovery complete."
+  },
+  {
+   "id": "EVENT026:1626",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......That makes three.\nExactly half..."
+  },
+  {
+   "id": "EVENT026:1696",
+   "indent": [
+    true
+   ],
+   "en": "This area's safely back to \"Earth\" too."
+  },
+  {
+   "id": "EVENT026:16CC",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT026:16F5",
+   "indent": [
+    true
+   ],
+   "en": "This feeling...?!"
+  },
+  {
+   "id": "EVENT026:172E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...This powerful sensation...\nThere's no mistake, it's you, Land Bison!"
+  },
+  {
+   "id": "EVENT026:176A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Land Bison,\nyou're sleeping somewhere in this area, huh?"
+  },
+  {
+   "id": "EVENT026:17BC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Just wait.\nI'll wake you up, I swear!",
+   "note": "[unified with EVENT021:359D]"
+  },
+  {
+   "id": "EVENT026:1846",
+   "indent": [
+    true
+   ],
+   "en": "This area's safely back to \"Earth\" too."
+  },
+  {
+   "id": "EVENT026:187D",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT026:18A6",
+   "indent": [
+    true
+   ],
+   "en": "This feeling...?!"
+  },
+  {
+   "id": "EVENT026:18DF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...This powerful sensation...\nThere's no mistake, it's you, Land Bison!"
+  },
+  {
+   "id": "EVENT026:191B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Land Bison,\nyou're sleeping somewhere in this area, huh?",
+   "note": "Rows 191B-1B08 repeat Seiji's Land Bison lines (branch variants of 16F5-18DF); kept identical. Seiji gender unknown, no pronouns used. | review: editorial: branch copy of 176A; repeated lines must match word for word"
+  },
+  {
+   "id": "EVENT026:196D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Just wait.\nI'll wake you up, I swear!",
+   "note": "review: editorial: branch copy of 17BC; match word for word [unified with EVENT021:359D]"
+  },
+  {
+   "id": "EVENT026:19F5",
+   "indent": [
+    true
+   ],
+   "en": "This area's safely back to \"Earth\" too.",
+   "note": "review: editorial: branch copy of 1696/1846; match word for word"
+  },
+  {
+   "id": "EVENT026:1A2B",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT026:1A54",
+   "indent": [
+    true
+   ],
+   "en": "This feeling...?!",
+   "note": "review: editorial: branch copy of 16F5; match word for word"
+  },
+  {
+   "id": "EVENT026:1A7A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...This powerful sensation...\nThere's no mistake, it's you, Land Bison!"
+  },
+  {
+   "id": "EVENT026:1AB6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Land Bison,\nyou're sleeping somewhere in this area, huh?",
+   "note": "review: editorial: branch copy of 176A; match word for word"
+  },
+  {
+   "id": "EVENT026:1B08",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Just wait.\nI'll wake you up, I swear!",
+   "note": "review: editorial: branch copy of 17BC; match word for word [unified with EVENT021:359D]"
+  },
+  {
+   "id": "EVENT026:1B6D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...In the end, it turned out\njust like you said, Manami.",
+   "note": "Long-Long addresses Manami by name (Manami answers next row), so 'you, Manami'."
+  },
+  {
+   "id": "EVENT026:1C00",
+   "indent": [
+    true
+   ],
+   "en": "What did...?"
+  },
+  {
+   "id": "EVENT026:1C1C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I mean Shizuma!\n...Manami, you said it yourself:\n\"He'll be back with us soon enough!\""
+  },
+  {
+   "id": "EVENT026:1C72",
+   "indent": [
+    true
+   ],
+   "en": "Oh, that...?"
+  },
+  {
+   "id": "EVENT026:1CA2",
+   "indent": [
+    true
+   ],
+   "en": "So you can see right through\nanything to do with Shizuma, huh?"
+  },
+  {
+   "id": "EVENT026:1CDF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No wa~ay...!\nAs if that could ever be true!"
+  },
+  {
+   "id": "EVENT026:1D16",
+   "indent": [
+    true
+   ],
+   "en": "Wha~t? That's no fun!"
+  },
+  {
+   "id": "EVENT026:1D54",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Still, I'm glad.\nI'm glad Shizuma came back to us..."
+  },
+  {
+   "id": "EVENT026:1D99",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I wonder what Shizuma\nwas planning to do\nby going off all on his own...?",
+   "note": "'his' for Shizuma (glossary: male)."
+  },
+  {
+   "id": "EVENT026:1DE0",
+   "indent": [
+    true
+   ],
+   "en": "Who knows..."
+  },
+  {
+   "id": "EVENT026:1E12",
+   "indent": [
+    true
+   ],
+   "en": "...!! Could it be......!"
+  },
+  {
+   "id": "EVENT026:1E3E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Listen, Shunpei...?{F6}\nYou can imagine all you like. But it's wrong\nto judge things on nothing but guesswork."
+  },
+  {
+   "id": "EVENT026:1E8B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Everyone has parts of their heart\nthey don't want anyone touching.\nEspecially a guy like Shizuma..."
+  },
+  {
+   "id": "EVENT026:1EDB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Okay.\nI'm sorry......"
+  },
+  {
+   "id": "EVENT026:1F06",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "As long as you understand.\n...Besides, I'm not sure\neven he understands it himself..."
+  },
+  {
+   "id": "EVENT026:1F73",
+   "indent": [
+    true
+   ],
+   "en": "You okay, Varion...?"
+  },
+  {
+   "id": "EVENT026:1F94",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Concern is...unnecessary.\nMinor noise in my thought circuits. No problem.\nI am still able to fight..."
+  },
+  {
+   "id": "EVENT026:1FF1",
+   "indent": [
+    true
+   ],
+   "en": "......All right. If that's so, fine."
+  },
+  {
+   "id": "EVENT026:2043",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You don't have to worry\nabout Varion, okay?\nI'll make sure the maintenance is perfect...!",
+   "note": "Varion gender unknown: rephrased to avoid a pronoun ('make sure the maintenance is perfect')."
+  },
+  {
+   "id": "EVENT026:2094",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT026:20B8",
+   "indent": [
+    true
+   ],
+   "en": "You really like Varion, don't you, Shizuma?"
+  },
+  {
+   "id": "EVENT026:20E2",
+   "indent": [
+    true
+   ],
+   "en": "......?!"
+  },
+  {
+   "id": "EVENT026:2105",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Huh? You haven't noticed it yourself?\nI can't speak for anyone else, but...\nyou can't fool a mechanic's eyes."
+  },
+  {
+   "id": "EVENT026:215A",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT026:2184",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Ah! S-sorry!\nI guess I said something kind of presumptuous.\nDon't let it bother you too much..."
+  },
+  {
+   "id": "EVENT026:21D9",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT026:21FD",
+   "indent": [
+    true
+   ],
+   "en": "I've still got work to do, so... see you!"
+  },
+  {
+   "id": "EVENT026:224E",
+   "indent": [
+    false
+   ],
+   "en": "(I... like Varion...?!)"
+  },
+  {
+   "id": "EVENT026:22E4",
+   "indent": [
+    true
+   ],
+   "en": ".........So this is as far as we can hold out."
+  },
+  {
+   "id": "EVENT026:2310",
+   "indent": [
+    true
+   ],
+   "en": "Contact Manami at once...!"
+  },
+  {
+   "id": "EVENT026:23B2",
+   "indent": [
+    true
+   ],
+   "en": "An emergency transmission...?"
+  },
+  {
+   "id": "EVENT026:23DF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's GGG.\nThis ID number is..."
+  },
+  {
+   "id": "EVENT026:2423",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's Commander Taiga!\nOpen the line...{F6} Hurry!"
+  },
+  {
+   "id": "EVENT026:2462",
+   "indent": [
+    true
+   ],
+   "en": "W-whoa, whoa...!"
+  },
+  {
+   "id": "EVENT026:2499",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Everyone...!\nAn emergency has occurred!"
+  },
+  {
+   "id": "EVENT026:2538",
+   "indent": [
+    true
+   ],
+   "en": "...It's the Zonders...isn't it?"
+  },
+  {
+   "id": "EVENT026:255A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Mm-hm.\n...But right now,\nwe don't have time to explain the details."
+  },
+  {
+   "id": "EVENT026:259F",
+   "indent": [
+    true
+   ],
+   "en": "Could you come back here at once...?"
+  },
+  {
+   "id": "EVENT026:2631",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Understood.\nWe'll head over there right away."
+  },
+  {
+   "id": "EVENT026:26BD",
+   "indent": [
+    true
+   ],
+   "en": "What is it...?"
+  },
+  {
+   "id": "EVENT026:26E2",
+   "indent": [
+    true
+   ],
+   "en": "Sire...!"
+  },
+  {
+   "id": "EVENT026:26FC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Just now, a report came in:\n\"We saw the Ark fly off beyond the sky\"...!"
+  },
+  {
+   "id": "EVENT026:2755",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I see.\nSo they have finally left this land..."
+  },
+  {
+   "id": "EVENT026:2790",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Lord Marder...\nWas this truly for the best?\nJoJo may never come back again...."
+  },
+  {
+   "id": "EVENT026:27F1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hai Shartat, you need not worry.\nThey are the ones I have judged worthy..."
+  },
+  {
+   "id": "EVENT026:2834",
+   "indent": [
+    true
+   ],
+   "en": "JoJo...is one Your Majesty judged worthy..."
+  },
+  {
+   "id": "EVENT026:286D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "In time, they will prove\nthat my choice was the right one.\nI shall observe their progress from here."
+  },
+  {
+   "id": "EVENT026:28BE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Besides,\nPrince Jordy is certain to return."
+  },
+  {
+   "id": "EVENT026:28FA",
+   "indent": [
+    true
+   ],
+   "en": "For here is the prince's beloved \"mother\"..."
+  },
+  {
+   "id": "EVENT026:2978",
+   "speaker": "",
+   "indent": [],
+   "en": "Members newly confirmed this time:",
+   "head": true
+  },
+  {
+   "id": "EVENT026:2998",
+   "speaker": "",
+   "indent": [],
+   "en": "Ultra Raker, of the Space Police Kaisers.",
+   "head": true
+  },
+  {
+   "id": "EVENT026:29BC",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "Seven Changer, guardian of the lost planet.\nYanchar, prince of the lost planet.",
+   "head": true
+  },
+  {
+   "id": "EVENT026:29F2",
+   "speaker": "",
+   "indent": [],
+   "en": "Gaine, of the Brave Express team.",
+   "head": true
+  },
+  {
+   "id": "EVENT026:2A0E",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "Dumpson, of the Brave Police.\nDrill Boy, of the Brave Police.",
+   "head": true
+  },
+  {
+   "id": "EVENT026:2A3E",
+   "speaker": "",
+   "indent": [
+    false,
+    false,
+    false
+   ],
+   "en": "Dran, Brave of Legendra.\nTakuya Harashima, master of the Legendra Brave.\nKazuki Tokimura, master of the Legendra Brave.\nDai Suganuma, master of the Legendra Brave.",
+   "head": true
+  },
+  {
+   "id": "EVENT026:2AA6",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Kai Hirose, of Space Police Organization Dagwon.\nShin Sawamura, of Space Police Organization Dagwon.\nYoku Kazamatsuri,\nof Space Police Organization Dagwon.",
+   "head": true,
+   "note": "Dagwon roll call follows EVENT014/EVENT021 form 'of Space Police Organization Dagwon'. Names from glossary (Kai Hirose, Shin Sawamura, Yoku Kazamatsuri)."
+  },
+  {
+   "id": "EVENT026:2B07",
+   "speaker": "",
+   "indent": [],
+   "en": "Jordy, prince of the Volder royal family.",
+   "head": true
+  },
+  {
+   "id": "EVENT026:2B24",
+   "speaker": "",
+   "indent": [],
+   "en": "Baan, Holy Brave.",
+   "head": true
+  },
+  {
+   "id": "EVENT026:2B38",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\n  Burglary Dog",
+   "note": "Unit intro box, format follows EVENT021:4CA1 ('\n  Crab Gunner')."
+  }
+ ]
+}

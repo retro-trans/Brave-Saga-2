@@ -1,0 +1,1166 @@
+{
+ "file": "EVENT006.EVD",
+ "rows": [
+  {
+   "id": "EVENT006:03D7",
+   "indent": [
+    true
+   ],
+   "en": "Awaken, O Four Machine Kings."
+  },
+  {
+   "id": "EVENT006:043B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Polonaise is here,\nLord Pasder."
+  },
+  {
+   "id": "EVENT006:057B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Primarda here.\nI've grown quite tired of waiting."
+  },
+  {
+   "id": "EVENT006:05C5",
+   "indent": [
+    true
+   ],
+   "en": "Pizza, arriving now."
+  },
+  {
+   "id": "EVENT006:0606",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I, Pinchernone,\nam ready to set sail at once."
+  },
+  {
+   "id": "EVENT006:0635",
+   "indent": [
+    true
+   ],
+   "en": "That black robot..."
+  },
+  {
+   "id": "EVENT006:0659",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Most likely,\nthose Earthlings have inherited\nthe legacy that Cain left behind..."
+  },
+  {
+   "id": "EVENT006:069C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Unidentified robots that appear\nout of nowhere..."
+  },
+  {
+   "id": "EVENT006:06D5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Most likely, those are the beings\nknown as \"Braves\", who seek\nto protect this planet..."
+  },
+  {
+   "id": "EVENT006:071B",
+   "indent": [
+    true
+   ],
+   "en": "Braves, eh..."
+  },
+  {
+   "id": "EVENT006:073B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...In any case,\nthey are surely an obstacle to us."
+  },
+  {
+   "id": "EVENT006:0772",
+   "indent": [
+    true
+   ],
+   "en": "Make your next move, without delay.",
+   "note": "Pasder to the Four Kings collectively; imperative kept (order)."
+  },
+  {
+   "id": "EVENT006:079A",
+   "indent": [
+    true
+   ],
+   "en": "Leave this to Pizza...",
+   "note": "review: editorial: 'Leave it to me, Pizza...' read as addressing Pizza; he speaks of himself in the third person (cf. 05C5 'Pizza, arriving now')."
+  },
+  {
+   "id": "EVENT006:0848",
+   "indent": [
+    true
+   ],
+   "en": "Wow-weee!"
+  },
+  {
+   "id": "EVENT006:086F",
+   "indent": [
+    true
+   ],
+   "en": "How about it? Nice view, huh?"
+  },
+  {
+   "id": "EVENT006:089F",
+   "indent": [
+    true
+   ],
+   "en": "Yeah!"
+  },
+  {
+   "id": "EVENT006:08C3",
+   "indent": [
+    true
+   ],
+   "en": "This is Guy's favorite spot, you know."
+  },
+  {
+   "id": "EVENT006:0900",
+   "indent": [
+    true
+   ],
+   "en": "Big Bro Guy's?"
+  },
+  {
+   "id": "EVENT006:0928",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah."
+  },
+  {
+   "id": "EVENT006:094F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Over there...\nYou can see the space shuttle, right?"
+  },
+  {
+   "id": "EVENT006:098A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Big Bro Guy,\ndo you like space shuttles?"
+  },
+  {
+   "id": "EVENT006:09CA",
+   "indent": [
+    true
+   ],
+   "en": "Well, I was an astronaut, after all."
+  },
+  {
+   "id": "EVENT006:0A01",
+   "indent": [
+    true
+   ],
+   "en": "Oh, right!"
+  },
+  {
+   "id": "EVENT006:0A2A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...But don't tell anyone you came here.\nOnly authorized personnel\nare really allowed in here."
+  },
+  {
+   "id": "EVENT006:0A90",
+   "indent": [
+    true
+   ],
+   "en": "Oka-a-a-ay!"
+  },
+  {
+   "id": "EVENT006:0AC2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The new shuttle has the engine with\nthe most thrust in the world, right?"
+  },
+  {
+   "id": "EVENT006:0B05",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah, that's right.\nYou sure know your stuff, Mamoru."
+  },
+  {
+   "id": "EVENT006:0B40",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh, of course he does.\nAfter all, the one building that shuttle\nis Mamoru's dad."
+  },
+  {
+   "id": "EVENT006:0B8F",
+   "indent": [
+    true
+   ],
+   "en": "Come to think of it, that's true."
+  },
+  {
+   "id": "EVENT006:0BBB",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(...Still, I can't believe\nwe haven't found it yet...\nWhere did that Zonder disappear to...?)",
+   "note": "Guy's thought; 'that Zonder' = the one that escaped (cf. Ushiyama at 0E02). Neutral 'it'."
+  },
+  {
+   "id": "EVENT006:0C80",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That concludes\nmy report on the person who became\nthe core of the Zonder Robo."
+  },
+  {
+   "id": "EVENT006:0CD7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Their personality is completely different\nbefore and after Zonderization...\nWhat a truly strange phenomenon!"
+  },
+  {
+   "id": "EVENT006:0D2C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It seems Zonderization means being\npossessed by something that amplifies\nexcessive human hatred and jealousy..."
+  },
+  {
+   "id": "EVENT006:0D8E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So?\nWhat is it that possesses them?"
+  },
+  {
+   "id": "EVENT006:0DB8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If we knew that, we'd have it easy.\n...If we knew, fighting\nthe Zonders would get a lot easier."
+  },
+  {
+   "id": "EVENT006:0E02",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I wonder what happened to\nthe Zonder that escaped..."
+  },
+  {
+   "id": "EVENT006:0E34",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What are they after...?\nUntil we figure that out, well...",
+   "note": "Trails off like the source: 'Until we figure that out, well...' (= can't say)."
+  },
+  {
+   "id": "EVENT006:0E91",
+   "indent": [
+    true
+   ],
+   "en": "What is it...?!"
+  },
+  {
+   "id": "EVENT006:0EBE",
+   "indent": [
+    true
+   ],
+   "en": "There's an intruder at the shuttle test site."
+  },
+  {
+   "id": "EVENT006:0EEC",
+   "indent": [
+    true
+   ],
+   "en": "A Zonder?!"
+  },
+  {
+   "id": "EVENT006:0F19",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No, that's impossible.\n...The intruder shows up clearly\non the Satellite View footage...",
+   "note": "Entouji's reasoning: intruder is clearly visible on camera, so not a Zonder; added 'The intruder' as subject."
+  },
+  {
+   "id": "EVENT006:0F60",
+   "indent": [
+    true
+   ],
+   "en": "Switching the screen."
+  },
+  {
+   "id": "EVENT006:0FFE",
+   "indent": [
+    true
+   ],
+   "en": "Huh...?"
+  },
+  {
+   "id": "EVENT006:1068",
+   "indent": [
+    true
+   ],
+   "en": "Hey!",
+   "note": "Scene shifts: Guy catches Manabu at the shuttle site."
+  },
+  {
+   "id": "EVENT006:1090",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa!\nLemme go...!"
+  },
+  {
+   "id": "EVENT006:10B4",
+   "indent": [
+    true
+   ],
+   "en": "Only authorized personnel are allowed here!"
+  },
+  {
+   "id": "EVENT006:10F3",
+   "indent": [
+    true
+   ],
+   "en": "Aw, c'mon! What's the big deal?"
+  },
+  {
+   "id": "EVENT006:117E",
+   "indent": [
+    true
+   ],
+   "en": "Looks like... a kid......"
+  },
+  {
+   "id": "EVENT006:11A6",
+   "indent": [
+    true
+   ],
+   "en": "...Is the security here even any good?"
+  },
+  {
+   "id": "EVENT006:123E",
+   "indent": [
+    true
+   ],
+   "en": "And why are you here in the first place?"
+  },
+  {
+   "id": "EVENT006:129D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...!\n......Well, um..."
+  },
+  {
+   "id": "EVENT006:12E1",
+   "indent": [
+    true
+   ],
+   "en": "Well...?"
+  },
+  {
+   "id": "EVENT006:1307",
+   "indent": [
+    true
+   ],
+   "en": "I wanted to get an autograph..."
+  },
+  {
+   "id": "EVENT006:1337",
+   "indent": [
+    true
+   ],
+   "en": "An autograph...?"
+  },
+  {
+   "id": "EVENT006:1359",
+   "indent": [
+    true
+   ],
+   "en": "An astronaut's autograph!"
+  },
+  {
+   "id": "EVENT006:1380",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Listen, kiddo.\nThis isn't a playground for kids.\nIt's dangerous, so let's go outside."
+  },
+  {
+   "id": "EVENT006:13C5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If it's an autograph you want,\nI'll get one for you later..."
+  },
+  {
+   "id": "EVENT006:13FC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No way!\nI'm not moving from this spot till\nI get an astronaut's autograph!"
+  },
+  {
+   "id": "EVENT006:146E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, fine...\nThen I'll give you my autograph."
+  },
+  {
+   "id": "EVENT006:14A2",
+   "indent": [
+    true
+   ],
+   "en": "Ehhh~? From you, old man...?!"
+  },
+  {
+   "id": "EVENT006:14D0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa, whoa, don't call me \"old man\".\nBelieve it or not, I'm only 20."
+  },
+  {
+   "id": "EVENT006:150B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Twenty? That's twice my age, right?\nThat makes you a total old man!"
+  },
+  {
+   "id": "EVENT006:154C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......!\nCome on, we're leaving!"
+  },
+  {
+   "id": "EVENT006:1671",
+   "indent": [
+    true
+   ],
+   "en": "Zooonderrr~, zooonderrr~.",
+   "note": "review: editorial: convention 'Conventions set during the run': Zonder moan = \"Zooonderrr~~~.\" style"
+  },
+  {
+   "id": "EVENT006:1699",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Look.\nThat is currently the most powerful\nmachine on the face of this Earth."
+  },
+  {
+   "id": "EVENT006:16D2",
+   "indent": [
+    true
+   ],
+   "en": "It is far mightier than any mere locomotive."
+  },
+  {
+   "id": "EVENT006:16FC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The sky above is endlessly vast. A wondrous\nworld, untouched by the filth below.\nIt is more than enough to fill your heart.",
+   "note": "Merged clause breaks to fit 3 lines; meaning intact."
+  },
+  {
+   "id": "EVENT006:17D4",
+   "indent": [
+    true
+   ],
+   "en": "What you just said... It's true, right?"
+  },
+  {
+   "id": "EVENT006:1804",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Like I've told you a bunch of times!\nThere was nobody at the gate,\nand it wasn't even locked!"
+  },
+  {
+   "id": "EVENT006:1859",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That's strange.\nWith the shuttle launch coming up,\nsecurity should be even tighter."
+  },
+  {
+   "id": "EVENT006:18B2",
+   "indent": [
+    true
+   ],
+   "en": "This bothers me..."
+  },
+  {
+   "id": "EVENT006:190C",
+   "indent": [
+    false
+   ],
+   "en": "(That feeling just now...!)"
+  },
+  {
+   "id": "EVENT006:1960",
+   "indent": [
+    true
+   ],
+   "en": "Zooonderrr~.",
+   "note": "review: editorial: convention 'Conventions set during the run': Zonder moan = \"Zooonderrr~~~.\" style (was 'Zo-o~nde-e~r.')"
+  },
+  {
+   "id": "EVENT006:19FD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh?\nWas the shuttle launch today?!"
+  },
+  {
+   "id": "EVENT006:1A52",
+   "indent": [
+    true
+   ],
+   "en": "...A Zonder!"
+  },
+  {
+   "id": "EVENT006:1A7D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Mikoto, go back to the base!\nI'll hold it off!"
+  },
+  {
+   "id": "EVENT006:1AC0",
+   "indent": [
+    true
+   ],
+   "en": "Got it!"
+  },
+  {
+   "id": "EVENT006:1BEF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "GaiGar is sending out\na signal\nrequesting Final Fusion!",
+   "note": "[unified with EVENT001:1F6B]"
+  },
+  {
+   "id": "EVENT006:1C41",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Dividing Driver,\nprepare for launch!"
+  },
+  {
+   "id": "EVENT006:1D12",
+   "indent": [
+    true
+   ],
+   "en": "OH! NO!"
+  },
+  {
+   "id": "EVENT006:1D30",
+   "indent": [
+    true
+   ],
+   "en": "You mean to split the sea?",
+   "note": "Leo reacting to Taiga's order to fire the Dividing Driver at sea; addressed to Taiga."
+  },
+  {
+   "id": "EVENT006:1D52",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That device was developed\nwith urban combat in mind.\nWhether it'll even work on the sea is..."
+  },
+  {
+   "id": "EVENT006:1DB7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Guy has kept working miracles all along,\nso he can do this too!\nBecause Guy is... a Brave!"
+  },
+  {
+   "id": "EVENT006:1DFB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And a Brave should be able\nto split even the sea!"
+  },
+  {
+   "id": "EVENT006:1E30",
+   "indent": [
+    true
+   ],
+   "en": "True enough."
+  },
+  {
+   "id": "EVENT006:1E54",
+   "indent": [
+    true
+   ],
+   "en": "Launch the Dividing Driver!"
+  },
+  {
+   "id": "EVENT006:1E87",
+   "indent": [
+    true
+   ],
+   "en": "Roger!"
+  },
+  {
+   "id": "EVENT006:1ECB",
+   "indent": [
+    true
+   ],
+   "en": "Arresting Field, locked!"
+  },
+  {
+   "id": "EVENT006:1EF4",
+   "indent": [
+    true
+   ],
+   "en": "Repulsion Field, stable!"
+  },
+  {
+   "id": "EVENT006:1F7B",
+   "indent": [
+    true
+   ],
+   "en": "Dividing Core, dissipated!"
+  },
+  {
+   "id": "EVENT006:1FA3",
+   "indent": [
+    true
+   ],
+   "en": "Combat field formed... success!"
+  },
+  {
+   "id": "EVENT006:1FCF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "GaoGaiGar, DD Mode released!\nSwitching to combat mode!"
+  },
+  {
+   "id": "EVENT006:203A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Aaargh!\nIf only Dagwon were here at a time like this...!"
+  },
+  {
+   "id": "EVENT006:2076",
+   "indent": [
+    false
+   ],
+   "en": "(I have to... tell everyone!)"
+  },
+  {
+   "id": "EVENT006:2112",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A message from GGG - from Mamoru!\nA Zonder has appeared!\nThe location is G Island City's... sea?!"
+  },
+  {
+   "id": "EVENT006:2166",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's the Dividing Field.\nA hyper tool that keeps damage to the\nsurroundings during battle to a minimum!"
+  },
+  {
+   "id": "EVENT006:21D4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So they finally finished it!\nSplitting the sea... way to go!"
+  },
+  {
+   "id": "EVENT006:2229",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We can't let them outdo us!\nEveryone! Move out!"
+  },
+  {
+   "id": "EVENT006:2298",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So you'd taken over the shuttle!\nBut...!\nI won't let you do as you please!"
+  },
+  {
+   "id": "EVENT006:22E8",
+   "indent": [
+    true
+   ],
+   "en": "Zooonderrr~~~.",
+   "note": "Zonder moan rendered as stretched 'Zooonderrr~~~.' (also 2589); align with row 72 (1960) if another slice chose a different form."
+  },
+  {
+   "id": "EVENT006:2315",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I used to be an astronaut.\nI know shuttles inside and out."
+  },
+  {
+   "id": "EVENT006:2354",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "When it comes to shuttles,\nI know plenty too!"
+  },
+  {
+   "id": "EVENT006:23F6",
+   "indent": [
+    true
+   ],
+   "en": "And you are...?!",
+   "note": "Speaker is Shizuma reacting to the newcomer (Thunder Rai's voice); kept as a surprised 'And you are...?!'."
+  },
+  {
+   "id": "EVENT006:241B",
+   "indent": [
+    true
+   ],
+   "en": "My name is Dag Thunder!"
+  },
+  {
+   "id": "EVENT006:2443",
+   "indent": [
+    true
+   ],
+   "en": "Dag Thunder?"
+  },
+  {
+   "id": "EVENT006:246C",
+   "indent": [
+    true
+   ],
+   "en": "I'm a rookie detective with\nthe Space Police Organization!"
+  },
+  {
+   "id": "EVENT006:249E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The Space Police Organization...?\nI see...!\nYou're a member of Dagwon too!"
+  },
+  {
+   "id": "EVENT006:24EB",
+   "indent": [
+    true
+   ],
+   "en": "Yes, that's right!"
+  },
+  {
+   "id": "EVENT006:251F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Let's fight together again,\nRyuu-senpai...!"
+  },
+  {
+   "id": "EVENT006:2555",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT006:2589",
+   "indent": [
+    true
+   ],
+   "en": "Zooonderrr~~~."
+  },
+  {
+   "id": "EVENT006:25AE",
+   "indent": [
+    true
+   ],
+   "en": "...Here it comes!"
+  },
+  {
+   "id": "EVENT006:2618",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!",
+   "note": "Shizuma's defeat/retreat quote. | review: editorial: recurring Shizuma defeat quote aligned with EVENT005:16DA and the most common corpus form. [unified with EVENT002:1BE4]"
+  },
+  {
+   "id": "EVENT006:2673",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I have to go...!\nI'm the one who has to go!"
+  },
+  {
+   "id": "EVENT006:26D2",
+   "indent": [
+    true
+   ],
+   "en": "Ah, hey...!"
+  },
+  {
+   "id": "EVENT006:2732",
+   "indent": [
+    true
+   ],
+   "en": "Thank goodness... I made it in time!"
+  },
+  {
+   "id": "EVENT006:2777",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Thank you, Mamoru.\nWe need your power."
+  },
+  {
+   "id": "EVENT006:27B3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I think I kind of get it now.\nMaybe God gave me this power\nto help people all over the world."
+  },
+  {
+   "id": "EVENT006:2812",
+   "indent": [
+    true
+   ],
+   "en": "Yes, I'm sure that's it."
+  },
+  {
+   "id": "EVENT006:288B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I see.\nSo you don't know where\nEn-senpai and the others went..."
+  },
+  {
+   "id": "EVENT006:28D6",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT006:28FD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I brought the vehicles, but\nwith the other senpai gone..."
+  },
+  {
+   "id": "EVENT006:2950",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't worry.\nThe time will come when we need them."
+  },
+  {
+   "id": "EVENT006:298C",
+   "indent": [
+    true
+   ],
+   "en": "Ryuu-senpai..."
+  },
+  {
+   "id": "EVENT006:29B6",
+   "indent": [
+    true
+   ],
+   "en": "Until then, the two of us will give it our all."
+  },
+  {
+   "id": "EVENT006:29E9",
+   "indent": [
+    true
+   ],
+   "en": "...Yes!"
+  },
+  {
+   "id": "EVENT006:2A00",
+   "indent": [
+    true
+   ],
+   "en": "Heeey, Ryuu!"
+  },
+  {
+   "id": "EVENT006:2A4D",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Rai's here too?"
+  },
+  {
+   "id": "EVENT006:2A79",
+   "indent": [
+    true
+   ],
+   "en": "Is... something wrong?"
+  },
+  {
+   "id": "EVENT006:2AA5",
+   "indent": [
+    true
+   ],
+   "en": "Hey, you seen a dude with a long red 'mane'?"
+  },
+  {
+   "id": "EVENT006:2AF2",
+   "indent": [
+    true
+   ],
+   "en": "A 'mane'...?"
+  },
+  {
+   "id": "EVENT006:2B1A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What, you don't even know that?\nA 'mane' means long hair!"
+  },
+  {
+   "id": "EVENT006:2B65",
+   "indent": [
+    true
+   ],
+   "en": "A man with long red hair... that'd be..."
+  },
+  {
+   "id": "EVENT006:2B8D",
+   "indent": [
+    true
+   ],
+   "en": "Something wrong?"
+  },
+  {
+   "id": "EVENT006:2C14",
+   "indent": [
+    true
+   ],
+   "en": "Ah...!"
+  },
+  {
+   "id": "EVENT006:2C41",
+   "indent": [
+    true
+   ],
+   "en": "...C-can I have your autograph?!",
+   "note": "review: proofread: stutter capitalization 'C-Can' -> 'C-can' (as D-don't, W-wait elsewhere)."
+  },
+  {
+   "id": "EVENT006:2C6D",
+   "indent": [
+    true
+   ],
+   "en": "Huh...?!"
+  },
+  {
+   "id": "EVENT006:2C90",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Please...!\nSign it for me!"
+  },
+  {
+   "id": "EVENT006:2CC7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...But earlier you said\nyou didn't want mine...",
+   "note": "Callback to row 59 where Manabu scoffed at an autograph from 'an old man' (Guy)."
+  },
+  {
+   "id": "EVENT006:2CFF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Big Bro Guy,\nwhy don't you sign it for him?"
+  },
+  {
+   "id": "EVENT006:2D33",
+   "indent": [
+    true
+   ],
+   "en": "S-sure, I don't mind, but...",
+   "note": "review: proofread: stutter capitalization 'S-Sure' -> 'S-sure'."
+  },
+  {
+   "id": "EVENT006:2D68",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "All right!\n...Oh yeah,\nmake sure you write \"To Manabu\" on it!"
+  },
+  {
+   "id": "EVENT006:2DB0",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, yeah..."
+  },
+  {
+   "id": "EVENT006:2DF2",
+   "indent": [
+    true
+   ],
+   "en": "Seiji..."
+  },
+  {
+   "id": "EVENT006:2E3D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Hey, you know,\nthey say there was another battle\noff the coast of G Island City..."
+  },
+  {
+   "id": "EVENT006:2E8A",
+   "indent": [
+    true
+   ],
+   "en": "......I see."
+  },
+  {
+   "id": "EVENT006:2EB4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, Seiji.\n...Aren't you going to go?"
+  },
+  {
+   "id": "EVENT006:2EEE",
+   "indent": [
+    true
+   ],
+   "en": "It's no use if someone like me goes."
+  },
+  {
+   "id": "EVENT006:2F21",
+   "indent": [
+    true
+   ],
+   "en": "Seiji."
+  },
+  {
+   "id": "EVENT006:2F4D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Da-Garn and the others\nare gone now, after all......"
+  }
+ ]
+}

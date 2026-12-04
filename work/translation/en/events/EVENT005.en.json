@@ -1,0 +1,596 @@
+{
+ "file": "EVENT005.EVD",
+ "rows": [
+  {
+   "id": "EVENT005:0079",
+   "indent": [
+    true
+   ],
+   "en": "An emergency transmission...?"
+  },
+  {
+   "id": "EVENT005:00AB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's GGG.\nThis ID number... it's Dr. Shishioh."
+  },
+  {
+   "id": "EVENT005:00EA",
+   "indent": [
+    true
+   ],
+   "en": "Open the channel...!"
+  },
+  {
+   "id": "EVENT005:0116",
+   "indent": [
+    true
+   ],
+   "en": "Okay!"
+  },
+  {
+   "id": "EVENT005:0146",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, thank goodness!\nI finally got through."
+  },
+  {
+   "id": "EVENT005:0184",
+   "indent": [
+    true
+   ],
+   "en": "I'm impressed you managed to catch this channel."
+  },
+  {
+   "id": "EVENT005:01BA",
+   "indent": [
+    true
+   ],
+   "en": "Our Intelligence Division is pretty good, eh?"
+  },
+  {
+   "id": "EVENT005:0228",
+   "indent": [
+    true
+   ],
+   "en": "...So, what on earth happened?"
+  },
+  {
+   "id": "EVENT005:024F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well... during our battle with EI-04 the other day,\na troubling problem came up..."
+  },
+  {
+   "id": "EVENT005:02B3",
+   "indent": [
+    true
+   ],
+   "en": "A problem...?"
+  },
+  {
+   "id": "EVENT005:02CC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Mm.\nFirst, would you take a look at this?"
+  },
+  {
+   "id": "EVENT005:05F8",
+   "indent": [
+    true
+   ],
+   "en": "What?!"
+  },
+  {
+   "id": "EVENT005:0615",
+   "indent": [
+    true
+   ],
+   "en": "A Zonder!"
+  },
+  {
+   "id": "EVENT005:09A1",
+   "indent": [
+    true
+   ],
+   "en": "It got away......"
+  },
+  {
+   "id": "EVENT005:09D2",
+   "indent": [
+    true
+   ],
+   "en": "...So that's how it went."
+  },
+  {
+   "id": "EVENT005:09F5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We've learned that removing the Zonder core\nisn't enough on its own to save\nthe person who became the core."
+  },
+  {
+   "id": "EVENT005:0A6E",
+   "indent": [
+    true
+   ],
+   "en": "...And so."
+  },
+  {
+   "id": "EVENT005:0A97",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Understood.\nYou want us to find the Zonder Human who escaped."
+  },
+  {
+   "id": "EVENT005:0ACC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We believe the target is hiding\nin a factory on the reclaimed land."
+  },
+  {
+   "id": "EVENT005:0B04",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Guy and Hyuuma are on the scene.\nAsk them for the details."
+  },
+  {
+   "id": "EVENT005:0B50",
+   "indent": [
+    true
+   ],
+   "en": "Roger, we're on our way."
+  },
+  {
+   "id": "EVENT005:0BD8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Apparently that kid\ncan sense where these \"Zonder\" things\nare hiding."
+  },
+  {
+   "id": "EVENT005:0C39",
+   "indent": [
+    true
+   ],
+   "en": "Mamoru's an amazing kid, isn't he?"
+  },
+  {
+   "id": "EVENT005:0CA2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "By the way... Guy,\nI heard you fell into a coma after the battle.\nAre you feeling all right now?"
+  },
+  {
+   "id": "EVENT005:0D00",
+   "indent": [
+    true
+   ],
+   "en": "Yes, thanks to Mamoru."
+  },
+  {
+   "id": "EVENT005:0D30",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "He boosted the output of the G-Stone\nthat's keeping you alive...\nOne surprise after another. What a strange kid."
+  },
+  {
+   "id": "EVENT005:0DC1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh?!\nWhere the hell did that kid run off to?"
+  },
+  {
+   "id": "EVENT005:0DF9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Without Mamoru,\neven if we find the Zonder Human,\nwe can't turn them back to normal...!",
+   "note": "'them' for the Zonder Human (gender unknown)."
+  },
+  {
+   "id": "EVENT005:0E43",
+   "indent": [
+    true
+   ],
+   "en": "...If you mean that boy, he went inside."
+  },
+  {
+   "id": "EVENT005:0F21",
+   "indent": [
+    true
+   ],
+   "en": "It's you... Ryuu!"
+  },
+  {
+   "id": "EVENT005:0F56",
+   "indent": [
+    true
+   ],
+   "en": "Someone you know...?"
+  },
+  {
+   "id": "EVENT005:0F82",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes.\nHe's one of the Dagwon, the Braves appointed\nby the Space Police Organization."
+  },
+  {
+   "id": "EVENT005:0FD0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hmph, so this is him, huh...\nHe looks like an ordinary high-schooler to me."
+  },
+  {
+   "id": "EVENT005:1018",
+   "indent": [
+    true
+   ],
+   "en": "...Shouldn't you be going after him?"
+  },
+  {
+   "id": "EVENT005:1045",
+   "indent": [
+    true
+   ],
+   "en": "Whoa, you're right about that!"
+  },
+  {
+   "id": "EVENT005:1079",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Jeez.\nNow I've got one more job on my plate."
+  },
+  {
+   "id": "EVENT005:10BE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Find the Zonder Human and protect Mamoru...\nYou understand, right...?",
+   "note": "Addressee inferred: the next row is a silent Shizuma and Katori later says Manami asked him to help Shizuma, so Manami is briefing Shizuma (not named in the line). Kept without a name."
+  },
+  {
+   "id": "EVENT005:10FC",
+   "indent": [
+    true
+   ],
+   "en": "......"
+  },
+  {
+   "id": "EVENT005:1129",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Manami, Advisor Hyuuma,\nplease wait here."
+  },
+  {
+   "id": "EVENT005:117A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...All right.\nGood luck in there!"
+  },
+  {
+   "id": "EVENT005:11AB",
+   "indent": [
+    true
+   ],
+   "en": "Right!"
+  },
+  {
+   "id": "EVENT005:1214",
+   "indent": [
+    true
+   ],
+   "en": "It's here..."
+  },
+  {
+   "id": "EVENT005:1239",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(...I feel like\nthe Zonder is in here...)"
+  },
+  {
+   "id": "EVENT005:1272",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey, you don't have to be scared.\nCome out and show yourself.\nI'll turn you back to the way you were."
+  },
+  {
+   "id": "EVENT005:12DF",
+   "indent": [
+    true
+   ],
+   "en": "Ahh!"
+  },
+  {
+   "id": "EVENT005:12F9",
+   "indent": [
+    true
+   ],
+   "en": "Zooonderrr~."
+  },
+  {
+   "id": "EVENT005:1340",
+   "indent": [
+    true
+   ],
+   "en": "D-don't worry..."
+  },
+  {
+   "id": "EVENT005:1370",
+   "indent": [
+    true
+   ],
+   "en": "Uuuuuuu~ugh!"
+  },
+  {
+   "id": "EVENT005:13BE",
+   "indent": [
+    true
+   ],
+   "en": "Waaaaaah!"
+  },
+  {
+   "id": "EVENT005:13E2",
+   "indent": [
+    true
+   ],
+   "en": "Mamoru!"
+  },
+  {
+   "id": "EVENT005:1427",
+   "indent": [
+    true
+   ],
+   "en": "Big Bro Guy!"
+  },
+  {
+   "id": "EVENT005:1444",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Mamoru, hang in there!\n...Are you okay?"
+  },
+  {
+   "id": "EVENT005:1479",
+   "indent": [
+    true
+   ],
+   "en": "Y... yeah..."
+  },
+  {
+   "id": "EVENT005:1496",
+   "indent": [
+    true
+   ],
+   "en": "It's dangerous here, so stay back."
+  },
+  {
+   "id": "EVENT005:14CA",
+   "indent": [
+    true
+   ],
+   "en": "O-okay...!"
+  },
+  {
+   "id": "EVENT005:1510",
+   "indent": [
+    true
+   ],
+   "en": "Zooonderrr~~~.",
+   "note": "review: editorial: convention 'Conventions set during the run': Zonder moan = \"Zooonderrr~~~.\" style"
+  },
+  {
+   "id": "EVENT005:1536",
+   "indent": [
+    true
+   ],
+   "en": "Whoa, I'm not letting you get away this time!"
+  },
+  {
+   "id": "EVENT005:15A6",
+   "indent": [
+    true
+   ],
+   "en": "Zooonderrr~~~.",
+   "note": "review: editorial: convention 'Conventions set during the run': Zonder moan = \"Zooonderrr~~~.\" style"
+  },
+  {
+   "id": "EVENT005:1618",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You...\nWhy are you here...?"
+  },
+  {
+   "id": "EVENT005:164D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Right!\nManami asked me to come here\nand help you out, Shizuma!"
+  },
+  {
+   "id": "EVENT005:1694",
+   "indent": [
+    true
+   ],
+   "en": "...Busybody."
+  },
+  {
+   "id": "EVENT005:16DA",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!"
+  },
+  {
+   "id": "EVENT005:1703",
+   "indent": [
+    true
+   ],
+   "en": "Zoooooonderrr~~~."
+  },
+  {
+   "id": "EVENT005:172C",
+   "indent": [
+    true
+   ],
+   "en": "W-wait...!"
+  },
+  {
+   "id": "EVENT005:1756",
+   "indent": [
+    true
+   ],
+   "en": "It got away..."
+  },
+  {
+   "id": "EVENT005:17DE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Listen up!\nQuit scurrying around on your own!"
+  },
+  {
+   "id": "EVENT005:1819",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Y-yes!\nI'm sorry...!"
+  },
+  {
+   "id": "EVENT005:1846",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "As long as you get it, fine.\nBe careful from now on!"
+  },
+  {
+   "id": "EVENT005:1884",
+   "indent": [
+    true
+   ],
+   "en": "Okay...!"
+  },
+  {
+   "id": "EVENT005:18A5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...So,\nabout the Zonder...\nYou can't tell where it ran off to?"
+  },
+  {
+   "id": "EVENT005:18F9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No.\nI don't sense anything right now."
+  },
+  {
+   "id": "EVENT005:1925",
+   "indent": [
+    true
+   ],
+   "en": "I see..."
+  },
+  {
+   "id": "EVENT005:194A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Well, fine.\nIf anything happens, get in touch with us too."
+  },
+  {
+   "id": "EVENT005:197A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Zonders aren't really our field,\nbut I think we can be of some help!"
+  },
+  {
+   "id": "EVENT005:19C3",
+   "indent": [
+    true
+   ],
+   "en": "Okay...!"
+  },
+  {
+   "id": "EVENT005:19DD",
+   "indent": [
+    true
+   ],
+   "en": "An ill wind is blowing..."
+  },
+  {
+   "id": "EVENT005:1A07",
+   "indent": [
+    true
+   ],
+   "en": "......?"
+  },
+  {
+   "id": "EVENT005:1A39",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Senpai!\nPlease wait for me...!"
+  }
+ ]
+}

@@ -1,0 +1,1069 @@
+{
+ "file": "EVENT027.EVD",
+ "rows": [
+  {
+   "id": "EVENT027:0066",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Four Machine Kings,\nthe time has come at last to show your powers.\nI expect great things of you..."
+  },
+  {
+   "id": "EVENT027:00D3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What a lovely view, as always.\nNow then... shall I set off on an endless\njourney that has no final stop?"
+  },
+  {
+   "id": "EVENT027:011A",
+   "indent": [
+    true
+   ],
+   "en": "Departure! Full speed ahead!"
+  },
+  {
+   "id": "EVENT027:0163",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ahh... the exquisite scent of exhaust fumes.\nThe soothing purr of engines.\n...I can't get enough~"
+  },
+  {
+   "id": "EVENT027:01A6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Now... dance, everyone~\nDance together with me...\nAll clear, ready to roll~"
+  },
+  {
+   "id": "EVENT027:0214",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The hypersonic airliner HST... Not bad\nfor Earthlings. It suits this blue sky well...",
+   "note": "HST kept as in source (hypersonic transport)."
+  },
+  {
+   "id": "EVENT027:025A",
+   "indent": [
+    true
+   ],
+   "en": "Commence takeoff!"
+  },
+  {
+   "id": "EVENT027:02B7",
+   "indent": [
+    true
+   ],
+   "en": "This frigate is now mine."
+  },
+  {
+   "id": "EVENT027:044B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Doctor,\nisn't it about time you told us\nwhat this emergency is about?"
+  },
+  {
+   "id": "EVENT027:0494",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Mm.\nFirst, would you take a look at this?"
+  },
+  {
+   "id": "EVENT027:04CF",
+   "indent": [
+    true
+   ],
+   "en": "This is...?!"
+  },
+  {
+   "id": "EVENT027:04EC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...What on earth\nis happening in Tokyo?!"
+  },
+  {
+   "id": "EVENT027:0594",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Inside that giant dome of light,\nten million Tokyo residents are trapped."
+  },
+  {
+   "id": "EVENT027:05D1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ground, air, underground...\nIt's been completely cut off from the outside."
+  },
+  {
+   "id": "EVENT027:060F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Didn't Mamoru report\nany Zonder readings?"
+  },
+  {
+   "id": "EVENT027:0649",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Mamoru went to Tokyo Tower today\non a school field trip...\nand he's been trapped in there."
+  },
+  {
+   "id": "EVENT027:06A2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Powerful jamming has cut off\nall contact with the inside!"
+  },
+  {
+   "id": "EVENT027:06EE",
+   "indent": [
+    true
+   ],
+   "en": "We aren't detecting any particle Z0 either."
+  },
+  {
+   "id": "EVENT027:0729",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...There's no doubt that this time\nit'll be the biggest all-out battle\nsince GGG was founded...!"
+  },
+  {
+   "id": "EVENT027:076A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No... it's no exaggeration to say this crisis\nis so grave that our strength alone\ncan't hope to handle it...!"
+  },
+  {
+   "id": "EVENT027:0822",
+   "indent": [
+    true
+   ],
+   "en": "...So that's why you called us back."
+  },
+  {
+   "id": "EVENT027:084A",
+   "indent": [
+    true
+   ],
+   "en": "That's right..."
+  },
+  {
+   "id": "EVENT027:08DC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "First, let me explain the current situation.\nListen closely, so that nothing goes\nwrong as we carry out this operation!"
+  },
+  {
+   "id": "EVENT027:093A",
+   "indent": [
+    true
+   ],
+   "en": "...Y-yes, sir!"
+  },
+  {
+   "id": "EVENT027:0967",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What stands out most in the enemy's\nactions this time is that the Zonderians\nare taking a direct hand themselves."
+  },
+  {
+   "id": "EVENT027:09C2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Until now the Zonderians took human form,\nappeared among us and kept Zonderizing\npeople. Now they've finally acted themselves."
+  },
+  {
+   "id": "EVENT027:0A30",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...And worse yet,\nthose bastards have fused with other machines\nand turned themselves into giant robots!"
+  },
+  {
+   "id": "EVENT027:0AE6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey, Dr. Shishioh...!\nWhat is that rainbow-colored dome\nmade of?"
+  },
+  {
+   "id": "EVENT027:0B2B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It's a four-layer barrier. From the outside:\nsuper-electromagnetic barrier, dense oxygen\nbarrier, hyperdimensional pod and Grand Nova."
+  },
+  {
+   "id": "EVENT027:0B8C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Breaking through that will be incredibly hard.\nWe can't even risk getting close to it!"
+  },
+  {
+   "id": "EVENT027:0BDD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The complex motion of high-energy particles\npushes up the surrounding air, and even\nbreaks down the molecular bonds of structures."
+  },
+  {
+   "id": "EVENT027:0C42",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Based on the particles' motion,\nI've named it the Contrafort!"
+  },
+  {
+   "id": "EVENT027:0CE0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Mamoru and the others\nin there... are they okay...?"
+  },
+  {
+   "id": "EVENT027:0D16",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Inside the Contrafort, conditions are\nvery close to room temperature,\nso there's no need to worry, but..."
+  },
+  {
+   "id": "EVENT027:0DDB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...The problem is that\na Zonder Metal Plant\nis being built in there."
+  },
+  {
+   "id": "EVENT027:0E1F",
+   "indent": [
+    true
+   ],
+   "en": "A Zonder Metal Plant...?!"
+  },
+  {
+   "id": "EVENT027:0E44",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yesss.\nAll the Zonder Metal that Zonderizes humans\nis refined in Zonder Plants!"
+  },
+  {
+   "id": "EVENT027:0F10",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...If they finish making Zonder Metal\nin a place like that..."
+  },
+  {
+   "id": "EVENT027:0F51",
+   "indent": [
+    true
+   ],
+   "en": "Ten million Tokyoites all Zonderized... Yikes~!"
+  },
+  {
+   "id": "EVENT027:0F9F",
+   "indent": [
+    true
+   ],
+   "en": "We have to stop it, no matter what!"
+  },
+  {
+   "id": "EVENT027:0FC3",
+   "indent": [
+    true
+   ],
+   "en": "Now then... I'll explain the operation."
+  },
+  {
+   "id": "EVENT027:1063",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Right now, inside the Contrafort, the robots\nof GGG's Mobile Unit and Intelligence Division\nshould be fighting the enemy Zonderians...!"
+  },
+  {
+   "id": "EVENT027:10C7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We can't communicate with the inside,\nso we don't know the details, but now and\nthen the Contrafort's state changes!"
+  },
+  {
+   "id": "EVENT027:1124",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We believe this is because the battle\nwith the enemy Zonderians is affecting\nwhatever forms the Contrafort."
+  },
+  {
+   "id": "EVENT027:1179",
+   "indent": [
+    true
+   ],
+   "en": "...I see."
+  },
+  {
+   "id": "EVENT027:11A4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The Contrafort only disappears\nfor a few dozen seconds at most."
+  },
+  {
+   "id": "EVENT027:11E1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Beyond that,\nnothing's been measured, so we have no idea."
+  },
+  {
+   "id": "EVENT027:121B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You want us to pull off the mission in\na few dozen seconds?!\nYou're as demanding as ever~!"
+  },
+  {
+   "id": "EVENT027:125E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We'll wait for the moment the Contrafort\nopens, and then all of you from VARS\nwill storm inside."
+  },
+  {
+   "id": "EVENT027:131A",
+   "indent": [
+    true
+   ],
+   "en": "Understood..."
+  },
+  {
+   "id": "EVENT027:151D",
+   "indent": [
+    true
+   ],
+   "en": "...It looks like we have no choice, Shunpei."
+  },
+  {
+   "id": "EVENT027:154F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah...!\nWe've got to rescue Mamoru and the others!"
+  },
+  {
+   "id": "EVENT027:1609",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "All right!\nThe lives of ten million people rest on you!"
+  },
+  {
+   "id": "EVENT027:163C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We're counting on you, Shunpei!\nAnd you too... Holy Brave Baan!"
+  },
+  {
+   "id": "EVENT027:166D",
+   "indent": [
+    true
+   ],
+   "en": "Understood...!"
+  },
+  {
+   "id": "EVENT027:16C1",
+   "indent": [
+    true
+   ],
+   "en": "Mamoru..."
+  },
+  {
+   "id": "EVENT027:1709",
+   "indent": [
+    true
+   ],
+   "en": "Hang in there, honey...!"
+  },
+  {
+   "id": "EVENT027:1738",
+   "indent": [
+    true
+   ],
+   "en": "Darling..."
+  },
+  {
+   "id": "EVENT027:17D4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ahh... I can feel it...\nPolonaise's energy and mine\nare nurturing the Zonder Metal..."
+  },
+  {
+   "id": "EVENT027:186A",
+   "indent": [
+    true
+   ],
+   "en": "GaoGaiGar?!"
+  },
+  {
+   "id": "EVENT027:1889",
+   "indent": [
+    true
+   ],
+   "en": "How dare you break into the Plant...!"
+  },
+  {
+   "id": "EVENT027:18B0",
+   "indent": [
+    true
+   ],
+   "en": "You'll pay for this, GaoGaiGar!"
+  },
+  {
+   "id": "EVENT027:18D7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Gyurururururu...!\nI never thought that barrier could be breached..."
+  },
+  {
+   "id": "EVENT027:191A",
+   "indent": [
+    true
+   ],
+   "en": "I won't let you interfere!"
+  },
+  {
+   "id": "EVENT027:1967",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I won't let you escape again!\nThis time, I'll settle things for good!"
+  },
+  {
+   "id": "EVENT027:19AB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Just what I wanted.\nNow I'll finally finish you off."
+  },
+  {
+   "id": "EVENT027:1A57",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...To think there's nothing we can do\nuntil the Contrafort disappears..."
+  },
+  {
+   "id": "EVENT027:1AA6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Believe in our Braves...!\nBelieving is also the mark of a true Brave!"
+  },
+  {
+   "id": "EVENT027:1AE8",
+   "indent": [
+    true
+   ],
+   "en": "...Yes, sir!"
+  },
+  {
+   "id": "EVENT027:1B0A",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(...I believe in you.\nSo please come back safe... Guy!)"
+  },
+  {
+   "id": "EVENT027:1BBC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...You ugly robots,\nI'll smash you flat..."
+  },
+  {
+   "id": "EVENT027:1BFD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Always, always, always, always\nyou got in my way... You alone\nI will never forgive!",
+   "note": "Pinchernone addresses Volfogg (continuing from 1967/19AB)."
+  },
+  {
+   "id": "EVENT027:1C3E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Today I'll wipe you out for good.\nGyurururururu...!"
+  },
+  {
+   "id": "EVENT027:1C7C",
+   "indent": [
+    true
+   ],
+   "en": "I won't let you have your way...!"
+  },
+  {
+   "id": "EVENT027:1CBB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Face me, Pizza!\nWe'll settle this now!"
+  },
+  {
+   "id": "EVENT027:1D90",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It seems the day has finally come\nfor me to snuff out your life...\nGaoGaiGar!"
+  },
+  {
+   "id": "EVENT027:1DD2",
+   "indent": [
+    true
+   ],
+   "en": "Ngh......!"
+  },
+  {
+   "id": "EVENT027:1DF4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Such futile struggling...!\nI live in the sky,\nI was raised in the sky. You can't match me!"
+  },
+  {
+   "id": "EVENT027:1E2E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "GaoGaiGar!\n...This battle between us\nends right here!"
+  },
+  {
+   "id": "EVENT027:1E6F",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry... Mikoto!",
+   "note": "Guy's defeat line; 'Mikoto' per glossary."
+  },
+  {
+   "id": "EVENT027:1E99",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This is where you'll be buried,\npurple robot...",
+   "note": "Rows 79-92 are alternative defeat/victory quotes for the battle. Purple robot = Big Volfogg, red and blue = ChoRyuJin."
+  },
+  {
+   "id": "EVENT027:1ECD",
+   "indent": [
+    true
+   ],
+   "en": "I leave the rest... to you!"
+  },
+  {
+   "id": "EVENT027:1F02",
+   "indent": [
+    true
+   ],
+   "en": "Farewell, red and blue robot..."
+  },
+  {
+   "id": "EVENT027:1F2E",
+   "indent": [
+    true
+   ],
+   "en": "I can't... move another step..."
+  },
+  {
+   "id": "EVENT027:1F65",
+   "indent": [
+    true
+   ],
+   "en": "Good night... forever......"
+  },
+  {
+   "id": "EVENT027:1F8F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...M-\nMy power..."
+  },
+  {
+   "id": "EVENT027:1FC8",
+   "indent": [
+    true
+   ],
+   "en": "You're not the only one who's\nstaked his life on the sky!",
+   "note": "Guy (former astronaut) answering Pizza's 'I lived and grew up in the sky' (row 77). 'his' = Pizza (male)."
+  },
+  {
+   "id": "EVENT027:1FF9",
+   "indent": [
+    true
+   ],
+   "en": "I am......"
+  },
+  {
+   "id": "EVENT027:2010",
+   "indent": [
+    true
+   ],
+   "en": "I am... Gwoh!"
+  },
+  {
+   "id": "EVENT027:203D",
+   "indent": [
+    true
+   ],
+   "en": "This is the end for you!",
+   "note": "Big Volfogg making a risky, possibly self-sacrificing attack on Pinchernone; rows 90-91 confirm."
+  },
+  {
+   "id": "EVENT027:2065",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What have you done...!\nOne wrong move and you'll go down with me!"
+  },
+  {
+   "id": "EVENT027:20A1",
+   "indent": [
+    true
+   ],
+   "en": "If it means defeating you,\nI'll have no regrets."
+  },
+  {
+   "id": "EVENT027:20D1",
+   "indent": [
+    true
+   ],
+   "en": "Gyurururururu...!"
+  },
+  {
+   "id": "EVENT027:20F9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Ugh!\nPrimarda......"
+  },
+  {
+   "id": "EVENT027:212C",
+   "indent": [
+    true
+   ],
+   "en": "Darling...!"
+  },
+  {
+   "id": "EVENT027:2150",
+   "indent": [
+    true
+   ],
+   "en": "Hiiiiiiiii!",
+   "note": "Primarda's death scream."
+  },
+  {
+   "id": "EVENT027:2179",
+   "indent": [
+    true
+   ],
+   "en": "Primarda!"
+  },
+  {
+   "id": "EVENT027:2197",
+   "indent": [
+    true
+   ],
+   "en": "Darling..."
+  },
+  {
+   "id": "EVENT027:21B6",
+   "indent": [
+    true
+   ],
+   "en": "Primarda... you foolish woman..."
+  },
+  {
+   "id": "EVENT027:226C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "OH YEAH!\nWe did it!\nThe Contrafort is gone, confirmed!"
+  },
+  {
+   "id": "EVENT027:22AC",
+   "indent": [
+    true
+   ],
+   "en": "All Zonderian robots annihilated!"
+  },
+  {
+   "id": "EVENT027:22E0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Confirmed: the energy supply to the\nZonder Metal Plant has stopped!"
+  },
+  {
+   "id": "EVENT027:2325",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Magnificent.\nWell done, my Braves...!"
+  },
+  {
+   "id": "EVENT027:23D2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh my...\nLooks like there's nothing left\nfor us to do after all..."
+  },
+  {
+   "id": "EVENT027:241F",
+   "indent": [
+    true
+   ],
+   "en": "If that's true... then great, but..."
+  },
+  {
+   "id": "EVENT027:2445",
+   "indent": [
+    true
+   ],
+   "en": "...I sense something ominous."
+  },
+  {
+   "id": "EVENT027:2476",
+   "indent": [
+    true
+   ],
+   "en": "You too, Baan...?"
+  },
+  {
+   "id": "EVENT027:2494",
+   "indent": [
+    true
+   ],
+   "en": "...Yes."
+  },
+  {
+   "id": "EVENT027:24BF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey...\nthat bulging ground over there...\nhow long's it gonna stay like that...?"
+  },
+  {
+   "id": "EVENT027:2509",
+   "indent": [
+    true
+   ],
+   "en": "......Something about this\njust doesn't sit right."
+  },
+  {
+   "id": "EVENT027:2540",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Still, it's strange...\nThe energy source that forms the Zonder\nMetal Plant should be cut off by now..."
+  },
+  {
+   "id": "EVENT027:2591",
+   "indent": [
+    true
+   ],
+   "en": "So why won't that ground upheaval\nsettle down?"
+  },
+  {
+   "id": "EVENT027:2610",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Mamoru... where did he go?\nHe was right here with us a moment ago..."
+  },
+  {
+   "id": "EVENT027:2697",
+   "indent": [
+    true
+   ],
+   "en": "Kaidou...?",
+   "note": "Hana apparently notices Kaidou; context does not say more."
+  },
+  {
+   "id": "EVENT027:26B2",
+   "indent": [
+    true
+   ],
+   "en": "Heeey!"
+  },
+  {
+   "id": "EVENT027:27CD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Huh?\nMamoru wasn't with you?"
+  },
+  {
+   "id": "EVENT027:2808",
+   "indent": [
+    true
+   ],
+   "en": "Well... he went off somewhere..."
+  },
+  {
+   "id": "EVENT027:283B",
+   "indent": [
+    true
+   ],
+   "en": "What...!"
+  },
+  {
+   "id": "EVENT027:288A",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(Not yet...!\nI can feel it from even further down...!)"
+  },
+  {
+   "id": "EVENT027:28F0",
+   "indent": [
+    true
+   ],
+   "en": "Whoa?!"
+  },
+  {
+   "id": "EVENT027:2909",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ugh?!\nWhy are you here...?!"
+  },
+  {
+   "id": "EVENT027:2950",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Purification!\nI've got to purify you...!"
+  },
+  {
+   "id": "EVENT027:298C",
+   "indent": [
+    true
+   ],
+   "en": "W-wait, please...!"
+  },
+  {
+   "id": "EVENT027:29D6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Thank you, little boy...\nBut you came a little too late.\nMy body is already..."
+  },
+  {
+   "id": "EVENT027:2A26",
+   "indent": [
+    true
+   ],
+   "en": "Ah... th-they vanished!",
+   "note": "Subject = Polonaise (gender unknown in glossary) -> singular 'they'. Could also be 'it' if the orchestrator prefers."
+  },
+  {
+   "id": "EVENT027:2AC8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Commander,\ndo you remember the incident\nfrom two years ago...?"
+  },
+  {
+   "id": "EVENT027:2B08",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "How could I forget?\nThat was when the nightmare\nfor all humankind began."
+  },
+  {
+   "id": "EVENT027:2B51",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Back then, EI-01 fell on Yokohama,\nmoved underground beneath the capital\nregion, and vanished to parts unknown..."
+  },
+  {
+   "id": "EVENT027:2BB0",
+   "indent": [
+    false
+   ],
+   "en": "(EI-01...!)"
+  },
+  {
+   "id": "EVENT027:2BE6",
+   "indent": [
+    true
+   ],
+   "en": "...Don't tell me?!"
+  },
+  {
+   "id": "EVENT027:2C05",
+   "indent": [
+    true
+   ],
+   "en": "......Mm."
+  },
+  {
+   "id": "EVENT027:2C4D",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(...This feeling.\nIt's a huge, really awful feeling...)"
+  },
+  {
+   "id": "EVENT027:2CAA",
+   "indent": [
+    true
+   ],
+   "en": "......Aaah!"
+  },
+  {
+   "id": "EVENT027:2CF2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So, you have finally come this far,\nO machine of destruction wrought by Cain..."
+  },
+  {
+   "id": "EVENT027:2D55",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Cain...?\nDestruction...?\nMachine...?"
+  }
+ ]
+}

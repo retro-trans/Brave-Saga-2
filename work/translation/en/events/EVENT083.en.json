@@ -1,0 +1,30 @@
+{
+ "file": "EVENT083.EVD",
+ "rows": [
+  {
+   "id": "EVENT083:0030",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "Episode 37 has been cleared,\nbut Episode 36 hasn't been.",
+   "head": true
+  },
+  {
+   "id": "EVENT083:005C",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "Episode 36 has been cleared,\nbut Episode 35 hasn't been.",
+   "head": true
+  },
+  {
+   "id": "EVENT083:0088",
+   "speaker": "",
+   "indent": [],
+   "en": "You shouldn't be able to get here.",
+   "head": true
+  }
+ ]
+}

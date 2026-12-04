@@ -1,0 +1,1681 @@
+{
+ "file": "EVENT115.EVD",
+ "rows": [
+  {
+   "id": "EVENT115:023E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Massive object approaching fast!\n...I can't believe it...\nIts mass and size are both on par with a moon."
+  },
+  {
+   "id": "EVENT115:0299",
+   "indent": [
+    true
+   ],
+   "en": "It'll be within visual range any moment now."
+  },
+  {
+   "id": "EVENT115:02CD",
+   "indent": [
+    true
+   ],
+   "en": "Here it comes... Bardot."
+  },
+  {
+   "id": "EVENT115:0338",
+   "indent": [
+    true
+   ],
+   "en": "So, this is it."
+  },
+  {
+   "id": "EVENT115:0362",
+   "indent": [
+    true
+   ],
+   "en": "Yeah."
+  },
+  {
+   "id": "EVENT115:0381",
+   "indent": [
+    true
+   ],
+   "en": "Shunpei...!"
+  },
+  {
+   "id": "EVENT115:03A9",
+   "indent": [
+    true
+   ],
+   "en": "Don't worry, Nanako.",
+   "note": "[unified with EVENT048:5B9A]"
+  },
+  {
+   "id": "EVENT115:03E9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right.\nEveryone's with us. All that's left is to fight!\nNo matter what Bardot turns out to be."
+  },
+  {
+   "id": "EVENT115:0529",
+   "indent": [
+    true
+   ],
+   "en": "Go after it, Manami!"
+  },
+  {
+   "id": "EVENT115:0554",
+   "indent": [
+    true
+   ],
+   "en": "I know!"
+  },
+  {
+   "id": "EVENT115:0597",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We'll enter the space-time rift the Dark Sword\nopened and continue our pursuit."
+  },
+  {
+   "id": "EVENT115:05E6",
+   "indent": [
+    true
+   ],
+   "en": "Well, let's see where we come out..."
+  },
+  {
+   "id": "EVENT115:06F1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Sis!\nWe've got to hurry and go after Shizuma!"
+  },
+  {
+   "id": "EVENT115:0733",
+   "indent": [
+    true
+   ],
+   "en": "I know, Shun!"
+  },
+  {
+   "id": "EVENT115:08D4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, Shun!\nWant to stop and chat for a bit?"
+  },
+  {
+   "id": "EVENT115:0918",
+   "indent": [
+    true
+   ],
+   "en": "Sure!"
+  },
+  {
+   "id": "EVENT115:0938",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's calling...\nThat thing... the Dark Sword is calling me..."
+  },
+  {
+   "id": "EVENT115:098F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "First, we should look for the entrance\nto that \"Demon Lair\" thing Shizuma mentioned."
+  },
+  {
+   "id": "EVENT115:0B4E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, Shun!\nWant to stop and chat for a bit?"
+  },
+  {
+   "id": "EVENT115:0B92",
+   "indent": [
+    true
+   ],
+   "en": "Sure!"
+  },
+  {
+   "id": "EVENT115:0BC1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That enemy, Necro...\ndoesn't really seem to want to fight..."
+  },
+  {
+   "id": "EVENT115:0C11",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Even so, we've got no choice but to give chase.\n...Right?"
+  },
+  {
+   "id": "EVENT115:0DC4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, Shun!\nWant to stop and chat for a bit?"
+  },
+  {
+   "id": "EVENT115:0E08",
+   "indent": [
+    true
+   ],
+   "en": "Sure!"
+  },
+  {
+   "id": "EVENT115:0E37",
+   "indent": [
+    true
+   ],
+   "en": "All that's left is the last one,\nthe \"Afeta of Darkness.\""
+  },
+  {
+   "id": "EVENT115:0E73",
+   "indent": [
+    true
+   ],
+   "en": "We've got to get it back, no matter what."
+  },
+  {
+   "id": "EVENT115:1028",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, Shun!\nWant to stop and chat for a bit?"
+  },
+  {
+   "id": "EVENT115:106C",
+   "indent": [
+    true
+   ],
+   "en": "Sure!"
+  },
+  {
+   "id": "EVENT115:1095",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There's a structure up ahead\nthat looks like a temple.\nThat's probably Azrael's stronghold."
+  },
+  {
+   "id": "EVENT115:1129",
+   "indent": [
+    true
+   ],
+   "en": "Shunpei! This is it!"
+  },
+  {
+   "id": "EVENT115:1159",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah!"
+  },
+  {
+   "id": "EVENT115:128F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, is it okay if I go\nand visit Shizuma...?"
+  },
+  {
+   "id": "EVENT115:12D3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah, go on and see him.\nWe won't be moving the ship from around here\nfor a while."
+  },
+  {
+   "id": "EVENT115:1381",
+   "indent": [
+    true
+   ],
+   "en": "He seems pretty torn about something."
+  },
+  {
+   "id": "EVENT115:13E5",
+   "indent": [
+    false
+   ],
+   "en": "(Shunpei...)"
+  },
+  {
+   "id": "EVENT115:1554",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, Shun!\nWant to stop and chat for a bit?"
+  },
+  {
+   "id": "EVENT115:159F",
+   "indent": [
+    true
+   ],
+   "en": "Sure!"
+  },
+  {
+   "id": "EVENT115:1611",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That bastard, using my body however he likes!\nI'll track him down and take it back, no matter what."
+  },
+  {
+   "id": "EVENT115:168C",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma..."
+  },
+  {
+   "id": "EVENT115:17F8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, Shun!\nWant to stop and chat for a bit?"
+  },
+  {
+   "id": "EVENT115:1843",
+   "indent": [
+    true
+   ],
+   "en": "Sure!"
+  },
+  {
+   "id": "EVENT115:186A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Who on earth sealed Ryan away\nin that form?"
+  },
+  {
+   "id": "EVENT115:18FC",
+   "indent": [
+    true
+   ],
+   "en": "Looks like we need to search this area some more."
+  },
+  {
+   "id": "EVENT115:1A9C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, Shun!\nWant to stop and chat for a bit?"
+  },
+  {
+   "id": "EVENT115:1AE7",
+   "indent": [
+    true
+   ],
+   "en": "Sure!"
+  },
+  {
+   "id": "EVENT115:1B07",
+   "indent": [
+    true
+   ],
+   "en": "So that makes four \"Afeta\" we've taken back."
+  },
+  {
+   "id": "EVENT115:1BB5",
+   "indent": [
+    true
+   ],
+   "en": "Only \"Light\" and \"Darkness\" remain."
+  },
+  {
+   "id": "EVENT115:1C3D",
+   "indent": [
+    true
+   ],
+   "en": "So the enemies up ahead have my body too, huh?"
+  },
+  {
+   "id": "EVENT115:1DC6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, Shun!\nWant to stop and chat for a bit?"
+  },
+  {
+   "id": "EVENT115:1E11",
+   "indent": [
+    true
+   ],
+   "en": "Sure!"
+  },
+  {
+   "id": "EVENT115:1E4F",
+   "indent": [
+    true
+   ],
+   "en": "I wonder where Walter went..."
+  },
+  {
+   "id": "EVENT115:1E89",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Big Sister, there seems to be a huge space\nmade of coral beneath this city's foundations!"
+  },
+  {
+   "id": "EVENT115:1EDC",
+   "indent": [
+    true
+   ],
+   "en": "...That's suspicious."
+  },
+  {
+   "id": "EVENT115:1FD9",
+   "indent": [
+    true
+   ],
+   "en": "For now, we'd better hurry on ahead."
+  },
+  {
+   "id": "EVENT115:2016",
+   "indent": [
+    true
+   ],
+   "en": "Yeah... you're right.",
+   "note": "Speaker in file is Shunpei; replying to Manami."
+  },
+  {
+   "id": "EVENT115:21AD",
+   "indent": [
+    true
+   ],
+   "en": "Is it true a city appeared off the island's coast?"
+  },
+  {
+   "id": "EVENT115:21F4",
+   "indent": [
+    true
+   ],
+   "en": "Yes, you should go and take a look too, Shun."
+  },
+  {
+   "id": "EVENT115:22C4",
+   "indent": [
+    true
+   ],
+   "en": "Seed's in there, no doubt about it!"
+  },
+  {
+   "id": "EVENT115:2439",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shun!\nIs Hiro with you too...?"
+  },
+  {
+   "id": "EVENT115:2475",
+   "indent": [
+    true
+   ],
+   "en": "Yeah!"
+  },
+  {
+   "id": "EVENT115:249C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That island where we're meeting up...\nsince we're going anyway, I hope there's no fighting."
+  },
+  {
+   "id": "EVENT115:24FB",
+   "indent": [
+    true
+   ],
+   "en": "I really wish peace would come back soon."
+  },
+  {
+   "id": "EVENT115:2671",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shun!\nIs Hiro with you too...?"
+  },
+  {
+   "id": "EVENT115:26AD",
+   "indent": [
+    true
+   ],
+   "en": "Yeah!"
+  },
+  {
+   "id": "EVENT115:26D4",
+   "indent": [
+    true
+   ],
+   "en": "Yes, there's something I wanted to ask..."
+  },
+  {
+   "id": "EVENT115:2705",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hmm,\n...so, what do you want to ask?"
+  },
+  {
+   "id": "EVENT115:273E",
+   "indent": [
+    true
+   ],
+   "en": "Where is this ship headed from here?"
+  },
+  {
+   "id": "EVENT115:276B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Where...? Well,\nwe'll be staying around here for a while.",
+   "note": "review: editorial: identical Manami line (same ja) unified; 'Where... you say?' was stiff."
+  },
+  {
+   "id": "EVENT115:2794",
+   "indent": [
+    true
+   ],
+   "en": "We're meeting some other people besides you two."
+  },
+  {
+   "id": "EVENT115:27F9",
+   "indent": [
+    true
+   ],
+   "en": "A fireworks show on an island of endless summer\nwith those gorgeous guys~"
+  },
+  {
+   "id": "EVENT115:28B2",
+   "indent": [
+    true
+   ],
+   "en": "...Shunpei, what are \"fireworks\"?"
+  },
+  {
+   "id": "EVENT115:28CF",
+   "indent": [
+    true
+   ],
+   "en": "They seem to be something quite enjoyable."
+  },
+  {
+   "id": "EVENT115:291E",
+   "indent": [
+    false
+   ],
+   "en": "(The way Long-Long's getting all giddy\nseems kind of suspicious...)"
+  },
+  {
+   "id": "EVENT115:2A5B",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Shunpei!",
+   "note": "review: editorial: recurring Ark-talk opener aligned to 'Oh, Shunpei!' (run convention, all EVENT115 occurrences)."
+  },
+  {
+   "id": "EVENT115:2A98",
+   "indent": [
+    true
+   ],
+   "en": "Shun, what's up?"
+  },
+  {
+   "id": "EVENT115:2ACB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So we came back to Japan to take Mamoru\nand Guy to that space base!\nI had no idea at all!"
+  },
+  {
+   "id": "EVENT115:2B39",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Sorry about that, Shun.\nThe Commander called it an \"international\ndefense secret,\" so we had to keep quiet, y'know?"
+  },
+  {
+   "id": "EVENT115:2BCE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The next job's a bit urgent too!\nOff to that island we go~"
+  },
+  {
+   "id": "EVENT115:2D15",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Shunpei!",
+   "note": "review: editorial: recurring Ark-talk opener aligned to 'Oh, Shunpei!' (run convention, all EVENT115 occurrences)."
+  },
+  {
+   "id": "EVENT115:2D52",
+   "indent": [
+    true
+   ],
+   "en": "Shun, what's up?"
+  },
+  {
+   "id": "EVENT115:2D7E",
+   "indent": [
+    true
+   ],
+   "en": "I'm so glad Varion's back up and running!"
+  },
+  {
+   "id": "EVENT115:2DC5",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah."
+  },
+  {
+   "id": "EVENT115:2DEC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Well, then.\nThis seems like a good place to stop, so\nhow about we head back to Japan for now!",
+   "note": "Manami abruptly suggests returning to Japan; row 72 (context) has Shunpei suspecting Long-Long's excitement, so the sudden tone is kept."
+  },
+  {
+   "id": "EVENT115:2E50",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh...?\nWhat's this all of a sudden...?"
+  },
+  {
+   "id": "EVENT115:2E8F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Never mind, never mind!\n...Come on, let's go!"
+  },
+  {
+   "id": "EVENT115:2FC9",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Shunpei!"
+  },
+  {
+   "id": "EVENT115:3006",
+   "indent": [
+    true
+   ],
+   "en": "Shun, what's up?"
+  },
+  {
+   "id": "EVENT115:302B",
+   "indent": [
+    true
+   ],
+   "en": "Where are we going next?"
+  },
+  {
+   "id": "EVENT115:3058",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Where...? Well,\nwe'll be staying around here for a while.",
+   "note": "review: editorial: identical Manami line (same ja) unified; 'Where... you say?' was stiff."
+  },
+  {
+   "id": "EVENT115:308F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "But it's not exactly a vacation\non a tropical island... Aww,\nand this island looks so peaceful, too..."
+  },
+  {
+   "id": "EVENT115:316A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Damn it!\nIf only Varion could move..."
+  },
+  {
+   "id": "EVENT115:32A3",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Shunpei!"
+  },
+  {
+   "id": "EVENT115:32E0",
+   "indent": [
+    true
+   ],
+   "en": "Shun, what's up?"
+  },
+  {
+   "id": "EVENT115:3383",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We've beaten the Zonders' ringleader,\nso isn't it about time we went after\nour own enemies...?"
+  },
+  {
+   "id": "EVENT115:33ED",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's true, but...\nisn't that a little cold?"
+  },
+  {
+   "id": "EVENT115:342C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You mean the GGG crew.\nThey'll come back, no doubt about it.\n...Don't you think so?"
+  },
+  {
+   "id": "EVENT115:3480",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah. I guess I'll believe in them."
+  },
+  {
+   "id": "EVENT115:35B0",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Shunpei!"
+  },
+  {
+   "id": "EVENT115:35ED",
+   "indent": [
+    true
+   ],
+   "en": "Shun, what's up?"
+  },
+  {
+   "id": "EVENT115:3620",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey... how long do you think\nthat bulged-up ground will stay like that...?"
+  },
+  {
+   "id": "EVENT115:3667",
+   "indent": [
+    true
+   ],
+   "en": "......Something about this\njust doesn't sit right.",
+   "note": "[unified with EVENT027:2509]"
+  },
+  {
+   "id": "EVENT115:3714",
+   "indent": [
+    true
+   ],
+   "en": "I doubt this is the end of it."
+  },
+  {
+   "id": "EVENT115:3849",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Shunpei!"
+  },
+  {
+   "id": "EVENT115:3886",
+   "indent": [
+    true
+   ],
+   "en": "Shun, what's up?"
+  },
+  {
+   "id": "EVENT115:38BE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Shizuma, sorry to do this right after\nyou got back, but we're heading to Tokyo!\nGGG is in trouble!"
+  },
+  {
+   "id": "EVENT115:3994",
+   "indent": [
+    true
+   ],
+   "en": "Yeah... got it."
+  },
+  {
+   "id": "EVENT115:39CD",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(Shizuma...\nHe used to hate making detours so much...)"
+  },
+  {
+   "id": "EVENT115:3B0D",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Shunpei!"
+  },
+  {
+   "id": "EVENT115:3B4A",
+   "indent": [
+    true
+   ],
+   "en": "Shun, what's up?"
+  },
+  {
+   "id": "EVENT115:3B7B",
+   "indent": [
+    true
+   ],
+   "en": "That place was weird, wasn't it?"
+  },
+  {
+   "id": "EVENT115:3BB1",
+   "indent": [
+    true
+   ],
+   "en": "Yes, it's weird all right."
+  },
+  {
+   "id": "EVENT115:3C37",
+   "indent": [
+    true
+   ],
+   "en": "I also find it weird.",
+   "note": "Baan: formal register kept ('I also find it weird')."
+  },
+  {
+   "id": "EVENT115:3C7C",
+   "indent": [
+    true
+   ],
+   "en": "Hmm, it sure was a weird place, but..."
+  },
+  {
+   "id": "EVENT115:3CC9",
+   "indent": [
+    true
+   ],
+   "en": "I don't mean \"weird\" like that!"
+  },
+  {
+   "id": "EVENT115:3CF5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What's weird is that for something this big,\nthere's no monster in command of it."
+  },
+  {
+   "id": "EVENT115:3D6E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Why don't we stay here a while and watch?\nIf we can lie in ambush, it will save us\nsome trouble."
+  },
+  {
+   "id": "EVENT115:3EB8",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Shunpei!"
+  },
+  {
+   "id": "EVENT115:3EF5",
+   "indent": [
+    true
+   ],
+   "en": "Shun, what's up?"
+  },
+  {
+   "id": "EVENT115:3F36",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The monsters that attacked the Ark...\nwhere do you think they came from?"
+  },
+  {
+   "id": "EVENT115:3F77",
+   "indent": [
+    true
+   ],
+   "en": "Looks like there's an enemy base\nsomewhere near here."
+  },
+  {
+   "id": "EVENT115:40A9",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Shunpei!"
+  },
+  {
+   "id": "EVENT115:40E6",
+   "indent": [
+    true
+   ],
+   "en": "Shun, what's up?"
+  },
+  {
+   "id": "EVENT115:4172",
+   "indent": [
+    true
+   ],
+   "en": "Everyone, it seems I made you worry."
+  },
+  {
+   "id": "EVENT115:41A1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It couldn't be helped.\nBut from now on, I'm gonna work you\nextra hard to make up for it, so brace yourself."
+  },
+  {
+   "id": "EVENT115:4222",
+   "indent": [
+    true
+   ],
+   "en": "Right! You can count on me!"
+  },
+  {
+   "id": "EVENT115:4351",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Shunpei!"
+  },
+  {
+   "id": "EVENT115:438E",
+   "indent": [
+    true
+   ],
+   "en": "Shun, what's up?"
+  },
+  {
+   "id": "EVENT115:43C1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It looks like this area\nhas merged with the planet Arst."
+  },
+  {
+   "id": "EVENT115:4406",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Just look at the people living here,\nit's like the Middle Ages. I hear there's\neven a fortune-teller somewhere nearby."
+  },
+  {
+   "id": "EVENT115:4457",
+   "indent": [
+    true
+   ],
+   "en": "Ooh~, maybe I'll go see."
+  },
+  {
+   "id": "EVENT115:44D2",
+   "indent": [
+    true
+   ],
+   "en": "Heh heh heh, and what do you want\nyour fortune told about?",
+   "note": "Long-Long teasing Nanako (likely about a love fortune); kept implicit as in the Japanese."
+  },
+  {
+   "id": "EVENT115:4609",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Shunpei!"
+  },
+  {
+   "id": "EVENT115:4646",
+   "indent": [
+    true
+   ],
+   "en": "Shun, what's up?"
+  },
+  {
+   "id": "EVENT115:4684",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We beat the boss, so now\nwe're going to the next area, right?"
+  },
+  {
+   "id": "EVENT115:470F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Of course we are!\nLet's hurry up and go take back\nthe next \"Afeta\"...!"
+  },
+  {
+   "id": "EVENT115:4860",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Shunpei!"
+  },
+  {
+   "id": "EVENT115:489D",
+   "indent": [
+    true
+   ],
+   "en": "Shun, what's up?"
+  },
+  {
+   "id": "EVENT115:48CF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Too bad, huh?\nIt wasn't a mad scientist's base after all.",
+   "note": "Shizuma to Long-Long, who wanted a mad scientist's base; she replies in 4920. Shunpei's thought refers to Long-Long (female)."
+  },
+  {
+   "id": "EVENT115:4920",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What're you talking about~!\nOf course I'm to-tal-ly satisfied!"
+  },
+  {
+   "id": "EVENT115:4972",
+   "indent": [
+    false
+   ],
+   "en": "(...What does she mean by that...?)"
+  },
+  {
+   "id": "EVENT115:49A6",
+   "indent": [
+    true
+   ],
+   "en": "And En and Power Joe joined us, too."
+  },
+  {
+   "id": "EVENT115:49E5",
+   "indent": [
+    true
+   ],
+   "en": "You'd probably hit it off with those two,\nwouldn't you?"
+  },
+  {
+   "id": "EVENT115:4A2B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": ".........\nBesides, Dr. Amano might know a lot\nabout this area, don't you think?",
+   "note": "Shunpei's six-dot silence (……………… -> 9 dots) kept before he changes the subject."
+  },
+  {
+   "id": "EVENT115:4A84",
+   "indent": [
+    true
+   ],
+   "en": "It's worth asking him about it again."
+  },
+  {
+   "id": "EVENT115:4AC2",
+   "indent": [
+    true
+   ],
+   "en": "I'm all for it~!"
+  },
+  {
+   "id": "EVENT115:4BF0",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Shunpei!"
+  },
+  {
+   "id": "EVENT115:4C2D",
+   "indent": [
+    true
+   ],
+   "en": "Shun, what's up?"
+  },
+  {
+   "id": "EVENT115:4C60",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We rescued Sharanla, so now we're\nfinally going to the research lab\nGiorgio told us about, right?"
+  },
+  {
+   "id": "EVENT115:4CBC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yes! Yes, we are!\nOoh, I'm so excited~"
+  },
+  {
+   "id": "EVENT115:4CFC",
+   "indent": [
+    true
+   ],
+   "en": "...Just don't dawdle too much."
+  },
+  {
+   "id": "EVENT115:4E2E",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Shunpei!"
+  },
+  {
+   "id": "EVENT115:4E6B",
+   "indent": [
+    true
+   ],
+   "en": "Shun, what's up?"
+  },
+  {
+   "id": "EVENT115:4E9E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We've left Deckerd with Todo,\nso where are we going next?"
+  },
+  {
+   "id": "EVENT115:4EDF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Let's go to that field hospital once more.\nWith the whole Satan J-Decker thing, we've\nbeen putting off gathering info lately."
+  },
+  {
+   "id": "EVENT115:4F4B",
+   "indent": [
+    true
+   ],
+   "en": "I hope Deckerd gets fixed soon."
+  },
+  {
+   "id": "EVENT115:5060",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Shizuma."
+  },
+  {
+   "id": "EVENT115:508A",
+   "indent": [
+    true
+   ],
+   "en": "You've been dropping by a lot lately."
+  },
+  {
+   "id": "EVENT115:50CD",
+   "indent": [
+    true
+   ],
+   "en": "It's not like I came for anything..."
+  },
+  {
+   "id": "EVENT115:50FB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Well, whatever.\nSo, what do you want to ask this time?"
+  },
+  {
+   "id": "EVENT115:5147",
+   "indent": [
+    true
+   ],
+   "en": "How long are you planning to stay here?"
+  },
+  {
+   "id": "EVENT115:51AC",
+   "indent": [
+    true
+   ],
+   "en": "Until we get Deckerd back."
+  },
+  {
+   "id": "EVENT115:51EB",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT115:52F6",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Shizuma.",
+   "note": "Repeated 'talk to Shizuma' intro block (4 rows) appears 7 times here and also at 5060-50FB (previous slice, EVENT115_080). All copies here use identical wording; the orchestrator should align 5060/508A/50CD/50FB to: 'Oh, Shizuma.' / 'You've been dropping by a lot lately.' / 'It's not like I...' / '...Well, whatever.\\nSo, what do you want to know this time?'"
+  },
+  {
+   "id": "EVENT115:5320",
+   "indent": [
+    true
+   ],
+   "en": "You've been dropping by a lot lately."
+  },
+  {
+   "id": "EVENT115:5363",
+   "indent": [
+    true
+   ],
+   "en": "It's not like I came for anything..."
+  },
+  {
+   "id": "EVENT115:5391",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Well, whatever.\nSo, what do you want to ask this time?",
+   "note": "review: editorial: recurring Long-Long intro aligned to first occurrence 50FB (run convention)."
+  },
+  {
+   "id": "EVENT115:53DF",
+   "indent": [
+    true
+   ],
+   "en": "What's our next objective?"
+  },
+  {
+   "id": "EVENT115:541B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What are you talking about?!\nNever mind that, we have to save Deckerd!"
+  },
+  {
+   "id": "EVENT115:546F",
+   "indent": [
+    true
+   ],
+   "en": "Long-Long, get in touch with Chief Designer Todo!"
+  },
+  {
+   "id": "EVENT115:54A9",
+   "indent": [
+    true
+   ],
+   "en": "Got it."
+  },
+  {
+   "id": "EVENT115:54F9",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT115:5604",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Shizuma."
+  },
+  {
+   "id": "EVENT115:562E",
+   "indent": [
+    true
+   ],
+   "en": "You've been dropping by a lot lately."
+  },
+  {
+   "id": "EVENT115:5671",
+   "indent": [
+    true
+   ],
+   "en": "It's not like I came for anything...",
+   "note": "review: editorial: recurring Shizuma intro aligned to first occurrence 50CD (run convention)."
+  },
+  {
+   "id": "EVENT115:569F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Well, whatever.\nSo, what do you want to ask this time?",
+   "note": "review: editorial: recurring Long-Long intro aligned to first occurrence 50FB (run convention)."
+  },
+  {
+   "id": "EVENT115:56EB",
+   "indent": [
+    true
+   ],
+   "en": "A desert, huh..."
+  },
+  {
+   "id": "EVENT115:5712",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Looks like there's been fighting all over the place.\nNo, not so much fighting as a \"war,\" maybe..."
+  },
+  {
+   "id": "EVENT115:5771",
+   "indent": [
+    true
+   ],
+   "en": "A war...?!"
+  },
+  {
+   "id": "EVENT115:579B",
+   "indent": [
+    true
+   ],
+   "en": "There's more wrecked weaponry around\nthan there are monster carcasses."
+  },
+  {
+   "id": "EVENT115:57E6",
+   "indent": [
+    true
+   ],
+   "en": "We'd better hang back here for a while\nand see how things play out."
+  },
+  {
+   "id": "EVENT115:5903",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Shizuma."
+  },
+  {
+   "id": "EVENT115:592D",
+   "indent": [
+    true
+   ],
+   "en": "You've been dropping by a lot lately."
+  },
+  {
+   "id": "EVENT115:5970",
+   "indent": [
+    true
+   ],
+   "en": "It's not like I came for anything...",
+   "note": "review: editorial: recurring Shizuma intro aligned to first occurrence 50CD (run convention)."
+  },
+  {
+   "id": "EVENT115:599E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Well, whatever.\nSo, what do you want to ask this time?",
+   "note": "review: editorial: recurring Long-Long intro aligned to first occurrence 50FB (run convention)."
+  },
+  {
+   "id": "EVENT115:59D9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Looks like this area\nwas just a trap to buy time."
+  },
+  {
+   "id": "EVENT115:5A1E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Redlone, PS, whoever the hell they are,\nthey made us waste all that effort...",
+   "note": "Shizuma lumping Redlone and the PS together as whoever set the time-wasting trap; kept his rough tone."
+  },
+  {
+   "id": "EVENT115:5A6B",
+   "indent": [
+    true
+   ],
+   "en": "But we gained some wonderful new friends."
+  },
+  {
+   "id": "EVENT115:5AB0",
+   "indent": [
+    true
+   ],
+   "en": "And I got to meet Hamada\nand Section Chief Osaka, too~~",
+   "note": "～＠ rendered 'too~~' (stretch + heart glyph)."
+  },
+  {
+   "id": "EVENT115:5AFA",
+   "indent": [
+    true
+   ],
+   "en": "Now, let's launch for the next area!"
+  },
+  {
+   "id": "EVENT115:5C18",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Shizuma."
+  },
+  {
+   "id": "EVENT115:5C42",
+   "indent": [
+    true
+   ],
+   "en": "You've been dropping by a lot lately."
+  },
+  {
+   "id": "EVENT115:5C85",
+   "indent": [
+    true
+   ],
+   "en": "It's not like I came for anything...",
+   "note": "review: editorial: recurring Shizuma intro aligned to first occurrence 50CD (run convention)."
+  },
+  {
+   "id": "EVENT115:5CB3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Well, whatever.\nSo, what do you want to ask this time?",
+   "note": "review: editorial: recurring Long-Long intro aligned to first occurrence 50FB (run convention)."
+  },
+  {
+   "id": "EVENT115:5CFF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I don't give a damn about robots or humans.\nBardot, you bastard, hurry up and show yourself!"
+  },
+  {
+   "id": "EVENT115:5D46",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Oh, come on,\nMaito and Geki are both reliable fighters."
+  },
+  {
+   "id": "EVENT115:5D96",
+   "indent": [
+    true
+   ],
+   "en": "I can't deal with types like them."
+  },
+  {
+   "id": "EVENT115:5EA7",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Shizuma."
+  },
+  {
+   "id": "EVENT115:5ED1",
+   "indent": [
+    true
+   ],
+   "en": "You've been dropping by a lot lately."
+  },
+  {
+   "id": "EVENT115:5F14",
+   "indent": [
+    true
+   ],
+   "en": "It's not like I came for anything...",
+   "note": "review: editorial: recurring Shizuma intro aligned to first occurrence 50CD (run convention)."
+  },
+  {
+   "id": "EVENT115:5F42",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Well, whatever.\nSo, what do you want to ask this time?",
+   "note": "review: editorial: recurring Long-Long intro aligned to first occurrence 50FB (run convention)."
+  },
+  {
+   "id": "EVENT115:5F8E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Advenger, huh...\nThat's one ridiculously huge thing to pick up."
+  },
+  {
+   "id": "EVENT115:5FCC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There might be someone else out there, too.\nLet's push on a little further."
+  },
+  {
+   "id": "EVENT115:601A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Going out of our way to pick up things like that\nseems like a waste of time to me."
+  },
+  {
+   "id": "EVENT115:6145",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Shizuma."
+  },
+  {
+   "id": "EVENT115:616F",
+   "indent": [
+    true
+   ],
+   "en": "You've been dropping by a lot lately."
+  },
+  {
+   "id": "EVENT115:61B2",
+   "indent": [
+    true
+   ],
+   "en": "It's not like I came for anything...",
+   "note": "review: editorial: recurring Shizuma intro aligned to first occurrence 50CD (run convention)."
+  },
+  {
+   "id": "EVENT115:61E0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Well, whatever.\nSo, what do you want to ask this time?",
+   "note": "review: editorial: recurring Long-Long intro aligned to first occurrence 50FB (run convention)."
+  },
+  {
+   "id": "EVENT115:622E",
+   "indent": [
+    true
+   ],
+   "en": "So where are we headed next?"
+  },
+  {
+   "id": "EVENT115:62A5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Isn't it obvious?!\nForward! ...That's where~"
+  },
+  {
+   "id": "EVENT115:62E1",
+   "indent": [
+    true
+   ],
+   "en": "That's kind of abstract..."
+  },
+  {
+   "id": "EVENT115:6319",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This landscape can't be anywhere\nthat was originally on Earth.\nIt looks like a world the demons created."
+  },
+  {
+   "id": "EVENT115:6381",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So there's nothing to tell us where to go,\nand to put it the other way around,\nwe could run into monsters anywhere... Get it?"
+  },
+  {
+   "id": "EVENT115:63DB",
+   "indent": [
+    true
+   ],
+   "en": "So we just try every place we can find, huh?"
+  },
+  {
+   "id": "EVENT115:64F4",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Shizuma."
+  },
+  {
+   "id": "EVENT115:651E",
+   "indent": [
+    true
+   ],
+   "en": "You've been dropping by a lot lately."
+  },
+  {
+   "id": "EVENT115:6561",
+   "indent": [
+    true
+   ],
+   "en": "It's not like I came for anything...",
+   "note": "review: editorial: recurring Shizuma intro aligned to first occurrence 50CD (run convention)."
+  },
+  {
+   "id": "EVENT115:658F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Well, whatever.\nSo, what do you want to ask this time?",
+   "note": "review: editorial: recurring Long-Long intro aligned to first occurrence 50FB (run convention)."
+  },
+  {
+   "id": "EVENT115:65DD",
+   "indent": [
+    true
+   ],
+   "en": "So where are we headed next?"
+  },
+  {
+   "id": "EVENT115:661A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Isn't it obvious?!\nBeyond the wall! ...That's where~"
+  },
+  {
+   "id": "EVENT115:6668",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Beyond... the wall?\nBeyond... What kind of place is that?"
+  },
+  {
+   "id": "EVENT115:66AF",
+   "indent": [
+    true
+   ],
+   "en": "Beyond is beyond."
+  },
+  {
+   "id": "EVENT115:66E5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I don't care where.\nAs long as there are monsters."
+  }
+ ]
+}

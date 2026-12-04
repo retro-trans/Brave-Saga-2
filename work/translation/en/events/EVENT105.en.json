@@ -1,0 +1,1149 @@
+{
+ "file": "EVENT105.EVD",
+ "rows": [
+  {
+   "id": "EVENT105:0092",
+   "indent": [
+    true
+   ],
+   "en": "What are you doing, Giorgio?"
+  },
+  {
+   "id": "EVENT105:00C3",
+   "indent": [
+    true
+   ],
+   "en": "I was countin' the suns.",
+   "note": "'Countin' the suns' matches EVENT015/016 (Deloyer has two suns). Giorgio's gender is unknown: no he/she anywhere; other characters use the name instead."
+  },
+  {
+   "id": "EVENT105:0107",
+   "indent": [
+    true
+   ],
+   "en": "Counting the suns...?"
+  },
+  {
+   "id": "EVENT105:0135",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's right!\nGotta check five times a day..."
+  },
+  {
+   "id": "EVENT105:0180",
+   "indent": [
+    true
+   ],
+   "en": "Wow, that sounds tough..."
+  },
+  {
+   "id": "EVENT105:01B2",
+   "indent": [
+    true
+   ],
+   "en": "Giorgio's always sneaking out of the ward.\nIt's a real handful."
+  },
+  {
+   "id": "EVENT105:0212",
+   "indent": [
+    true
+   ],
+   "en": "Um... hang in there, okay?",
+   "note": "Shunpei's 'hang in there' is read as aimed at Daisy, who just complained about Giorgio sneaking out. Rows 0212 and 03CA are identical in Japanese and English."
+  },
+  {
+   "id": "EVENT105:0293",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Giorgio,\nare you still checking the number of suns...?"
+  },
+  {
+   "id": "EVENT105:02E1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's right!\nI ain't satisfied unless I check five times a day."
+  },
+  {
+   "id": "EVENT105:0333",
+   "indent": [
+    true
+   ],
+   "en": "Wow, that really does sound tough..."
+  },
+  {
+   "id": "EVENT105:0369",
+   "indent": [
+    true
+   ],
+   "en": "No matter what I do,\nGiorgio just won't go back to the ward."
+  },
+  {
+   "id": "EVENT105:03CA",
+   "indent": [
+    true
+   ],
+   "en": "Um... hang in there, okay?"
+  },
+  {
+   "id": "EVENT105:0430",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Your work must be hard.\n......Isn't it rough on you?"
+  },
+  {
+   "id": "EVENT105:046D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yes... but I'm fine.\nCrinn, haven't you gotten a little thinner?"
+  },
+  {
+   "id": "EVENT105:04C1",
+   "indent": [
+    true
+   ],
+   "en": "Have I?"
+  },
+  {
+   "id": "EVENT105:04EA",
+   "indent": [
+    true
+   ],
+   "en": "Say... you aren't eating properly, are you?"
+  },
+  {
+   "id": "EVENT105:0527",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It's not that bad.\nThere's food here I've never seen before,\nbut I'm getting by."
+  },
+  {
+   "id": "EVENT105:0575",
+   "indent": [
+    true
+   ],
+   "en": "I see... Good, that's a relief."
+  },
+  {
+   "id": "EVENT105:05C1",
+   "indent": [
+    true
+   ],
+   "en": "Daisy."
+  },
+  {
+   "id": "EVENT105:05F8",
+   "indent": [
+    true
+   ],
+   "en": "What is it...?"
+  },
+  {
+   "id": "EVENT105:0621",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Right now,\nI want so much to be with you."
+  },
+  {
+   "id": "EVENT105:0679",
+   "indent": [
+    true
+   ],
+   "en": "Crinn..."
+  },
+  {
+   "id": "EVENT105:068F",
+   "indent": [
+    true
+   ],
+   "en": "...Crinn, I want to go with you too."
+  },
+  {
+   "id": "EVENT105:06D5",
+   "indent": [
+    true
+   ],
+   "en": "Huh?"
+  },
+  {
+   "id": "EVENT105:06FC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I want to go with you... but not now.\nBut someday, for sure...!"
+  },
+  {
+   "id": "EVENT105:0744",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, someday for sure...!"
+  },
+  {
+   "id": "EVENT105:079E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Your work must be hard.\n......Isn't it rough on you?"
+  },
+  {
+   "id": "EVENT105:07DB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yes... but I'm fine.\nI've made lots of friends, after all."
+  },
+  {
+   "id": "EVENT105:0820",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yeah.\nI've gained lots of reliable comrades, too."
+  },
+  {
+   "id": "EVENT105:087C",
+   "indent": [
+    true
+   ],
+   "en": "Let's both do our best."
+  },
+  {
+   "id": "EVENT105:08AE",
+   "indent": [
+    true
+   ],
+   "en": "Yeah...!"
+  },
+  {
+   "id": "EVENT105:08D7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......And then,\nsomeday, for sure, together with you...!"
+  },
+  {
+   "id": "EVENT105:0930",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, someday for sure...!"
+  },
+  {
+   "id": "EVENT105:099D",
+   "indent": [
+    true
+   ],
+   "en": "...You're out here again?"
+  },
+  {
+   "id": "EVENT105:09C8",
+   "indent": [
+    true
+   ],
+   "en": "Gotta check ten times a day..."
+  },
+  {
+   "id": "EVENT105:0A0E",
+   "indent": [
+    true
+   ],
+   "en": "Hey, didn't that number just go up...?"
+  },
+  {
+   "id": "EVENT105:0A3C",
+   "indent": [
+    true
+   ],
+   "en": "Ngh...! Quit naggin' me!"
+  },
+  {
+   "id": "EVENT105:0AAA",
+   "indent": [
+    true
+   ],
+   "en": "Why don't you just give it up already?"
+  },
+  {
+   "id": "EVENT105:0ADB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No way~!\nThis is one thing I ain't backin' down on!\nGotta check eleven times a day..."
+  },
+  {
+   "id": "EVENT105:0B3D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "H-hey, hold on?\nWasn't it ten times a day...?"
+  },
+  {
+   "id": "EVENT105:0B77",
+   "indent": [
+    true
+   ],
+   "en": "Ngh...! Quit naggin' me!"
+  },
+  {
+   "id": "EVENT105:0C16",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Hey, Crinn.\nWhen snow melts, what do you think it becomes?"
+  },
+  {
+   "id": "EVENT105:0C67",
+   "indent": [
+    true
+   ],
+   "en": "When snow melts...?"
+  },
+  {
+   "id": "EVENT105:0C96",
+   "indent": [
+    true
+   ],
+   "en": "Yes, when snow melts..."
+  },
+  {
+   "id": "EVENT105:0CC7",
+   "indent": [
+    true
+   ],
+   "en": "When snow melts...... it becomes water."
+  },
+  {
+   "id": "EVENT105:0CFD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That's right.\nWhen snow melts, it becomes water.\nBut that's not it... Crinn."
+  },
+  {
+   "id": "EVENT105:0D5A",
+   "indent": [
+    true
+   ],
+   "en": "Huh...?"
+  },
+  {
+   "id": "EVENT105:0D7C",
+   "indent": [
+    true
+   ],
+   "en": "When snow melts... it becomes spring."
+  },
+  {
+   "id": "EVENT105:0DEA",
+   "indent": [
+    true
+   ],
+   "en": "So when snow melts, it becomes spring......"
+  },
+  {
+   "id": "EVENT105:0E1C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yes.\nWhen snow melts, it becomes spring."
+  },
+  {
+   "id": "EVENT105:0EA4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Geez, you're still at it?\n......Ain't you the dedicated one."
+  },
+  {
+   "id": "EVENT105:0EE2",
+   "indent": [
+    true
+   ],
+   "en": "Gotta check fifteen times a day..."
+  },
+  {
+   "id": "EVENT105:0F1A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Since Giorgio won't stay quietly in bed,\nthat injury has been so slow to heal..."
+  },
+  {
+   "id": "EVENT105:0FD0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Say,\nmaybe it wasn't much of an injury to begin with?"
+  },
+  {
+   "id": "EVENT105:1023",
+   "indent": [
+    true
+   ],
+   "en": "Fgyaaaaah~!"
+  },
+  {
+   "id": "EVENT105:103D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The bandages are off, but it still hurts!\nSally, I'm gonna die!\nI'm-gon-na-die-on-ya.."
+  },
+  {
+   "id": "EVENT105:1097",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh no, how awful...!\nI'll have to ask the doctor to give you a shot!"
+  },
+  {
+   "id": "EVENT105:112A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Aah! Sally!\nI don't want no shot...!"
+  },
+  {
+   "id": "EVENT105:1163",
+   "indent": [
+    true
+   ],
+   "en": "...You brought that on yourself."
+  },
+  {
+   "id": "EVENT105:11DE",
+   "indent": [
+    true
+   ],
+   "en": "Huh, you're still here?"
+  },
+  {
+   "id": "EVENT105:121A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Course I am!\nGotta check fifteen times a day!"
+  },
+  {
+   "id": "EVENT105:1261",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Giorgio should be stuck in bed from the anesthetic,\nbut somehow ends up out here anyway."
+  },
+  {
+   "id": "EVENT105:12A2",
+   "indent": [
+    true
+   ],
+   "en": "...Fine, whatever. Do what you want."
+  },
+  {
+   "id": "EVENT105:1350",
+   "indent": [
+    true
+   ],
+   "en": "What are you doing in a place like this?"
+  },
+  {
+   "id": "EVENT105:1385",
+   "indent": [
+    true
+   ],
+   "en": "...If I recall, you're checking\nthe number of suns, right?"
+  },
+  {
+   "id": "EVENT105:13DD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The number of suns...?\nWhat's the point of checking that every day?"
+  },
+  {
+   "id": "EVENT105:1422",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Who knows...?\nFrom what Sally says,\nit seems Giorgio's just checking, nothing more...",
+   "note": "review: editorial: 'it sounds like it's just checking' had an odd 'it' for Giorgio (gender unknown); named instead, no pronoun"
+  },
+  {
+   "id": "EVENT105:146C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Twenty-four times a day.\nCheckin' all night without sleep...\nthe hardship I bear..."
+  },
+  {
+   "id": "EVENT105:14C5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Wow~!\nYou check at night too?!\nThat must be tough...!"
+  },
+  {
+   "id": "EVENT105:150A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What're you talking about, Big Bro Katori!\nIt's not like there's a midnight sun here.\nThe sun can't be out in the middle of the night!"
+  },
+  {
+   "id": "EVENT105:1568",
+   "indent": [
+    true
+   ],
+   "en": "True... That's not very like the \"Brave of the Sun.\""
+  },
+  {
+   "id": "EVENT105:15A1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Huh...? Can't you feel it even if you can't see it?\nThe sun's energy, I mean.\nAfter all, the sun is the source of all life!"
+  },
+  {
+   "id": "EVENT105:15FD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wow, Giorgio!\nI'm so moved...!"
+  },
+  {
+   "id": "EVENT105:163B",
+   "indent": [
+    true
+   ],
+   "en": "...I see."
+  },
+  {
+   "id": "EVENT105:16DB",
+   "indent": [
+    true
+   ],
+   "en": "......Still at it."
+  },
+  {
+   "id": "EVENT105:170B",
+   "indent": [
+    true
+   ],
+   "en": "Well, it's twenty-four times... a day, after all."
+  },
+  {
+   "id": "EVENT105:174E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wow, Giorgio!\nI'm so moved...!"
+  },
+  {
+   "id": "EVENT105:17A3",
+   "indent": [
+    true
+   ],
+   "en": "......Sheesh, I don't get it."
+  },
+  {
+   "id": "EVENT105:1834",
+   "indent": [
+    true
+   ],
+   "en": "Want a smoke...?"
+  },
+  {
+   "id": "EVENT105:1868",
+   "indent": [
+    true
+   ],
+   "en": "Y-yeah..."
+  },
+  {
+   "id": "EVENT105:188E",
+   "indent": [
+    true
+   ],
+   "en": "There's a ceasefire now. No need to worry about it."
+  },
+  {
+   "id": "EVENT105:18D0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......A ceasefire, huh.\nLooks like the higher-ups have been\nin a real mess lately, too."
+  },
+  {
+   "id": "EVENT105:191D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And with some weird monsters showing up on top\nof that, independence is the last thing on\nanyone's mind, huh?"
+  },
+  {
+   "id": "EVENT105:1977",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's the problem right there...\nEven with the ceasefire, that bunch called\nthe \"Fang of the Sun\" won't disarm, I hear."
+  },
+  {
+   "id": "EVENT105:1A4F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That Dougram unit?!\n......What a pain."
+  },
+  {
+   "id": "EVENT105:1A81",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Since Dougram hasn't shown up, though,\nword is they might be fakes."
+  },
+  {
+   "id": "EVENT105:1B0A",
+   "indent": [
+    true
+   ],
+   "en": "......Hey, you two!"
+  },
+  {
+   "id": "EVENT105:1B3E",
+   "indent": [
+    true
+   ],
+   "en": "Master Wolfgang...!"
+  },
+  {
+   "id": "EVENT105:1BD9",
+   "indent": [
+    true
+   ],
+   "en": "Who's this old man...?"
+  },
+  {
+   "id": "EVENT105:1C18",
+   "indent": [
+    true
+   ],
+   "en": "Beats me..."
+  },
+  {
+   "id": "EVENT105:1C59",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Do you have any idea what the Fang of\nthe Sun have gone through in their fight...?!"
+  },
+  {
+   "id": "EVENT105:1CB3",
+   "indent": [
+    true
+   ],
+   "en": "What's that, gramps? You one of them too?!"
+  },
+  {
+   "id": "EVENT105:1CEC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Silence...!\nAnyone who badmouths the ones who saved my life\nwill answer to me, the genius scientist Wolfgang!"
+  },
+  {
+   "id": "EVENT105:1D44",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Heh...!\nFor a doddering old coot,\nyou sure talk tough!"
+  },
+  {
+   "id": "EVENT105:1D8E",
+   "indent": [
+    true
+   ],
+   "en": "What did you say...?!"
+  },
+  {
+   "id": "EVENT105:1DCC",
+   "indent": [
+    true
+   ],
+   "en": "Hey, you there!"
+  },
+  {
+   "id": "EVENT105:1DFD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "How many times do I have to tell you?\nThis is a hospital, so\nI need you to keep quiet.",
+   "note": "Yoshiko scolding Wolfgang (he answers next row). First line kept identical to 219B."
+  },
+  {
+   "id": "EVENT105:1E7E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ah......yes.\n......Ugh!\nM-my wounds are throbbing......"
+  },
+  {
+   "id": "EVENT105:1ECA",
+   "indent": [
+    true
+   ],
+   "en": "See? That's what you get for overdoing it."
+  },
+  {
+   "id": "EVENT105:1EFF",
+   "indent": [
+    true
+   ],
+   "en": "Now...back to bed, and rest quietly, please."
+  },
+  {
+   "id": "EVENT105:1F3E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Ugh.\nSorry about this, you three..."
+  },
+  {
+   "id": "EVENT105:2055",
+   "indent": [
+    true
+   ],
+   "en": "And you two! No smoking in the hospital...!"
+  },
+  {
+   "id": "EVENT105:2082",
+   "indent": [
+    true
+   ],
+   "en": "Ooh~, scary...!"
+  },
+  {
+   "id": "EVENT105:20AC",
+   "indent": [
+    true
+   ],
+   "en": "Did you say something...?"
+  },
+  {
+   "id": "EVENT105:20E4",
+   "indent": [
+    true
+   ],
+   "en": ".........Sorry.",
+   "note": "……………… = 9 dots. Same as 2241."
+  },
+  {
+   "id": "EVENT105:219B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "How many times do I have to tell you?\nNo smoking in the hospital...!"
+  },
+  {
+   "id": "EVENT105:21D4",
+   "indent": [
+    true
+   ],
+   "en": "Jeez... Scary, scary!"
+  },
+  {
+   "id": "EVENT105:2202",
+   "indent": [
+    true
+   ],
+   "en": "Please follow the rules properly."
+  },
+  {
+   "id": "EVENT105:2241",
+   "indent": [
+    true
+   ],
+   "en": ".........Sorry."
+  },
+  {
+   "id": "EVENT105:2337",
+   "indent": [
+    true
+   ],
+   "en": "Looks like you cheated death again."
+  },
+  {
+   "id": "EVENT105:235F",
+   "indent": [
+    true
+   ],
+   "en": "Yes, though I nearly crossed the river of the dead."
+  },
+  {
+   "id": "EVENT105:238A",
+   "indent": [
+    true
+   ],
+   "en": "More importantly, how are my mechs doing?"
+  },
+  {
+   "id": "EVENT105:23C5",
+   "indent": [
+    true
+   ],
+   "en": "Yeah. They move as well as ever."
+  },
+  {
+   "id": "EVENT105:23ED",
+   "indent": [
+    true
+   ],
+   "en": "If you let them get shot down, you'll answer to me."
+  },
+  {
+   "id": "EVENT105:245E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Heh!\nWorry about your own body, not the robots.\nSee you. Hang in there, old geezer."
+  },
+  {
+   "id": "EVENT105:24C5",
+   "indent": [
+    true
+   ],
+   "en": "Why, you reckless pretty boy...!"
+  },
+  {
+   "id": "EVENT105:24FE",
+   "indent": [
+    true
+   ],
+   "en": "Hang in there, old geezer.",
+   "note": "Short variant of 245E's last line; 24C5/253A identical."
+  },
+  {
+   "id": "EVENT105:253A",
+   "indent": [
+    true
+   ],
+   "en": "Why, you reckless pretty boy...!"
+  },
+  {
+   "id": "EVENT105:259E",
+   "indent": [
+    true
+   ],
+   "en": "You're Dr. Wolfgang, right?"
+  },
+  {
+   "id": "EVENT105:25EB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Indeed, I am Wolfgang.\n...And who are you?"
+  },
+  {
+   "id": "EVENT105:262A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Kyaaaaaaah!\nI'm a huge fan~"
+  },
+  {
+   "id": "EVENT105:2655",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Get well soon, okay?\nBye...~"
+  },
+  {
+   "id": "EVENT105:26A2",
+   "indent": [
+    true
+   ],
+   "en": "...What's with that girl?"
+  },
+  {
+   "id": "EVENT105:26D7",
+   "indent": [
+    true
+   ],
+   "en": "Hey..."
+  },
+  {
+   "id": "EVENT105:270C",
+   "indent": [
+    true
+   ],
+   "en": "What?"
+  },
+  {
+   "id": "EVENT105:2742",
+   "indent": [
+    true
+   ],
+   "en": "Those monsters... What do you think\nthey came here for?"
+  },
+  {
+   "id": "EVENT105:2783",
+   "indent": [
+    true
+   ],
+   "en": "...Good question."
+  },
+  {
+   "id": "EVENT105:27BE",
+   "indent": [
+    true
+   ],
+   "en": "Um..."
+  },
+  {
+   "id": "EVENT105:27F1",
+   "indent": [
+    true
+   ],
+   "en": "What?"
+  },
+  {
+   "id": "EVENT105:2819",
+   "indent": [
+    true
+   ],
+   "en": "I'm only repeating what I heard,\nbut may I tell you?"
+  },
+  {
+   "id": "EVENT105:283F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Y-yeah.\nTell us."
+  },
+  {
+   "id": "EVENT105:287A",
+   "indent": [
+    true
+   ],
+   "en": "...It seems they intend to eat us."
+  },
+  {
+   "id": "EVENT105:28BC",
+   "indent": [
+    true
+   ],
+   "en": "......"
+  },
+  {
+   "id": "EVENT105:28EE",
+   "indent": [
+    true
+   ],
+   "en": "......"
+  },
+  {
+   "id": "EVENT105:2925",
+   "indent": [
+    true
+   ],
+   "en": "Guess we'd better get discharged quick."
+  },
+  {
+   "id": "EVENT105:2967",
+   "indent": [
+    true
+   ],
+   "en": "For now, I guess I'll give up smoking..."
+  },
+  {
+   "id": "EVENT105:29DF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A hundred times a day now.\nI sure wish the sun'd hurry up an' go back\nto bein' two.",
+   "note": "Giorgio checks the number of suns (earlier rows: 15, then 24 times a day; now 100). Deloyer has two suns. Bonar dialect as folksy drawl; no he/she."
+  },
+  {
+   "id": "EVENT105:2A3D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Hmph!\nOn my home world, there were three suns.",
+   "note": "Soldat J one-upping Giorgio about suns on his home planet."
+  },
+  {
+   "id": "EVENT105:2AAA",
+   "indent": [
+    true
+   ],
+   "en": "I lose..."
+  },
+  {
+   "id": "EVENT105:2AD7",
+   "indent": [
+    true
+   ],
+   "en": "That's not the point, nasshi."
+  },
+  {
+   "id": "EVENT105:2B48",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Fine then, I'll use my psychic powers\nto make it FOUR suuuuuns...!"
+  },
+  {
+   "id": "EVENT105:2B8F",
+   "indent": [
+    true
+   ],
+   "en": "That's not the point either, nasshi."
+  },
+  {
+   "id": "EVENT105:2C4B",
+   "indent": [
+    true
+   ],
+   "en": "So it's finally the decisive battle, Crinn!"
+  },
+  {
+   "id": "EVENT105:2C84",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah!"
+  },
+  {
+   "id": "EVENT105:2CAF",
+   "indent": [
+    true
+   ],
+   "en": "Fight hard, and make sure you come back!"
+  },
+  {
+   "id": "EVENT105:2CE7",
+   "indent": [
+    true
+   ],
+   "en": "You don't come back, an' I ain't never\nforgivin' ya!"
+  },
+  {
+   "id": "EVENT105:2D1D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I know.\nBut while we're gone......",
+   "note": "Trails off as in source (Crinn worried about the hospital while they're away)."
+  },
+  {
+   "id": "EVENT105:2D5B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't worry.\n...We'll be right here."
+  },
+  {
+   "id": "EVENT105:2D9F",
+   "indent": [
+    true
+   ],
+   "en": "There's no need to worry, nasshi!"
+  },
+  {
+   "id": "EVENT105:2DD3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Right.\nI'm counting on you, everyone...!"
+  },
+  {
+   "id": "EVENT105:2E08",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Take care of yourself, Crinn.\n...Don't push yourself too hard."
+  },
+  {
+   "id": "EVENT105:2E47",
+   "indent": [
+    true
+   ],
+   "en": "Thank you, Daisy."
+  }
+ ]
+}

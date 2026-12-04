@@ -1,0 +1,890 @@
+{
+ "file": "EVENT004.EVD",
+ "rows": [
+  {
+   "id": "EVENT004:0051",
+   "indent": [
+    true
+   ],
+   "en": "Scent... of... Braves."
+  },
+  {
+   "id": "EVENT004:009E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Scent... of... Braves.\nThey must be... near here..."
+  },
+  {
+   "id": "EVENT004:00FC",
+   "indent": [
+    true
+   ],
+   "en": "Search..."
+  },
+  {
+   "id": "EVENT004:0142",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Search...\nSearch... for... Braves."
+  },
+  {
+   "id": "EVENT004:01D6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...This is\nthe Satellite View footage\nthat GGG just sent us."
+  },
+  {
+   "id": "EVENT004:0226",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa!\nLook at them all... You guys sure are popular!"
+  },
+  {
+   "id": "EVENT004:025C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "They probably\ntracked the Space Guard's\nidentification signal..."
+  },
+  {
+   "id": "EVENT004:02FA",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma...!"
+  },
+  {
+   "id": "EVENT004:0327",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If I don't get moving,\nthose guys'll get into the city."
+  },
+  {
+   "id": "EVENT004:038C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Long-Long!\nOpen Hatch 3!\nThat idiot... he's gonna wreck it again!"
+  },
+  {
+   "id": "EVENT004:03E6",
+   "indent": [
+    true
+   ],
+   "en": "Already on it!"
+  },
+  {
+   "id": "EVENT004:0418",
+   "indent": [
+    true
+   ],
+   "en": "Hatch 3, opening!"
+  },
+  {
+   "id": "EVENT004:04C5",
+   "indent": [
+    true
+   ],
+   "en": "It is... a Brave."
+  },
+  {
+   "id": "EVENT004:04E0",
+   "indent": [
+    true
+   ],
+   "en": "Brave... found..."
+  },
+  {
+   "id": "EVENT004:0504",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\"Brave\" this, \"Brave\" that...\nyou guys are damn noisy...!"
+  },
+  {
+   "id": "EVENT004:05A2",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!",
+   "note": "[unified with EVENT002:1BE4]"
+  },
+  {
+   "id": "EVENT004:061E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Fighbird,\never since we came back to Earth,\nI've been sensing it the whole time...",
+   "note": "Guardion speaks to Fighbird (Katori is Fighbird's human form, who answers)."
+  },
+  {
+   "id": "EVENT004:0672",
+   "indent": [
+    true
+   ],
+   "en": "That you can't draw out your full power?"
+  },
+  {
+   "id": "EVENT004:06A7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yes.\nI can't say for certain, but..."
+  },
+  {
+   "id": "EVENT004:06D3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's as if the source of my power were sealed,\nas if my strength were being drained..."
+  },
+  {
+   "id": "EVENT004:0728",
+   "indent": [
+    true
+   ],
+   "en": "...I feel it too."
+  },
+  {
+   "id": "EVENT004:0748",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "All the experience I've built up,\nall the power I've trained...\nI can't feel any of it inside me."
+  },
+  {
+   "id": "EVENT004:07A5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Is this new enemy really that strong...?\nIs that what it means...?"
+  },
+  {
+   "id": "EVENT004:07F8",
+   "indent": [
+    true
+   ],
+   "en": "...Maybe it is."
+  },
+  {
+   "id": "EVENT004:0822",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Indeed... Dark Lord Bardot's power is vast.\n...However,\nthat is not all..."
+  },
+  {
+   "id": "EVENT004:0897",
+   "indent": [
+    true
+   ],
+   "en": "Mr. Varion?"
+  },
+  {
+   "id": "EVENT004:08B3",
+   "indent": [
+    true
+   ],
+   "en": "Varion will suffice."
+  },
+  {
+   "id": "EVENT004:08DE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Then... Varion,\nwhat do you mean, that's not all?"
+  },
+  {
+   "id": "EVENT004:0916",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Your power has been placed\nunder a kind of seal\nby the \"Dark Sword.\""
+  },
+  {
+   "id": "EVENT004:0969",
+   "indent": [
+    true
+   ],
+   "en": "A seal...?"
+  },
+  {
+   "id": "EVENT004:0986",
+   "indent": [
+    true
+   ],
+   "en": "The \"Dark Sword\"... also called \"Soul Eater.\""
+  },
+  {
+   "id": "EVENT004:09E3",
+   "indent": [
+    true
+   ],
+   "en": "Soul... Eater?"
+  },
+  {
+   "id": "EVENT004:0A01",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It has the power to absorb life energy.\nA \"sword that devours souls.\""
+  },
+  {
+   "id": "EVENT004:0A4C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Then... are you saying our power\nhas been absorbed\nby that \"Dark Sword\"?"
+  },
+  {
+   "id": "EVENT004:0A96",
+   "indent": [
+    true
+   ],
+   "en": "...Not yours alone."
+  },
+  {
+   "id": "EVENT004:0AB4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "All the life energy on this planet\nhas been stolen by the \"Dark Sword\"...\nIt is no exaggeration to say so."
+  },
+  {
+   "id": "EVENT004:0B09",
+   "indent": [
+    true
+   ],
+   "en": "Ever since that moment..."
+  },
+  {
+   "id": "EVENT004:0B58",
+   "indent": [
+    true
+   ],
+   "en": "That moment...?"
+  },
+  {
+   "id": "EVENT004:0B74",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...The moment Shizuma\nwas robbed of his six \"Afeta\"\nand his \"true body.\""
+  },
+  {
+   "id": "EVENT004:0BE5",
+   "indent": [
+    true
+   ],
+   "en": "...Afeta?"
+  },
+  {
+   "id": "EVENT004:0C00",
+   "indent": [
+    true
+   ],
+   "en": "I'll explain that part."
+  },
+  {
+   "id": "EVENT004:0C8B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "An \"Afeta\" is...\nwhat gives power to a being's very essence."
+  },
+  {
+   "id": "EVENT004:0CBC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I finally finished analyzing that data.\nWell, to put it simply,\nit's kind of like an \"element\"... I guess?"
+  },
+  {
+   "id": "EVENT004:0D14",
+   "indent": [
+    true
+   ],
+   "en": "...Right, Varion?"
+  },
+  {
+   "id": "EVENT004:0D30",
+   "indent": [
+    true
+   ],
+   "en": "...Correct."
+  },
+  {
+   "id": "EVENT004:0D47",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The six stolen \"Afeta\":\n\"Fire,\" \"Water,\" \"Wind,\" \"Earth,\"\nand then \"Light\" and \"Darkness\"..."
+  },
+  {
+   "id": "EVENT004:0D8B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Fighbird...\nthe root of your power is \"Fire.\""
+  },
+  {
+   "id": "EVENT004:0DC9",
+   "indent": [
+    true
+   ],
+   "en": "...Yes."
+  },
+  {
+   "id": "EVENT004:0DF5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Those \"fire ghosts\" that chased you here\nare \"Fire\" at their core, same as you."
+  },
+  {
+   "id": "EVENT004:0E63",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I see!\nSo \"Fire\" attacks against \"Fire\"\ndon't work very well, right?"
+  },
+  {
+   "id": "EVENT004:0EB3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Especially now,\nwhen you can't use your full power..."
+  },
+  {
+   "id": "EVENT004:0EE5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The one who appeared in this area is \"Brea.\"\nOf the six \"Afeta,\"\nBrea holds the \"Afeta of Fire.\""
+  },
+  {
+   "id": "EVENT004:0F3D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "For starters,\nwe've got to take the \"Afeta of Fire\"\nback from this Brea creep."
+  },
+  {
+   "id": "EVENT004:0F7C",
+   "indent": [
+    true
+   ],
+   "en": "How did you know that...?"
+  },
+  {
+   "id": "EVENT004:0FA6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What gets stolen, you steal back!\n...That's just common sense."
+  },
+  {
+   "id": "EVENT004:0FD6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If you take back the \"Afeta of Fire\" from Brea,\nthe \"power of Fire\" will be released.\nAnd then..."
+  },
+  {
+   "id": "EVENT004:102D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...The power that was stolen from me\nwill come back, right?!"
+  },
+  {
+   "id": "EVENT004:106D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm starting to get the picture.\nWhat you and Shizuma are after..."
+  },
+  {
+   "id": "EVENT004:109F",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT004:10F3",
+   "indent": [
+    true
+   ],
+   "en": "...Brea."
+  },
+  {
+   "id": "EVENT004:1145",
+   "indent": [
+    true
+   ],
+   "en": "What?! You old geezer!"
+  },
+  {
+   "id": "EVENT004:1165",
+   "indent": [
+    true
+   ],
+   "en": "How goes the operation?"
+  },
+  {
+   "id": "EVENT004:1187",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shut up!\nCan't you tell just by looking?!"
+  },
+  {
+   "id": "EVENT004:11B2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The conquest of the other areas\nis proceeding smoothly, and yet...\nit seems you have fallen well behind."
+  },
+  {
+   "id": "EVENT004:1218",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hmph, quit worrying!\nI've got\na real ace up my sleeve!"
+  },
+  {
+   "id": "EVENT004:1258",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hoh... you seem rather confident.\nVery well, then,\nI shall look forward to this \"ace\" of yours."
+  },
+  {
+   "id": "EVENT004:129D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "However... failure will not be tolerated,\nso do try your very best."
+  },
+  {
+   "id": "EVENT004:130D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Damn it, that Godeath geezer!\nAaaaargh! This sucks!\nGuess I'll go cut loose a little!"
+  },
+  {
+   "id": "EVENT004:13B0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Me? The great me, lagging behind...?\nI don't like that one bit...!"
+  },
+  {
+   "id": "EVENT004:145B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You lot!\nBurn it all down! Go wild!\nCome on, come on, come onnn!"
+  },
+  {
+   "id": "EVENT004:1528",
+   "indent": [
+    true
+   ],
+   "en": "An enemy attack...?!"
+  },
+  {
+   "id": "EVENT004:1559",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Geez, they don't give us a second's rest!\nThey sure are hardworking enemies!"
+  },
+  {
+   "id": "EVENT004:15A8",
+   "indent": [
+    true
+   ],
+   "en": "What about Shizuma...?"
+  },
+  {
+   "id": "EVENT004:15D4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Looks like he's raring to go.\nI already opened the hatch for him, too!"
+  },
+  {
+   "id": "EVENT004:161C",
+   "indent": [
+    true
+   ],
+   "en": "Still, there are so many of them..."
+  },
+  {
+   "id": "EVENT004:1645",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "You seem to be in a spot of trouble, miss."
+  },
+  {
+   "id": "EVENT004:1687",
+   "indent": [
+    true
+   ],
+   "en": "That voice...!"
+  },
+  {
+   "id": "EVENT004:16A4",
+   "speaker": "？？？",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Whoa there...!\nLet's agree not to ask each other\nsomething as tacky as names..."
+  },
+  {
+   "id": "EVENT004:16E5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Come on, Shadow-Maru!\nQuit fooling around and launch already!"
+  },
+  {
+   "id": "EVENT004:1716",
+   "indent": [
+    true
+   ],
+   "en": "Y-Yuta...!"
+  },
+  {
+   "id": "EVENT004:1755",
+   "indent": [
+    true
+   ],
+   "en": "...That sure was a lively transmission."
+  },
+  {
+   "id": "EVENT004:178A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That was Yuta,\nand... Kouta, too.\nThey're both safe."
+  },
+  {
+   "id": "EVENT004:1811",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The enemy's right there, you know!\nYou got that...?!",
+   "note": "Yuta to Shadow-Maru (who answers in the next row); the trailing ＄ rendered as ?!."
+  },
+  {
+   "id": "EVENT004:1854",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah, yeah, I got it!\nLittle Boss...!\nNow, it's dangerous, so please stay back.",
+   "note": "Shadow-Maru's 'stay back' is aimed at Yuta (Little Boss = Yuta)."
+  },
+  {
+   "id": "EVENT004:18D2",
+   "indent": [
+    true
+   ],
+   "en": "Transform!"
+  },
+  {
+   "id": "EVENT004:1913",
+   "indent": [
+    true
+   ],
+   "en": "The dog... turned into a robot!"
+  },
+  {
+   "id": "EVENT004:19C3",
+   "indent": [
+    true
+   ],
+   "en": "What the hell are you...?"
+  },
+  {
+   "id": "EVENT004:19EC",
+   "indent": [
+    true
+   ],
+   "en": "Let's just say... I'm the Wolf of the Shadows."
+  },
+  {
+   "id": "EVENT004:1A26",
+   "indent": [
+    true
+   ],
+   "en": "...The hell'd you say?!"
+  },
+  {
+   "id": "EVENT004:1A40",
+   "indent": [
+    true
+   ],
+   "en": "Quit your stupid chitchat!"
+  },
+  {
+   "id": "EVENT004:1B20",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Tch...!\nI'll let you off easy today!"
+  },
+  {
+   "id": "EVENT004:1BAC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now that I think of it... this place\nwas one of the Brave Police's development plants."
+  },
+  {
+   "id": "EVENT004:1BF3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah...\nI figured the enemy wouldn't find us easily here."
+  },
+  {
+   "id": "EVENT004:1C34",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Anyway,\nI'm glad you're both safe.\nYou did well to find each other in that quake."
+  },
+  {
+   "id": "EVENT004:1C91",
+   "indent": [
+    true
+   ],
+   "en": "That's... thanks to Mario, I guess?"
+  },
+  {
+   "id": "EVENT004:1CC1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah.\nIt's all thanks to Mario."
+  },
+  {
+   "id": "EVENT004:1D03",
+   "indent": [
+    true
+   ],
+   "en": "I see... You did great, Mario!"
+  },
+  {
+   "id": "EVENT004:1D6D",
+   "indent": [
+    true
+   ],
+   "en": "Still... this earthquake sure is going on forever.",
+   "note": "Rows 1D6D-216A read as Kouta's flashback of meeting Shadow-Maru (in dog form) during the quake."
+  },
+  {
+   "id": "EVENT004:1DC1",
+   "indent": [
+    true
+   ],
+   "en": "Ah...! Mario!"
+  },
+  {
+   "id": "EVENT004:1E35",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No, Mario!\nYou can't go outside during an earthquake!"
+  },
+  {
+   "id": "EVENT004:1ED7",
+   "indent": [
+    true
+   ],
+   "en": "Whoa?!"
+  },
+  {
+   "id": "EVENT004:1F08",
+   "indent": [
+    true
+   ],
+   "en": "Y-you're... a dog, right?"
+  },
+  {
+   "id": "EVENT004:1F2E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's weird...\nI feel like\nI've met you somewhere before..."
+  },
+  {
+   "id": "EVENT004:1F69",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "But I've never seen...\na dog this huge before..."
+  },
+  {
+   "id": "EVENT004:1FA9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I'd appreciate it if you'd\nquit calling me \"dog\" this and \"dog\" that."
+  },
+  {
+   "id": "EVENT004:1FFE",
+   "indent": [
+    true
+   ],
+   "en": "Th-the dog talked?!"
+  },
+  {
+   "id": "EVENT004:201D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey!\nShadow-Maru...!"
+  },
+  {
+   "id": "EVENT004:206C",
+   "indent": [
+    true
+   ],
+   "en": "Sorry for startling you..."
+  },
+  {
+   "id": "EVENT004:20A5",
+   "indent": [
+    true
+   ],
+   "en": "Yuta...?"
+  },
+  {
+   "id": "EVENT004:20F6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So that means\nthis huge dog is......"
+  },
+  {
+   "id": "EVENT004:2135",
+   "indent": [
+    true
+   ],
+   "en": "I'm not a dog, I'm a wolf!"
+  },
+  {
+   "id": "EVENT004:216A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whaaat?!\nYou're not a dog?!",
+   "note": "＃ after a question; rendered as ?! to keep the surprised question."
+  },
+  {
+   "id": "EVENT004:2203",
+   "indent": [
+    true
+   ],
+   "en": "You'll pay for this... you damn Braves!"
+  }
+ ]
+}

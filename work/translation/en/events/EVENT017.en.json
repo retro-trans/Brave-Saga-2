@@ -1,0 +1,905 @@
+{
+ "file": "EVENT017.EVD",
+ "rows": [
+  {
+   "id": "EVENT017:0039",
+   "indent": [
+    true
+   ],
+   "en": "Deckerd! Deckerd...!"
+  },
+  {
+   "id": "EVENT017:0063",
+   "speaker": "？？？",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Too bad, little boy...\nI meant to kill you right along with him,\nbut he went and died all by himself."
+  },
+  {
+   "id": "EVENT017:00CB",
+   "indent": [
+    true
+   ],
+   "en": "Wh-who's there...?!"
+  },
+  {
+   "id": "EVENT017:00E9",
+   "speaker": "？？？",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...But don't hold it against me.\nIt was a promise, after all..."
+  },
+  {
+   "id": "EVENT017:0138",
+   "indent": [
+    true
+   ],
+   "en": "A promise...?"
+  },
+  {
+   "id": "EVENT017:02D6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right, a promise.\n\"I'll destroy the blue robot helping the guerrillas\"\n...is what I promised those soldiers."
+  },
+  {
+   "id": "EVENT017:0329",
+   "indent": [
+    true
+   ],
+   "en": "I'm... the type who keeps promises.",
+   "note": "review: proofread: 'the type who keeps my promises' mixed person"
+  },
+  {
+   "id": "EVENT017:0351",
+   "indent": [
+    true
+   ],
+   "en": "Hah! Don't make me laugh!"
+  },
+  {
+   "id": "EVENT017:03B7",
+   "indent": [
+    true
+   ],
+   "en": "YOU, of all people,\n\"keep your promises\"...?!"
+  },
+  {
+   "id": "EVENT017:03EE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Oh my?\nI wondered who it was, and it's that\nhalf-dead leftover from back then."
+  },
+  {
+   "id": "EVENT017:042E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I've been dying to see you...!\nI've got a whole lot of grudges to settle with you!"
+  },
+  {
+   "id": "EVENT017:0475",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\"You bastard,\" \"you scum\"...\nDon't call me names like that\nso casually, would you...?"
+  },
+  {
+   "id": "EVENT017:04A7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I happen to have a beautiful name,\none bestowed on me by Lord Bardot!"
+  },
+  {
+   "id": "EVENT017:04D9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "My name is Gaap!\nThe name of the one who killed you,\nso remember it we~ll!"
+  },
+  {
+   "id": "EVENT017:052D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shut up...!\nGive me back my body!"
+  },
+  {
+   "id": "EVENT017:056B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You mean to fight me?\nHow amusing!\nI'll be happy to take you on!"
+  },
+  {
+   "id": "EVENT017:05D3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Come on, show yourself!\nYou half-dead little boy...!"
+  },
+  {
+   "id": "EVENT017:0644",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...You don't have to tell me! That's the plan!\nLet's go, Varion...!"
+  },
+  {
+   "id": "EVENT017:06D3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh my, are you all alone?\nDon't act tough. Why not call your friends...?"
+  },
+  {
+   "id": "EVENT017:0713",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't underestimate me!\nI'm more than enough to take you on alone!"
+  },
+  {
+   "id": "EVENT017:074A",
+   "indent": [
+    true
+   ],
+   "en": "Oh, is that so..."
+  },
+  {
+   "id": "EVENT017:07DC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "See, didn't I tell you?!\n\"Why not call your friends?\"... remember?!"
+  },
+  {
+   "id": "EVENT017:0814",
+   "indent": [
+    true
+   ],
+   "en": "Damn it...!"
+  },
+  {
+   "id": "EVENT017:087E",
+   "indent": [
+    true
+   ],
+   "en": "...Shizuma's in trouble!"
+  },
+  {
+   "id": "EVENT017:089D",
+   "indent": [
+    true
+   ],
+   "en": "I will go...!"
+  },
+  {
+   "id": "EVENT017:091E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's... Guard Diver?!\nHow did they get here...?!",
+   "note": "Guard Diver gender unknown; 'they' since it is the four Divers combined."
+  },
+  {
+   "id": "EVENT017:0981",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "I'm the one who brought them!",
+   "note": "??? = Regina (revealed 0A8B/0AF5)."
+  },
+  {
+   "id": "EVENT017:09C1",
+   "indent": [
+    true
+   ],
+   "en": "...You're...?!"
+  },
+  {
+   "id": "EVENT017:0A1F",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "...Long time no see, Tomonaga."
+  },
+  {
+   "id": "EVENT017:0A8B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Regina!\nAnd... Duke!"
+  },
+  {
+   "id": "EVENT017:0AF5",
+   "indent": [
+    true
+   ],
+   "en": "Duke, protect them!"
+  },
+  {
+   "id": "EVENT017:0B1C",
+   "indent": [
+    true
+   ],
+   "en": "Roger, Lady!",
+   "note": "Duke calls Regina 'Lady' (glossary) -> 'My Lady'. | review: editorial: Duke addresses Regina as 'Lady' (glossary; EVENT018:16BA)"
+  },
+  {
+   "id": "EVENT017:0BD5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ngh...!\nDon't... get in my way!"
+  },
+  {
+   "id": "EVENT017:0BFC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Don't talk such nonsense!\n...Honestly!\nIf you're a man, at least know when to pull back!"
+  },
+  {
+   "id": "EVENT017:0C4A",
+   "indent": [
+    true
+   ],
+   "en": "Dammiiit...!"
+  },
+  {
+   "id": "EVENT017:0C77",
+   "indent": [
+    true
+   ],
+   "en": "...Retreat, acknowledged."
+  },
+  {
+   "id": "EVENT017:0CA8",
+   "indent": [
+    true
+   ],
+   "en": "...Retreat, acknowledged."
+  },
+  {
+   "id": "EVENT017:0CDA",
+   "indent": [
+    true
+   ],
+   "en": "...Retreat, acknowledged."
+  },
+  {
+   "id": "EVENT017:0D1E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh? Going home already?\n...What a boring child!"
+  },
+  {
+   "id": "EVENT017:0D67",
+   "indent": [
+    true
+   ],
+   "en": "We will be your opponents!"
+  },
+  {
+   "id": "EVENT017:0DA0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't be ridiculous!\nYou lot aren't nearly enough for me."
+  },
+  {
+   "id": "EVENT017:0DE6",
+   "indent": [
+    true
+   ],
+   "en": "What did you say...?!"
+  },
+  {
+   "id": "EVENT017:0F0F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "These guys are plenty to handle the likes of you!\n...Bye-bye!"
+  },
+  {
+   "id": "EVENT017:0F61",
+   "indent": [
+    true
+   ],
+   "en": "W-wait...!"
+  },
+  {
+   "id": "EVENT017:0FD2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Forget it...!\nYou'll never catch up now!"
+  },
+  {
+   "id": "EVENT017:1004",
+   "indent": [
+    true
+   ],
+   "en": "Right now, our priority is to defeat\nthe enemies in front of us!"
+  },
+  {
+   "id": "EVENT017:104B",
+   "indent": [
+    true
+   ],
+   "en": "R-right...!"
+  },
+  {
+   "id": "EVENT017:10AD",
+   "indent": [
+    true
+   ],
+   "en": "So you're safe, Guard Diver!"
+  },
+  {
+   "id": "EVENT017:10D9",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry I made you worry, Maito!"
+  },
+  {
+   "id": "EVENT017:110A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm so glad that you Divers\nmade it through safely!"
+  },
+  {
+   "id": "EVENT017:1142",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes...!\nThat I can fight alongside you again, Maito,\nis all thanks to Regina!"
+  },
+  {
+   "id": "EVENT017:1190",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Regina... from the Brave Police...?\nI see... Then I'd better make sure\nto thank her later!"
+  },
+  {
+   "id": "EVENT017:11F0",
+   "indent": [
+    true
+   ],
+   "en": "Glad to see you safe and sound, Sir Knight!"
+  },
+  {
+   "id": "EVENT017:1220",
+   "indent": [
+    true
+   ],
+   "en": "The same... goes for you, Shadow-Maru!"
+  },
+  {
+   "id": "EVENT017:125A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Looks like you and your princess\nhaven't changed one bit...!"
+  },
+  {
+   "id": "EVENT017:1294",
+   "indent": [
+    true
+   ],
+   "en": "Indeed, thanks to you!"
+  },
+  {
+   "id": "EVENT017:12C5",
+   "indent": [
+    true
+   ],
+   "en": "Let's fight together again!"
+  },
+  {
+   "id": "EVENT017:12EB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Of course, McCrane!\nFor we are comrades!"
+  },
+  {
+   "id": "EVENT017:1363",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Not bad at all, little boy!\nI'll let you off for today..."
+  },
+  {
+   "id": "EVENT017:1409",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...But,\ndo you really think this means you've beaten me?\nAh-hahahaha...!"
+  },
+  {
+   "id": "EVENT017:1445",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Too bad for you!\nListen, little boy... I'm in a whole\ndifferent \"class\" from a cheap thug like Brea!"
+  },
+  {
+   "id": "EVENT017:14A3",
+   "indent": [
+    true
+   ],
+   "en": "Quit screwing with me!"
+  },
+  {
+   "id": "EVENT017:14D6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Well,\nI am grateful that you've entertained me\nthis much."
+  },
+  {
+   "id": "EVENT017:150D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Here's a little thank-you gift~\nTake your time and savor it!",
+   "note": "＠ heart -> '~'. 'Thank-you gift' is Gaap's parting attack/trap (scene action not visible in text)."
+  },
+  {
+   "id": "EVENT017:1638",
+   "indent": [
+    true
+   ],
+   "en": "...Bye-bye!"
+  },
+  {
+   "id": "EVENT017:166B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Ngh!\nW-wait...!"
+  },
+  {
+   "id": "EVENT017:16DF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Oh no!\nAt this rate, Shizuma will...!"
+  },
+  {
+   "id": "EVENT017:170D",
+   "indent": [
+    true
+   ],
+   "en": "I will go...!"
+  },
+  {
+   "id": "EVENT017:17B1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's... Guard Diver?!\nHow did they get here...?!"
+  },
+  {
+   "id": "EVENT017:1816",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "I'm the one who brought them!"
+  },
+  {
+   "id": "EVENT017:1853",
+   "indent": [
+    true
+   ],
+   "en": "...You're...?!"
+  },
+  {
+   "id": "EVENT017:186E",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "...Long time no see, Tomonaga."
+  },
+  {
+   "id": "EVENT017:18DD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Regina!\nAnd... Duke!"
+  },
+  {
+   "id": "EVENT017:1947",
+   "indent": [
+    true
+   ],
+   "en": "Duke, protect them!"
+  },
+  {
+   "id": "EVENT017:196E",
+   "indent": [
+    true
+   ],
+   "en": "Roger, Lady!",
+   "note": "review: editorial: branch repeat of 0B1C, same wording"
+  },
+  {
+   "id": "EVENT017:1A24",
+   "indent": [
+    true
+   ],
+   "en": "And just who the hell are you..."
+  },
+  {
+   "id": "EVENT017:1A47",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "My name is Duke Fire!\nI am a member of the Brave Police!"
+  },
+  {
+   "id": "EVENT017:1A86",
+   "indent": [
+    true
+   ],
+   "en": "The Brave Police...?"
+  },
+  {
+   "id": "EVENT017:1AAE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We can chase the one who fled later!\nRight now, our priority is to defeat\nthe enemies in front of us!"
+  },
+  {
+   "id": "EVENT017:1AFC",
+   "indent": [
+    true
+   ],
+   "en": "...I know!"
+  },
+  {
+   "id": "EVENT017:1B66",
+   "indent": [
+    true
+   ],
+   "en": "We'll lend you a hand too!",
+   "note": "Magna offers the Brave team help against the remaining enemies (after Guard Diver says to defeat the enemy first)."
+  },
+  {
+   "id": "EVENT017:1BBE",
+   "indent": [
+    true
+   ],
+   "en": "So you're safe, Guard Diver!",
+   "note": "review: editorial: branch repeat of 10AD; matched word for word"
+  },
+  {
+   "id": "EVENT017:1BEA",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry I made you worry, Maito!",
+   "note": "review: editorial: branch repeat of 10D9; matched word for word"
+  },
+  {
+   "id": "EVENT017:1C1B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm so glad that you Divers\nmade it through safely!",
+   "note": "review: editorial: branch repeat of 110A; matched word for word"
+  },
+  {
+   "id": "EVENT017:1C53",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes...!\nThat I can fight alongside you again, Maito,\nis all thanks to Regina!",
+   "note": "review: editorial: branch repeat of 1142; matched word for word"
+  },
+  {
+   "id": "EVENT017:1CA1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Regina... from the Brave Police...?\nI see... Then I'd better make sure\nto thank her later!",
+   "note": "review: editorial: branch repeat of 1190; matched word for word"
+  },
+  {
+   "id": "EVENT017:1D01",
+   "indent": [
+    true
+   ],
+   "en": "Glad to see you safe and sound, Sir Knight!"
+  },
+  {
+   "id": "EVENT017:1D31",
+   "indent": [
+    true
+   ],
+   "en": "The same... goes for you, Shadow-Maru!",
+   "note": "review: editorial: branch repeat of 1220; matched word for word"
+  },
+  {
+   "id": "EVENT017:1D6B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Looks like you and your princess\nhaven't changed one bit...!"
+  },
+  {
+   "id": "EVENT017:1DA5",
+   "indent": [
+    true
+   ],
+   "en": "Indeed, thanks to you!"
+  },
+  {
+   "id": "EVENT017:1DD6",
+   "indent": [
+    true
+   ],
+   "en": "Let's fight together again!"
+  },
+  {
+   "id": "EVENT017:1DFC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Of course, McCrane!\nFor we are comrades!",
+   "note": "review: editorial: branch repeat of 12EB; matched word for word"
+  },
+  {
+   "id": "EVENT017:1E7A",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!",
+   "note": "Shizuma's retreat/defeat line during the battle. [unified with EVENT002:1BE4]"
+  },
+  {
+   "id": "EVENT017:1F0B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It seems we've caused you a lot\nof trouble over our Divers."
+  },
+  {
+   "id": "EVENT017:1F56",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Not at all.\nTrouble? Far from it!\nThe Divers are wonderful robots."
+  },
+  {
+   "id": "EVENT017:1FD5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Deckerd!\nHang in there, Deckerd!"
+  },
+  {
+   "id": "EVENT017:201B",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(...Regina's taking so long.\nShe was supposed to go get Manami and the others...)"
+  },
+  {
+   "id": "EVENT017:2061",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Wait for me, Deckerd!\nI'm going to get Manami and the others now!\n...Then they'll fix you up right away!"
+  },
+  {
+   "id": "EVENT017:21F0",
+   "indent": [
+    true
+   ],
+   "en": "Ufufufufu..."
+  },
+  {
+   "id": "EVENT017:2264",
+   "indent": [
+    true
+   ],
+   "en": "Manamiii!"
+  },
+  {
+   "id": "EVENT017:22B6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Manami!\nWhat's going to happen to Deckerd?!"
+  },
+  {
+   "id": "EVENT017:22FC",
+   "indent": [
+    true
+   ],
+   "en": "Yuta..."
+  },
+  {
+   "id": "EVENT017:2321",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Manami!\nDeckerd will be okay once he's repaired, right?!"
+  },
+  {
+   "id": "EVENT017:2350",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Deckerd is...!\nDeckerd isn't just some robot!\nHe's my... friend..."
+  },
+  {
+   "id": "EVENT017:23A2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A friend...?\nYou mean that robot...?",
+   "note": "review: editorial: 'That robot... is?' was awkward"
+  },
+  {
+   "id": "EVENT017:23EC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That's right!\nDeckerd is my precious friend!\nHe's just the same as a human...!"
+  },
+  {
+   "id": "EVENT017:2466",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So please,\nhurry up and save Deckerd...!"
+  },
+  {
+   "id": "EVENT017:2499",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I know.\nI've already contacted Chief Todo too.\nThere's nothing to worry about."
+  },
+  {
+   "id": "EVENT017:24E2",
+   "indent": [
+    true
+   ],
+   "en": "You called Todo...?"
+  },
+  {
+   "id": "EVENT017:253D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "As soon as everything is ready,\nwe'll start the repairs right away."
+  },
+  {
+   "id": "EVENT017:258F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Really...?\nThank you, Regina!\nThank you, Manami!"
+  },
+  {
+   "id": "EVENT017:2618",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Beautiful!\nTruly, a beautiful tragedy...!"
+  },
+  {
+   "id": "EVENT017:2671",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...What a shame it would be\nto lower the curtain on this tragedy now...\nAllow me... to liven things up."
+  },
+  {
+   "id": "EVENT017:26EC",
+   "indent": [
+    true
+   ],
+   "en": "With an even greater tragedy......",
+   "note": "………… (4 ellipsis chars) rendered as 6 dots per the 1.5-dot rule; trailing off."
+  }
+ ]
+}

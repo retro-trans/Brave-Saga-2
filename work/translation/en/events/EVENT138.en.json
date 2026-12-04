@@ -1,0 +1,584 @@
+{
+ "file": "EVENT138.EVD",
+ "rows": [
+  {
+   "id": "EVENT138:0073",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ahh......{F6}this feels great.\nWhat a cozy place this is..."
+  },
+  {
+   "id": "EVENT138:00C4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I like it here.\nIt's warm, so I like it..."
+  },
+  {
+   "id": "EVENT138:010A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I saw this once on that \"TV\" thing!\nI'm pretty sure it said, \"A tropical paradise\nis a treasure given to us by nature\"......"
+  },
+  {
+   "id": "EVENT138:017C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This place is my \"treasure\"......\nWe'll make this island ours."
+  },
+  {
+   "id": "EVENT138:01CA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You got it!\nI bet Lord Dino Geist will be pleased too!"
+  },
+  {
+   "id": "EVENT138:0210",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'll try my best...!\nI really, really want this island...!"
+  },
+  {
+   "id": "EVENT138:0250",
+   "indent": [
+    true
+   ],
+   "en": "All right! Let's go, Thunder Geist!"
+  },
+  {
+   "id": "EVENT138:02B6",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(Th-this is big trouble!\nI gotta tell Seiji and the others, quick...!)",
+   "note": "review: proofread: stutter capitalization."
+  },
+  {
+   "id": "EVENT138:030E",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(......No, wait a sec.\nSeiji and the others are fightin'\ntheir hardest to protect the Earth.)"
+  },
+  {
+   "id": "EVENT138:0352",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(I can't go callin' busy folks like that\nout here over somethin' like this.\nI gotta get through this on my own...)"
+  },
+  {
+   "id": "EVENT138:03EC",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(...That's it!\nThere oughta be an Armored Beast left from before!\nUsin' that oughta do the trick!)"
+  },
+  {
+   "id": "EVENT138:043C",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(Just you watch, ya Geister bastards!\nI'll show ya how terrifyin' the great Butcho is!)"
+  },
+  {
+   "id": "EVENT138:04D9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Now then,\nsayin' we'll make this place ours is one thing,\nbut how are we supposed to do it......"
+  },
+  {
+   "id": "EVENT138:0527",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We just chase everyone else off this island.\nThen the island will be empty.\nAfter that, it becomes our hideout."
+  },
+  {
+   "id": "EVENT138:0589",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I get it!\nHey, you're pretty sharp today, aren't ya!\nI've gotta hand it to ya...!"
+  },
+  {
+   "id": "EVENT138:05D0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I really want this island.\nI'll make this island my \"treasure\"......"
+  },
+  {
+   "id": "EVENT138:060E",
+   "indent": [
+    true
+   ],
+   "en": "Like hell I'll let ya pull a stunt like that!"
+  },
+  {
+   "id": "EVENT138:0640",
+   "indent": [
+    true
+   ],
+   "en": "Wh-who's there...?!",
+   "note": "review: proofread: stutter capitalization."
+  },
+  {
+   "id": "EVENT138:067D",
+   "indent": [
+    true
+   ],
+   "en": "......What the heck is that?"
+  },
+  {
+   "id": "EVENT138:06A8",
+   "indent": [
+    true
+   ],
+   "en": "I dunno..."
+  },
+  {
+   "id": "EVENT138:06D3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The king of this paradise!\n{F6}......Ex-king, that is! The great Butcho!"
+  },
+  {
+   "id": "EVENT138:070F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Butcho...?\nNever heard that name before."
+  },
+  {
+   "id": "EVENT138:0748",
+   "indent": [
+    true
+   ],
+   "en": "I dunno...",
+   "note": "Identical to row 06A8; same English."
+  },
+  {
+   "id": "EVENT138:0773",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey, you lot!\nIf ya don't wanna get hurt,\nget the hell off this island, pronto!"
+  },
+  {
+   "id": "EVENT138:07C2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What was that...?!\n...I get it!\nYou've been after this island too, haven't ya!"
+  },
+  {
+   "id": "EVENT138:080B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Stealing someone's \"treasure\" is bad......\nNow I'm mad...!"
+  },
+  {
+   "id": "EVENT138:084F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shaddup...!\nYou're the ones doin' the stealin'!"
+  },
+  {
+   "id": "EVENT138:087D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Let's go, Flora!\nIt's sho~wtime!",
+   "note": "Matches EVENT033:29D5 wording ('Flora, let's go! / It's sho~wtime!' reordered to the Japanese order here; content identical)."
+  },
+  {
+   "id": "EVENT138:091B",
+   "indent": [
+    true
+   ],
+   "en": "Now there's more of 'em...?!"
+  },
+  {
+   "id": "EVENT138:0943",
+   "indent": [
+    true
+   ],
+   "en": "......Lucky..."
+  },
+  {
+   "id": "EVENT138:0A26",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Manami...!\nIs it true Butcho's\non a rampage again...?!"
+  },
+  {
+   "id": "EVENT138:0A69",
+   "indent": [
+    true
+   ],
+   "en": "......Yes."
+  },
+  {
+   "id": "EVENT138:0A88",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hold on a sec!\nI'll put it up on the monitor now!"
+  },
+  {
+   "id": "EVENT138:0B48",
+   "indent": [
+    true
+   ],
+   "en": "That's Butcho's Armored Beast, all right!"
+  },
+  {
+   "id": "EVENT138:0B72",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......And\nthat's Armor Geist and Thunder Geist!"
+  },
+  {
+   "id": "EVENT138:0BA6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That guy...!\nSo now he's teamed up with the Geisters?!"
+  },
+  {
+   "id": "EVENT138:0BDC",
+   "indent": [
+    true
+   ],
+   "en": "......Wait!"
+  },
+  {
+   "id": "EVENT138:0BF4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You've got it wrong, Seiji!\n...Butcho is trying to protect\nthis island from the Geisters!"
+  },
+  {
+   "id": "EVENT138:0CAE",
+   "indent": [
+    true
+   ],
+   "en": "This island...{F6}he's protecting it......?"
+  },
+  {
+   "id": "EVENT138:0CD7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right!\nEven when Seed was controlling him,\nButcho was desperate to protect this island!"
+  },
+  {
+   "id": "EVENT138:0D1C",
+   "indent": [
+    true
+   ],
+   "en": "So I'm sure he......!"
+  },
+  {
+   "id": "EVENT138:0D5A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You're saying that guy\nis fighting to protect something......"
+  },
+  {
+   "id": "EVENT138:0DA0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...All right!\nShunpei! We're heading out too!\nButcho's Armored Beast alone is too risky!"
+  },
+  {
+   "id": "EVENT138:0DFD",
+   "indent": [
+    true
+   ],
+   "en": "Roger...!"
+  },
+  {
+   "id": "EVENT138:0FB8",
+   "indent": [
+    true
+   ],
+   "en": "S-Seiji...?!"
+  },
+  {
+   "id": "EVENT138:0FDF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Butcho...!\nYou and your Armored Beast alone\ncan't beat these guys!"
+  },
+  {
+   "id": "EVENT138:103A",
+   "indent": [
+    true
+   ],
+   "en": "We'll fight alongside you too!",
+   "note": "[unified with EVENT028:33A4]"
+  },
+  {
+   "id": "EVENT138:1060",
+   "indent": [
+    true
+   ],
+   "en": "Thanks a bunch, Shunpei...!"
+  },
+  {
+   "id": "EVENT138:1096",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...You're all bad guys\nafter my \"treasure\"...!\nI won't forgive you......!"
+  },
+  {
+   "id": "EVENT138:10E2",
+   "indent": [
+    true
+   ],
+   "en": "Here we go...!"
+  },
+  {
+   "id": "EVENT138:1163",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......",
+   "note": "Baan Gaan defeat quote (gender unknown; no pronoun needed)."
+  },
+  {
+   "id": "EVENT138:118B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ugh!\nIf only I'd been stronger...\n.........Forgive me."
+  },
+  {
+   "id": "EVENT138:11D1",
+   "indent": [
+    true
+   ],
+   "en": "Oh no! Butcho......!"
+  },
+  {
+   "id": "EVENT138:11F8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Aaah!\nMy precious Flora!\nWhy you~~~! I won't forgive ya~~~!"
+  },
+  {
+   "id": "EVENT138:1240",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Damn it!\nI'll let you off with this for today!",
+   "note": "[unified with EVENT133:0D6D]"
+  },
+  {
+   "id": "EVENT138:1281",
+   "indent": [
+    true
+   ],
+   "en": "Retreat...! Retreat...!"
+  },
+  {
+   "id": "EVENT138:12F6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...This time,\nI caused ya all kinds of trouble.\nI'm real sorry 'bout that..."
+  },
+  {
+   "id": "EVENT138:1341",
+   "indent": [
+    true
+   ],
+   "en": "No way! It wasn't any trouble at all."
+  },
+  {
+   "id": "EVENT138:1375",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't act like a stranger!\nWe're friends, aren't we...?"
+  },
+  {
+   "id": "EVENT138:13B0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Thanks, Seiji.\nJust hearin' ya say that makes me a happy man.\nNow I can set off on my journey with no regrets."
+  },
+  {
+   "id": "EVENT138:140B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Journey?\nButcho, where are you going\nonce you leave this island?"
+  },
+  {
+   "id": "EVENT138:1448",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I ain't got any set destination.\nI'm just thinkin' I'll take a good long look\nall 'round the world as it is now."
+  },
+  {
+   "id": "EVENT138:1494",
+   "indent": [
+    true
+   ],
+   "en": "And I wanna see Geraldine too......"
+  },
+  {
+   "id": "EVENT138:14CA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......I see.\nGood luck, Butcho!"
+  },
+  {
+   "id": "EVENT138:14FF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Thanks.\nWell then,\nSeiji, Shunpei, take care of yourselves...!"
+  },
+  {
+   "id": "EVENT138:1557",
+   "indent": [
+    true
+   ],
+   "en": "You take care of yourself too, Butcho!"
+  },
+  {
+   "id": "EVENT138:15DA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "My \"treasure\"......!\nMy precious \"treasure\"aaaaah!"
+  },
+  {
+   "id": "EVENT138:1632",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Thunder's\nin a real foul mood today.\nWhat in the world happened...?",
+   "note": "Avoided he/him for Thunder Geist (gender unknown)."
+  },
+  {
+   "id": "EVENT138:1684",
+   "indent": [
+    true
+   ],
+   "en": "Thunder missed out on a \"treasure\"!"
+  },
+  {
+   "id": "EVENT138:16C9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, pipe down!\nKeep it quiet, will ya!"
+  },
+  {
+   "id": "EVENT138:16FF",
+   "indent": [
+    true
+   ],
+   "en": "My \"treasure\"aaaaah!"
+  },
+  {
+   "id": "EVENT138:1737",
+   "speaker": "",
+   "indent": [],
+   "en": "Sub 38.",
+   "head": true
+  }
+ ]
+}

@@ -1,0 +1,724 @@
+{
+ "file": "EVENT129.EVD",
+ "rows": [
+  {
+   "id": "EVENT129:0077",
+   "indent": [
+    true
+   ],
+   "en": "We'll be at the field hospital soon, won't we?"
+  },
+  {
+   "id": "EVENT129:00AB",
+   "indent": [
+    true
+   ],
+   "en": "My, don't you look happy."
+  },
+  {
+   "id": "EVENT129:00DA",
+   "indent": [
+    true
+   ],
+   "en": "It's because he gets to see Sally, right?",
+   "note": "Shunpei tells Long-Long why Maito looks happy; Maito protests next row."
+  },
+  {
+   "id": "EVENT129:011F",
+   "indent": [
+    true
+   ],
+   "en": "Wh-What are you saying, Shunpei?!"
+  },
+  {
+   "id": "EVENT129:0156",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...All right, Long-Long,\nlet's get ready to land."
+  },
+  {
+   "id": "EVENT129:0191",
+   "indent": [
+    true
+   ],
+   "en": "OK!"
+  },
+  {
+   "id": "EVENT129:01D3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This is the Ark, requesting permission to land.\nPlease respond."
+  },
+  {
+   "id": "EVENT129:0225",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hello?!\nDaisy? Sally?\nIsn't anybody listening?!"
+  },
+  {
+   "id": "EVENT129:0278",
+   "indent": [
+    true
+   ],
+   "en": "...Might Gaine..."
+  },
+  {
+   "id": "EVENT129:02E4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......!\n...That voice!"
+  },
+  {
+   "id": "EVENT129:0309",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Might Gaine... I know you can hear me.\nI challenge you to a duel. The place...\nthe field hospital, where your friends are."
+  },
+  {
+   "id": "EVENT129:036C",
+   "indent": [
+    true
+   ],
+   "en": "Joe!"
+  },
+  {
+   "id": "EVENT129:03A2",
+   "indent": [
+    true
+   ],
+   "en": "Wh-What was that transmission just now?!"
+  },
+  {
+   "id": "EVENT129:03DB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You know him too, don't you? It's Joe the Ace!\nA crack pilot,\nand Maito's rival!"
+  },
+  {
+   "id": "EVENT129:0440",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No way...!\nWhy would Joe do this?!\nI mean, we all fought together, didn't we?!"
+  },
+  {
+   "id": "EVENT129:0491",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Shunpei, did you forget?\nJoe the Ace\nis a born hunter."
+  },
+  {
+   "id": "EVENT129:04C9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Even if he's fought alongside us,\nhis final target is always Might Gaine."
+  },
+  {
+   "id": "EVENT129:051C",
+   "indent": [
+    true
+   ],
+   "en": "Manami! Please, let me go!"
+  },
+  {
+   "id": "EVENT129:054A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No, Maito!\nYou can't fight Joe!\nI mean, I mean..."
+  },
+  {
+   "id": "EVENT129:058F",
+   "indent": [
+    true
+   ],
+   "en": "Go on, then."
+  },
+  {
+   "id": "EVENT129:05EB",
+   "indent": [
+    true
+   ],
+   "en": "Sis!"
+  },
+  {
+   "id": "EVENT129:0616",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'll be watching to the very end.\nMaito... make sure you \"win.\""
+  },
+  {
+   "id": "EVENT129:065B",
+   "indent": [
+    true
+   ],
+   "en": "Yes, ma'am!"
+  },
+  {
+   "id": "EVENT129:06F7",
+   "indent": [
+    true
+   ],
+   "en": "Joe~!"
+  },
+  {
+   "id": "EVENT129:0736",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I knew it was you, Joe!\nI could see this robot from the hospital."
+  },
+  {
+   "id": "EVENT129:0785",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Um, the other day,\nyou fought alongside Maito...\n...Thank you for that."
+  },
+  {
+   "id": "EVENT129:07C5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I still don't like fighting, but seeing you\nand Maito joining forces like that\nmade me just a little bit happy."
+  },
+  {
+   "id": "EVENT129:0831",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "When Nouvelle Tokio ended up like this,\nat first I didn't know what to do,\nbut I made it to the field hospital near here..."
+  },
+  {
+   "id": "EVENT129:088C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It's a strange place, but Daisy and\nGiorgio and everyone are such good people...\nUm, if you'd like, why don't you stop by a while?"
+  },
+  {
+   "id": "EVENT129:0908",
+   "indent": [
+    true
+   ],
+   "en": "I've challenged Might Gaine to a duel."
+  },
+  {
+   "id": "EVENT129:094C",
+   "indent": [
+    true
+   ],
+   "en": "Huh?"
+  },
+  {
+   "id": "EVENT129:09AD",
+   "indent": [
+    true
+   ],
+   "en": "He's here."
+  },
+  {
+   "id": "EVENT129:09F7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Joe!\nWhere are you?! Show yourself!"
+  },
+  {
+   "id": "EVENT129:0A68",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Joe, please stop!\n...You're not\nthe kind of person who would do this!"
+  },
+  {
+   "id": "EVENT129:0AB4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This place is about to become a battlefield!\nStay back...!"
+  },
+  {
+   "id": "EVENT129:0B6F",
+   "indent": [
+    true
+   ],
+   "en": "Joe! What's the meaning of this?"
+  },
+  {
+   "id": "EVENT129:0BA0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Heh. I heard there was a \"talking robot\nthat sides with the guerrillas\" around here.\nSo I set a trap."
+  },
+  {
+   "id": "EVENT129:0C09",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The Earth has come to this,\nand you still want to fight me?!"
+  },
+  {
+   "id": "EVENT129:0C5E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What happens to the Earth is no concern of mine.\nI'm a born hunter."
+  },
+  {
+   "id": "EVENT129:0C92",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I keep chasing my target until I bring it down.\nThat is a hunter's destiny!"
+  },
+  {
+   "id": "EVENT129:0CD4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Stop it!\nMaito, Joe, both of you, stop it!"
+  },
+  {
+   "id": "EVENT129:0D5A",
+   "indent": [
+    true
+   ],
+   "en": "Ngh...!"
+  },
+  {
+   "id": "EVENT129:0D78",
+   "indent": [
+    true
+   ],
+   "en": "Maito!"
+  },
+  {
+   "id": "EVENT129:0DA0",
+   "indent": [
+    true
+   ],
+   "en": "Heh... This is the end!"
+  },
+  {
+   "id": "EVENT129:0E99",
+   "indent": [
+    true
+   ],
+   "en": "What?!"
+  },
+  {
+   "id": "EVENT129:0EBD",
+   "indent": [
+    true
+   ],
+   "en": "Ngh...! What's the meaning of this?!"
+  },
+  {
+   "id": "EVENT129:0F43",
+   "indent": [
+    true
+   ],
+   "en": "Sis, what's going on?"
+  },
+  {
+   "id": "EVENT129:0FA4",
+   "indent": [
+    true
+   ],
+   "en": "...We've been set up. By the Federation forces."
+  },
+  {
+   "id": "EVENT129:0FD9",
+   "indent": [
+    true
+   ],
+   "en": "Huh?"
+  },
+  {
+   "id": "EVENT129:0FFB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The \"talking robot\"!\nWho else but the Federation forces\nwould feed Joe that kind of info?!"
+  },
+  {
+   "id": "EVENT129:1041",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "They bury the new weapon helping the guerrillas\nwithout breaking the ceasefire agreement!\nTwo birds with one stone...!",
+   "note": "Rows 0FFB-10F3 and 162D-1723 are branch repeats; kept word for word except the Japanese drops the '...' in 1673, mirrored."
+  },
+  {
+   "id": "EVENT129:1098",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Make that three birds!\nThe field hospital probably goes KABOOM too!\n...That's their plan, I bet!"
+  },
+  {
+   "id": "EVENT129:10F3",
+   "indent": [
+    true
+   ],
+   "en": "That's awful!"
+  },
+  {
+   "id": "EVENT129:11DD",
+   "indent": [
+    true
+   ],
+   "en": "Maito Senpuuji, you stay back."
+  },
+  {
+   "id": "EVENT129:1211",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What?\nWhat are you up to?"
+  },
+  {
+   "id": "EVENT129:1242",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Isn't it obvious? I'm the one who'll defeat you.\n...I can't just hand your life\nover to this rabble."
+  },
+  {
+   "id": "EVENT129:1299",
+   "indent": [
+    true
+   ],
+   "en": "Ngh... Sorry!"
+  },
+  {
+   "id": "EVENT129:12D0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'll show you how those who try to use me end up!\nCome on, come at me from any direction!"
+  },
+  {
+   "id": "EVENT129:1382",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ngh...!\nNot bad! Maito... Senpuuji!"
+  },
+  {
+   "id": "EVENT129:13E0",
+   "indent": [
+    true
+   ],
+   "en": "Joe!"
+  },
+  {
+   "id": "EVENT129:1407",
+   "indent": [
+    true
+   ],
+   "en": "Joe!"
+  },
+  {
+   "id": "EVENT129:14FA",
+   "indent": [
+    true
+   ],
+   "en": "What?!"
+  },
+  {
+   "id": "EVENT129:1575",
+   "indent": [
+    true
+   ],
+   "en": "Sis, what's going on?"
+  },
+  {
+   "id": "EVENT129:15D6",
+   "indent": [
+    true
+   ],
+   "en": "...We've been set up. By the Federation forces."
+  },
+  {
+   "id": "EVENT129:160B",
+   "indent": [
+    true
+   ],
+   "en": "Huh?"
+  },
+  {
+   "id": "EVENT129:162D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The \"talking robot\"!\nWho else but the Federation forces\nwould feed Joe that kind of info?!"
+  },
+  {
+   "id": "EVENT129:1673",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "They bury the new weapon helping the guerrillas\nwithout breaking the ceasefire agreement!\nTwo birds with one stone!"
+  },
+  {
+   "id": "EVENT129:16C8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Make that three birds!\nThe field hospital probably goes KABOOM too!\n...That's their plan, I bet!",
+   "note": "review: accuracy/editorial: same as 1098 (identical repeated line)."
+  },
+  {
+   "id": "EVENT129:1723",
+   "indent": [
+    true
+   ],
+   "en": "That's awful!"
+  },
+  {
+   "id": "EVENT129:17EB",
+   "indent": [
+    true
+   ],
+   "en": "Ngh...! There are too many of them!"
+  },
+  {
+   "id": "EVENT129:181A",
+   "indent": [
+    true
+   ],
+   "en": "Maito Senpuuji, you stay back."
+  },
+  {
+   "id": "EVENT129:184A",
+   "indent": [
+    true
+   ],
+   "en": "What?!"
+  },
+  {
+   "id": "EVENT129:1883",
+   "indent": [
+    true
+   ],
+   "en": "Joe! You're alive?!"
+  },
+  {
+   "id": "EVENT129:18C3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Of course I am.\nEscaping a blast like that was child's play."
+  },
+  {
+   "id": "EVENT129:1908",
+   "indent": [
+    true
+   ],
+   "en": "Heh! That's \"the Immortal Man\" for you!"
+  },
+  {
+   "id": "EVENT129:193D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No need to bring out Goryu.\nHiryu is more than enough for the likes of you!\nCome at me from any direction!"
+  },
+  {
+   "id": "EVENT129:19C4",
+   "indent": [
+    true
+   ],
+   "en": "I-impossible!"
+  },
+  {
+   "id": "EVENT129:19E6",
+   "indent": [
+    true
+   ],
+   "en": "I-impossible!"
+  },
+  {
+   "id": "EVENT129:1A08",
+   "indent": [
+    true
+   ],
+   "en": "Gwaah!"
+  },
+  {
+   "id": "EVENT129:1A35",
+   "indent": [
+    true
+   ],
+   "en": "Because you bastards wounded my pride."
+  },
+  {
+   "id": "EVENT129:1AB1",
+   "indent": [
+    true
+   ],
+   "en": "I'll be tagging along with you for a while."
+  },
+  {
+   "id": "EVENT129:1AFB",
+   "indent": [
+    true
+   ],
+   "en": "Joe!"
+  },
+  {
+   "id": "EVENT129:1B1D",
+   "indent": [
+    true
+   ],
+   "en": "Joe..."
+  },
+  {
+   "id": "EVENT129:1B49",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Don't get the wrong idea.\nI haven't given up on settling things.\nBut as it stands, there's too much in the way."
+  },
+  {
+   "id": "EVENT129:1B8D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Once I've wiped out every last one of those pests,\nthat's when, Maito Senpuuji,\nI'll settle things with you."
+  },
+  {
+   "id": "EVENT129:1C47",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Thank goodness...\nWe get to travel with Joe again..."
+  },
+  {
+   "id": "EVENT129:1CCD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hamada and Section Chief Osaka are rugged too,\nbut Joe the Ace really is so cool~~"
+  },
+  {
+   "id": "EVENT129:1D22",
+   "indent": [
+    true
+   ],
+   "en": "Sis."
+  },
+  {
+   "id": "EVENT129:1D46",
+   "indent": [
+    true
+   ],
+   "en": "What is it?"
+  },
+  {
+   "id": "EVENT129:1D6E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Could it be... Sis,\ndid you know this would happen?"
+  },
+  {
+   "id": "EVENT129:1DAB",
+   "indent": [
+    true
+   ],
+   "en": "Who knows?"
+  },
+  {
+   "id": "EVENT129:1E08",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Maintenance crew! Recover Goryu!\nWe're going to be busy from here on!"
+  },
+  {
+   "id": "EVENT129:1E5A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Maintenance crew! Recover Hiryu and Goryu!\nWe're going to be busy from here on!"
+  }
+ ]
+}

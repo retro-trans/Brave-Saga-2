@@ -1,0 +1,473 @@
+{
+ "file": "EVENT043.EVD",
+ "rows": [
+  {
+   "id": "EVENT043:0045",
+   "indent": [
+    true
+   ],
+   "en": "......Necro, is it?",
+   "note": "Godeath alone, sensing Necro's arrival; Necro's own appearance tells him Azrael has fallen (next row)."
+  },
+  {
+   "id": "EVENT043:007A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If you have come here, then...\nI see... so Azrael has fallen......"
+  },
+  {
+   "id": "EVENT043:00B8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Well, no matter.\nOnce Lord Bardot returns,\nthose wretches will be no match for us..."
+  },
+  {
+   "id": "EVENT043:00F6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "All we need right now\nis to buy just a little time...\nNecro... will you take on that task for me?",
+   "note": "Godeath asks Necro to stall the heroes (direction: Godeath requests)."
+  },
+  {
+   "id": "EVENT043:0187",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...What a symbolic place this is.\nIt really is a land of death..."
+  },
+  {
+   "id": "EVENT043:01C4",
+   "indent": [
+    true
+   ],
+   "en": "The \"Dark Afeta\" is here, right...?"
+  },
+  {
+   "id": "EVENT043:01F1",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT043:02AA",
+   "indent": [
+    true
+   ],
+   "en": "So you have come, Braves..."
+  },
+  {
+   "id": "EVENT043:02CF",
+   "indent": [
+    true
+   ],
+   "en": "You're......?!"
+  },
+  {
+   "id": "EVENT043:02F7",
+   "indent": [
+    true
+   ],
+   "en": "My name is... Necro."
+  },
+  {
+   "id": "EVENT043:0319",
+   "indent": [
+    true
+   ],
+   "en": "Necro......?"
+  },
+  {
+   "id": "EVENT043:0362",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I sense the pulse of an \"Afeta\"......?!\n...No doubt about it!\nThis Necro is the ruler of this area...!"
+  },
+  {
+   "id": "EVENT043:03C7",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT043:03E5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That \"Dark Afeta\" you've got is the last one!\nQuit your useless struggling\nand just hand it over already!"
+  },
+  {
+   "id": "EVENT043:0442",
+   "indent": [
+    true
+   ],
+   "en": "...I am not the one you will fight."
+  },
+  {
+   "id": "EVENT043:046C",
+   "indent": [
+    true
+   ],
+   "en": "What...?!"
+  },
+  {
+   "id": "EVENT043:0493",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...O souls adrift between life and death,\nobey my command and rise up\nfrom the abyss of death...!"
+  },
+  {
+   "id": "EVENT043:0550",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hyaaaahahahaha!\nNever thought I'd get to see\nthose damn Braves one more time!"
+  },
+  {
+   "id": "EVENT043:060C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Thank you sooo much!\nNe-cro, darling!"
+  },
+  {
+   "id": "EVENT043:0653",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......No thanks are needed.\nNow, rampage as you please......"
+  },
+  {
+   "id": "EVENT043:0692",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Wait!\nYou running away, you bastard?!"
+  },
+  {
+   "id": "EVENT043:06C9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Stooooop!\nYou punks are up against us!"
+  },
+  {
+   "id": "EVENT043:06FE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Come on...!\nI'll slice you to ribbons with my wind!"
+  },
+  {
+   "id": "EVENT043:07EA",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......",
+   "note": "07EA/0817: Baan Gaan / Great Baan Gaan defeat lines, identical."
+  },
+  {
+   "id": "EVENT043:0817",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT043:0844",
+   "indent": [
+    true
+   ],
+   "en": "...You punks are... too... strong......"
+  },
+  {
+   "id": "EVENT043:0879",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Wrong.\nYou're just too weak..."
+  },
+  {
+   "id": "EVENT043:08AF",
+   "indent": [
+    true
+   ],
+   "en": "I can't believe I lost again..."
+  },
+  {
+   "id": "EVENT043:08E1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And don't bother coming back!\nI never want to see your face again!"
+  },
+  {
+   "id": "EVENT043:0922",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Honestly,\nI should've finished you off back then......"
+  },
+  {
+   "id": "EVENT043:0966",
+   "indent": [
+    true
+   ],
+   "en": "Come on, we have to go after Necro...!"
+  },
+  {
+   "id": "EVENT043:0A1A",
+   "indent": [
+    true
+   ],
+   "en": "......Necro!"
+  },
+  {
+   "id": "EVENT043:0A52",
+   "indent": [
+    true
+   ],
+   "en": "You're not getting away this time...!"
+  },
+  {
+   "id": "EVENT043:0A8D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Oh?\nYou've already beaten those two..."
+  },
+  {
+   "id": "EVENT043:0AC1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Zombies or whatever, I don't care!\nYou think we'd lose to guys we already\nbeat once? Use your head!"
+  },
+  {
+   "id": "EVENT043:0B18",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...As I keep telling you,\nI am not the one who will face you..."
+  },
+  {
+   "id": "EVENT043:0B54",
+   "indent": [
+    true
+   ],
+   "en": "Are you running away again?!"
+  },
+  {
+   "id": "EVENT043:0B85",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...O souls adrift between life and death,\nobey my command and rise up\nfrom the abyss of death...!"
+  },
+  {
+   "id": "EVENT043:0C30",
+   "indent": [
+    true
+   ],
+   "en": "I've been dying to see you, b-o-y~"
+  },
+  {
+   "id": "EVENT043:0CB8",
+   "indent": [
+    true
+   ],
+   "en": "How dare you do that to my paradise\nback then...!"
+  },
+  {
+   "id": "EVENT043:0CFE",
+   "indent": [
+    true
+   ],
+   "en": "Then I leave the rest to you..."
+  },
+  {
+   "id": "EVENT043:0D23",
+   "indent": [
+    true
+   ],
+   "en": "...Wait!"
+  },
+  {
+   "id": "EVENT043:0D47",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh, nooo~!\nWe finally got to meet again...!\nYou've gotta play with me, or it's a n-o-n-o~"
+  },
+  {
+   "id": "EVENT043:0D8E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "For destroying my paradise,\nI shall have my revenge at last...!"
+  },
+  {
+   "id": "EVENT043:0E83",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......And I wanted\nto play some more......!"
+  },
+  {
+   "id": "EVENT043:0EBC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Hmph!\nThat much playtime oughta be plenty!"
+  },
+  {
+   "id": "EVENT043:0EED",
+   "indent": [
+    true
+   ],
+   "en": "...You really are a cold one, boy......"
+  },
+  {
+   "id": "EVENT043:0F1E",
+   "indent": [
+    true
+   ],
+   "en": "I-I've been beaten yet again......"
+  },
+  {
+   "id": "EVENT043:0F4F",
+   "indent": [
+    true
+   ],
+   "en": "Why not admit defeat gracefully...?"
+  },
+  {
+   "id": "EVENT043:0F7B",
+   "indent": [
+    true
+   ],
+   "en": ".........Curses."
+  },
+  {
+   "id": "EVENT043:0FC7",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma..."
+  },
+  {
+   "id": "EVENT043:1011",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Necro got away\nfrom us, huh......"
+  },
+  {
+   "id": "EVENT043:1056",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Don't look so down, Shunpei...!\nNecro's bound to be somewhere in this area.\nWe just track 'em down and get the \"Afeta\" back!"
+  },
+  {
+   "id": "EVENT043:10BE",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT043:10EB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "But still...\nwhat on earth happened here?"
+  },
+  {
+   "id": "EVENT043:1130",
+   "indent": [
+    true
+   ],
+   "en": "......Who knows."
+  },
+  {
+   "id": "EVENT043:115F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "How long are you two planning to stay there?\nNecro got away, and we're going after them...!",
+   "note": "Necro gender unknown -> singular 'them'. Manami's voice addresses Shunpei and Shizuma ('you two')."
+  },
+  {
+   "id": "EVENT043:11AA",
+   "indent": [
+    true
+   ],
+   "en": "Roger! We'll be right back...!"
+  },
+  {
+   "id": "EVENT043:1203",
+   "indent": [
+    true
+   ],
+   "en": "Let's go, Shunpei...!"
+  },
+  {
+   "id": "EVENT043:1236",
+   "indent": [
+    true
+   ],
+   "en": "Right......!"
+  },
+  {
+   "id": "EVENT043:12A8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......That's it, Necro.\nRun and keep running, and buy us time...!"
+  }
+ ]
+}

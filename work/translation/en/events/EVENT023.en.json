@@ -1,0 +1,1158 @@
+{
+ "file": "EVENT023.EVD",
+ "rows": [
+  {
+   "id": "EVENT023:008C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Love, money, career fortunes!\nLucky days and lucky colors!\nMissing persons, lost items, you name it!"
+  },
+  {
+   "id": "EVENT023:00E7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Step into the mystical world of the hottest\nfortune-teller around, \"Geraldine Sakurakoji\"!\nCustomers, please wait in a single line~!"
+  },
+  {
+   "id": "EVENT023:0161",
+   "indent": [
+    true
+   ],
+   "en": "This is it......"
+  },
+  {
+   "id": "EVENT023:0190",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(This has to be the right place, but...\nwhere could Magna and Flash be?)"
+  },
+  {
+   "id": "EVENT023:01E1",
+   "indent": [
+    true
+   ],
+   "en": "You there, little boy!"
+  },
+  {
+   "id": "EVENT023:024D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Y-yes?!\nUm...{F6}are you talking to me?"
+  },
+  {
+   "id": "EVENT023:027D",
+   "indent": [
+    true
+   ],
+   "en": "Yes, you!"
+  },
+  {
+   "id": "EVENT023:02AD",
+   "indent": [
+    true
+   ],
+   "en": "...You came here looking for something, didn't you?"
+  },
+  {
+   "id": "EVENT023:02E5",
+   "indent": [
+    true
+   ],
+   "en": "Y-yes! That's right!"
+  },
+  {
+   "id": "EVENT023:0313",
+   "indent": [
+    true
+   ],
+   "en": "I knew it...!"
+  },
+  {
+   "id": "EVENT023:0332",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But don't worry, you're in good hands now!\nThe great \"Geraldine Sakurakoji\"\nis an expert at finding lost things!"
+  },
+  {
+   "id": "EVENT023:03B1",
+   "indent": [
+    true
+   ],
+   "en": "Come on, step inside...!"
+  },
+  {
+   "id": "EVENT023:03E0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh?\nBut what about the people waiting in line...?"
+  },
+  {
+   "id": "EVENT023:0410",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The moment our eyes met,\nmy sixth sense went beep-beep-beep!\nIt told me, \"This is no ordinary little boy!\""
+  },
+  {
+   "id": "EVENT023:0470",
+   "indent": [
+    true
+   ],
+   "en": "Uh-huh......"
+  },
+  {
+   "id": "EVENT023:048F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "My intuition doesn't know the word \"miss.\"\nNow, step inside...~",
+   "note": "＠ heart -> '~'."
+  },
+  {
+   "id": "EVENT023:04D4",
+   "indent": [
+    true
+   ],
+   "en": "......Okay."
+  },
+  {
+   "id": "EVENT023:0537",
+   "indent": [
+    true
+   ],
+   "en": "Geraldine Sakurakoji...?"
+  },
+  {
+   "id": "EVENT023:0588",
+   "indent": [
+    true
+   ],
+   "en": "Aaaaaah!"
+  },
+  {
+   "id": "EVENT023:05D8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So then,\nthis boy is someone you know, Hotaru?"
+  },
+  {
+   "id": "EVENT023:0619",
+   "indent": [
+    true
+   ],
+   "en": "Yes..."
+  },
+  {
+   "id": "EVENT023:063A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So the famous fortune-teller was you, Sakurakoji!\nI knew I'd heard that name somewhere."
+  },
+  {
+   "id": "EVENT023:068D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm Maria Tobe.\nI'm president of the Sankai High\nParanormal Research Club. Nice to meet you...~"
+  },
+  {
+   "id": "EVENT023:06EC",
+   "indent": [
+    true
+   ],
+   "en": "I'm Shunpei Serizawa!"
+  },
+  {
+   "id": "EVENT023:0712",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Come to think of it, Shunpei,\nyou said you were looking for something, right?"
+  },
+  {
+   "id": "EVENT023:0765",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh, that's right!\n...Did two robots\ncome here by any chance?"
+  },
+  {
+   "id": "EVENT023:07A6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Robots... You mean those twin brothers?\nThe big brother's the fired-up hothead type,\nand the little one's a brainy, kinda timid type?"
+  },
+  {
+   "id": "EVENT023:0816",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's them...!\nSo they really did come here?"
+  },
+  {
+   "id": "EVENT023:0852",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yep!\n...I think that was just a little while\nbefore you showed up, Shunpei."
+  },
+  {
+   "id": "EVENT023:088F",
+   "indent": [
+    true
+   ],
+   "en": "They seemed to be looking for something too..."
+  },
+  {
+   "id": "EVENT023:08C6",
+   "indent": [
+    true
+   ],
+   "en": "So where did they go...?!"
+  },
+  {
+   "id": "EVENT023:08F2",
+   "indent": [
+    true
+   ],
+   "en": "Dragon Valley..."
+  },
+  {
+   "id": "EVENT023:090B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...The mirror shatters,\nand in Dragon Valley, the blue dragon awakens.\nThat is why they headed for Dragon Valley..."
+  },
+  {
+   "id": "EVENT023:095D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Dragon Valley is the gorge just up ahead.\nThe valley floor is shaped like a dragon,\nso that's what everyone calls it."
+  },
+  {
+   "id": "EVENT023:09C1",
+   "indent": [
+    true
+   ],
+   "en": "...What's the mirror, then?"
+  },
+  {
+   "id": "EVENT023:09E9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...A mirror reflects one's self.\nOne's own self, reflected in a mirror..."
+  },
+  {
+   "id": "EVENT023:0A71",
+   "indent": [
+    true
+   ],
+   "en": "This is Dragon Valley, right?!",
+   "note": "Rows 0A71-0CDB: Magna and Flash at Dragon Valley; 0D8D-0E41 is a flashback of their visit to Maria's tent; 0EF0 returns to the valley."
+  },
+  {
+   "id": "EVENT023:0AA0",
+   "indent": [
+    true
+   ],
+   "en": "Yes, there's no doubt about it."
+  },
+  {
+   "id": "EVENT023:0ACA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "All riiight!\nThen let's get right to searching for Master Baan!"
+  },
+  {
+   "id": "EVENT023:0AF7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...The way I figure it,\nsomewhere in this valley,\nMaster Baan's gotta be asleep!"
+  },
+  {
+   "id": "EVENT023:0B41",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Brother, you completely believe\nthat girl's prophecy, don't you?",
+   "note": "'that girl's prophecy' = Hotaru's (as Geraldine Sakurakoji)."
+  },
+  {
+   "id": "EVENT023:0B85",
+   "indent": [
+    true
+   ],
+   "en": "Well, duh!"
+  },
+  {
+   "id": "EVENT023:0B9D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Or what, Flash!\nAre you saying you don't trust the fortune\nGeraldine Sakurakoji told us?!"
+  },
+  {
+   "id": "EVENT023:0BF3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That isn't it.\nIt's just... I feel those words\nhave some deeper meaning to them..."
+  },
+  {
+   "id": "EVENT023:0C3C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Besides,\nShunpei is the key to reviving Teacher Baan,\nand without him here............"
+  },
+  {
+   "id": "EVENT023:0C8C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But c'mon...!\nShunpei was gonna sneak off to that\nfortune-teller's tent behind our backs!"
+  },
+  {
+   "id": "EVENT023:0CDB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I think that was only natural,\nconsidering the effect we'd have on the area."
+  },
+  {
+   "id": "EVENT023:0D8D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh my...?\nRobot customers? That's a rare sight.\nAre you looking for something...?"
+  },
+  {
+   "id": "EVENT023:0DD2",
+   "indent": [
+    true
+   ],
+   "en": "Y-yeah..."
+  },
+  {
+   "id": "EVENT023:0DEE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It's a thing, or maybe a person......\nAnyway, there's something we've been searching\nfor all this time and can't find!"
+  },
+  {
+   "id": "EVENT023:0E41",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "All right, wait right there a moment.\nGot it? Don't you come inside.\nIf you wreck the tent, you're paying for it!"
+  },
+  {
+   "id": "EVENT023:0EF0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That Maria girl wasn't surprised one bit.\nAnd neither was Geraldine Sakurakoji..."
+  },
+  {
+   "id": "EVENT023:0F43",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It's their reaction that was unusual.\nThey must have grown up somewhere\nthey'd gotten used to robots..."
+  },
+  {
+   "id": "EVENT023:0FAC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh...?\nWhat's that supposed to mean, \"somewhere\nthey'd gotten used to robots\"?",
+   "note": "3 lines vs 2 in Japanese, intended (quoted phrase needs the room)."
+  },
+  {
+   "id": "EVENT023:0FEA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "How would I know?!\nFor once, Brother,\ntry giving this \"thinking\" thing a shot!"
+  },
+  {
+   "id": "EVENT023:1032",
+   "indent": [
+    true
+   ],
+   "en": "That's enough chit-chat out of you two.",
+   "note": "Doza's Voice; avoided 'boys' (kept neutral 'you two')."
+  },
+  {
+   "id": "EVENT023:1085",
+   "indent": [
+    true
+   ],
+   "en": "You...!"
+  },
+  {
+   "id": "EVENT023:10AF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The name's Doza!\nSince you came all the way out here,\nI'll have to give you a real warm welcome!"
+  },
+  {
+   "id": "EVENT023:10FD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hehehe...~\n...I'll give you both\nsome real tender loving care~."
+  },
+  {
+   "id": "EVENT023:1150",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Tch...!\nI'll pass, thanks!"
+  },
+  {
+   "id": "EVENT023:1180",
+   "indent": [
+    true
+   ],
+   "en": "I'd rather not, either!"
+  },
+  {
+   "id": "EVENT023:11DA",
+   "indent": [
+    true
+   ],
+   "en": "Dammiiit~~~!",
+   "note": "[unified with EVENT015:225B]"
+  },
+  {
+   "id": "EVENT023:1203",
+   "indent": [
+    true
+   ],
+   "en": "...I'm sorry!"
+  },
+  {
+   "id": "EVENT023:1276",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Oh my, down already?\nYoung as you are, you sure are no fun."
+  },
+  {
+   "id": "EVENT023:12AB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I like 'em a bit\nlivelier than that...\nWell, this is the perfect chance."
+  },
+  {
+   "id": "EVENT023:12EC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'll reeducate you two from scratch!\nInto the kind of ravishing bodies\nthat suit my taste!"
+  },
+  {
+   "id": "EVENT023:13F4",
+   "indent": [
+    true
+   ],
+   "en": "Damn it...!"
+  },
+  {
+   "id": "EVENT023:1454",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I was playing with you nice and gentle...!\nAnd you two attacked me for real!\nI'll teach you how scary a woman's grudge is!"
+  },
+  {
+   "id": "EVENT023:14AC",
+   "indent": [
+    true
+   ],
+   "en": "Right into those bodies of yours!"
+  },
+  {
+   "id": "EVENT023:158C",
+   "indent": [
+    true
+   ],
+   "en": "Damn it...!"
+  },
+  {
+   "id": "EVENT023:163E",
+   "indent": [
+    true
+   ],
+   "en": "The mirror......"
+  },
+  {
+   "id": "EVENT023:165D",
+   "indent": [
+    true
+   ],
+   "en": "...Mirror?"
+  },
+  {
+   "id": "EVENT023:1693",
+   "indent": [
+    true
+   ],
+   "en": "The mirror...{F6}has shattered......"
+  },
+  {
+   "id": "EVENT023:1755",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(Magna...! Flash...!\nPlease, both of you, be safe...!)"
+  },
+  {
+   "id": "EVENT023:17A2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I can see it!\nThat's Dragon Valley...!"
+  },
+  {
+   "id": "EVENT023:17F3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Magna...!\nFlash...!"
+  },
+  {
+   "id": "EVENT023:18BC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Magna...!\nFlash...!"
+  },
+  {
+   "id": "EVENT023:1952",
+   "indent": [
+    true
+   ],
+   "en": "Shunpei...?!"
+  },
+  {
+   "id": "EVENT023:1974",
+   "indent": [
+    true
+   ],
+   "en": "...Geez!"
+  },
+  {
+   "id": "EVENT023:1A34",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Magna...!\nFlash...!"
+  },
+  {
+   "id": "EVENT023:1AB6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Okay, okay, that's far enough.\nWould you mind not getting any closer\nto my precious toys...?"
+  },
+  {
+   "id": "EVENT023:1B0A",
+   "indent": [
+    true
+   ],
+   "en": "Did you say toys...?!"
+  },
+  {
+   "id": "EVENT023:1B29",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That's right.\nThese two are my favorites, you know!"
+  },
+  {
+   "id": "EVENT023:1B5B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wait a minute!\nMagna and Flash are...!"
+  },
+  {
+   "id": "EVENT023:1B8A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Fine, I get it.\nI'll give you some replacement toys."
+  },
+  {
+   "id": "EVENT023:25BE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There, that makes it fair.\nYou've got no complaints, have you...?"
+  },
+  {
+   "id": "EVENT023:25F2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I don't want any replacements!\nGive Magna and Flash back!"
+  },
+  {
+   "id": "EVENT023:2626",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh my, you don't need to worry so much.\nI'll give them back once I'm bored of playing.\n...If you don't mind broken junk that won't move!"
+  },
+  {
+   "id": "EVENT023:26CC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It'd be a pity to keep my new toys all to myself.\nCome on out...!\nMy cute little servants!"
+  },
+  {
+   "id": "EVENT023:2874",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...What do I do?\nIt's my...\nIt's all my fault...!"
+  },
+  {
+   "id": "EVENT023:28CC",
+   "indent": [
+    true
+   ],
+   "en": "Like hell I'll let you!!"
+  },
+  {
+   "id": "EVENT023:2951",
+   "indent": [
+    true
+   ],
+   "en": "......Shunpei!"
+  },
+  {
+   "id": "EVENT023:2968",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You...!\nAre you planning to shoulder everything\nall on your own like that...?!"
+  },
+  {
+   "id": "EVENT023:29A7",
+   "indent": [
+    true
+   ],
+   "en": "Do you think you're the only \"Brave\" around?!"
+  },
+  {
+   "id": "EVENT023:29D8",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma...?"
+  },
+  {
+   "id": "EVENT023:29F5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Who made you who you are now?\nDon't go thinking you grew up all by yourself!"
+  },
+  {
+   "id": "EVENT023:2A37",
+   "indent": [
+    true
+   ],
+   "en": "The people who... {F6}made who I am now...?"
+  },
+  {
+   "id": "EVENT023:2ACF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Let's go, Shunpei!\nAt this rate, it'll be too late!"
+  },
+  {
+   "id": "EVENT023:2AFF",
+   "indent": [
+    true
+   ],
+   "en": "Go where?"
+  },
+  {
+   "id": "EVENT023:2B1A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shunpei... Right now,\nI can become Baan Gaan."
+  },
+  {
+   "id": "EVENT023:2B4E",
+   "indent": [
+    true
+   ],
+   "en": "Baan Gaan?"
+  },
+  {
+   "id": "EVENT023:2B6A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's right, Shunpei...!\nBaan Gaan, an even greater incarnation of courage!"
+  },
+  {
+   "id": "EVENT023:2BA7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I really can't do it, after all.\n...Me, the Source of Courage? No way."
+  },
+  {
+   "id": "EVENT023:2BD6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I...\nI'm not like Yuta or Kenta.\nI don't have the courage to fight...",
+   "note": "Clauses reordered within the row (like Yuta/Kenta moved to line 2)."
+  },
+  {
+   "id": "EVENT023:2C40",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You don't have to fight.\nAll you need to do is nurture your feeling\nof wanting to help your friends, Shunpei."
+  },
+  {
+   "id": "EVENT023:2C8B",
+   "indent": [
+    true
+   ],
+   "en": "B...but......"
+  },
+  {
+   "id": "EVENT023:2CAA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Nanako and everyone in your class\nall love you, Shunpei, don't they?\nDon't you feel the same way?"
+  },
+  {
+   "id": "EVENT023:2D01",
+   "indent": [
+    true
+   ],
+   "en": "...Everyone!"
+  },
+  {
+   "id": "EVENT023:2D2C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Fighting isn't what \"courage\" is.\nA heart that wants to protect is \"courage.\""
+  },
+  {
+   "id": "EVENT023:2D69",
+   "indent": [
+    true
+   ],
+   "en": ".........!"
+  },
+  {
+   "id": "EVENT023:2DAF",
+   "indent": [
+    true
+   ],
+   "en": "Shunpei! Give me courage!"
+  },
+  {
+   "id": "EVENT023:2E99",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Baan,\nI remember now... what you told me..."
+  },
+  {
+   "id": "EVENT023:2F02",
+   "indent": [
+    false
+   ],
+   "en": "(Shunpei......)"
+  },
+  {
+   "id": "EVENT023:2F21",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Fighting isn't what \"courage\" is.\nA heart that wants to protect is \"courage\"..."
+  },
+  {
+   "id": "EVENT023:2F5C",
+   "indent": [
+    false
+   ],
+   "en": "(That's right, Shunpei...!)"
+  },
+  {
+   "id": "EVENT023:2F7E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm... who I am because I have everyone.\nEverything everyone has given me so far...\nThat's the proof of who I am!"
+  },
+  {
+   "id": "EVENT023:300B",
+   "indent": [
+    false
+   ],
+   "en": "(Shunpei!)"
+  },
+  {
+   "id": "EVENT023:3061",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "And Baan...\nyou were inside me all along.\n...I found you, Baan, I really did!"
+  },
+  {
+   "id": "EVENT023:3154",
+   "indent": [
+    true
+   ],
+   "en": "What...?!"
+  },
+  {
+   "id": "EVENT023:3174",
+   "indent": [
+    true
+   ],
+   "en": "Shunpei..."
+  },
+  {
+   "id": "EVENT023:3192",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Baan,\nI'm sorry, I......"
+  },
+  {
+   "id": "EVENT023:31C2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There's no need to apologize...\nYou did well to hold on this far."
+  },
+  {
+   "id": "EVENT023:31F8",
+   "indent": [
+    true
+   ],
+   "en": "Baan..."
+  },
+  {
+   "id": "EVENT023:3219",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now, let's go!\nTo protect our friends...!"
+  },
+  {
+   "id": "EVENT023:324A",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah!"
+  },
+  {
+   "id": "EVENT023:3308",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......",
+   "note": "Context of the apology unclear (likely Baan Gaan about to strike the captured Magna/Flash in battle); kept literal."
+  },
+  {
+   "id": "EVENT023:3330",
+   "indent": [
+    true
+   ],
+   "en": "Magna...!"
+  },
+  {
+   "id": "EVENT023:334E",
+   "indent": [
+    true
+   ],
+   "en": "Master, we finally got to see you...\nWhat a shame..."
+  },
+  {
+   "id": "EVENT023:337F",
+   "indent": [
+    true
+   ],
+   "en": "Pull yourself together, Flash...!"
+  },
+  {
+   "id": "EVENT023:33A6",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Teacher..."
+  },
+  {
+   "id": "EVENT023:33CD",
+   "indent": [
+    true
+   ],
+   "en": "This grudge... {F6}don't you forget it!"
+  },
+  {
+   "id": "EVENT023:3438",
+   "indent": [
+    true
+   ],
+   "en": "Are you two all right...?"
+  },
+  {
+   "id": "EVENT023:3465",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A little damage like this?\nI'm totally fine, no sweat!"
+  },
+  {
+   "id": "EVENT023:349D",
+   "indent": [
+    true
+   ],
+   "en": "We're sorry for making you worry!",
+   "note": "Flash apologizes; subject 'We' (for both apprentices) inferred."
+  },
+  {
+   "id": "EVENT023:34CE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...No.\nI'm the one who made you worry.\nI'm sorry, Shunpei..."
+  },
+  {
+   "id": "EVENT023:3510",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Uh-uh!\nI believed in you, Baan...\nAnd I had Magna and Flash with me, too..."
+  },
+  {
+   "id": "EVENT023:3545",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Astral told me\nto believe in my own \"courage\"..."
+  },
+  {
+   "id": "EVENT023:3586",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......I see.\nI'm...\nhappy, too... that I got to see you again, Shunpei."
+  },
+  {
+   "id": "EVENT023:3604",
+   "indent": [
+    true
+   ],
+   "en": "So you're set on leaving the Ark, no matter what."
+  },
+  {
+   "id": "EVENT023:3635",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT023:365B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "There's something I've got to do.\nThey've shown up.\n...From here on, you guys handle things yourselves."
+  },
+  {
+   "id": "EVENT023:36A6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Heh...!\nYou look like you've really cleared your head!\nYou're a different person from when we first met."
+  },
+  {
+   "id": "EVENT023:36E5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Well, fine.\nWe're aiming for the same thing anyway.\nWe'll be meeting up again soon enough."
+  },
+  {
+   "id": "EVENT023:3734",
+   "indent": [
+    true
+   ],
+   "en": "...Probably... {F6}yeah."
+  },
+  {
+   "id": "EVENT023:375C",
+   "indent": [
+    true
+   ],
+   "en": "See you... Shizuma!"
+  },
+  {
+   "id": "EVENT023:37AC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...The dragon has awakened.\nBut the mirror is still broken......"
+  }
+ ]
+}

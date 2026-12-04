@@ -1,0 +1,670 @@
+{
+ "file": "EVENT015.EVD",
+ "rows": [
+  {
+   "id": "EVENT015:0027",
+   "indent": [
+    true
+   ],
+   "en": "That's a bad omen, that is..."
+  },
+  {
+   "id": "EVENT015:004E",
+   "indent": [
+    true
+   ],
+   "en": "...Giorgio."
+  },
+  {
+   "id": "EVENT015:0084",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You mustn't go outside on your own.\nYou're hurt, Giorgio,\nremember...?"
+  },
+  {
+   "id": "EVENT015:00D2",
+   "indent": [
+    true
+   ],
+   "en": "The sun..."
+  },
+  {
+   "id": "EVENT015:010C",
+   "indent": [
+    true
+   ],
+   "en": "The sun...?"
+  },
+  {
+   "id": "EVENT015:0131",
+   "indent": [
+    true
+   ],
+   "en": "The sun's gone and turned into just one...",
+   "note": "Deloyer has two suns (row 019E); Giorgio sees only one in this world."
+  },
+  {
+   "id": "EVENT015:0167",
+   "indent": [
+    true
+   ],
+   "en": "......You're still worried about that, aren't you?"
+  },
+  {
+   "id": "EVENT015:019E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Course I am!\nDeloyer's always had two suns,\never since way back!"
+  },
+  {
+   "id": "EVENT015:01E5",
+   "indent": [
+    true
+   ],
+   "en": "But... even if you look at it every day,\nthe sun......"
+  },
+  {
+   "id": "EVENT015:021B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I know.\nMe starin' at it like this\nain't gonna make any more suns show up."
+  },
+  {
+   "id": "EVENT015:0257",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But I just can't quit doin' it.\nCountin' the suns once a day,\nthat's my daily routine."
+  },
+  {
+   "id": "EVENT015:02BB",
+   "indent": [
+    true
+   ],
+   "en": "Aw, crap!"
+  },
+  {
+   "id": "EVENT015:0339",
+   "indent": [
+    true
+   ],
+   "en": "Kyaaaah!"
+  },
+  {
+   "id": "EVENT015:0365",
+   "indent": [
+    true
+   ],
+   "en": "Hey, ain't that a Federation chopper!"
+  },
+  {
+   "id": "EVENT015:03BF",
+   "indent": [
+    true
+   ],
+   "en": "Oh no... it's headed for the hospital!"
+  },
+  {
+   "id": "EVENT015:03F2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Damn it all!\nDaisy, we gotta get back, quick!"
+  },
+  {
+   "id": "EVENT015:0432",
+   "indent": [
+    true
+   ],
+   "en": "Y-yes...!"
+  },
+  {
+   "id": "EVENT015:04B7",
+   "indent": [
+    true
+   ],
+   "en": "Please stop...!"
+  },
+  {
+   "id": "EVENT015:04E1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We know\nsomebody with intel on the guerrillas\nis hiding in here!"
+  },
+  {
+   "id": "EVENT015:0522",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Try covering for 'em,\nand you'll be sorry!"
+  },
+  {
+   "id": "EVENT015:0565",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This is a hospital!\nThere are lots of\ninjured people in here!"
+  },
+  {
+   "id": "EVENT015:059D",
+   "indent": [
+    true
+   ],
+   "en": "Please stop this violence!"
+  },
+  {
+   "id": "EVENT015:05DA",
+   "indent": [
+    true
+   ],
+   "en": "Shut up!"
+  },
+  {
+   "id": "EVENT015:0652",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Hm?\nYou there, pal...!"
+  },
+  {
+   "id": "EVENT015:06B9",
+   "indent": [
+    true
+   ],
+   "en": "Eek...!"
+  },
+  {
+   "id": "EVENT015:07F8",
+   "indent": [
+    true
+   ],
+   "en": "If I remember right, you're..."
+  },
+  {
+   "id": "EVENT015:081B",
+   "indent": [
+    true
+   ],
+   "en": "That's far enough!"
+  },
+  {
+   "id": "EVENT015:086C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hands up!\nI'm Deckerd, of the Brave Police!"
+  },
+  {
+   "id": "EVENT015:08AC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa?!\nTh-the robot... it t-talked?!"
+  },
+  {
+   "id": "EVENT015:08D9",
+   "indent": [
+    true
+   ],
+   "en": "A new guerrilla weapon?!"
+  },
+  {
+   "id": "EVENT015:08FB",
+   "indent": [
+    true
+   ],
+   "en": "Damn! You haven't seen the last of me!"
+  },
+  {
+   "id": "EVENT015:0952",
+   "indent": [
+    true
+   ],
+   "en": "That was close."
+  },
+  {
+   "id": "EVENT015:09A0",
+   "indent": [
+    true
+   ],
+   "en": "You saved my hide, Mister Deckerd!"
+  },
+  {
+   "id": "EVENT015:09D6",
+   "indent": [
+    true
+   ],
+   "en": "Now, Giorgio, back inside you go..."
+  },
+  {
+   "id": "EVENT015:0A0C",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, I know."
+  },
+  {
+   "id": "EVENT015:0EDD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You gotta watch yourself.\nI don't reckon those guys'll give up after this!"
+  },
+  {
+   "id": "EVENT015:0F23",
+   "indent": [
+    true
+   ],
+   "en": "Right."
+  },
+  {
+   "id": "EVENT015:0F5B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Thank you so much, Deckerd!\nIf you hadn't been here,\nwho knows what would have happened by now..."
+  },
+  {
+   "id": "EVENT015:0FB4",
+   "indent": [
+    true
+   ],
+   "en": "...Not at all."
+  },
+  {
+   "id": "EVENT015:0FCA",
+   "indent": [
+    false
+   ],
+   "en": "(How many days have passed\nsince I came here...?)"
+  },
+  {
+   "id": "EVENT015:100E",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "This is a realm ruled by the Fuma...\nAn Earth I have no memory of...",
+   "head": true
+  },
+  {
+   "id": "EVENT015:1040",
+   "speaker": "",
+   "indent": [
+    false,
+    false,
+    false
+   ],
+   "en": "...In this land,\nthe Earth Federation forces\nand the Deloyerans who seek true independence\nbattle on, day and night...",
+   "head": true
+  },
+  {
+   "id": "EVENT015:1092",
+   "speaker": "",
+   "indent": [
+    false,
+    false,
+    false
+   ],
+   "en": "\"Colony planet\" \"Earth's 8th State\" \"Deloyer\"\n\"Independence\" \"Equality\" \"Guerrillas\" \"Soldier\"\n\"Combat Armor\" \"Dougram\" \"Fang of the Sun\"\nEvery word I learned here smells of blood.",
+   "head": true
+  },
+  {
+   "id": "EVENT015:1107",
+   "speaker": "",
+   "indent": [
+    false,
+    false,
+    false
+   ],
+   "en": "Humans fighting humans, shedding each other's blood...\nYuta...!\nWhat would you say if you saw me now...?\nWhat would you feel, seeing this conflict...?",
+   "head": true
+  },
+  {
+   "id": "EVENT015:116B",
+   "speaker": "",
+   "indent": [
+    true,
+    false,
+    false
+   ],
+   "en": "\"So long as we do not stand as equals,\nwe will fight, even if blood must be shed.\"\n...So they say.\nTheir fight is not over yet...",
+   "head": true
+  },
+  {
+   "id": "EVENT015:11FA",
+   "speaker": "",
+   "indent": [
+    false,
+    false,
+    false
+   ],
+   "en": "This is a field hospital.\nNeutral ground, with neither friend nor foe.\nAn oddity in a war,\nyet... in my eyes, a perfectly ordinary place.",
+   "head": true
+  },
+  {
+   "id": "EVENT015:1253",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "This one place, at least, I wish to protect.\nIt is the only place\nthat brings my heart peace now...",
+   "head": true
+  },
+  {
+   "id": "EVENT015:12A0",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "And... every day I pray.\nThat Yuta is safe...\nThat the day will come when I see Yuta again...!",
+   "head": true
+  },
+  {
+   "id": "EVENT015:134F",
+   "indent": [
+    true
+   ],
+   "en": "This place is......"
+  },
+  {
+   "id": "EVENT015:137B",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(What is it...?\nSomehow, it feels kind of nostalgic...\nIs... Baan here...?)"
+  },
+  {
+   "id": "EVENT015:13F4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Do you sense something,\nShunpei...?"
+  },
+  {
+   "id": "EVENT015:1428",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Huh?\nWell... no..."
+  },
+  {
+   "id": "EVENT015:14AE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well, there's no need to rush!\nIf you sense anything about Master, tell us!"
+  },
+  {
+   "id": "EVENT015:14F4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Okay.\nStill... where are we, anyway?"
+  },
+  {
+   "id": "EVENT015:1543",
+   "indent": [
+    true
+   ],
+   "en": "...That sound!"
+  },
+  {
+   "id": "EVENT015:15D6",
+   "indent": [
+    true
+   ],
+   "en": "Something... is coming!"
+  },
+  {
+   "id": "EVENT015:16F0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Heh heh...! With this many of us,\neven the guerrillas' new weapon\nwon't stand a chance!"
+  },
+  {
+   "id": "EVENT015:1739",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "C'mon, show yourself!\nMister Blue Guerrilla Robot!"
+  },
+  {
+   "id": "EVENT015:1786",
+   "indent": [
+    true
+   ],
+   "en": "So they've come at me with numbers...!"
+  },
+  {
+   "id": "EVENT015:17F1",
+   "indent": [
+    true
+   ],
+   "en": "That robot is... Deckerd?!"
+  },
+  {
+   "id": "EVENT015:1874",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It looks like he's surrounded by enemies.\nHe's probably protecting\nthe building behind him."
+  },
+  {
+   "id": "EVENT015:18D9",
+   "indent": [
+    true
+   ],
+   "en": "That's... a hospital!"
+  },
+  {
+   "id": "EVENT015:1958",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "All right...!\nFlash, let's go help him!"
+  },
+  {
+   "id": "EVENT015:1A18",
+   "indent": [
+    true
+   ],
+   "en": "Okay, Brother!"
+  },
+  {
+   "id": "EVENT015:1A50",
+   "indent": [
+    true
+   ],
+   "en": "But you two, looking the way you do now..."
+  },
+  {
+   "id": "EVENT015:1AD9",
+   "indent": [
+    true
+   ],
+   "en": "Trust us, Shunpei!"
+  },
+  {
+   "id": "EVENT015:1B59",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shunpei, please stay here.\nDon't worry, we'll be right back!"
+  },
+  {
+   "id": "EVENT015:1BA7",
+   "indent": [
+    true
+   ],
+   "en": "Okay...!"
+  },
+  {
+   "id": "EVENT015:1BBB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm counting on you two...!\nGive Deckerd some backup!\nProtect the hospital together with Deckerd!",
+   "note": "Shunpei asks Magna and Flash to back Deckerd up (direction: Shunpei -> the twins)."
+  },
+  {
+   "id": "EVENT015:1C69",
+   "indent": [
+    true
+   ],
+   "en": "You got it!"
+  },
+  {
+   "id": "EVENT015:1CE2",
+   "indent": [
+    true
+   ],
+   "en": "Leave it to us!"
+  },
+  {
+   "id": "EVENT015:20CF",
+   "indent": [
+    true
+   ],
+   "en": "Hold it right there!",
+   "note": "Magna shouting at the Federation troops as they arrive."
+  },
+  {
+   "id": "EVENT015:210D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We'll back you up!\n...Deckerd!",
+   "note": "review: proofread: first line ends with ! in JA, not an ellipsis."
+  },
+  {
+   "id": "EVENT015:2154",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Who are you...?\nHow do you know my name...?"
+  },
+  {
+   "id": "EVENT015:2189",
+   "indent": [
+    true
+   ],
+   "en": "That can wait till later!"
+  },
+  {
+   "id": "EVENT015:21B3",
+   "indent": [
+    true
+   ],
+   "en": "Right now, our top priority is protecting\nthe hospital with everything we've got!"
+  },
+  {
+   "id": "EVENT015:21EF",
+   "indent": [
+    true
+   ],
+   "en": "R-right..."
+  },
+  {
+   "id": "EVENT015:225B",
+   "indent": [
+    true
+   ],
+   "en": "Dammiiit~~~!",
+   "note": "Rows 225B/2284/22AD are defeat (unit lost) quotes for Magna, Flash and Deckerd."
+  },
+  {
+   "id": "EVENT015:2284",
+   "indent": [
+    true
+   ],
+   "en": "...I'm sorry!"
+  },
+  {
+   "id": "EVENT015:22AD",
+   "indent": [
+    true
+   ],
+   "en": "Forgive me... Yuta!"
+  },
+  {
+   "id": "EVENT015:2333",
+   "indent": [
+    true
+   ],
+   "en": "Looks like we managed to drive 'em off."
+  },
+  {
+   "id": "EVENT015:2361",
+   "indent": [
+    true
+   ],
+   "en": "Now, let's head back."
+  },
+  {
+   "id": "EVENT015:238C",
+   "indent": [
+    true
+   ],
+   "en": "W-wait...!"
+  },
+  {
+   "id": "EVENT015:23B5",
+   "indent": [
+    true
+   ],
+   "en": "See ya, Deckerd!"
+  },
+  {
+   "id": "EVENT015:23F2",
+   "indent": [
+    true
+   ],
+   "en": "Who in the world are they......"
+  }
+ ]
+}

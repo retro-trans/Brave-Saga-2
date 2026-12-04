@@ -1,0 +1,1984 @@
+{
+ "file": "EVENT033.EVD",
+ "rows": [
+  {
+   "id": "EVENT033:004E",
+   "indent": [
+    true
+   ],
+   "en": "HyoRyu! EnRyu! We're heading out soon!"
+  },
+  {
+   "id": "EVENT033:007B",
+   "indent": [
+    true
+   ],
+   "en": "Yes, sir."
+  },
+  {
+   "id": "EVENT033:0094",
+   "indent": [
+    true
+   ],
+   "en": "Right!"
+  },
+  {
+   "id": "EVENT033:00BB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh?\n...Something going on?"
+  },
+  {
+   "id": "EVENT033:00E5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A new AI robot has been completed in China.\nEnRyu and I are being sent to train\nthat still-inexperienced AI."
+  },
+  {
+   "id": "EVENT033:0156",
+   "indent": [
+    true
+   ],
+   "en": "To China...?"
+  },
+  {
+   "id": "EVENT033:0179",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Nope.\nWhere we're headed is a lone southern island,\nwhere the Earth Defense Force has its HQ."
+  },
+  {
+   "id": "EVENT033:01D4",
+   "indent": [
+    true
+   ],
+   "en": "A southern island...?"
+  },
+  {
+   "id": "EVENT033:01F7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "On that island,\na joint operation with the Earth Defense Force\nwill be held. We're scheduled to take part too."
+  },
+  {
+   "id": "EVENT033:025F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hmmm!\nYou, sure, but a fidgety guy like EnRyu?\nCan he really teach an AI anything?"
+  },
+  {
+   "id": "EVENT033:02AB",
+   "indent": [
+    true
+   ],
+   "en": "What was that?!"
+  },
+  {
+   "id": "EVENT033:02D2",
+   "indent": [
+    true
+   ],
+   "en": "Whoa! His heat generator's running wild again!"
+  },
+  {
+   "id": "EVENT033:0303",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Let's go, EnRyu!\nWe can't keep the Captain waiting."
+  },
+  {
+   "id": "EVENT033:033C",
+   "indent": [
+    true
+   ],
+   "en": "I know, I know!"
+  },
+  {
+   "id": "EVENT033:0392",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...These came from GGG: the estimated impact\nzones of the remaining 28 Primeval cores."
+  },
+  {
+   "id": "EVENT033:0417",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Wha~t is this?!\nThat means the Primevals could come back\nalmost anywhere in the world!"
+  },
+  {
+   "id": "EVENT033:0465",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Even this has been narrowed down a lot.\nDon't ask for the impossible.",
+   "note": "review: editorial: 'Even this should be narrowed down' misread as a future wish; ja says it has already been narrowed down"
+  },
+  {
+   "id": "EVENT033:04A5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "In time... we may narrow it down further,\nbut for now, this appears to be the limit."
+  },
+  {
+   "id": "EVENT033:0502",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So until then,\nneither GGG nor we can do a thing."
+  },
+  {
+   "id": "EVENT033:0580",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So then,\nyou were with Spherion this whole time, Hiro."
+  },
+  {
+   "id": "EVENT033:05BF",
+   "indent": [
+    true
+   ],
+   "en": "Yeah."
+  },
+  {
+   "id": "EVENT033:05D0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Back then...\nbefore \"Earth\" turned into \"Beltarne,\"\nI heard a voice calling my name."
+  },
+  {
+   "id": "EVENT033:0624",
+   "indent": [
+    true
+   ],
+   "en": "A voice...?"
+  },
+  {
+   "id": "EVENT033:0645",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...The voice of those who lurk in the dark.\nThey were trying to reawaken\nthe \"Guilty\" inside me..."
+  },
+  {
+   "id": "EVENT033:06C8",
+   "indent": [
+    true
+   ],
+   "en": "...Why don't you quit hiding and come out?",
+   "note": "Hiro addressing the unseen Monster (flashback); next rows are the Monster's katakana speech."
+  },
+  {
+   "id": "EVENT033:08EC",
+   "indent": [
+    true
+   ],
+   "en": "You who sleep deep within the heart...",
+   "note": "Monster speaks in katakana (eerie voice); plain English, no stylization."
+  },
+  {
+   "id": "EVENT033:090C",
+   "indent": [
+    true
+   ],
+   "en": "\"Guilty,\" who sleeps deep within the heart..."
+  },
+  {
+   "id": "EVENT033:093E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Ngh!\nHow do you know that name...?!"
+  },
+  {
+   "id": "EVENT033:09A5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\"Guilty\" was a being made only\nof your dark side, right, Hiro?"
+  },
+  {
+   "id": "EVENT033:09E8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Right.\nMy \"despair\" given physical form...\nThat's what \"Guilty\" is."
+  },
+  {
+   "id": "EVENT033:0A34",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But in the fight against Grandark's gang,\nyou accepted \"Guilty,\" Hiro,\nand you overcame your \"despair\"...!"
+  },
+  {
+   "id": "EVENT033:0A88",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So why\nis \"Guilty\" showing up now...?"
+  },
+  {
+   "id": "EVENT033:0AC7",
+   "indent": [
+    true
+   ],
+   "en": "It is the dark temptation of those\nwho lurk in the dark."
+  },
+  {
+   "id": "EVENT033:0C3D",
+   "indent": [
+    true
+   ],
+   "en": "Awaken..."
+  },
+  {
+   "id": "EVENT033:0C84",
+   "indent": [
+    true
+   ],
+   "en": "Awaken..."
+  },
+  {
+   "id": "EVENT033:0CDF",
+   "indent": [
+    true
+   ],
+   "en": "Dark temptation...?"
+  },
+  {
+   "id": "EVENT033:0D10",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yes.\nThose who lurk in the dark are always\nsending dark temptation toward humans."
+  },
+  {
+   "id": "EVENT033:0D58",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Because Dark Lord Bardot has revived,\nall the Minus Energy on Earth\nis becoming active..."
+  },
+  {
+   "id": "EVENT033:0DB9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...What's more, Hiro once spent time\nexisting as \"Guilty,\"\nso it struck him far more directly."
+  },
+  {
+   "id": "EVENT033:0E14",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I didn't know.\nI had no idea you'd been through all that, Hiro...\nAre you... okay now?"
+  },
+  {
+   "id": "EVENT033:0E68",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Of course I am...\nI'm not soft enough to fall\nfor such a cheap temptation."
+  },
+  {
+   "id": "EVENT033:0EB6",
+   "indent": [
+    true
+   ],
+   "en": "You're one of the Braves too, Hiro!"
+  },
+  {
+   "id": "EVENT033:0EE5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yeah.\nBesides... I've got Spherion now!"
+  },
+  {
+   "id": "EVENT033:0F97",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Ngh!\nI'll never lose to \"despair\" again!"
+  },
+  {
+   "id": "EVENT033:0FF1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I can't afford to lose!\nThat's right, isn't it, Spherion...!"
+  },
+  {
+   "id": "EVENT033:1024",
+   "indent": [
+    true
+   ],
+   "en": "Exactly... Hiro!"
+  },
+  {
+   "id": "EVENT033:160E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Spherion...!\nWhen did you come back to Earth...?"
+  },
+  {
+   "id": "EVENT033:164F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hiro... ask me nothing,\nand set out on a journey with me!"
+  },
+  {
+   "id": "EVENT033:168C",
+   "indent": [
+    true
+   ],
+   "en": "What's wrong, all of a sudden...?"
+  },
+  {
+   "id": "EVENT033:16BD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "There is no time to explain everything now.\nWe must depart without a moment's delay.\nBefore the world is filled with despair, Hiro!"
+  },
+  {
+   "id": "EVENT033:1728",
+   "indent": [
+    true
+   ],
+   "en": "Filled with despair...?"
+  },
+  {
+   "id": "EVENT033:1759",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hurry...!\nLeave this land before it's too late...!\nThe voice of the earth, seeking hope, tells me so!"
+  },
+  {
+   "id": "EVENT033:17C8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......All right.\nLet's go, Spherion!"
+  },
+  {
+   "id": "EVENT033:183B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I've got to be strong too!\nIf I give in to dark temptation,\nBaan will become an \"incarnation of desire\"!"
+  },
+  {
+   "id": "EVENT033:1890",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I absolutely don't want that!\nBaan...!"
+  },
+  {
+   "id": "EVENT033:18D0",
+   "indent": [
+    true
+   ],
+   "en": "Yes, nor do I!"
+  },
+  {
+   "id": "EVENT033:191C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Shunpei! Hiro!\nMy dad told me a new AI robot\nis coming here soon!"
+  },
+  {
+   "id": "EVENT033:1983",
+   "indent": [
+    true
+   ],
+   "en": "A new AI robot...?"
+  },
+  {
+   "id": "EVENT033:19AE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah! They say it was built in China\nwith technology provided by GGG!\n...Let's go take a look too!"
+  },
+  {
+   "id": "EVENT033:1A12",
+   "indent": [
+    true
+   ],
+   "en": "...Sounds interesting."
+  },
+  {
+   "id": "EVENT033:1A34",
+   "indent": [
+    true
+   ],
+   "en": "Let's go see it...!"
+  },
+  {
+   "id": "EVENT033:1A63",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well, Hamada?\nHow do you like riding in this\nhigh-speed launch carrier, the Izanagi...?"
+  },
+  {
+   "id": "EVENT033:1AA4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh, it's very comfortable.\n...Er, and sorry for tagging along\nand hitching a ride like this..."
+  },
+  {
+   "id": "EVENT033:1B4D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Nah, I don't mind at all.\nWe're going to the same place anyway..."
+  },
+  {
+   "id": "EVENT033:1B7D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Besides,\nI'd been hoping to meet you too,\nMitsuhiko Hamada..."
+  },
+  {
+   "id": "EVENT033:1BC8",
+   "indent": [
+    true
+   ],
+   "en": "Meet me...{F6}you mean?"
+  },
+  {
+   "id": "EVENT033:1BF0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes!\nManami and Long-Long have told me about you\nso often, I'm sick of hearing it."
+  },
+  {
+   "id": "EVENT033:1C40",
+   "indent": [
+    true
+   ],
+   "en": "Th-that's kind of embarrassing..."
+  },
+  {
+   "id": "EVENT033:1C81",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "And I've always wanted a good, close look\nat a robot equipped with a Super AI.\n...Call it a scientist's nature."
+  },
+  {
+   "id": "EVENT033:1CE5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh, I know that feeling too!\nSystems and data you don't know\nreally grab your attention, don't they?"
+  },
+  {
+   "id": "EVENT033:1D3D",
+   "indent": [
+    true
+   ],
+   "en": "Indeed, indeed."
+  },
+  {
+   "id": "EVENT033:1D77",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So this robot is the Brave carrying\nthe Super AI you're so proud of, Hamada."
+  },
+  {
+   "id": "EVENT033:1DD8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes...!\nOur Senpuuji Heavy Industries put everything\ninto it: Battle Bomber, of the Brave Express team!"
+  },
+  {
+   "id": "EVENT033:1E2E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This guy...\nhas been missing ever since this world\nmerged with Nouvelle Tokio, where we lived."
+  },
+  {
+   "id": "EVENT033:1E7E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I searched everywhere and finally found the guy,\nbut the body and power system were wrecked...",
+   "note": "Battle Bomber has unknown gender: avoided he/him (\"the guy\", \"the body\")."
+  },
+  {
+   "id": "EVENT033:1ECD",
+   "indent": [
+    true
+   ],
+   "en": "And the repairs are finally done... is that it?"
+  },
+  {
+   "id": "EVENT033:1EFD",
+   "indent": [
+    true
+   ],
+   "en": "...Yes."
+  },
+  {
+   "id": "EVENT033:1F20",
+   "indent": [
+    true
+   ],
+   "en": "Good thing the Super AI came through intact..."
+  },
+  {
+   "id": "EVENT033:1F51",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yes, really...!\nI thought it was a miracle."
+  },
+  {
+   "id": "EVENT033:1F81",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......A miracle\nis nothing more than a fluke\nthat occurs once in tens of thousands.",
+   "note": "Dr. Yan (gender unknown) - no pronouns needed."
+  },
+  {
+   "id": "EVENT033:1FFE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...You people pin such excessive hopes\non something so uncertain... Don't you\nthink that's far too inefficient...?"
+  },
+  {
+   "id": "EVENT033:2066",
+   "indent": [
+    true
+   ],
+   "en": "And you are......?"
+  },
+  {
+   "id": "EVENT033:208B",
+   "indent": [
+    true
+   ],
+   "en": "Allow me to introduce them to you all first."
+  },
+  {
+   "id": "EVENT033:20ED",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Developed in my homeland, China,\nthese are transformable combat robots!\nFuuRyu and RaiRyu."
+  },
+  {
+   "id": "EVENT033:2137",
+   "indent": [
+    true
+   ],
+   "en": "I trust you will remember them...!"
+  },
+  {
+   "id": "EVENT033:21C8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Argh~!\nAt this rate, we're gettin' nowhere!"
+  },
+  {
+   "id": "EVENT033:21FD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "G-Great King!\nPlease, I beg you, calm yourself..."
+  },
+  {
+   "id": "EVENT033:2238",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...If it's come to this,\nI'll run them Braves outta here myself!"
+  },
+  {
+   "id": "EVENT033:2271",
+   "indent": [
+    true
+   ],
+   "en": "Bring out my Flora...!"
+  },
+  {
+   "id": "EVENT033:22B0",
+   "indent": [
+    true
+   ],
+   "en": "It's too dangerous, Great King!"
+  },
+  {
+   "id": "EVENT033:22EC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Protectin' my paradise and the ones I love\nis only natural for a king...\nClaudia dear, I'll be back, I promise."
+  },
+  {
+   "id": "EVENT033:234D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yes, I'll be waiting for you.\nForever and ever......~"
+  },
+  {
+   "id": "EVENT033:2398",
+   "indent": [
+    true
+   ],
+   "en": "Walter, please take care of the King."
+  },
+  {
+   "id": "EVENT033:23C5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Leave it to me, Walter Walzac!\nWhatever dangers I may have to brave,\nI shall be the shield that guards the Great King!"
+  },
+  {
+   "id": "EVENT033:2491",
+   "indent": [
+    true
+   ],
+   "en": "So these are the new AI robots...!"
+  },
+  {
+   "id": "EVENT033:24C9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I don't think I've ever seen\na concrete mixer truck\ntransform into a robot before."
+  },
+  {
+   "id": "EVENT033:2519",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah."
+  },
+  {
+   "id": "EVENT033:25AC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm much obliged that you took the trouble\nto come all this way. And you even\narranged our transport here and back..."
+  },
+  {
+   "id": "EVENT033:2602",
+   "indent": [
+    true
+   ],
+   "en": "No, no!"
+  },
+  {
+   "id": "EVENT033:2617",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "After all, we want to know\nwhether the AI we provided\nis doing its job pro~perly!"
+  },
+  {
+   "id": "EVENT033:2667",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You needn't concern yourself with that.\nWe have taken Japan's basic theory\nand improved it to a higher level."
+  },
+  {
+   "id": "EVENT033:26BE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...If anything,\nI daresay you may find a great deal in it\nto learn from..."
+  },
+  {
+   "id": "EVENT033:270C",
+   "indent": [
+    true
+   ],
+   "en": "Well, that is something to look forward to..."
+  },
+  {
+   "id": "EVENT033:2737",
+   "indent": [
+    true
+   ],
+   "en": "Why, with our capabilities...",
+   "note": "Trails off; Yan is interrupted by the enemy's arrival (Guy's 'What the...!')."
+  },
+  {
+   "id": "EVENT033:27B4",
+   "indent": [
+    true
+   ],
+   "en": "What the...!"
+  },
+  {
+   "id": "EVENT033:2879",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "C'mon...!\nShow yerselves already, ya rotten Braves!"
+  },
+  {
+   "id": "EVENT033:28B8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You evil organization, the \"Mekemeke Gang\"!\nToday at last, I...!\nThe great Walter Walzac shall punish you!",
+   "note": "review: editorial: vocative 'Evil organization, ...' read stiffly; added 'You ... the'"
+  },
+  {
+   "id": "EVENT033:2907",
+   "indent": [
+    true
+   ],
+   "en": "Oh, that simply won't do!"
+  },
+  {
+   "id": "EVENT033:2953",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Lord Walter, through the power\nof my love, will go back to being\nthe Walta-ta-taa~ Lord Walter of old!"
+  },
+  {
+   "id": "EVENT033:29AE",
+   "indent": [
+    true
+   ],
+   "en": "Quit yer yammerin'! Shut up!"
+  },
+  {
+   "id": "EVENT033:29D5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Flora, let's go!\nIt's sho~wtime!"
+  },
+  {
+   "id": "EVENT033:2A86",
+   "indent": [
+    true
+   ],
+   "en": "Oh no...!"
+  },
+  {
+   "id": "EVENT033:2AC4",
+   "indent": [
+    true
+   ],
+   "en": "Battle Bomber!"
+  },
+  {
+   "id": "EVENT033:2ADE",
+   "indent": [
+    true
+   ],
+   "en": "I know! Time to roll out, right!"
+  },
+  {
+   "id": "EVENT033:2B09",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, I'm counting on you!"
+  },
+  {
+   "id": "EVENT033:2B3F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "HyoRyu! EnRyu!\nWe're going too!"
+  },
+  {
+   "id": "EVENT033:2B69",
+   "indent": [
+    true
+   ],
+   "en": "Right!"
+  },
+  {
+   "id": "EVENT033:2B7C",
+   "indent": [
+    true
+   ],
+   "en": "Understood, Captain Guy, sir!"
+  },
+  {
+   "id": "EVENT033:2BDB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "FuuRyu, RaiRyu,\nyou two sortie as well!"
+  },
+  {
+   "id": "EVENT033:2C06",
+   "indent": [
+    true
+   ],
+   "en": "Commencing combat."
+  },
+  {
+   "id": "EVENT033:2C21",
+   "indent": [
+    true
+   ],
+   "en": "Roger!"
+  },
+  {
+   "id": "EVENT033:2C58",
+   "indent": [
+    true
+   ],
+   "en": "Actions speak louder than words.\nIt will be quickest for you to just watch."
+  },
+  {
+   "id": "EVENT033:2D44",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Listen...\nIn battle, the highest priority is\nto keep harm to civilians to a minimum."
+  },
+  {
+   "id": "EVENT033:2D9C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Watch closely how we fight!\nIf you do......"
+  },
+  {
+   "id": "EVENT033:2DDA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...We are unable\nto accept orders that deviate\nfrom the chain of command."
+  },
+  {
+   "id": "EVENT033:2E2A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What?!\nYou mean you won't listen to us?!"
+  },
+  {
+   "id": "EVENT033:2E66",
+   "indent": [
+    true
+   ],
+   "en": "Stop it, EnRyu!"
+  },
+  {
+   "id": "EVENT033:2E8A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Among the directives given to us,\nthe top priority is annihilating the enemy.\nLimiting human casualties ranks only 14th."
+  },
+  {
+   "id": "EVENT033:2EF7",
+   "indent": [
+    true
+   ],
+   "en": "Wha...!"
+  },
+  {
+   "id": "EVENT033:2F18",
+   "indent": [
+    true
+   ],
+   "en": "What did you say...?!"
+  },
+  {
+   "id": "EVENT033:2FB7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Good... FuuRyu, RaiRyu.\nYou need not take into account a few\nsacrifices that are strategically unavoidable."
+  },
+  {
+   "id": "EVENT033:3010",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Dr. Yan...?\nI heard FuuRyu and RaiRyu are\nthe same model as HyoRyu and EnRyu, but..."
+  },
+  {
+   "id": "EVENT033:3063",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes, that is correct.\nHowever...{F6}they must take on\nthe defense of my country."
+  },
+  {
+   "id": "EVENT033:30AA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We have upgraded their armaments somewhat.\nThe extraterrestrial intelligence, this monster\nBardot... none of them need be feared anymore."
+  },
+  {
+   "id": "EVENT033:3132",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Bu~t,\nthe armaments aren't all you improved, right?"
+  },
+  {
+   "id": "EVENT033:3178",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Sharp as ever, Dr. Long-Long. Quite right.\nWe have programmed them with thought\npatterns befitting military weapons."
+  },
+  {
+   "id": "EVENT033:31D6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "HyoRyu and EnRyu are mere rescue robots,\nafter all. They were developed\nfor a different purpose."
+  },
+  {
+   "id": "EVENT033:322B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But their AI is the self-learning type.\n...I look forward to seeing how\nFuuRyu and RaiRyu grow from here on."
+  },
+  {
+   "id": "EVENT033:3290",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Fortunately...{F6}you have shown me a fine\nexample of how inefficient an AI\nraised with free rein can become."
+  },
+  {
+   "id": "EVENT033:32E5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What's more, robots with a wide variety\nof systems are gathered here.\n{F6}...I shall study them for reference."
+  },
+  {
+   "id": "EVENT033:3411",
+   "indent": [
+    true
+   ],
+   "en": "You're all right, Battle Bomber!"
+  },
+  {
+   "id": "EVENT033:343B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You bet!\nI'm one of the Braves too, y'know!\nNo way I'm kickin' the bucket that easy!"
+  },
+  {
+   "id": "EVENT033:3490",
+   "indent": [
+    true
+   ],
+   "en": "You had us worried, Battle Bomber!"
+  },
+  {
+   "id": "EVENT033:34B9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Sorry about that!\nFrom now on, I'm gonna work my tail off\nto make up for all the time I was out!"
+  },
+  {
+   "id": "EVENT033:3589",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT033:35AE",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT033:35D3",
+   "indent": [
+    true
+   ],
+   "en": "Sorry, Maito!"
+  },
+  {
+   "id": "EVENT033:35F7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Gaaaaasp?!\nYiiipe~~~! Lord Walter!"
+  },
+  {
+   "id": "EVENT033:3628",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "GaoGaiGar!\nFalling back for now...!"
+  },
+  {
+   "id": "EVENT033:365A",
+   "indent": [
+    true
+   ],
+   "en": "Captain, sir, my apologies...!",
+   "note": "[unified with EVENT007:1A07]"
+  },
+  {
+   "id": "EVENT033:3680",
+   "indent": [
+    true
+   ],
+   "en": "Sorry, Captain...!"
+  },
+  {
+   "id": "EVENT033:36A3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Directive priority No. 2!\nPer \"self-defense\", I will now retreat!"
+  },
+  {
+   "id": "EVENT033:36EC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Directive priority No. 2!\nPer \"self-defense\", I'm retreating!"
+  },
+  {
+   "id": "EVENT033:3734",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Curse youuu!\nYou'll pay for thiiis~~~!",
+   "note": "[unified with EVENT032:12C4]"
+  },
+  {
+   "id": "EVENT033:377A",
+   "indent": [
+    true
+   ],
+   "en": "My precious Flora~~~!"
+  },
+  {
+   "id": "EVENT033:3815",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "FuuRyu and RaiRyu...{F6}\nThose two seem kinda risky."
+  },
+  {
+   "id": "EVENT033:384D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Hmm,\nI think their fighting strength is fine, though."
+  },
+  {
+   "id": "EVENT033:3891",
+   "indent": [
+    true
+   ],
+   "en": "There is something they lack."
+  },
+  {
+   "id": "EVENT033:38BF",
+   "indent": [
+    true
+   ],
+   "en": "Something they lack?"
+  },
+  {
+   "id": "EVENT033:38E6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What the blue and red robots have,\nthe green and yellow robots are missing.",
+   "note": "Blue/red = HyoRyu/EnRyu, green/yellow = FuuRyu/RaiRyu, kept as colours as in the Japanese (Takasugi's indirect hint)."
+  },
+  {
+   "id": "EVENT033:392F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Something HyoRyu and EnRyu have\nthat FuuRyu and RaiRyu lack...?"
+  },
+  {
+   "id": "EVENT033:396F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Don't tell me those two\ncan't do Symmetrical Docking?"
+  },
+  {
+   "id": "EVENT033:39D7",
+   "indent": [
+    true
+   ],
+   "en": "It seems...{F6} the battle ended safely, eh?",
+   "note": "Leo addresses Dr. Yan (next row). Dr. Yan is gender: unknown in the glossary; no pronoun used for Yan anywhere in this slice."
+  },
+  {
+   "id": "EVENT033:3A11",
+   "indent": [
+    true
+   ],
+   "en": "...Naturally."
+  },
+  {
+   "id": "EVENT033:3A3E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Doctor...{F6} unlike today's enemies,\nthe Primevals and Zonder Robos\nhave self-repair abilities, you see..."
+  },
+  {
+   "id": "EVENT033:3A8F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Even if we repeat attacks like today's,\nwe can't expect them to do much good."
+  },
+  {
+   "id": "EVENT033:3AEB",
+   "indent": [
+    true
+   ],
+   "en": "Then what should we do...?"
+  },
+  {
+   "id": "EVENT033:3B18",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I'd say those two still\ncan't manage Symmetrical Docking."
+  },
+  {
+   "id": "EVENT033:3B59",
+   "indent": [
+    true
+   ],
+   "en": "That's......"
+  },
+  {
+   "id": "EVENT033:3B7E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Let's hope FuuRyu's and RaiRyu's AIs\ngrow during this joint operation.\n{F6}......Well then."
+  },
+  {
+   "id": "EVENT033:3BED",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Why...!{F6}\nTheir AIs are perfectly identical,\nso why won't their sympa-rate go up?!"
+  },
+  {
+   "id": "EVENT033:3C2F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If FuuRyu and RaiRyu could combine,\nGekiRyuJin, the strongest battle robot\non Earth, would be complete...!"
+  },
+  {
+   "id": "EVENT033:3CCE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So Sharanla's love\nisn't enough to save\nLord Walter after all..."
+  },
+  {
+   "id": "EVENT033:3D50",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Sharanla is...\nso very tired now..."
+  },
+  {
+   "id": "EVENT033:3DA9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......In that case,\nyou have no more need\nfor that Power Stone, do you?"
+  },
+  {
+   "id": "EVENT033:3DE4",
+   "indent": [
+    true
+   ],
+   "en": "I'll have you hand it over to me."
+  },
+  {
+   "id": "EVENT033:3E2F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You're... Serious!\nThis Power Stone\nbelongs to Lord Walter!"
+  },
+  {
+   "id": "EVENT033:3E78",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes, I know that very well.\nAnd it's only natural that I, his younger\nbrother, take over what is Brother's, no?"
+  },
+  {
+   "id": "EVENT033:3EC6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "To make my wish come true,\nI absolutely need\nthe Brave's power sleeping in that stone!"
+  },
+  {
+   "id": "EVENT033:3F28",
+   "indent": [
+    true
+   ],
+   "en": "Serious...{F6} you can't mean...!"
+  },
+  {
+   "id": "EVENT033:3F5F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Now...!\nHand over the Power Stone!\nBrother's fiancee or not, I won't go easy on you!"
+  },
+  {
+   "id": "EVENT033:3FC5",
+   "indent": [
+    true
+   ],
+   "en": "Serious...!"
+  },
+  {
+   "id": "EVENT033:3FF4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hurry, please!\nWe haven't any time to dawdle!\nWe must free Brother from the enemy's spell!"
+  },
+  {
+   "id": "EVENT033:4055",
+   "indent": [
+    true
+   ],
+   "en": "......Huh?"
+  },
+  {
+   "id": "EVENT033:408B",
+   "indent": [
+    true
+   ],
+   "en": "What did you just say?"
+  },
+  {
+   "id": "EVENT033:40BA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "\"We must free Brother from the enemy's spell!\"\n...is what I said.\nYou and I should want the very same thing."
+  },
+  {
+   "id": "EVENT033:411E",
+   "indent": [
+    true
+   ],
+   "en": "Then...!"
+  },
+  {
+   "id": "EVENT033:4145",
+   "indent": [
+    true
+   ],
+   "en": "This time, it's my turn to save Brother."
+  },
+  {
+   "id": "EVENT033:418A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I understand.\nI'll trust you..."
+  },
+  {
+   "id": "EVENT033:421E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...After all,\nyou'll be my little brother someday, Serious~"
+  },
+  {
+   "id": "EVENT033:425E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ha, haha...\nYes...{F6} if Brother doesn't change his mind,\nsomeday......"
+  },
+  {
+   "id": "EVENT033:42BE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "O Brave who guards the golden power,\nrise again now and appear before me!"
+  },
+  {
+   "id": "EVENT033:44CA",
+   "indent": [
+    true
+   ],
+   "en": "You the one who called me up?",
+   "note": "Captain Shark's rough speech: dropped 'Are' kept deliberately as colloquial question ('You the one who...')."
+  },
+  {
+   "id": "EVENT033:44FF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A pleasure to work with you.\nLet's get Brother back, together!"
+  },
+  {
+   "id": "EVENT033:4549",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You bet!\nWhile the skipper's gone, you're acting skipper.\nDon't be shy, just give the orders!"
+  },
+  {
+   "id": "EVENT033:45A0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh no, I couldn't possibly!\n...But since you offer, just one thing."
+  },
+  {
+   "id": "EVENT033:45E9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "C'mon, don't be such a stranger.\nGo on, say whatever you like!"
+  },
+  {
+   "id": "EVENT033:4634",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Then... pirates or not, so long as we\ncall ourselves a war\"ship\", you'll call me\n\"Acting Captain\", not \"Acting Skipper\"."
+  },
+  {
+   "id": "EVENT033:4691",
+   "indent": [
+    true
+   ],
+   "en": "Is that understood, Captain?"
+  },
+  {
+   "id": "EVENT033:46C5",
+   "indent": [
+    true
+   ],
+   "en": "...A-aye aye, Acting Captain!"
+  },
+  {
+   "id": "EVENT033:474A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Thanks, Hamada.\nYou brought not just Battle Bomber,\nbut Might Kaiser too...!",
+   "note": "review: editorial: Battle Bomber is a name, no article (as elsewhere in the scene)"
+  },
+  {
+   "id": "EVENT033:479C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Come on...\nIf you want to thank someone... thank\nSection Chief Osaka. I just delivered them..."
+  },
+  {
+   "id": "EVENT033:47F4",
+   "indent": [
+    true
+   ],
+   "en": "Of course, I'm grateful to the\nAoto factory chief too."
+  },
+  {
+   "id": "EVENT033:4845",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Battle Bomber and Might Kaiser\nare both good as new...!\nThat's Section Chief Osaka for you...!",
+   "note": "review: editorial: same, no article before Battle Bomber"
+  },
+  {
+   "id": "EVENT033:4892",
+   "indent": [
+    true
+   ],
+   "en": "Now that's quality work!"
+  },
+  {
+   "id": "EVENT033:48BC",
+   "indent": [
+    true
+   ],
+   "en": "Well then, I'll be going......"
+  },
+  {
+   "id": "EVENT033:4914",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Whaaat?!\nYou're leaving already?!\nYou should stay and relax a while...!"
+  },
+  {
+   "id": "EVENT033:494D",
+   "indent": [
+    true
+   ],
+   "en": "C'mon, Hamadaaa...!"
+  },
+  {
+   "id": "EVENT033:4978",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I-I appreciate it, but\nI'm worried about Section Chief Osaka too......"
+  },
+  {
+   "id": "EVENT033:49BE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I see...\nThe Section Chief must get lonely\nwithout you around, Hamada."
+  },
+  {
+   "id": "EVENT033:4A0B",
+   "indent": [
+    true
+   ],
+   "en": "I know you're in there, Long-Long!"
+  },
+  {
+   "id": "EVENT033:4A35",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oopsie~~~!\nCaught again..."
+  },
+  {
+   "id": "EVENT033:4A62",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There's a transmission from Dr. Amano.\nCan you come over here right away...?"
+  },
+  {
+   "id": "EVENT033:4AA5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "From Dr. Amano...?\nRoger! Be right there~!"
+  },
+  {
+   "id": "EVENT033:4AF3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Well, I've been summoned,\nso I'm heading back to my post!\n...Get home safe, Hamada!"
+  },
+  {
+   "id": "EVENT033:4B4E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Okay...!\nGood luck with your work, Long-Long!"
+  },
+  {
+   "id": "EVENT033:4B88",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Thanks, Hamada!\n......Bye!"
+  },
+  {
+   "id": "EVENT033:4BFF",
+   "indent": [
+    true
+   ],
+   "en": "...Well, I'll be going too."
+  },
+  {
+   "id": "EVENT033:4C3D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Right.\nGive my regards to the Aoto factory chief...!"
+  },
+  {
+   "id": "EVENT033:4C73",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I know, Maito!\n......See ya!"
+  },
+  {
+   "id": "EVENT033:4DA4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Sorry~!\nI got to see Hamada for the first time\nin ages, so I got a little excited...!"
+  },
+  {
+   "id": "EVENT033:4DE9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Oh?!\nThat voice... is that you, Long-Long...?"
+  },
+  {
+   "id": "EVENT033:4E3E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...It really is Dr. Amano's voice!\nIt's rare for you to call us, Doctor.\n...Is something up?"
+  },
+  {
+   "id": "EVENT033:4E8F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The thing I promised is finished!\nSo I wanted to deliver it as soon as I could."
+  },
+  {
+   "id": "EVENT033:4EED",
+   "indent": [
+    true
+   ],
+   "en": "The thing you promised...?"
+  },
+  {
+   "id": "EVENT033:4F7D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's the Fire Jet!\nThe Fire Jet's all fixed!"
+  },
+  {
+   "id": "EVENT033:4FC0",
+   "indent": [
+    true
+   ],
+   "en": "That's right, isn't it, Doctor...!"
+  },
+  {
+   "id": "EVENT033:4FE0",
+   "indent": [
+    true
+   ],
+   "en": "Exactly right!"
+  },
+  {
+   "id": "EVENT033:5018",
+   "indent": [
+    true
+   ],
+   "en": "The Fire Jet...?"
+  },
+  {
+   "id": "EVENT033:5097",
+   "indent": [
+    true
+   ],
+   "en": "Thanks, Grandpa...!"
+  },
+  {
+   "id": "EVENT033:50C2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Not at all, not at all...!\nFixing the Fire Jet is something\nI could do before breakfast!"
+  },
+  {
+   "id": "EVENT033:5117",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Before breakfast... so,\nDoctor, you haven't had breakfast yet?"
+  },
+  {
+   "id": "EVENT033:515E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Umm,\nthat's not what he meant..."
+  },
+  {
+   "id": "EVENT033:519F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Anyway,\nnow you can be Great Fighbird again,\nright, Big Bro Katori...!"
+  },
+  {
+   "id": "EVENT033:51EC",
+   "indent": [
+    true
+   ],
+   "en": "Yeah...!"
+  },
+  {
+   "id": "EVENT033:5215",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Well now,\nthe Fire Jet's been handed over safely,\nso I'd best be......"
+  },
+  {
+   "id": "EVENT033:5277",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh...?\nYou're leaving already?"
+  },
+  {
+   "id": "EVENT033:52B7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Since you've come all this way,\nwhy not stay a while...?"
+  },
+  {
+   "id": "EVENT033:52F0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'd love to, but...\nif I don't hurry home,\nHaruka and Yoshiko will scold me."
+  },
+  {
+   "id": "EVENT033:5335",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's a shame, but\nI'll be heading off for today."
+  },
+  {
+   "id": "EVENT033:5374",
+   "indent": [
+    true
+   ],
+   "en": "Haruka and Dr. Yoshiko are scary\nwhen they get mad..."
+  },
+  {
+   "id": "EVENT033:53EE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh...?\nHaruka, did you catch a cold?",
+   "note": "Haruka sneezed off-screen (being talked about by Kenta); Yoshiko then sneezes too. Kept the source's implicit sneeze."
+  },
+  {
+   "id": "EVENT033:5430",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Nuh-uh.\nI don't think so..."
+  },
+  {
+   "id": "EVENT033:5479",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, now me too...\nMaybe it's a cold after all...?"
+  },
+  {
+   "id": "EVENT033:54B8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I wonder if Grandpa\ndelivered it safely...?"
+  },
+  {
+   "id": "EVENT033:54F4",
+   "indent": [
+    true
+   ],
+   "en": "Don't worry, I'm sure it went fine."
+  },
+  {
+   "id": "EVENT033:5527",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The Fire Jet and the Fire Shuttle...\nWith those two, fighting should get a bit\neasier for Katori and the others, right?",
+   "note": "review: editorial: 'the fight for Katori' read as fighting on Katori's behalf"
+  },
+  {
+   "id": "EVENT033:5586",
+   "indent": [
+    true
+   ],
+   "en": "......Yes."
+  }
+ ]
+}

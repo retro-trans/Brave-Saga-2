@@ -1,0 +1,1577 @@
+{
+ "file": "EVENT010.EVD",
+ "rows": [
+  {
+   "id": "EVENT010:001A",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "Mt. Asama...\nIn days of old, it was called\n\"Asama, the Demon Mountain.\"",
+   "head": true
+  },
+  {
+   "id": "EVENT010:0042",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Time and again, its hellfire has brought calamity,\nand its overflowing lava has swallowed\nthe world below, forming a hideous sea of rock.",
+   "head": true
+  },
+  {
+   "id": "EVENT010:0090",
+   "speaker": "",
+   "indent": [],
+   "en": "A land of demons, where vile evil dwells...",
+   "head": true
+  },
+  {
+   "id": "EVENT010:00AF",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "...It is a place\nwhere humans cannot even keep their shape,\na space of terrible, searing heat.",
+   "head": true
+  },
+  {
+   "id": "EVENT010:00E8",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "...It is a place\nwhere humans may not even set foot,\nthe dense domain of the flame demons.",
+   "head": true
+  },
+  {
+   "id": "EVENT010:0164",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A domain of flame demons, huh...\nAs a hideout for this Brea,\nit fits a little too well..."
+  },
+  {
+   "id": "EVENT010:01A2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "By my calculations,\nthe \"railway gun\" is already complete."
+  },
+  {
+   "id": "EVENT010:01E8",
+   "indent": [
+    true
+   ],
+   "en": "If that's true... we're in trouble."
+  },
+  {
+   "id": "EVENT010:020E",
+   "indent": [
+    true
+   ],
+   "en": "My calculations do not contain errors."
+  },
+  {
+   "id": "EVENT010:0240",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I know!\n...That's exactly why it's so much trouble."
+  },
+  {
+   "id": "EVENT010:0291",
+   "indent": [
+    true
+   ],
+   "en": "...Brea."
+  },
+  {
+   "id": "EVENT010:02DF",
+   "indent": [
+    true
+   ],
+   "en": "There you are, you old geezer!"
+  },
+  {
+   "id": "EVENT010:02FE",
+   "indent": [
+    true
+   ],
+   "en": "How goes the operation?",
+   "note": "[unified with EVENT004:1165]"
+  },
+  {
+   "id": "EVENT010:0320",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Told ya, didn't I?\nThe great me's got an ace up the sleeve!\nLook! Behold the \"Gobaku\" in all its glory!"
+  },
+  {
+   "id": "EVENT010:0369",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hohoh...\nSo you mean to use this to make up lost ground, eh?"
+  },
+  {
+   "id": "EVENT010:03A4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Tch...!\nYou never shut up, do ya, geezer!"
+  },
+  {
+   "id": "EVENT010:03CA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Well, no matter how many Braves gather,\nthey're nothin' but bugs before the \"Gobaku\"!\nHeeeeh-heh-heh-heh!"
+  },
+  {
+   "id": "EVENT010:0417",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Humans, see, have always\nbeen scared of fire, ever since way back!\nEverybody knows that!"
+  },
+  {
+   "id": "EVENT010:0461",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Full of confidence as ever, I see.\nThen... I shall take my time and enjoy\nwatching this so-called power of yours."
+  },
+  {
+   "id": "EVENT010:04EB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hmph, that geezer...!\nI'll show ya what the great me can do!"
+  },
+  {
+   "id": "EVENT010:0534",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Awright, you lot!\nWith this \"Gobaku,\"\nlet's make those humans shake in their boots!"
+  },
+  {
+   "id": "EVENT010:0581",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hyaaaaah-hah-hah-hah-hah-hah!\nI'm gettin' fired up!\nHere we gooooo!"
+  },
+  {
+   "id": "EVENT010:0670",
+   "indent": [
+    true
+   ],
+   "en": "Ooh, they got us~!"
+  },
+  {
+   "id": "EVENT010:06B3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ahh!\nLong-Long, another one...!"
+  },
+  {
+   "id": "EVENT010:06EB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Back to back?!\nNo way!\nAt this range, we can't fully dodge them!"
+  },
+  {
+   "id": "EVENT010:082F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Long-Long!\nThe ship can still hold out, right?!"
+  },
+  {
+   "id": "EVENT010:0860",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Manami!\nWhat do we do? At this rate, the whale will...!"
+  },
+  {
+   "id": "EVENT010:089E",
+   "indent": [
+    true
+   ],
+   "en": "What about the barrier system...?"
+  },
+  {
+   "id": "EVENT010:0905",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Defense rate 17 percent!\nThis is seriously bad... no joke."
+  },
+  {
+   "id": "EVENT010:0944",
+   "indent": [
+    true
+   ],
+   "en": "Going on like this is way too inefficient..."
+  },
+  {
+   "id": "EVENT010:0972",
+   "indent": [
+    true
+   ],
+   "en": "Long-Long, honestly...\nhow many more minutes can we last?"
+  },
+  {
+   "id": "EVENT010:09AA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hmm~, about three minutes, I'd say~.\n...With Lady Luck on our side, that is."
+  },
+  {
+   "id": "EVENT010:09EF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "OK!\nThat's enough time to pull something off."
+  },
+  {
+   "id": "EVENT010:0A2F",
+   "indent": [
+    true
+   ],
+   "en": "Nanako, pull that lever there!"
+  },
+  {
+   "id": "EVENT010:0A65",
+   "indent": [
+    true
+   ],
+   "en": "Y-yes...!"
+  },
+  {
+   "id": "EVENT010:0AA4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Long-Long!\nDrop all energy supply levels to the minimum!\nCut everything we don't need!"
+  },
+  {
+   "id": "EVENT010:0AFF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's pretty rough...\nYou're gonna pour all of\nMoby Dick's energy into one shot?!"
+  },
+  {
+   "id": "EVENT010:0B4D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Bingo!\nJust running away isn't my style!"
+  },
+  {
+   "id": "EVENT010:0BB1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Everyone, are you listening?\nWe're about to charge into their hideout.\nGet ready to sortie, and hurry!"
+  },
+  {
+   "id": "EVENT010:0C68",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We'll open a way in at the point\nwhere Moby Dick makes its closest approach!\nI'll leave the timing up to all of you."
+  },
+  {
+   "id": "EVENT010:0D3C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm sure you all know this, but\nwe only get one chance!"
+  },
+  {
+   "id": "EVENT010:0DA1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Mario...\nYou don't have to be so scared. It's okay."
+  },
+  {
+   "id": "EVENT010:0DE2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's right.\nEveryone's here with us!"
+  },
+  {
+   "id": "EVENT010:0E1F",
+   "indent": [
+    true
+   ],
+   "en": "This fight'll be over in no time!"
+  },
+  {
+   "id": "EVENT010:0E51",
+   "indent": [
+    true
+   ],
+   "en": "We may not be able to fight, but..."
+  },
+  {
+   "id": "EVENT010:0E85",
+   "indent": [
+    true
+   ],
+   "en": "Let's believe in them...!"
+  },
+  {
+   "id": "EVENT010:0EB7",
+   "indent": [
+    true
+   ],
+   "en": "Yeah!"
+  },
+  {
+   "id": "EVENT010:0EDB",
+   "indent": [
+    false
+   ],
+   "en": "(Give 'em some for me too, everyone!)"
+  },
+  {
+   "id": "EVENT010:0FB2",
+   "indent": [
+    true
+   ],
+   "en": "Manami! The three minutes are up!"
+  },
+  {
+   "id": "EVENT010:0FE2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Manami...!\nThe energy gauge is full!"
+  },
+  {
+   "id": "EVENT010:1023",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Keep holding this speed!\nWe're going in all at once!"
+  },
+  {
+   "id": "EVENT010:1071",
+   "indent": [
+    true
+   ],
+   "en": "Got it!"
+  },
+  {
+   "id": "EVENT010:1096",
+   "indent": [
+    true
+   ],
+   "en": "High-output energy cannon, fire!"
+  },
+  {
+   "id": "EVENT010:10CC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Roger!\nHigh-output energy cannon, gooooo!"
+  },
+  {
+   "id": "EVENT010:1165",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The way in is open!\nWe've got a solid 60 seconds\nbefore the enemy starts striking back!"
+  },
+  {
+   "id": "EVENT010:11AB",
+   "indent": [
+    true
+   ],
+   "en": "A little rough... but nicely done!"
+  },
+  {
+   "id": "EVENT010:11DB",
+   "indent": [
+    true
+   ],
+   "en": "Now...!"
+  },
+  {
+   "id": "EVENT010:164E",
+   "indent": [
+    true
+   ],
+   "en": "...You!"
+  },
+  {
+   "id": "EVENT010:166B",
+   "indent": [
+    true
+   ],
+   "en": "Time we settled this!"
+  },
+  {
+   "id": "EVENT010:1698",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hyaaaah-hah-hah-hah!\nThere's a sayin' for guys like you...\na bug that flies into the fire, or whatever!"
+  },
+  {
+   "id": "EVENT010:1798",
+   "indent": [
+    true
+   ],
+   "en": "...We'll see about that!"
+  },
+  {
+   "id": "EVENT010:18A9",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!",
+   "note": "Shizuma defeat quote, matches EVENT008 wording. [unified with EVENT002:1BE4]"
+  },
+  {
+   "id": "EVENT010:18CF",
+   "indent": [
+    true
+   ],
+   "en": "Crap...!"
+  },
+  {
+   "id": "EVENT010:18E5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You bastards~!\nHow dare you wreck my precious \"Gobaku\"!\nI won't forgive you... I won't forgive you!"
+  },
+  {
+   "id": "EVENT010:196B",
+   "indent": [
+    true
+   ],
+   "en": "Th-this can't be...!"
+  },
+  {
+   "id": "EVENT010:198D",
+   "indent": [
+    true
+   ],
+   "en": "Now, I'll be taking my body back!"
+  },
+  {
+   "id": "EVENT010:19D9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Gwah...!\nThe great me's \"power\"......"
+  },
+  {
+   "id": "EVENT010:1A08",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Your power...?\nWrong. This is MY power."
+  },
+  {
+   "id": "EVENT010:1C01",
+   "indent": [
+    true
+   ],
+   "en": "\"Afeta of Fire\" recovery complete."
+  },
+  {
+   "id": "EVENT010:1C32",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's only the first one.\n...We've got a long way to go."
+  },
+  {
+   "id": "EVENT010:1C8A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...The great me\ncan't go down in a place like this..."
+  },
+  {
+   "id": "EVENT010:1CB9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Brea.\nSo you failed after all..."
+  },
+  {
+   "id": "EVENT010:20C1",
+   "indent": [
+    true
+   ],
+   "en": "Y-you...!"
+  },
+  {
+   "id": "EVENT010:234E",
+   "indent": [
+    true
+   ],
+   "en": "Aww, it's totally wrecked..."
+  },
+  {
+   "id": "EVENT010:237F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It got wrecked so badly it's almost satisfying.\n...Well,\nwe should just be glad everyone's safe!"
+  },
+  {
+   "id": "EVENT010:23DC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Who'd have thought\nwe'd stall out that fast, huh?"
+  },
+  {
+   "id": "EVENT010:2423",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "According to my calculations,\nwe should've landed a bit more smoothly..."
+  },
+  {
+   "id": "EVENT010:2467",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Could it be that\nthe reason we survived...",
+   "note": "Rows 2467/24AF are one sentence split across Nanako and Yuta; cut at the matching point."
+  },
+  {
+   "id": "EVENT010:24AF",
+   "indent": [
+    true
+   ],
+   "en": "...was just because we got super lucky?"
+  },
+  {
+   "id": "EVENT010:24DE",
+   "indent": [
+    true
+   ],
+   "en": "Oh, come on, great luck is\na fine talent in its own right!"
+  },
+  {
+   "id": "EVENT010:251F",
+   "indent": [
+    true
+   ],
+   "en": "Talent...?"
+  },
+  {
+   "id": "EVENT010:254C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hmm,\nI guess there are people\nwho get by on dumb luck alone...",
+   "note": "Kenta's aside implies Manami (she just called strong luck a talent); kept the generic 'people' as in the Japanese."
+  },
+  {
+   "id": "EVENT010:2593",
+   "indent": [
+    true
+   ],
+   "en": "Yeah."
+  },
+  {
+   "id": "EVENT010:25B6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "At this rate,\nwe're gonna need more lives than we've got...\nRight, Seiji...?"
+  },
+  {
+   "id": "EVENT010:2610",
+   "indent": [
+    true
+   ],
+   "en": "Seiji...?"
+  },
+  {
+   "id": "EVENT010:2647",
+   "indent": [
+    true
+   ],
+   "en": "......?!",
+   "note": "＄ -> ?!"
+  },
+  {
+   "id": "EVENT010:266E",
+   "indent": [
+    true
+   ],
+   "en": "Da-Garn...?"
+  },
+  {
+   "id": "EVENT010:2705",
+   "indent": [
+    true
+   ],
+   "en": "That's... a Brave Stone!"
+  },
+  {
+   "id": "EVENT010:2740",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...It's Da-Garn!\nThere's no mistaking it, it's Da-Garn!"
+  },
+  {
+   "id": "EVENT010:2778",
+   "indent": [
+    true
+   ],
+   "en": "Awaken, O Brave who protects the Earth!"
+  },
+  {
+   "id": "EVENT010:27A5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wake up and fight alongside me again!\nDa-Garn...!"
+  },
+  {
+   "id": "EVENT010:2845",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Da-Garn!\nYou really are... the real Da-Garn, right?!\nThis isn't a dream, is it?!"
+  },
+  {
+   "id": "EVENT010:2896",
+   "indent": [
+    true
+   ],
+   "en": "Seiji... I......?"
+  },
+  {
+   "id": "EVENT010:28C6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The Earth went back to an ancient form\ncalled \"Beltarne,\" and because of that,\nyou couldn't wake up from your sleep.",
+   "note": "Addressed to Da-Garn (row 92/94). Seiji's gender unknown; no pronouns used. | review: accuracy: Beltarne is the name of the ancient form, not 'this place'; reordered so the cause reads clearly."
+  },
+  {
+   "id": "EVENT010:2929",
+   "indent": [
+    true
+   ],
+   "en": "Beltarne...?"
+  },
+  {
+   "id": "EVENT010:2954",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Land Bison, Pegasus Saber,\nGa-Ohn...\nThey're all still asleep somewhere out there!"
+  },
+  {
+   "id": "EVENT010:299B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If we turn \"Beltarne\" back into \"Earth,\"\nwe can bring them all to life once more!\nSo...!"
+  },
+  {
+   "id": "EVENT010:29E1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Fight alongside us again!\nPlease... Da-Garn!"
+  },
+  {
+   "id": "EVENT010:2A29",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Of course, Seiji!\nNow, give the order......!"
+  },
+  {
+   "id": "EVENT010:2A64",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "All right, Da-Garn!\nLet's take back the Earth\nand bring everyone to life again!"
+  },
+  {
+   "id": "EVENT010:2AB6",
+   "indent": [
+    true
+   ],
+   "en": "Roger!"
+  },
+  {
+   "id": "EVENT010:2B15",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "An energy accumulation system,\nand an energy converter...\nSo that's the secret of its monstrous power.",
+   "note": "Long-Long is examining the railway gun (Gobaku) Brea used; 'its' = the railway gun."
+  },
+  {
+   "id": "EVENT010:2B7A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's a pretty unique setup.\n...This system's\ninteresting, so... let's put it to use!"
+  },
+  {
+   "id": "EVENT010:2BD6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Whaaat?!\nSure, it packs a crazy amount of power,\nbut it looks like a total paaain to handle!"
+  },
+  {
+   "id": "EVENT010:2C2B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You think so...?\nWhat if we tweak the energy supply system\nand the stabilizer a bit more... how's that?"
+  },
+  {
+   "id": "EVENT010:2C83",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Oh, I get it!\nYou want to use it for \"that.\"\nWell, that changes everything!"
+  },
+  {
+   "id": "EVENT010:2CBB",
+   "indent": [
+    true
+   ],
+   "en": "Let's get to work right away!"
+  },
+  {
+   "id": "EVENT010:2CEF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Will this let us break through that barrier...?\n...We've got no choice but to try!"
+  },
+  {
+   "id": "EVENT010:2DAE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Sure, we beat Brea and all, but...\nwhat are we supposed to do now?"
+  },
+  {
+   "id": "EVENT010:2DEC",
+   "indent": [
+    true
+   ],
+   "en": "...Isn't that obvious?!"
+  },
+  {
+   "id": "EVENT010:2E41",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Brea's buddies\nare scattered all over the world.\nWe've gotta take them down...!"
+  },
+  {
+   "id": "EVENT010:2E95",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "But... the Earth's split apart, right?\nHow are we supposed to get around?"
+  },
+  {
+   "id": "EVENT010:2EDC",
+   "indent": [
+    true
+   ],
+   "en": "The Moby Dick... got wrecked, after all."
+  },
+  {
+   "id": "EVENT010:2F12",
+   "indent": [
+    true
+   ],
+   "en": "An airplane... probably wouldn't cut it, huh."
+  },
+  {
+   "id": "EVENT010:2F5C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Man,\nif we could at least get in touch\nwith the people in the other areas..."
+  },
+  {
+   "id": "EVENT010:2FB2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Manami said that\nevery piece of the split Earth\nis covered by a barrier..."
+  },
+  {
+   "id": "EVENT010:2FFC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And that the barrier's probably why\nwe can't contact the other regions..."
+  },
+  {
+   "id": "EVENT010:3049",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So it's not just a matter\nof beating the enemy, huh..."
+  },
+  {
+   "id": "EVENT010:3087",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's too early to give up.\nI bet there's... some good way to do it!"
+  },
+  {
+   "id": "EVENT010:30C3",
+   "indent": [
+    true
+   ],
+   "en": "That's right."
+  },
+  {
+   "id": "EVENT010:3112",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A pickup from GGG will be here soon.\nThere's some work I want done before then.\nYou'll all help me out, won't you?"
+  },
+  {
+   "id": "EVENT010:3176",
+   "indent": [
+    true
+   ],
+   "en": "A pickup from GGG...?"
+  },
+  {
+   "id": "EVENT010:31A6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's right.\nYou don't want to stay here forever, do you?"
+  },
+  {
+   "id": "EVENT010:320F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Besides,\nthere's something I want them to carry."
+  },
+  {
+   "id": "EVENT010:325C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The rescue of the castaways at Mt. Asama,\nand the destruction of the railway gun\nin the crater, appear to be complete."
+  },
+  {
+   "id": "EVENT010:3343",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If they find out we reported them\nas \"castaways,\" Manami and the others\nwill be furious."
+  },
+  {
+   "id": "EVENT010:3387",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It can't be helped.\nWe can't exactly put the truth\nin an official report, after all."
+  },
+  {
+   "id": "EVENT010:33D2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I also changed the \"railway gun\" entry\nfrom \"recovered\" to \"destroyed\"..."
+  },
+  {
+   "id": "EVENT010:3420",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Lying makes me feel\na little guilty.\nBut... I think it's a necessary trial."
+  },
+  {
+   "id": "EVENT010:3470",
+   "indent": [
+    true
+   ],
+   "en": "So, what are they up to...?"
+  },
+  {
+   "id": "EVENT010:3496",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Right about now,\nthey're probably busy remodeling the \"Ark.\""
+  },
+  {
+   "id": "EVENT010:34D1",
+   "indent": [
+    true
+   ],
+   "en": "The \"Ark\"...?"
+  },
+  {
+   "id": "EVENT010:34F3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It's the name of an airship\nManami was developing\nalongside the \"Moby Dick.\""
+  },
+  {
+   "id": "EVENT010:353C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Rumor had it the thing was too big\nto ever be put to practical use...\nbut it seems she's finally nearly done."
+  },
+  {
+   "id": "EVENT010:3597",
+   "indent": [
+    true
+   ],
+   "en": "Science advances day by day, you see."
+  },
+  {
+   "id": "EVENT010:35C6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A ride even bigger than that \"whale\"?\nThey sure go all out, jeez..."
+  },
+  {
+   "id": "EVENT010:3612",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Well, well... Using the railway gun's\npower system to destroy the barriers\nthat cut the areas off from each other..."
+  },
+  {
+   "id": "EVENT010:366F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Once the barriers are gone,\nwe can talk to the other areas,\nand even travel there toooo!"
+  },
+  {
+   "id": "EVENT010:36BF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "She said once her inter-area travel\nsystem is complete, she'll provide\nit to GGG as well.",
+   "note": "Leo reports Manami's promise; 'she' = Manami (row 132)."
+  },
+  {
+   "id": "EVENT010:3718",
+   "indent": [
+    true
+   ],
+   "en": "That's most welcome."
+  },
+  {
+   "id": "EVENT010:374B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I sent out a Space Development Corp.\ntransport on private business. If they don't\ndo that much, writing the report ain't worth it."
+  },
+  {
+   "id": "EVENT010:37D7",
+   "indent": [
+    true
+   ],
+   "en": "What...?!"
+  },
+  {
+   "id": "EVENT010:380D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Giant flying object above Tokyo Bay!\nIt's approaching the Space\nDevelopment Corporation Tower...!"
+  },
+  {
+   "id": "EVENT010:385B",
+   "indent": [
+    true
+   ],
+   "en": "A Zonder?!"
+  },
+  {
+   "id": "EVENT010:3888",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...No,\njudging from the Satellite View images,\nit doesn't appear to be a Zonder."
+  },
+  {
+   "id": "EVENT010:38C9",
+   "indent": [
+    true
+   ],
+   "en": "Switching to the main monitor now."
+  },
+  {
+   "id": "EVENT010:390E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Special machine signature detected from\nthe giant flying object! This data is......!"
+  },
+  {
+   "id": "EVENT010:3953",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Affiliation code check complete.\nThe flying object is an airship of VARS."
+  },
+  {
+   "id": "EVENT010:399F",
+   "indent": [
+    true
+   ],
+   "en": "So it's Manami...!"
+  },
+  {
+   "id": "EVENT010:3A18",
+   "indent": [
+    true
+   ],
+   "en": "Dr. Shishioh...!"
+  },
+  {
+   "id": "EVENT010:3A37",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Manami!\nYou've finished the \"Ark\" already?!"
+  },
+  {
+   "id": "EVENT010:3A72",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\"Already\"...?\nThe main body was finished ages ago."
+  },
+  {
+   "id": "EVENT010:3AB2",
+   "indent": [
+    true
+   ],
+   "en": "It just couldn't move for lack of energy!",
+   "note": "Long-Long chiming in on Manami's line (VARS side), not the GGG side."
+  },
+  {
+   "id": "EVENT010:3AED",
+   "indent": [
+    true
+   ],
+   "en": "...Now, about the item we promised..."
+  },
+  {
+   "id": "EVENT010:3B18",
+   "indent": [
+    true
+   ],
+   "en": "The inter-area travel system, eh?"
+  },
+  {
+   "id": "EVENT010:3B3B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We're gonna drop it from up here,\nso please pick it up for us~!"
+  },
+  {
+   "id": "EVENT010:3B76",
+   "indent": [
+    true
+   ],
+   "en": "Drop it...?!"
+  },
+  {
+   "id": "EVENT010:3B93",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We don't have time to dock\njust to hand something over.\nSorry for the trouble, we're counting on you!"
+  },
+  {
+   "id": "EVENT010:3EE2",
+   "indent": [
+    true
+   ],
+   "en": "Falling object from the \"Ark\" confirmed."
+  },
+  {
+   "id": "EVENT010:3F17",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Judging from its size,\nthe dropped object\nappears to be a transport container."
+  },
+  {
+   "id": "EVENT010:3F5C",
+   "indent": [
+    true
+   ],
+   "en": "Here we go again, another pickup..."
+  },
+  {
+   "id": "EVENT010:3FDF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "They're gonna be so surprised...\nThat huge container has nothing\nin it but a single disc."
+  },
+  {
+   "id": "EVENT010:403D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No problem!\nNo problem at a~ll!\nBigger covers smaller, as they say, right?"
+  },
+  {
+   "id": "EVENT010:4092",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't sweat the little stuff!\n...Right, Nanako?"
+  },
+  {
+   "id": "EVENT010:40D0",
+   "indent": [
+    true
+   ],
+   "en": "Y...yeah."
+  },
+  {
+   "id": "EVENT010:40F7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Exactly!\nWe don't have time to worry about that!"
+  },
+  {
+   "id": "EVENT010:4141",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now then!\nLet's head out for the next area!"
+  },
+  {
+   "id": "EVENT010:417F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Okay!\nThe Ark is setting sail for the next area~!"
+  },
+  {
+   "id": "EVENT010:41EE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Everyone...\nEveryone is fighting so desperately."
+  },
+  {
+   "id": "EVENT010:4224",
+   "indent": [
+    true
+   ],
+   "en": "And yet... I......"
+  },
+  {
+   "id": "EVENT010:4267",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey, Astral!\nPlease...!\nLet me out of here!"
+  },
+  {
+   "id": "EVENT010:429B",
+   "indent": [
+    true
+   ],
+   "en": "Have you seen the truth, boy...?"
+  },
+  {
+   "id": "EVENT010:42D2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...No.\nI can't tell what the truth is.\nIt's just that......"
+  },
+  {
+   "id": "EVENT010:4319",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Everyone else is in danger, and I'm the\nonly one being protected somewhere safe...\nI...I just can't stand it!"
+  },
+  {
+   "id": "EVENT010:436E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Boy...\nEach person has a role of their own.\nThe others are merely following theirs."
+  },
+  {
+   "id": "EVENT010:43B6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The sacred role... One who loses sight\nof it loses their balance as a being,\nand in time, meets their ruin..."
+  },
+  {
+   "id": "EVENT010:4403",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "With Baan gone, what can you do...?\nThat is what you must learn."
+  },
+  {
+   "id": "EVENT010:444B",
+   "indent": [
+    true
+   ],
+   "en": "What I can do..."
+  },
+  {
+   "id": "EVENT010:4469",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Visible battles are not the only battles.\nBoy... learn the true meaning of battle,\nand you shall see your own path."
+  },
+  {
+   "id": "EVENT010:44E4",
+   "speaker": "",
+   "indent": [],
+   "en": "Members confirmed at this time.",
+   "head": true
+  },
+  {
+   "id": "EVENT010:4502",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Fighbird, of the Space Guard.\nGuardion, of the Space Guard.\nKenta Amano, of the Amano Rescue Team.",
+   "head": true,
+   "note": "Roll call uses the glossary 'of' pattern (<name>, of <group>); full names in Western order."
+  },
+  {
+   "id": "EVENT010:4553",
+   "speaker": "",
+   "indent": [
+    false,
+    false,
+    false
+   ],
+   "en": "McCrane, of the Brave Police.\nShadow-Maru, of the Brave Police.\nYuta Tomonaga, of the Brave Police.\nJuzo Saejima, of the Brave Police.",
+   "head": true
+  },
+  {
+   "id": "EVENT010:45B1",
+   "speaker": "",
+   "indent": [],
+   "en": "Seia Onoue, of the Ground Defense Force.",
+   "head": true
+  },
+  {
+   "id": "EVENT010:45D1",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Da-Garn, Guardian of the Earth.\nSeiji Takasugi, captain of the Braves\nwho protect the Earth.\nHikaru Kosaka, Seiji's friend.",
+   "head": true
+  },
+  {
+   "id": "EVENT010:461B",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Ryuu Hashiba, of Dagwon, Space Police Org.\nRai Utsumi, of Dagwon, Space Police Org.\nManabu Tobe, a friend of theirs.",
+   "head": true
+  },
+  {
+   "id": "EVENT010:4672",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "Shizuma, affiliation unknown.\nVarion, affiliation unknown.",
+   "head": true
+  },
+  {
+   "id": "EVENT010:4699",
+   "speaker": "",
+   "indent": [],
+   "en": "...Records concerning GGG are filed separately.",
+   "head": true
+  },
+  {
+   "id": "EVENT010:46C2",
+   "speaker": "",
+   "indent": [],
+   "en": "Members confirmed at this time.",
+   "head": true,
+   "note": "Rows 187-194 repeat the roll call (variant without Saejima); translated identically."
+  },
+  {
+   "id": "EVENT010:46E0",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Fighbird, of the Space Guard.\nGuardion, of the Space Guard.\nKenta Amano, of the Amano Rescue Team.",
+   "head": true
+  },
+  {
+   "id": "EVENT010:4731",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "McCrane, of the Brave Police.\nShadow-Maru, of the Brave Police.\nYuta Tomonaga, of the Brave Police.",
+   "head": true
+  },
+  {
+   "id": "EVENT010:4778",
+   "speaker": "",
+   "indent": [],
+   "en": "Seia Onoue, of the Ground Defense Force.",
+   "head": true
+  },
+  {
+   "id": "EVENT010:4798",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Da-Garn, Guardian of the Earth.\nSeiji Takasugi, captain of the Braves\nwho protect the Earth.\nHikaru Kosaka, Seiji's friend.",
+   "head": true
+  },
+  {
+   "id": "EVENT010:47E2",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Ryuu Hashiba, of Dagwon, Space Police Org.\nRai Utsumi, of Dagwon, Space Police Org.\nManabu Tobe, a friend of theirs.",
+   "head": true
+  },
+  {
+   "id": "EVENT010:4839",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "Shizuma, affiliation unknown.\nVarion, affiliation unknown.",
+   "head": true
+  },
+  {
+   "id": "EVENT010:4860",
+   "speaker": "",
+   "indent": [],
+   "en": "...Records concerning GGG are filed separately.",
+   "head": true
+  }
+ ]
+}

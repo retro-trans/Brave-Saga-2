@@ -1,0 +1,792 @@
+{
+ "file": "EVENT121.EVD",
+ "rows": [
+  {
+   "id": "EVENT121:004B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That blue robot, the biggest thorn\nin our side, isn't around anymore!"
+  },
+  {
+   "id": "EVENT121:009D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah, I know!\nHeard it got wrecked in the last battle!"
+  },
+  {
+   "id": "EVENT121:00E4",
+   "indent": [
+    true
+   ],
+   "en": "......Which means now's our chance."
+  },
+  {
+   "id": "EVENT121:011A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Heheh hehehehe...!\nWe gotta pay those guerrillas back\nfor all the \"favors\" they've done us!"
+  },
+  {
+   "id": "EVENT121:0170",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, pay 'em back... with interest!"
+  },
+  {
+   "id": "EVENT121:01FA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoaaaa~!\nTons of CB Armors around the field hospital!"
+  },
+  {
+   "id": "EVENT121:0258",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Honestly, attacking a hospital!\nWhat are those Federation guys thinking?!\nAs a fellow Earthling, I'm ashamed for them!"
+  },
+  {
+   "id": "EVENT121:02C7",
+   "indent": [
+    true
+   ],
+   "en": "Reeeally, they're a disgrace to Earthlings!"
+  },
+  {
+   "id": "EVENT121:02EB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Then again, our \"Earth\" and\ntheir \"Earth\" aren't in the same situation,\nso there's no point comparing them..."
+  },
+  {
+   "id": "EVENT121:0356",
+   "indent": [
+    true
+   ],
+   "en": "They oughta learn a thing or two from Crinn!",
+   "note": "Long-Long: the Federation should learn from Crinn (the lone Earthman fighting with the guerrillas)."
+  },
+  {
+   "id": "EVENT121:03C7",
+   "indent": [
+    true
+   ],
+   "en": "They need a rea~lly harsh punishment.",
+   "note": "Speaker per data is Manami (row continues Long-Long's complaint)."
+  },
+  {
+   "id": "EVENT121:03FB",
+   "indent": [
+    true
+   ],
+   "en": "Let us go out there...!"
+  },
+  {
+   "id": "EVENT121:046C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We cannot stand by and allow\nthe violence of those without courage!"
+  },
+  {
+   "id": "EVENT121:04A6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You two are going to take them\non all by yourselves......?"
+  },
+  {
+   "id": "EVENT121:04EB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yeah!\nThat's the plan... Is that a problem?"
+  },
+  {
+   "id": "EVENT121:0531",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's too dangerous with just Magna and Flash!\nIf we all fight together......!"
+  },
+  {
+   "id": "EVENT121:0579",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Shunpei,\nthat is something we cannot do."
+  },
+  {
+   "id": "EVENT121:05C4",
+   "indent": [
+    true
+   ],
+   "en": "Why not...?"
+  },
+  {
+   "id": "EVENT121:05EF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Shunpei,\ntake a good look at what's behind them."
+  },
+  {
+   "id": "EVENT121:0630",
+   "indent": [
+    true
+   ],
+   "en": "Behind the Federation forces...?"
+  },
+  {
+   "id": "EVENT121:0696",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, I get it, the hospital...!\nThe hospital's right behind the\nFederation forces!"
+  },
+  {
+   "id": "EVENT121:0728",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......So the hospital and the\npeople in it are their hostages..."
+  },
+  {
+   "id": "EVENT121:0769",
+   "indent": [
+    true
+   ],
+   "en": "Ugh...! How low can they go?!"
+  },
+  {
+   "id": "EVENT121:07DB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...If we attack them, we could\nend up damaging the hospital."
+  },
+  {
+   "id": "EVENT121:0826",
+   "indent": [
+    true
+   ],
+   "en": "Worst case, we blow the hospital\nsky-high right along with them."
+  },
+  {
+   "id": "EVENT121:0867",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That's why it's best to send out\nonly the bare minimum of members."
+  },
+  {
+   "id": "EVENT121:08BB",
+   "indent": [
+    true
+   ],
+   "en": "But... at least one more person...!"
+  },
+  {
+   "id": "EVENT121:08F2",
+   "indent": [
+    true
+   ],
+   "en": "One more, you say, but......"
+  },
+  {
+   "id": "EVENT121:091B",
+   "indent": [
+    true
+   ],
+   "en": "...I'll go with them."
+  },
+  {
+   "id": "EVENT121:0967",
+   "indent": [
+    true
+   ],
+   "en": "You, Shizuma...?"
+  },
+  {
+   "id": "EVENT121:0994",
+   "indent": [
+    true
+   ],
+   "en": "Got a problem with me...?"
+  },
+  {
+   "id": "EVENT121:09C4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Not at all!\nPlease take good care of\nMagna and Flash...!"
+  },
+  {
+   "id": "EVENT121:0A53",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...All right.\nShizuma, Varion, Magna, Flash...\nYou're the ones who'll beat the enemy."
+  },
+  {
+   "id": "EVENT121:0A99",
+   "indent": [
+    true
+   ],
+   "en": "Enough already, Manami!"
+  },
+  {
+   "id": "EVENT121:0AC0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, be quiet!\nJust hurry up and launch!"
+  },
+  {
+   "id": "EVENT121:0AEA",
+   "indent": [
+    true
+   ],
+   "en": "Roger...!"
+  },
+  {
+   "id": "EVENT121:0B06",
+   "indent": [
+    true
+   ],
+   "en": "Understood...!"
+  },
+  {
+   "id": "EVENT121:0C08",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa...?!\nTh-the enemy's shown up!"
+  },
+  {
+   "id": "EVENT121:0C38",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Attacking from the opposite direction...!\nThose guerrillas got clever...!"
+  },
+  {
+   "id": "EVENT121:0C88",
+   "indent": [
+    true
+   ],
+   "en": "...Hey, you \"apprentice Braves\"!"
+  },
+  {
+   "id": "EVENT121:0CC1",
+   "indent": [
+    true
+   ],
+   "en": "Yeah...?!"
+  },
+  {
+   "id": "EVENT121:0CE6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Against small fry like these,\nVarion and I are more than enough.\nYou two go rest somewhere out of the way!"
+  },
+  {
+   "id": "EVENT121:0D41",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "But...!\nPlease let us fight alongside you!"
+  },
+  {
+   "id": "EVENT121:0D80",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Sure... we're \"apprentices,\" so next to\nthe other \"Braves\" here, we're short on\npower, and our experience is zilch."
+  },
+  {
+   "id": "EVENT121:0DD4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...But y'know,\nan \"apprentice\" has an apprentice's pride!"
+  },
+  {
+   "id": "EVENT121:0E27",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Then I guess I'll get\na look at this pride of yours."
+  },
+  {
+   "id": "EVENT121:0E67",
+   "indent": [
+    true
+   ],
+   "en": "Yeah! Just leave it to us...!"
+  },
+  {
+   "id": "EVENT121:0E95",
+   "indent": [
+    true
+   ],
+   "en": "I'll do my best to live up\nto your expectations!"
+  },
+  {
+   "id": "EVENT121:0ECA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Suspicious unit approaching from the rear.\nAffiliation code unknown...\nID code 'Other'..."
+  },
+  {
+   "id": "EVENT121:0F2A",
+   "indent": [
+    true
+   ],
+   "en": "It's that guy...!"
+  },
+  {
+   "id": "EVENT121:0F4C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Suspicious unit approaching from the rear.\nAffiliation code unknown......"
+  },
+  {
+   "id": "EVENT121:0F9B",
+   "indent": [
+    true
+   ],
+   "en": "Who's there...?!"
+  },
+  {
+   "id": "EVENT121:0FFA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Wishing upon a falling star,\nI sever chains and cleave the dark!\nWarrior of Light, Secret Detective, is here!"
+  },
+  {
+   "id": "EVENT121:104B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A field hospital is a sacred place\nthat heals people in a corner of the battlefield.\nYou who would violate that sanctuary...!"
+  },
+  {
+   "id": "EVENT121:109C",
+   "indent": [
+    true
+   ],
+   "en": "Taste the power of my justice and truth!"
+  },
+  {
+   "id": "EVENT121:10D9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Justice and truth...\nWhat wonderful words!"
+  },
+  {
+   "id": "EVENT121:1118",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The Warrior of Light, Secret Detective...\nThis universe still holds\nmany Braves we have yet to meet!"
+  },
+  {
+   "id": "EVENT121:1173",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Jeez, Magna's one thing, but even\nFlash is getting taken in\nby something like that..."
+  },
+  {
+   "id": "EVENT121:11B3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Let's go, Varion!\nDon't count on those guys for backup!"
+  },
+  {
+   "id": "EVENT121:11EF",
+   "indent": [
+    true
+   ],
+   "en": "Roger...!"
+  },
+  {
+   "id": "EVENT121:1261",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!",
+   "note": "Rows 1261-12D4: game-over / failure branch lines; 133F follows the robot leaving. [unified with EVENT002:1BE4]"
+  },
+  {
+   "id": "EVENT121:1288",
+   "indent": [
+    true
+   ],
+   "en": "Dammiiit~~~!",
+   "note": "[unified with EVENT015:225B]"
+  },
+  {
+   "id": "EVENT121:12B0",
+   "indent": [
+    true
+   ],
+   "en": "...I'm sorry!"
+  },
+  {
+   "id": "EVENT121:12D4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "My justice and truth won't die from this!\nBut for today, I bid you farewell!\nIf fate allows, we'll meet again, friends...!"
+  },
+  {
+   "id": "EVENT121:133F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Seriously, how ridiculous can you get?!\nGood riddance...!"
+  },
+  {
+   "id": "EVENT121:13DC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Fuhahahah...!\nHow do you like that, minions of evil!"
+  },
+  {
+   "id": "EVENT121:140C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "As long as justice and truth exist in this world,\nI am invincible! Invincible! Invinciiible!\n......So there!"
+  },
+  {
+   "id": "EVENT121:1463",
+   "indent": [
+    true
+   ],
+   "en": "......"
+  },
+  {
+   "id": "EVENT121:147E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now, farewell, friends...!\nIf fate allows, we'll meet again!"
+  },
+  {
+   "id": "EVENT121:14E6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Seriously, what a ridiculous clown.\nI'm too stunned to even yell...\nAnyway, good riddance."
+  },
+  {
+   "id": "EVENT121:157E",
+   "indent": [
+    true
+   ],
+   "en": "Shizumaaa!"
+  },
+  {
+   "id": "EVENT121:15B8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shizuma, you're seriously strong!\nI was amazed..."
+  },
+  {
+   "id": "EVENT121:1600",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...In that battle just now,\nVarion was the one actually fighting."
+  },
+  {
+   "id": "EVENT121:1647",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Varion was super strong too!\nBut if you were weak, Shizuma, I don't\nthink Varion could be strong either!"
+  },
+  {
+   "id": "EVENT121:16AB",
+   "indent": [
+    true
+   ],
+   "en": "......Is that how it works?"
+  },
+  {
+   "id": "EVENT121:1710",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Oh!\nUm, please don't worry about it too much.\nThat's just how it felt to me!"
+  },
+  {
+   "id": "EVENT121:1772",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Magna...!\nYou were really cool too, Magna!\nJust what I'd expect from Baan's disciple!"
+  },
+  {
+   "id": "EVENT121:17BF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well, yeah...!\nWhen I get serious, this is what you get!"
+  },
+  {
+   "id": "EVENT121:180A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Magna...!\nYou were really cool too, Magna.\nBut... please don't make me worry so much."
+  },
+  {
+   "id": "EVENT121:185B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Hahaha,\nguess you saw me looking pretty uncool.\nWell, I'll be fine next time!"
+  },
+  {
+   "id": "EVENT121:18B7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Good work, Flash!\nI was watching you do your stuff,\nre~ally closely...!"
+  },
+  {
+   "id": "EVENT121:190E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Thank you, Shunpei!\nYour words make me very happy...!"
+  },
+  {
+   "id": "EVENT121:1957",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Good work, Flash!\nTrying hard is great and all, but\nplease don't make me worry so much."
+  },
+  {
+   "id": "EVENT121:19A9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I'm sorry.\nI will be more careful next time...!"
+  },
+  {
+   "id": "EVENT121:19E7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The pride of an \"apprentice\"... huh.\nWell, just keep on training.\nDo that, and you'll get strong like it or not!"
+  },
+  {
+   "id": "EVENT121:1A48",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah...!\nGot it, Shizuma!"
+  },
+  {
+   "id": "EVENT121:1A7E",
+   "indent": [
+    true
+   ],
+   "en": "Thank you for the advice!"
+  },
+  {
+   "id": "EVENT121:1AB4",
+   "indent": [
+    true
+   ],
+   "en": "Th-that wasn't advice or anything...!"
+  },
+  {
+   "id": "EVENT121:1B01",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......By the way,\nwho was that robot?"
+  },
+  {
+   "id": "EVENT121:1B35",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "How should I know anything about that clown?!\n...Probably just some show-off, right?"
+  },
+  {
+   "id": "EVENT121:1B89",
+   "indent": [
+    true
+   ],
+   "en": "That robot is a splendid individual!"
+  },
+  {
+   "id": "EVENT121:1BC1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "After all, we're talking about\n\"the Brave of justice and truth\"!"
+  },
+  {
+   "id": "EVENT121:1C07",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Justice and truth...?\nI feel like I've heard that somewhere......"
+  },
+  {
+   "id": "EVENT121:1C90",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I~ a~m! Se-cr-et!\nSecret Detecti..........oops, oops, oops!\n...That part was supposed to stay secret."
+  },
+  {
+   "id": "EVENT121:1CEC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No, no, this won't do.\nI am a hero of justice who protects the\nBraves from the shadows! That was my vow!"
+  },
+  {
+   "id": "EVENT121:1D4A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Onward! To the field of battle...!\nWait for me, Braves...!\nThe true Brave is watching over you!"
+  },
+  {
+   "id": "EVENT121:1E2F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Someone unknown who's still reliable,\nor someone we know who we can't expect\na thing from... which is more useful, I wonder...",
+   "note": "Manami compares the unknown-but-reliable Mysterious Robot with someone whose identity she knows but expects nothing from (likely the Mysterious Man, identity not stated); kept vague, no gender."
+  },
+  {
+   "id": "EVENT121:1E96",
+   "indent": [
+    true
+   ],
+   "en": "Huh? What are you talking about...?"
+  },
+  {
+   "id": "EVENT121:1EC1",
+   "indent": [
+    true
+   ],
+   "en": "Hmm, oh, just something......"
+  }
+ ]
+}

@@ -1,0 +1,733 @@
+{
+ "file": "EVENT125.EVD",
+ "rows": [
+  {
+   "id": "EVENT125:005B",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Just as I am trying to take back\nmy own body and the \"Afeta,\"\nthis man, Chirico, was chasing his lover...",
+   "head": true
+  },
+  {
+   "id": "EVENT125:00A9",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "Like Chirico, that woman is a superb soldier.\n...She has been called by many names.",
+   "head": true
+  },
+  {
+   "id": "EVENT125:00E5",
+   "speaker": "",
+   "indent": [
+    false,
+    false,
+    false
+   ],
+   "en": "Her organization called her a \"Perfect Soldier\"\n...a flawless soldier, a modified human, it seems.\nAs an individual, she was \"Proto One\"\n...meaning test subject No. 1, I suppose.",
+   "head": true
+  },
+  {
+   "id": "EVENT125:015A",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "To the people of Uoodo, the city they lived in,\nshe was the \"Phantom Lady\"... a woman of illusion.\nAnd... \"the Reaper,\" too.",
+   "head": true
+  },
+  {
+   "id": "EVENT125:01A1",
+   "speaker": "",
+   "indent": [],
+   "en": "...But Chirico himself called her this.",
+   "head": true
+  },
+  {
+   "id": "EVENT125:0244",
+   "indent": [
+    true
+   ],
+   "en": "Fyanaaaa!"
+  },
+  {
+   "id": "EVENT125:02F1",
+   "indent": [
+    true
+   ],
+   "en": "That blue one again...?!"
+  },
+  {
+   "id": "EVENT125:031C",
+   "indent": [
+    true
+   ],
+   "en": "......No, that's not it."
+  },
+  {
+   "id": "EVENT125:0351",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Time to sortie, Shizuma...!\nSomething Redlone left behind has shown up!"
+  },
+  {
+   "id": "EVENT125:0397",
+   "indent": [
+    true
+   ],
+   "en": "...Got it!"
+  },
+  {
+   "id": "EVENT125:03C2",
+   "indent": [
+    true
+   ],
+   "en": "I'll go too."
+  },
+  {
+   "id": "EVENT125:03DE",
+   "indent": [
+    true
+   ],
+   "en": "You'd go out anyway, even if we tried\nto stop you, wouldn't you...!"
+  },
+  {
+   "id": "EVENT125:0419",
+   "indent": [
+    true
+   ],
+   "en": "......That's right."
+  },
+  {
+   "id": "EVENT125:0435",
+   "indent": [
+    true
+   ],
+   "en": "I'm counting on you!"
+  },
+  {
+   "id": "EVENT125:0704",
+   "indent": [
+    true
+   ],
+   "en": "So this is as far as my fate goes......",
+   "note": "0704 and 0733 are the same defeat line; rendered identically. | review: editorial: identical Chirico defeat line, aligned to EVENT122:10C2"
+  },
+  {
+   "id": "EVENT125:0733",
+   "indent": [
+    true
+   ],
+   "en": "So this is as far as my fate goes......",
+   "note": "review: editorial: identical Chirico defeat line, aligned to EVENT122:10C2"
+  },
+  {
+   "id": "EVENT125:0762",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!",
+   "note": "review: editorial: identical Shizuma defeat line, aligned to EVENT002:1BE4"
+  },
+  {
+   "id": "EVENT125:07C9",
+   "indent": [
+    true
+   ],
+   "en": "I hear another unit has been wiped out."
+  },
+  {
+   "id": "EVENT125:081B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Well,\nit was a unit Redlone left behind,\nso it deserved to be crushed..."
+  },
+  {
+   "id": "EVENT125:0880",
+   "indent": [
+    true
+   ],
+   "en": "I see......"
+  },
+  {
+   "id": "EVENT125:08A5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "How can you just sit there like that?\nDon't you want to sortie?"
+  },
+  {
+   "id": "EVENT125:08D8",
+   "indent": [
+    true
+   ],
+   "en": "Or are you thinking about him...?"
+  },
+  {
+   "id": "EVENT125:0910",
+   "indent": [
+    true
+   ],
+   "en": "...No."
+  },
+  {
+   "id": "EVENT125:0949",
+   "indent": [
+    true
+   ],
+   "en": "Then why...?"
+  },
+  {
+   "id": "EVENT125:0979",
+   "indent": [
+    true
+   ],
+   "en": "I'm... afraid of fighting."
+  },
+  {
+   "id": "EVENT125:09B7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Th-that's absurd...!\nWe PS weren't born that way!"
+  },
+  {
+   "id": "EVENT125:09F4",
+   "indent": [
+    true
+   ],
+   "en": "I don't understand it either."
+  },
+  {
+   "id": "EVENT125:0A1C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...But I'm scared!\nOf fighting......\nI'm afraid of fighting..."
+  },
+  {
+   "id": "EVENT125:0A88",
+   "indent": [
+    true
+   ],
+   "en": "...I see. So she said she fears battle.",
+   "note": "Godeath (gender unknown) speaks to Ypsilon about Fyana; no pronoun for Godeath."
+  },
+  {
+   "id": "EVENT125:0AC1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We PS are an elite, born to fight.\nNone of us should ever be able to say\nthat fighting frightens us..."
+  },
+  {
+   "id": "EVENT125:0B24",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Hmmm. So Proto One's flaw wasn't\njust a deficiency in the substance\nyou call \"Jijirium\"..."
+  },
+  {
+   "id": "EVENT125:0B76",
+   "indent": [
+    true
+   ],
+   "en": "A PS that cannot fight is of no further use......"
+  },
+  {
+   "id": "EVENT125:0BBD",
+   "indent": [
+    true
+   ],
+   "en": "Lord Godeath! That's...!"
+  },
+  {
+   "id": "EVENT125:0C38",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ypsilon,\ncast aside your attachment to Proto One.\nExcessive attachment clouds judgment, they say."
+  },
+  {
+   "id": "EVENT125:0C90",
+   "indent": [
+    true
+   ],
+   "en": "...Is that clear......?"
+  },
+  {
+   "id": "EVENT125:0D43",
+   "indent": [
+    true
+   ],
+   "en": ".........Damn you, Chirico!"
+  },
+  {
+   "id": "EVENT125:0DA8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Come out, Chirico...!\n...You're going to fight me!"
+  },
+  {
+   "id": "EVENT125:0E30",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Once I defeat you, Proto One will realize it!\n...That she is a chosen warrior,\na PS!",
+   "note": "Ypsilon's Voice; PS kept as abbreviation per glossary."
+  },
+  {
+   "id": "EVENT125:0E8B",
+   "indent": [
+    true
+   ],
+   "en": "He's sayin' all that stuff,\nso whatcha gonna do...?"
+  },
+  {
+   "id": "EVENT125:0EC0",
+   "indent": [
+    true
+   ],
+   "en": "No point asking. Of course he's going."
+  },
+  {
+   "id": "EVENT125:0EF4",
+   "indent": [
+    true
+   ],
+   "en": "Right......?"
+  },
+  {
+   "id": "EVENT125:0F1F",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT125:0F48",
+   "indent": [
+    true
+   ],
+   "en": "Figured. Yeah, of course he is...",
+   "note": "Long-Long agrees with Manami that Chirico is going; 'he is' restored."
+  },
+  {
+   "id": "EVENT125:10A2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Fwahahahahaha!\nSo you came, Chirico!\nThis will be your grave...!"
+  },
+  {
+   "id": "EVENT125:1106",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wait...!\nPlease, Ypsilon!"
+  },
+  {
+   "id": "EVENT125:1140",
+   "indent": [
+    true
+   ],
+   "en": "Fyana...!"
+  },
+  {
+   "id": "EVENT125:1171",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Perfect timing...!\nI am about to kill Chirico."
+  },
+  {
+   "id": "EVENT125:119F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Proto One,\nit is your duty to witness his death.\nAs my one and only comrade...!"
+  },
+  {
+   "id": "EVENT125:11F8",
+   "indent": [
+    true
+   ],
+   "en": "...I can't do such a thing."
+  },
+  {
+   "id": "EVENT125:1227",
+   "indent": [
+    true
+   ],
+   "en": "Are you still saying such things?!"
+  },
+  {
+   "id": "EVENT125:125B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I won't let Chirico die\nright before my eyes!"
+  },
+  {
+   "id": "EVENT125:1295",
+   "indent": [
+    true
+   ],
+   "en": "Proto One...!"
+  },
+  {
+   "id": "EVENT125:12BB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I am... Fyana.\nThe Fyana who has decided\nto live with Chirico...!"
+  },
+  {
+   "id": "EVENT125:1304",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Proto One!\nYou're simply confused!"
+  },
+  {
+   "id": "EVENT125:133D",
+   "indent": [
+    true
+   ],
+   "en": "Chirico, I'll cover you."
+  },
+  {
+   "id": "EVENT125:1397",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'll take care of this.\nYou stay back!"
+  },
+  {
+   "id": "EVENT125:13CD",
+   "indent": [
+    true
+   ],
+   "en": "......Understood, Chirico."
+  },
+  {
+   "id": "EVENT125:145A",
+   "indent": [
+    true
+   ],
+   "en": "Don't move."
+  },
+  {
+   "id": "EVENT125:147C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Shoot.\nWhy don't you shoot...?"
+  },
+  {
+   "id": "EVENT125:14A8",
+   "indent": [
+    true
+   ],
+   "en": "What would you do if our places were reversed?"
+  },
+  {
+   "id": "EVENT125:14DF",
+   "indent": [
+    true
+   ],
+   "en": "I'd have killed you long ago."
+  },
+  {
+   "id": "EVENT125:1515",
+   "indent": [
+    true
+   ],
+   "en": "......I wonder."
+  },
+  {
+   "id": "EVENT125:153A",
+   "indent": [
+    true
+   ],
+   "en": "If you wanted to beat me, you could do it right now."
+  },
+  {
+   "id": "EVENT125:156C",
+   "indent": [
+    true
+   ],
+   "en": "......That's true."
+  },
+  {
+   "id": "EVENT125:15A3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We must settle this.\nAnd right now, you're able to."
+  },
+  {
+   "id": "EVENT125:15E6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......We'll settle it someday.\nBut not now......"
+  },
+  {
+   "id": "EVENT125:1623",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We'll settle it someday... is that it?\n.........Very well."
+  },
+  {
+   "id": "EVENT125:16B1",
+   "indent": [
+    true
+   ],
+   "en": "...Fyana."
+  },
+  {
+   "id": "EVENT125:16D8",
+   "indent": [
+    true
+   ],
+   "en": "Chirico..."
+  },
+  {
+   "id": "EVENT125:16F7",
+   "indent": [
+    true
+   ],
+   "en": "It seems you and I can only fight and die."
+  },
+  {
+   "id": "EVENT125:172D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Forgive me, Chirico.\nI'll never leave you again..."
+  },
+  {
+   "id": "EVENT125:175E",
+   "indent": [
+    true
+   ],
+   "en": "Will you fight and die with me...?"
+  },
+  {
+   "id": "EVENT125:1790",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No. I'll live.\nAs long as I'm with you, I'll fight on and live."
+  },
+  {
+   "id": "EVENT125:183B",
+   "indent": [
+    true
+   ],
+   "en": "How does it look, Doctor...?"
+  },
+  {
+   "id": "EVENT125:186B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hmmm, so it's called \"Jijirium\"...?\nWhat a peculiar mineral..."
+  },
+  {
+   "id": "EVENT125:18B8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So this \"Jijirium\"\nis something a PS can't do without..."
+  },
+  {
+   "id": "EVENT125:18FD",
+   "indent": [
+    true
+   ],
+   "en": "...Can anything be done?"
+  },
+  {
+   "id": "EVENT125:1920",
+   "indent": [
+    true
+   ],
+   "en": "On my own, I can't really say......"
+  },
+  {
+   "id": "EVENT125:195D",
+   "indent": [
+    true
+   ],
+   "en": "Am I even worth keeping alive?"
+  },
+  {
+   "id": "EVENT125:19A1",
+   "indent": [
+    true
+   ],
+   "en": "Stop it..."
+  },
+  {
+   "id": "EVENT125:19CA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm a PS...\nI can never go back to being a normal human."
+  },
+  {
+   "id": "EVENT125:1A0B",
+   "indent": [
+    true
+   ],
+   "en": "...That hasn't been decided yet."
+  },
+  {
+   "id": "EVENT125:1A38",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's right...!\nNothing's been decided yet."
+  },
+  {
+   "id": "EVENT125:1AB4",
+   "indent": [
+    true
+   ],
+   "en": "You're......"
+  },
+  {
+   "id": "EVENT125:1AE1",
+   "indent": [
+    true
+   ],
+   "en": "I told you before, didn't I...?"
+  },
+  {
+   "id": "EVENT125:1AFD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Even if there's nothing exactly the same,\nthere's something nearly identical\nright here on Earth too...!"
+  },
+  {
+   "id": "EVENT125:1B4E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That's right.\nWhat's more, we've got top scientists\nand mechanics all gathered right here!"
+  },
+  {
+   "id": "EVENT125:1BAB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...And while I'm at it,\nI'll soup up that machine of yours, too!"
+  },
+  {
+   "id": "EVENT125:1BF0",
+   "indent": [
+    true
+   ],
+   "en": "Thank you very much."
+  },
+  {
+   "id": "EVENT125:1C1E",
+   "indent": [
+    true
+   ],
+   "en": "...Looks like I owe you one."
+  },
+  {
+   "id": "EVENT125:1C56",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Aw, don't sweat it!\nI've got rare mecha from another dimension\nhere, and I'm just itching with curiosity!"
+  },
+  {
+   "id": "EVENT125:1CAB",
+   "indent": [
+    true
+   ],
+   "en": "......I see."
+  },
+  {
+   "id": "EVENT125:1CD0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Good for you, Chirico.\nAnd......"
+  },
+  {
+   "id": "EVENT125:1D02",
+   "indent": [
+    true
+   ],
+   "en": "Welcome aboard, Fyana!"
+  },
+  {
+   "id": "EVENT125:1D32",
+   "indent": [
+    true
+   ],
+   "en": "......Thank you."
+  }
+ ]
+}

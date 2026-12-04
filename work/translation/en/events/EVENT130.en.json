@@ -1,0 +1,416 @@
+{
+ "file": "EVENT130.EVD",
+ "rows": [
+  {
+   "id": "EVENT130:005C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There it is!\nOver here...!"
+  },
+  {
+   "id": "EVENT130:00A0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Careful!\n...That thing's in league with the monsters!\nNo telling what kind of weird tricks it'll pull!"
+  },
+  {
+   "id": "EVENT130:011D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You dare call a Brave of storied Legendra\na \"monster\"...?!\nHow unreasonable these people are!"
+  },
+  {
+   "id": "EVENT130:018A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I-it talked...?!\nI knew it! This robot's with the guerrillas too!"
+  },
+  {
+   "id": "EVENT130:0299",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Multiple Federation Combat Armors confirmed\nin the desert zone ahead!\nThey appear to be engaged in combat...!"
+  },
+  {
+   "id": "EVENT130:0334",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Multiple Federation Combat Armors confirmed\nin the desert zone ahead!\nThey appear to be engaged in combat...!",
+   "note": "Same line as Hiromi's 0299 (branch); kept identical word for word."
+  },
+  {
+   "id": "EVENT130:0396",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The Federation forces...?!\nAre they moving in to crush the guerrillas?"
+  },
+  {
+   "id": "EVENT130:03E1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Nope, nope!\nThe Federation isn't fighting the guerrillas.\nLet's see, in their words, it'd be a \"monster\"...?"
+  },
+  {
+   "id": "EVENT130:045A",
+   "indent": [
+    true
+   ],
+   "en": "A monster...?"
+  },
+  {
+   "id": "EVENT130:0489",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A gleaming silver body!\nA golden cross sparkling on its chest!\nIts finisher is \"God Finish\"... ring a bell?"
+  },
+  {
+   "id": "EVENT130:04FA",
+   "indent": [
+    true
+   ],
+   "en": "......It can't be!"
+  },
+  {
+   "id": "EVENT130:06FE",
+   "indent": [
+    true
+   ],
+   "en": "It's God Silverion!"
+  },
+  {
+   "id": "EVENT130:0765",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......That voice!\nIt truly is you, my masters...!",
+   "note": "review: proofread: 'It truly is my masters' ungrammatical."
+  },
+  {
+   "id": "EVENT130:087F",
+   "indent": [
+    true
+   ],
+   "en": "You bet!"
+  },
+  {
+   "id": "EVENT130:08A6",
+   "indent": [
+    true
+   ],
+   "en": "Long time no see, God Silverion!"
+  },
+  {
+   "id": "EVENT130:08E1",
+   "indent": [
+    true
+   ],
+   "en": "We're so glad you're safe!"
+  },
+  {
+   "id": "EVENT130:0908",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hang in there!\nDran and the others just launched!"
+  },
+  {
+   "id": "EVENT130:0993",
+   "indent": [
+    true
+   ],
+   "en": "Dran and the others...?"
+  },
+  {
+   "id": "EVENT130:09E2",
+   "indent": [
+    true
+   ],
+   "en": "Golden Swordsman Dran!"
+  },
+  {
+   "id": "EVENT130:0A2E",
+   "indent": [
+    true
+   ],
+   "en": "Steel Armament! Advenger!"
+  },
+  {
+   "id": "EVENT130:0A84",
+   "indent": [
+    true
+   ],
+   "en": "Golden Ninja Sorakage! At your service...!"
+  },
+  {
+   "id": "EVENT130:0AE2",
+   "indent": [
+    true
+   ],
+   "en": "Golden Beast Combination! Leon Kaiser!"
+  },
+  {
+   "id": "EVENT130:0B41",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The sea of space is MY sea.\nPirate battleship! Captain Shark!"
+  },
+  {
+   "id": "EVENT130:0B95",
+   "indent": [
+    true
+   ],
+   "en": "...So you all made it through safely!"
+  },
+  {
+   "id": "EVENT130:0BD3",
+   "indent": [
+    true
+   ],
+   "en": "Indeed...!"
+  },
+  {
+   "id": "EVENT130:0BF5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "God Silverion!\nYou are the very last of us to arrive...!"
+  },
+  {
+   "id": "EVENT130:0C40",
+   "indent": [
+    true
+   ],
+   "en": "With this, the Braves of Legendra\nstand assembled, one and all!"
+  },
+  {
+   "id": "EVENT130:0D11",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "All units on standby.\nReady to launch at any time...!"
+  },
+  {
+   "id": "EVENT130:0D65",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "All units on standby... aaand done!\nWe're good to launch anytime~!"
+  },
+  {
+   "id": "EVENT130:0DAE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Alriiight!\nEverybody, let's start the battle...!"
+  },
+  {
+   "id": "EVENT130:0DEB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We're paying them back in full\nfor every bit they hurt God Silverion!"
+  },
+  {
+   "id": "EVENT130:0E36",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But be careful!\nIf God Silverion gets wrecked,\nour whole rescue operation will be a failure!"
+  },
+  {
+   "id": "EVENT130:10DD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Everyone, you understand, right?\nI won't tolerate failure...!",
+   "note": "review: editorial: 'Everyone, you all' redundant."
+  },
+  {
+   "id": "EVENT130:114A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh no!\nGod Silverion...!"
+  },
+  {
+   "id": "EVENT130:1177",
+   "indent": [
+    true
+   ],
+   "en": "Forgive me, my masters......!"
+  },
+  {
+   "id": "EVENT130:1242",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Okay, check complete!\nYour body's damaged in a few places,\nbut none of it's serious, so you can relax."
+  },
+  {
+   "id": "EVENT130:12A5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You \"Braves of Legendra\" can heal\nyourselves, just like us...\nScratches like these will vanish in no time."
+  },
+  {
+   "id": "EVENT130:1316",
+   "indent": [
+    true
+   ],
+   "en": "......I see. Thank you."
+  },
+  {
+   "id": "EVENT130:134E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Listen up, God Silverion.\nYou probably don't know this, but something\nhuge is happening on \"Earth\"!"
+  },
+  {
+   "id": "EVENT130:13B0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right.\n\"Earth\" got split up into pieces...\nand worlds from separate dimensions became one."
+  },
+  {
+   "id": "EVENT130:1411",
+   "indent": [
+    true
+   ],
+   "en": "Masters..."
+  },
+  {
+   "id": "EVENT130:1478",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, there's more!\nDon't go getting shocked over that!"
+  },
+  {
+   "id": "EVENT130:14C6",
+   "indent": [
+    true
+   ],
+   "en": "Dran here, y'see.......",
+   "note": "review: proofread: ellipsis length (………… + 。 = 6 dots + period)."
+  },
+  {
+   "id": "EVENT130:1514",
+   "indent": [
+    true
+   ],
+   "en": "Takuya...?"
+  },
+  {
+   "id": "EVENT130:153E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "While he was separated from us,\nhe went and got himself married,\nand on top of that, he's got FOUR kids!",
+   "note": "The marriage/kids come from Doza's illusion (EVENT025); the boys are teasing Dran, hence his embarrassed reaction."
+  },
+  {
+   "id": "EVENT130:159F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Wh-what?! Is that true?!\nMy masters...!"
+  },
+  {
+   "id": "EVENT130:15DD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah, it's true.\nDran's become Papa Dran."
+  },
+  {
+   "id": "EVENT130:1624",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "He's got a beautiful wife named \"Maria,\"\nthree boys who look just like Dran,\nand one cute little girl.",
+   "note": "review: proofread: comma inside the closing quote."
+  },
+  {
+   "id": "EVENT130:1689",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...M-masters!\nAbout that......!",
+   "note": "review: proofread: ellipsis length (………… = 6 dots)."
+  },
+  {
+   "id": "EVENT130:16C3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I see.\nSo Dran has finally become a papa.\nCongratulations, Papa Dran!"
+  },
+  {
+   "id": "EVENT130:1716",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Y-yes.\nThank you.......",
+   "note": "review: proofread: ellipsis length (………… + 。 = 6 dots + period)."
+  }
+ ]
+}

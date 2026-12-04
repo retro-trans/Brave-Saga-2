@@ -1,0 +1,806 @@
+{
+ "file": "EVENT137.EVD",
+ "rows": [
+  {
+   "id": "EVENT137:0067",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Hey,\nlet's get this done fast, before anybody shows up."
+  },
+  {
+   "id": "EVENT137:00C5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "B-but...\n......Is this really okay?\nSetting fire to a hospital in a neutral zone..."
+  },
+  {
+   "id": "EVENT137:013D",
+   "indent": [
+    true
+   ],
+   "en": "What are you talking about?!"
+  },
+  {
+   "id": "EVENT137:015E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You know as well as I do\nthat this field hospital's turned into\na hideout for the guerrillas...right?"
+  },
+  {
+   "id": "EVENT137:01BB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah, I know, but... when\nI think there's sick and injured people in there..."
+  },
+  {
+   "id": "EVENT137:0207",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Listen up.\nWe ain't the ones setting this hospital on fire.\nIt's that Fang of the Sun bunch..."
+  },
+  {
+   "id": "EVENT137:0284",
+   "indent": [
+    true
+   ],
+   "en": "Them...?"
+  },
+  {
+   "id": "EVENT137:02B2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yeah, that's right.\nThe only ones who'd pull something like\nsetting a hospital on fire are them...!"
+  },
+  {
+   "id": "EVENT137:02FA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Only a pack of terrorists like them,\nthe ones who won't accept the ceasefire...\nGot it?"
+  },
+  {
+   "id": "EVENT137:034F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Y-yeah, you're right.\nWe ain't the ones setting this place on fire.\nIt's those Fang of the Sun guys...!"
+  },
+  {
+   "id": "EVENT137:03AF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now, since that's settled,\nlet's hurry up and get it over with."
+  },
+  {
+   "id": "EVENT137:03F4",
+   "indent": [
+    true
+   ],
+   "en": "Y-yeah..."
+  },
+  {
+   "id": "EVENT137:04C5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This is bad!\nA fire's broken out around the field hospital...!\nThey're fighting it, but the blaze is too strong!"
+  },
+  {
+   "id": "EVENT137:0538",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "How awful...!\nThere are badly hurt and sick people in there!\nHow are they supposed to evacuate?!"
+  },
+  {
+   "id": "EVENT137:0597",
+   "indent": [
+    true
+   ],
+   "en": "Sending backup's our only option!"
+  },
+  {
+   "id": "EVENT137:05CB",
+   "indent": [
+    true
+   ],
+   "en": "Right!"
+  },
+  {
+   "id": "EVENT137:05ED",
+   "indent": [
+    true
+   ],
+   "en": "I will go!"
+  },
+  {
+   "id": "EVENT137:0657",
+   "indent": [
+    true
+   ],
+   "en": "I'm counting on you, Guardion!"
+  },
+  {
+   "id": "EVENT137:06EB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Why'd you set the fire so far away from it?!\nOur orders were to \"burn down\nthe whole building,\" weren't they...!"
+  },
+  {
+   "id": "EVENT137:0748",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "B-but...!\nI just can't set a hospital on fire.\n...That was as far as I could go!"
+  },
+  {
+   "id": "EVENT137:07A3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Eh, whatever...\nThe way it's spreading, it's only a matter of time."
+  },
+  {
+   "id": "EVENT137:07F4",
+   "indent": [
+    true
+   ],
+   "en": "I won't let that happen...!"
+  },
+  {
+   "id": "EVENT137:082A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Eek...!\nTh-the robot's talking...!"
+  },
+  {
+   "id": "EVENT137:0860",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Perfect timing!\nBurn this thing up right along with it!"
+  },
+  {
+   "id": "EVENT137:08A4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I came here to put out the fire!\nI have no intention of fighting you...!"
+  },
+  {
+   "id": "EVENT137:08E6",
+   "indent": [
+    true
+   ],
+   "en": "You might not, but we sure do!"
+  },
+  {
+   "id": "EVENT137:092E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Setting fire to a field hospital...\nAre you people even human?!"
+  },
+  {
+   "id": "EVENT137:096F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hee hee hee hee...!\nWe ain't the ones who set the hospital on fire.\nIt was that Fang of the Sun bunch!"
+  },
+  {
+   "id": "EVENT137:09CC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What nonsense...!\nWe of the Fang of the Sun would never\ndo anything so despicable!"
+  },
+  {
+   "id": "EVENT137:0A12",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\"Fang of the Sun,\" my foot...!\nYou're just a pack of terrorists\nwho won't accept the ceasefire!"
+  },
+  {
+   "id": "EVENT137:0A62",
+   "indent": [
+    true
+   ],
+   "en": "What did you say?!"
+  },
+  {
+   "id": "EVENT137:0AE5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ngh...!\nI don't have time to be fighting right now...!"
+  },
+  {
+   "id": "EVENT137:0B1E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Geez...\nHaving trouble with enemies like these? Pathetic."
+  },
+  {
+   "id": "EVENT137:0B73",
+   "indent": [
+    true
+   ],
+   "en": "That voice...!"
+  },
+  {
+   "id": "EVENT137:0B8C",
+   "indent": [
+    true
+   ],
+   "en": "You came to help, Guard Wing!"
+  },
+  {
+   "id": "EVENT137:0BBD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What're you dawdling for?!\nJust clean up these guys in a flash, why don't ya!"
+  },
+  {
+   "id": "EVENT137:0C03",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I can't do that!\nPutting out the fire is the top priority...!"
+  },
+  {
+   "id": "EVENT137:0C4D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Jeez, what a pain!\nThen just call for backup, why don't ya?!"
+  },
+  {
+   "id": "EVENT137:0C85",
+   "indent": [
+    true
+   ],
+   "en": "This is Guard Wing of the Space Guard!"
+  },
+  {
+   "id": "EVENT137:0D17",
+   "indent": [
+    true
+   ],
+   "en": "Guard Wing...!"
+  },
+  {
+   "id": "EVENT137:0D34",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It's embarrassing to say this\nas a fellow Space Guard member, but...\nGuardion can't put this fire out alone!"
+  },
+  {
+   "id": "EVENT137:0D8C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Can you send a few more guys\nwho can fight fires?!\n...And don't you hold back on me!"
+  },
+  {
+   "id": "EVENT137:0DFF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I know that without you telling me!\n...Ugh, who does this guy think he is!\nWhat a ruuude attitude~!"
+  },
+  {
+   "id": "EVENT137:0E57",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Don't get so worked up, Long-Long!\nGuard Wing may talk rough,\nbut he's a good guy!"
+  },
+  {
+   "id": "EVENT137:0EAE",
+   "indent": [
+    true
+   ],
+   "en": "Whaaat! Buuut~!"
+  },
+  {
+   "id": "EVENT137:0ED0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Sorry for talkin' rough...!\nSave the chitchat for later\nand send that backup already!"
+  },
+  {
+   "id": "EVENT137:0F4C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Ugh!\nHow did a foul-mouthed guy like thiiis\never get into the Space Guard?"
+  },
+  {
+   "id": "EVENT137:0F9B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Anyway...!\nLet's send in backup before he yells at us again!"
+  },
+  {
+   "id": "EVENT137:0FE2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Everyone, move out...!\nDuke, Guard Diver,\nplease back up Guardion...!"
+  },
+  {
+   "id": "EVENT137:1026",
+   "indent": [
+    true
+   ],
+   "en": "Firefighting duty, then."
+  },
+  {
+   "id": "EVENT137:104B",
+   "indent": [
+    true
+   ],
+   "en": "Roger...!"
+  },
+  {
+   "id": "EVENT137:10A6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Oh, right!\nWe'd better hurry, or a certain hothead\nis going to yell at us!"
+  },
+  {
+   "id": "EVENT137:11E8",
+   "indent": [
+    true
+   ],
+   "en": "You guys are late...!"
+  },
+  {
+   "id": "EVENT137:120F",
+   "indent": [
+    true
+   ],
+   "en": "S-sorry!"
+  },
+  {
+   "id": "EVENT137:1233",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We'll take care of the Federation troops!\nYou focus on putting out the fire...!"
+  },
+  {
+   "id": "EVENT137:1280",
+   "indent": [
+    true
+   ],
+   "en": "Roger...!"
+  },
+  {
+   "id": "EVENT137:1304",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, everyone......"
+  },
+  {
+   "id": "EVENT137:132C",
+   "indent": [
+    true
+   ],
+   "en": "Blast it...!"
+  },
+  {
+   "id": "EVENT137:1351",
+   "indent": [
+    true
+   ],
+   "en": "Retreating for now!"
+  },
+  {
+   "id": "EVENT137:137D",
+   "indent": [
+    true
+   ],
+   "en": "...Forgive me, Lady!"
+  },
+  {
+   "id": "EVENT137:13AA",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry...!"
+  },
+  {
+   "id": "EVENT137:13CE",
+   "indent": [
+    true
+   ],
+   "en": "Sorry...!"
+  },
+  {
+   "id": "EVENT137:13EE",
+   "indent": [
+    true
+   ],
+   "en": "Ngh! ...I'm sorry, everyone!"
+  },
+  {
+   "id": "EVENT137:141F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "All right...!\nNow all that's left is putting out the fire!"
+  },
+  {
+   "id": "EVENT137:1459",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Tch...!\nSo the operation failed...!"
+  },
+  {
+   "id": "EVENT137:1539",
+   "indent": [
+    true
+   ],
+   "en": "Look! Look at this land as it is now!"
+  },
+  {
+   "id": "EVENT137:1558",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Deloyer, the place we risked our lives to win,\nhas ended up in this sorry state!\nThere's only one sun left in the sky!"
+  },
+  {
+   "id": "EVENT137:15F3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......But you know what?\nEven so, Crinn is still out there\nfighting for our sake."
+  },
+  {
+   "id": "EVENT137:162A",
+   "indent": [
+    true
+   ],
+   "en": "So he can take back our Deloyer!"
+  },
+  {
+   "id": "EVENT137:167A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Everybody in this hospital, guerrilla or Federation,\nrisked their life for the \"future Deloyer\"\nthey believed in.",
+   "note": "Listener of Rocky's speech (65-71) not shown on screen; kept addressed to an unnamed 'you'. 'their life' used as singular they for mixed guerrilla/Federation patients."
+  },
+  {
+   "id": "EVENT137:16D6",
+   "indent": [
+    true
+   ],
+   "en": "...Ain't that right?"
+  },
+  {
+   "id": "EVENT137:1708",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Right now, Earthling or Deloyeran, it's all the same.\nWe're just bleeding for what we think is right.\n...We haven't changed one bit."
+  },
+  {
+   "id": "EVENT137:17B7",
+   "indent": [
+    true
+   ],
+   "en": "All right, we're here!"
+  },
+  {
+   "id": "EVENT137:17D9",
+   "indent": [
+    true
+   ],
+   "en": "Thanks, Guard Wing!"
+  },
+  {
+   "id": "EVENT137:17FD",
+   "indent": [
+    true
+   ],
+   "en": "Hurry up and get to your patients!"
+  },
+  {
+   "id": "EVENT137:1829",
+   "indent": [
+    true
+   ],
+   "en": "Right...!"
+  },
+  {
+   "id": "EVENT137:187A",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry you had to come all this way..."
+  },
+  {
+   "id": "EVENT137:18AF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Not at all. It's only natural for a doctor.\n...Now, please take me to the patients."
+  },
+  {
+   "id": "EVENT137:1900",
+   "indent": [
+    true
+   ],
+   "en": "We're in your hands."
+  },
+  {
+   "id": "EVENT137:192C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, it's okay!\nI'll take her!"
+  },
+  {
+   "id": "EVENT137:195E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "C'mon, Dr. Yoshiko!\nThis way, this way...!"
+  },
+  {
+   "id": "EVENT137:1A04",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...This time,\nfighting the Federation forces after so long,\nI remembered something."
+  },
+  {
+   "id": "EVENT137:1A44",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...We were fighting the Federation forces\nfor Deloyer's independence.\nYeah... it was humans fighting humans."
+  },
+  {
+   "id": "EVENT137:1AA5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Back then, I never even imagined\nwe'd be fighting monsters like we are now."
+  },
+  {
+   "id": "EVENT137:1ADE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "But every time I fight those things, I wonder...\nIs this really okay?"
+  },
+  {
+   "id": "EVENT137:1B25",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Is it because this battle has drifted so far\nfrom what started it, the war for independence?"
+  },
+  {
+   "id": "EVENT137:1B7F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's not it.\nWhoever the enemy is, a fight is life or death.\nThere's no room to think about hard questions."
+  },
+  {
+   "id": "EVENT137:1BC7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "But unlike the monsters,\nthere were people inside the Combat Armors."
+  },
+  {
+   "id": "EVENT137:1BFB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Sometimes I agonized after taking one down,\nsometimes a relentless enemy scared me.\nI was even overwhelmed by how some of them lived."
+  },
+  {
+   "id": "EVENT137:1C65",
+   "indent": [
+    true
+   ],
+   "en": "Then............"
+  },
+  {
+   "id": "EVENT137:1C8B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Duke, because they're monsters...\nbecause they're not human...\nI don't have to hesitate when I take them down."
+  },
+  {
+   "id": "EVENT137:1CCF",
+   "indent": [
+    true
+   ],
+   "en": "...Is that really okay?"
+  },
+  {
+   "id": "EVENT137:1CF7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I don't mind fighting in itself.\nHowever it came about, it's what I chose..."
+  },
+  {
+   "id": "EVENT137:1D36",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "But being able to pull the trigger without agonizing...\nis that really right?"
+  },
+  {
+   "id": "EVENT137:1D83",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......I believe\nthat I have a heart, the same as a human.\nBut in truth, as you can see, I am a robot."
+  },
+  {
+   "id": "EVENT137:1DD1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That is why... whether the enemy is human or robot,\nmy conscience sometimes aches."
+  },
+  {
+   "id": "EVENT137:1E08",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A near-human heart, and a body that is pure robot.\nAs long as I am made of these two things,\nI will go on agonizing."
+  },
+  {
+   "id": "EVENT137:1E70",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...But I believe that is as it should be.\nEven without an answer, is it not by agonizing\nthat my heart goes on being preserved?"
+  },
+  {
+   "id": "EVENT137:1ECA",
+   "indent": [
+    true
+   ],
+   "en": "...That is what I think."
+  },
+  {
+   "id": "EVENT137:1EF2",
+   "indent": [
+    true
+   ],
+   "en": "...Thank you, Duke."
+  },
+  {
+   "id": "EVENT137:1F10",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "From here on,\nI don't know how this fight will turn out,\nbut I've shaken off some of my doubts."
+  }
+ ]
+}

@@ -1,0 +1,1539 @@
+{
+ "file": "EVENT034.EVD",
+ "rows": [
+  {
+   "id": "EVENT034:0055",
+   "indent": [
+    true
+   ],
+   "en": "You called for me, Master Seed...?"
+  },
+  {
+   "id": "EVENT034:00C0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Butcho,\nhave you finished disposing of the \"Braves\"...?"
+  },
+  {
+   "id": "EVENT034:00F6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Y-yes, well...\nThe thing is, um... I haven't yet......"
+  },
+  {
+   "id": "EVENT034:012C",
+   "indent": [
+    true
+   ],
+   "en": "That simply won't do..."
+  },
+  {
+   "id": "EVENT034:0143",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Butcho,\nI gave you this island trusting in your wish\nto build a peaceful paradise free of strife."
+  },
+  {
+   "id": "EVENT034:0197",
+   "indent": [
+    true
+   ],
+   "en": "......Y-yes."
+  },
+  {
+   "id": "EVENT034:01BA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Strife has been brought here, and this island\nhas been defiled. ...It can no longer be called\na paradise. I must consider erasing it entirely...",
+   "note": "Three Japanese lines re-flowed across 3 English lines to fit; meaning complete."
+  },
+  {
+   "id": "EVENT034:021D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Erasing...?!\nS-Seed...!\nYa mean you're gonna wipe out my island?!"
+  },
+  {
+   "id": "EVENT034:0264",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Your island...?\nThe moment strife was brought into this paradise,\nyou lost any right to be its king!"
+  },
+  {
+   "id": "EVENT034:02AF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...In other words,\nthis island is not yours."
+  },
+  {
+   "id": "EVENT034:02EB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It don't gotta be mine, that's fine by me!\n...So the erasin' the island part, at least...\ncould ya please spare me that?!"
+  },
+  {
+   "id": "EVENT034:0339",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "There's lives precious to me livin' on this island!\nMy cute Armored Beasts, my loyal underlings...\nAnd... the goddess who puts her trust in me."
+  },
+  {
+   "id": "EVENT034:039E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Every one of 'em is a precious friend\nof mine, livin' in the same universe!\nI'm beggin' ya, won't ya please reconsider?!"
+  },
+  {
+   "id": "EVENT034:03FE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Very well. In answer to your passion,\nI shall give you one more chance."
+  },
+  {
+   "id": "EVENT034:0443",
+   "indent": [
+    true
+   ],
+   "en": "A-as you wiiiish!"
+  },
+  {
+   "id": "EVENT034:0466",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Understand...?\nThis is your last chance."
+  },
+  {
+   "id": "EVENT034:04CF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Reckon it's 'bout time\nI steeled myself for what's comin'......"
+  },
+  {
+   "id": "EVENT034:051D",
+   "indent": [
+    true
+   ],
+   "en": "Is something the matter, Your Majesty...?"
+  },
+  {
+   "id": "EVENT034:054F",
+   "indent": [
+    true
+   ],
+   "en": "Claudia dear......"
+  },
+  {
+   "id": "EVENT034:0630",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Claudia dear,\nI love this paradise..."
+  },
+  {
+   "id": "EVENT034:0678",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I love it here too.\nAfter all, it's Your Majesty's...\ndream paradise."
+  },
+  {
+   "id": "EVENT034:06B9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Makin' a paradise like this was my dream for years...\nTo live surrounded by Armored Beasts,\nin a paradise all my own..."
+  },
+  {
+   "id": "EVENT034:0722",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "How wonderful that your dream came true~\nYou're a happy man, Your Majesty."
+  },
+  {
+   "id": "EVENT034:075E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That's right,\nI oughta be a happy man.\nSo... why am I so lonely, huh?"
+  },
+  {
+   "id": "EVENT034:07B1",
+   "indent": [
+    true
+   ],
+   "en": "Your Majesty...?"
+  },
+  {
+   "id": "EVENT034:07D0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Claudia dear,\nI tell ya...\nmaybe somebody's been toyin' with me."
+  },
+  {
+   "id": "EVENT034:0815",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Like you said, Claudia dear...\nmaybe it's my punishment\nfor treatin' life like a toy..."
+  },
+  {
+   "id": "EVENT034:086D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Pull yourself together!\nYour Majesty, you said you would protect me...\nand this paradise, did you not?!"
+  },
+  {
+   "id": "EVENT034:08BA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If you're this fainthearted, forget us...\nyou won't even be able to protect\nyour own life, Your Majesty!"
+  },
+  {
+   "id": "EVENT034:0906",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Protectin' my paradise and the ones I love\nis only natural for a king......{F6}right..."
+  },
+  {
+   "id": "EVENT034:094C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "To these little guys, I'm their maker and their god.\nA parent can't go abandonin' their kids,\nand if their god forsakes 'em, they're done for!"
+  },
+  {
+   "id": "EVENT034:09C9",
+   "indent": [
+    true
+   ],
+   "en": "Your Majesty...!"
+  },
+  {
+   "id": "EVENT034:09F5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No need to worry!\nOnce I show what I can really do,\nthem Braves'll go down like nothin'!"
+  },
+  {
+   "id": "EVENT034:0A3D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Claudia dear... I'm gonna give it my all!\nI'll protect this island and you, Claudia dear,\nyou just watch me!"
+  },
+  {
+   "id": "EVENT034:0A9C",
+   "indent": [
+    true
+   ],
+   "en": "Yes...!"
+  },
+  {
+   "id": "EVENT034:0ADB",
+   "indent": [
+    true
+   ],
+   "en": "Walter! Are you there?!"
+  },
+  {
+   "id": "EVENT034:0B1E",
+   "indent": [
+    true
+   ],
+   "en": "You summoned me, Great King...!"
+  },
+  {
+   "id": "EVENT034:0B51",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We shall now launch an all-out attack on the Braves.\nWe will banish them from this paradise!"
+  },
+  {
+   "id": "EVENT034:0BA0",
+   "indent": [
+    true
+   ],
+   "en": "Yes, sire...!"
+  },
+  {
+   "id": "EVENT034:0BC3",
+   "indent": [
+    true
+   ],
+   "en": "This will be...{F6}the final battle."
+  },
+  {
+   "id": "EVENT034:0C76",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...All right, everything's ready!\nLet's get this started!"
+  },
+  {
+   "id": "EVENT034:0CBF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'll explain the training exercise.\n...Not that there's much to it."
+  },
+  {
+   "id": "EVENT034:0CF5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Lock on to the targets and destroy them!\nNote: all targets will be using live ammo.\n......That is all!"
+  },
+  {
+   "id": "EVENT034:0D42",
+   "indent": [
+    true
+   ],
+   "en": "Any questions...?"
+  },
+  {
+   "id": "EVENT034:0D68",
+   "indent": [
+    true
+   ],
+   "en": "None in particular!",
+   "note": "ChoRyuJin's formal reply to Manami; kept terse."
+  },
+  {
+   "id": "EVENT034:0D85",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Got it?\nIf you slack off just 'cause it's training,\nyou're gonna get hurt!"
+  },
+  {
+   "id": "EVENT034:0E3E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "GaoGaiGar!\nFalling back for now...!"
+  },
+  {
+   "id": "EVENT034:0E78",
+   "indent": [
+    true
+   ],
+   "en": "...I'm sorry, Captain!"
+  },
+  {
+   "id": "EVENT034:0EA6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Directive priority No. 2!\nPer \"self-defense\", I will now retreat!"
+  },
+  {
+   "id": "EVENT034:0EF7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Directive priority No. 2!\nPer \"self-defense\", I'm retreating!",
+   "note": "review: editorial: repeated retreat quote aligned with EVENT033:36EC"
+  },
+  {
+   "id": "EVENT034:0F59",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey, that's it already?\nHow pathetic...!\nAnd you call yourselves Braves...?!"
+  },
+  {
+   "id": "EVENT034:0F97",
+   "indent": [
+    true
+   ],
+   "en": "......I have no excuse."
+  },
+  {
+   "id": "EVENT034:0FE1",
+   "speaker": "",
+   "indent": [],
+   "en": "The numbers don't match.",
+   "head": true
+  },
+  {
+   "id": "EVENT034:0FF7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Way to go!\nEveryone else should really follow your lead!"
+  },
+  {
+   "id": "EVENT034:1032",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Way to go!\nThat's a pretty good score!\nNext time, aim for everyone surviving!"
+  },
+  {
+   "id": "EVENT034:107A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's a so-so score...\nbut if you're gonna call yourselves Braves,\nI'd like to see you try a little harder."
+  },
+  {
+   "id": "EVENT034:10CE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Skimming the ground, but just barely safe!\nWatching you had me on the edge of my seat.\nGo hone your skills some more!"
+  },
+  {
+   "id": "EVENT034:1120",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That concludes\nthe field training..."
+  },
+  {
+   "id": "EVENT034:118D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What's wrong, Seiji?\nYou seem kinda down..."
+  },
+  {
+   "id": "EVENT034:11C7",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, there's just something bugging me."
+  },
+  {
+   "id": "EVENT034:11F4",
+   "indent": [
+    true
+   ],
+   "en": "Something bugging you...? Like what?"
+  },
+  {
+   "id": "EVENT034:1222",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...The other day, remember the enemies\nthat showed up with Walter?"
+  },
+  {
+   "id": "EVENT034:126B",
+   "indent": [
+    true
+   ],
+   "en": "Those plant-looking things?\nThere were about eight of 'em...?"
+  },
+  {
+   "id": "EVENT034:12A5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yeah.\nThose were...{F6}definitely Butcho's Armored Beasts."
+  },
+  {
+   "id": "EVENT034:12F4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Butcho...{F6}you mean\nDe Butcho, who worked for Orbos?!"
+  },
+  {
+   "id": "EVENT034:1335",
+   "indent": [
+    true
+   ],
+   "en": "Yeah."
+  },
+  {
+   "id": "EVENT034:1356",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "When the last war ended,\ndidn't you guys make peace\nwith Butcho and Lady Pinky?"
+  },
+  {
+   "id": "EVENT034:13A6",
+   "indent": [
+    true
+   ],
+   "en": "We really did make up...!"
+  },
+  {
+   "id": "EVENT034:13C9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Me...{F6}and them, too...\nwe all should've learned from Hotaru\nhow precious life is."
+  },
+  {
+   "id": "EVENT034:1401",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That we're all\nfriends living in the same universe...!{F6}\n...And yet, that Butcho!"
+  },
+  {
+   "id": "EVENT034:1443",
+   "indent": [
+    true
+   ],
+   "en": "What the heck is he doing in a place like this?!",
+   "note": "Seiji's line about Butcho (male): 'he' is Butcho; no pronoun for Seiji."
+  },
+  {
+   "id": "EVENT034:1474",
+   "indent": [
+    true
+   ],
+   "en": "Who knows......"
+  },
+  {
+   "id": "EVENT034:149A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Maybe, just like Walter,\nhe's being controlled by somebody?"
+  },
+  {
+   "id": "EVENT034:14DA",
+   "indent": [
+    true
+   ],
+   "en": "Hmmm, maybe you're right..."
+  },
+  {
+   "id": "EVENT034:1558",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "All right...!\nThat's it for today's exercise.\nWell then......"
+  },
+  {
+   "id": "EVENT034:15D4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You Braves who trample my paradise...!\nAs the protector of this island,\nthe great King Butcho himself will take you on!"
+  },
+  {
+   "id": "EVENT034:1654",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Evil organization, \"Mekemeke Gang\"!\nAs a knight in service to the great King Butcho,\nI, Walter Walzac, shall be your opponent!"
+  },
+  {
+   "id": "EVENT034:16CA",
+   "indent": [
+    true
+   ],
+   "en": "So you've shown up again!"
+  },
+  {
+   "id": "EVENT034:16FE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So you're the ones who roughed up\nmy precious Flora...!\nFlora says it's time to return the favor!"
+  },
+  {
+   "id": "EVENT034:17EA",
+   "indent": [
+    true
+   ],
+   "en": "This is Guy...!"
+  },
+  {
+   "id": "EVENT034:18AD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh, here it comes...!\nEnemies have appeared at GGG's exercise site!\nThere are a lot of them, so hurry...!"
+  },
+  {
+   "id": "EVENT034:18FB",
+   "indent": [
+    true
+   ],
+   "en": "Roger!"
+  },
+  {
+   "id": "EVENT034:191F",
+   "indent": [
+    true
+   ],
+   "en": "Let's go! Baan...!"
+  },
+  {
+   "id": "EVENT034:1A0F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Butcho!\nWhy are you fighting us?!\nWe're all friends living in the same universe!"
+  },
+  {
+   "id": "EVENT034:1A6C",
+   "indent": [
+    true
+   ],
+   "en": "...Friends?"
+  },
+  {
+   "id": "EVENT034:1AA1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right...!\nYou should have learned that once, in battle!\nFrom a girl named Hotaru Sakurakoji...!"
+  },
+  {
+   "id": "EVENT034:1B09",
+   "indent": [
+    true
+   ],
+   "en": "Hotaru...?"
+  },
+  {
+   "id": "EVENT034:1B37",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I knew it.\nLooks like Butcho's being controlled\nby someone too."
+  },
+  {
+   "id": "EVENT034:1B73",
+   "indent": [
+    true
+   ],
+   "en": "Yeah."
+  },
+  {
+   "id": "EVENT034:1B8A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Even without Symmetrical Docking,\nyou two are strong enough.\nYou understand that, FuuRyu! RaiRyu!"
+  },
+  {
+   "id": "EVENT034:1BE5",
+   "indent": [
+    true
+   ],
+   "en": "On the pride of our homeland!"
+  },
+  {
+   "id": "EVENT034:1C0E",
+   "indent": [
+    true
+   ],
+   "en": "Roger!"
+  },
+  {
+   "id": "EVENT034:1C91",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Remember how precious life is,\nButcho...!"
+  },
+  {
+   "id": "EVENT034:1CCF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Remember how precious life is,\nButcho...!"
+  },
+  {
+   "id": "EVENT034:1D0D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The sea of space is MY sea!\nThe pirate battleship Captain Shark...\nthat's me!"
+  },
+  {
+   "id": "EVENT034:1D58",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Captain...!\nHogging the spotlight all to yourself\nis rather unfair, you know."
+  },
+  {
+   "id": "EVENT034:1D9C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Y-you think so?\nThen how 'bout it, Acting Captain?\nWanna have a go too?"
+  },
+  {
+   "id": "EVENT034:1DD5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Very well.\nUnlike Brother, I'm not\nvery good at this sort of thing, but..."
+  },
+  {
+   "id": "EVENT034:1E25",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whaddaya mean?!\nYou're totally raring to go...!"
+  },
+  {
+   "id": "EVENT034:1E5C",
+   "indent": [
+    true
+   ],
+   "en": "Evil youth, Walter!"
+  },
+  {
+   "id": "EVENT034:1E85",
+   "indent": [
+    true
+   ],
+   "en": "Evil...?",
+   "note": "review: editorial: echoes 1E5C's 'Evil'"
+  },
+  {
+   "id": "EVENT034:1EA0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yes!\nI am the hero of justice, sent by\nthe god of the great cosmos to set you right!"
+  },
+  {
+   "id": "EVENT034:1EED",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "None other than the space pirate...\nSerious Izak!"
+  },
+  {
+   "id": "EVENT034:1F2B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I don't know why, but I feel like someone\nelse just said my favorite line, and it's\nmaking me weeeirdly mad!"
+  },
+  {
+   "id": "EVENT034:1F90",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now, here we go!\nLet the fun showtime begin!"
+  },
+  {
+   "id": "EVENT034:200C",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT034:2031",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "GaoGaiGar!\nFalling back for now...!"
+  },
+  {
+   "id": "EVENT034:2063",
+   "indent": [
+    true
+   ],
+   "en": "...I'm sorry, Captain!"
+  },
+  {
+   "id": "EVENT034:2089",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Directive priority No. 2!\nPer \"self-defense\", I will now retreat!",
+   "note": "review: editorial: repeated retreat quote aligned with EVENT033:36A3"
+  },
+  {
+   "id": "EVENT034:20D2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Directive priority No. 2!\nPer \"self-defense\", I'm retreating!",
+   "note": "review: editorial: repeated retreat quote aligned with EVENT033:36EC"
+  },
+  {
+   "id": "EVENT034:211A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Curse youuu!\nYou'll pay for thiiis~~~!"
+  },
+  {
+   "id": "EVENT034:214C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ugh! This is as far as I can go...\n...Forgive me, Claudia dear."
+  },
+  {
+   "id": "EVENT034:2193",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Curse youuu!\nYou'll pay for thiiis~~~!",
+   "note": "[unified with EVENT032:12C4]"
+  },
+  {
+   "id": "EVENT034:2215",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Looks like\nthis one ended safely too."
+  },
+  {
+   "id": "EVENT034:2251",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...How dare you!\nI said let go of me...!"
+  },
+  {
+   "id": "EVENT034:229A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ah!\nHey! Get back here...!"
+  },
+  {
+   "id": "EVENT034:2322",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoo-hoo!\nFancy meeting a princess in a place like this!"
+  },
+  {
+   "id": "EVENT034:2377",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You're the ones who brought the robots\nthat were just fighting, aren't you...?\nYou've no idea how the King suffered for it!",
+   "note": "Third line compressed ('how much the King suffered because of you' -> 'how the King suffered for it') to fit width; meaning kept."
+  },
+  {
+   "id": "EVENT034:23D7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I beg you,\ntake your robots and leave this island!"
+  },
+  {
+   "id": "EVENT034:242D",
+   "indent": [
+    true
+   ],
+   "en": ".........Hmm?!"
+  },
+  {
+   "id": "EVENT034:246A",
+   "indent": [
+    true
+   ],
+   "en": "...Hey, what are you doing here?"
+  },
+  {
+   "id": "EVENT034:249E",
+   "indent": [
+    true
+   ],
+   "en": "Huh......?"
+  },
+  {
+   "id": "EVENT034:24C2",
+   "indent": [
+    true
+   ],
+   "en": "I looked all over for you, you know."
+  },
+  {
+   "id": "EVENT034:2503",
+   "indent": [
+    true
+   ],
+   "en": "......Big...{F6} Sister..."
+  },
+  {
+   "id": "EVENT034:253A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Is this young lady\nan acquaintance of yours, Manami?"
+  },
+  {
+   "id": "EVENT034:257E",
+   "indent": [
+    true
+   ],
+   "en": "Acquaintance? Why, this girl is our......"
+  },
+  {
+   "id": "EVENT034:25DB",
+   "indent": [
+    true
+   ],
+   "en": "What...?!"
+  },
+  {
+   "id": "EVENT034:2606",
+   "indent": [
+    true
+   ],
+   "en": "A-an earthquaaaake~!"
+  },
+  {
+   "id": "EVENT034:262F",
+   "indent": [
+    true
+   ],
+   "en": "Eeeeeek!"
+  },
+  {
+   "id": "EVENT034:268C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "An eye for an eye...\nA tooth for a tooth...\nSavage creatures for savage creatures..."
+  },
+  {
+   "id": "EVENT034:26CE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...So I thought,\nbut this plan was a failure...\nIt seems the task was too much for Butcho."
+  },
+  {
+   "id": "EVENT034:2714",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It can't be helped.\nI shall take matters into my own hands!"
+  },
+  {
+   "id": "EVENT034:2746",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Let me see... First,\nI'll destroy this island, defiled by strife.\nA paradise can always be built anew."
+  },
+  {
+   "id": "EVENT034:299C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Captain...!\nAt this rate, the damage\nwill spread across the whole island!"
+  },
+  {
+   "id": "EVENT034:29E8",
+   "indent": [
+    true
+   ],
+   "en": "Daaamn iiit!"
+  },
+  {
+   "id": "EVENT034:2B33",
+   "indent": [
+    true
+   ],
+   "en": "This is bad!"
+  },
+  {
+   "id": "EVENT034:2B63",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There's a small shelter further in.\nLet's get there for now......!"
+  },
+  {
+   "id": "EVENT034:2BE9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, no you don't...!\nWhere do you think you're running off to?"
+  },
+  {
+   "id": "EVENT034:2CED",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You shall all share\nthe fate of this failed paradise:\neternal sleep......{F6}now!"
+  },
+  {
+   "id": "EVENT034:2DE4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh no...!\nSis and the others...!"
+  },
+  {
+   "id": "EVENT034:2E16",
+   "indent": [
+    true
+   ],
+   "en": "Defeating Zonders isn't the only...!",
+   "note": "One sentence split across RaiRyu (2E16) and FuuRyu (2E42): 'Defeating Zonders isn't the only...!' / '...job we have!'"
+  },
+  {
+   "id": "EVENT034:2E42",
+   "indent": [
+    true
+   ],
+   "en": "...job we have!"
+  },
+  {
+   "id": "EVENT034:2FC3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Tactical objective No. 1!\n\"Rescue the civilians\"... complete!"
+  },
+  {
+   "id": "EVENT034:3001",
+   "indent": [
+    true
+   ],
+   "en": "Hmm, very well then..."
+  },
+  {
+   "id": "EVENT034:30E5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Putting human life above all else...\nThat's how it's done, right, ChoRyuJin?"
+  },
+  {
+   "id": "EVENT034:3129",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That spirit is what made\nyour Symmetrical Docking succeed.\nYou've grown, Brave!"
+  },
+  {
+   "id": "EVENT034:317A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A Brave, huh......\nThank you. That's the highest praise there is."
+  },
+  {
+   "id": "EVENT034:31DC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It seems my priorities have changed.\n......First,\nI shall annihilate you \"Braves.\""
+  },
+  {
+   "id": "EVENT034:3242",
+   "indent": [
+    true
+   ],
+   "en": "I won't let you do that...!"
+  },
+  {
+   "id": "EVENT034:3315",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT034:333D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oho! So you've defeated me...!\nThen... as your reward,\nI shall return the island and your friends!"
+  },
+  {
+   "id": "EVENT034:3420",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The UN has made a request.\nFuuRyu, RaiRyu,\nas of today, you are transferred to GGG."
+  },
+  {
+   "id": "EVENT034:347F",
+   "indent": [
+    true
+   ],
+   "en": "Us, to GGG...?"
+  },
+  {
+   "id": "EVENT034:34B1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...But\nwe have our duty to defend our nation..."
+  },
+  {
+   "id": "EVENT034:34EF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Do you not see...?\nProtecting the Earth\nultimately means protecting our homeland."
+  },
+  {
+   "id": "EVENT034:3532",
+   "indent": [
+    true
+   ],
+   "en": "Let us fight together."
+  },
+  {
+   "id": "EVENT034:3560",
+   "indent": [
+    true
+   ],
+   "en": "I bet we'll get along great with you two!"
+  },
+  {
+   "id": "EVENT034:359B",
+   "indent": [
+    true
+   ],
+   "en": "Yes!"
+  },
+  {
+   "id": "EVENT034:35C4",
+   "indent": [
+    true
+   ],
+   "en": "Glad to be working with you!"
+  },
+  {
+   "id": "EVENT034:35EA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "FuuRyu and RaiRyu, eh...\nWe've gained some reliable allies.",
+   "note": "Col. Takasugi to Seiji (who answers next row)."
+  },
+  {
+   "id": "EVENT034:362C",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah.",
+   "note": "Seiji answering his father Col. Takasugi (row 159)."
+  },
+  {
+   "id": "EVENT034:3692",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That's just how it is, see.\nI already gave my heart to somebody:\nmy darlin' Geraldine!"
+  },
+  {
+   "id": "EVENT034:36D4",
+   "indent": [
+    true
+   ],
+   "en": "So...... Claudia dear, forgive me, won'tcha."
+  },
+  {
+   "id": "EVENT034:370A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......No.\nIf anything, I'd rather thank you.\nYour Majesty......~"
+  },
+  {
+   "id": "EVENT034:3752",
+   "indent": [
+    true
+   ],
+   "en": "Thank... me, ya say?"
+  },
+  {
+   "id": "EVENT034:3779",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Because I... was with you, Your Majesty,\neven though I was separated from everyone,\nI wasn't lonely one little bit."
+  },
+  {
+   "id": "EVENT034:37C1",
+   "indent": [
+    true
+   ],
+   "en": "I had so much fun, Your Majesty~"
+  },
+  {
+   "id": "EVENT034:37F0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Even if I was bein' controlled,\nI caused ya a whole heap of trouble...\nI'm real sorry, honest."
+  },
+  {
+   "id": "EVENT034:3841",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Uh-uh!\nButcho, you were only trying\nto protect this island, weren't you?"
+  },
+  {
+   "id": "EVENT034:3878",
+   "indent": [
+    true
+   ],
+   "en": "Hiromi told me all about it."
+  },
+  {
+   "id": "EVENT034:38A8",
+   "indent": [
+    true
+   ],
+   "en": "Hiromi... ya say?"
+  },
+  {
+   "id": "EVENT034:38D1",
+   "indent": [
+    true
+   ],
+   "en": "That's my real name."
+  },
+  {
+   "id": "EVENT034:38ED",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...But you, Your Majesty, and only you,\nmay still call me \"Claudia.\"\nAfter all, you're the one who gave me that name~"
+  },
+  {
+   "id": "EVENT034:394B",
+   "indent": [
+    true
+   ],
+   "en": "You sure are a curious one, missy..."
+  },
+  {
+   "id": "EVENT034:399A",
+   "indent": [
+    true
+   ],
+   "en": "Lord Walteeer~?"
+  },
+  {
+   "id": "EVENT034:39B6",
+   "indent": [
+    true
+   ],
+   "en": "Brotheeeer!"
+  },
+  {
+   "id": "EVENT034:3A09",
+   "indent": [
+    true
+   ],
+   "en": "He isn't anywhere~.",
+   "note": "Referent is Walter (male), so 'He'."
+  },
+  {
+   "id": "EVENT034:3A31",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Brotheeeer!\nStop hiding and come out, pleeease!"
+  },
+  {
+   "id": "EVENT034:3A84",
+   "indent": [
+    true
+   ],
+   "en": "Shara...?"
+  },
+  {
+   "id": "EVENT034:3AC4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh my...~\nWhat a beautiful view this is..."
+  },
+  {
+   "id": "EVENT034:3B12",
+   "indent": [
+    true
+   ],
+   "en": "What... can you see?"
+  },
+  {
+   "id": "EVENT034:3B3B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's such a wondrous sight.\nThere's a city out on the sea~"
+  },
+  {
+   "id": "EVENT034:3B8A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...What did you say?\nA city on the sea...?!"
+  },
+  {
+   "id": "EVENT034:3BC7",
+   "indent": [
+    true
+   ],
+   "en": "That's......!"
+  },
+  {
+   "id": "EVENT034:3C0B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That bastard Seed\nran off to that city...!"
+  },
+  {
+   "id": "EVENT034:3C85",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So how is it?\nDoes anything feel off...?"
+  },
+  {
+   "id": "EVENT034:3CC4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yes.\nMy body feels lighter than before."
+  },
+  {
+   "id": "EVENT034:3D09",
+   "indent": [
+    true
+   ],
+   "en": "I see. I'm glad."
+  },
+  {
+   "id": "EVENT034:3D38",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Shunpei, your big sister\nis really amazing...!\nI totally look up to her!"
+  },
+  {
+   "id": "EVENT034:3D86",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh...?\nW-well... {F6}thank you very much."
+  },
+  {
+   "id": "EVENT034:3DAE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Wait,\nwhy am I the one saying thanks?"
+  },
+  {
+   "id": "EVENT034:3DF1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "With this... I can now\ncombine into Great Exkaiser.\n...Thank you, Manami."
+  },
+  {
+   "id": "EVENT034:3E42",
+   "indent": [
+    true
+   ],
+   "en": "You're welcome...!"
+  }
+ ]
+}

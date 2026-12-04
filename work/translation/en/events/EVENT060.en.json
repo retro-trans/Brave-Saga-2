@@ -1,0 +1,14 @@
+{
+ "file": "EVENT060.EVD",
+ "rows": [
+  {
+   "id": "EVENT060:0030",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You shouldn't be here.\nThis is a bug.\nPlease report it properly."
+  }
+ ]
+}

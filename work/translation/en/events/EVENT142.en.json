@@ -1,0 +1,721 @@
+{
+ "file": "EVENT142.EVD",
+ "rows": [
+  {
+   "id": "EVENT142:0021",
+   "indent": [
+    true
+   ],
+   "en": "My life... will burn out, here in this sky......"
+  },
+  {
+   "id": "EVENT142:004E",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "Not yet!"
+  },
+  {
+   "id": "EVENT142:0068",
+   "indent": [
+    true
+   ],
+   "en": "......Ngh!"
+  },
+  {
+   "id": "EVENT142:00DC",
+   "indent": [
+    true
+   ],
+   "en": "Greatest warrior of the Triple Solar System."
+  },
+  {
+   "id": "EVENT142:0109",
+   "indent": [
+    true
+   ],
+   "en": "Wh-what are you talking about..."
+  },
+  {
+   "id": "EVENT142:012B",
+   "indent": [
+    true
+   ],
+   "en": "Your battle isn't over yet."
+  },
+  {
+   "id": "EVENT142:0156",
+   "indent": [
+    true
+   ],
+   "en": "My... battle...?"
+  },
+  {
+   "id": "EVENT142:0178",
+   "indent": [
+    true
+   ],
+   "en": "Have you forgotten our purpose?"
+  },
+  {
+   "id": "EVENT142:01A0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That was long ago.\nI don't remember it anymore......"
+  },
+  {
+   "id": "EVENT142:01D5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I suppose it can't be helped,\nnow that you've become a Zonderian..."
+  },
+  {
+   "id": "EVENT142:020F",
+   "indent": [
+    true
+   ],
+   "en": "Who... are you?"
+  },
+  {
+   "id": "EVENT142:0230",
+   "indent": [
+    true
+   ],
+   "en": "I'll help you remember. All of it..."
+  },
+  {
+   "id": "EVENT142:0285",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Gyurururu...\nI no longer have the energy to regenerate my body...\nSo... this is as far as I go."
+  },
+  {
+   "id": "EVENT142:02CA",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "Not yet!"
+  },
+  {
+   "id": "EVENT142:02E4",
+   "indent": [
+    true
+   ],
+   "en": "...Gyuru?"
+  },
+  {
+   "id": "EVENT142:0578",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Pinchernone!\nYou too shall regain your true form!"
+  },
+  {
+   "id": "EVENT142:05AB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And then fight alongside us!\nAs a warrior of Abel...!"
+  },
+  {
+   "id": "EVENT142:05E7",
+   "indent": [
+    true
+   ],
+   "en": "Arma... and Pizza as well, is it?",
+   "note": "Pinchernone recognizes Arma (Kaidou) and Pizza (now Soldat J)."
+  },
+  {
+   "id": "EVENT142:0616",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I am not Pizza!\n...I am Soldat J!"
+  },
+  {
+   "id": "EVENT142:0677",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Bowel, your task is the total erasure of\nCain's Legacy\nand the calamity Abel left behind."
+  },
+  {
+   "id": "EVENT142:06D2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now, let's go!\n.........Hah!"
+  },
+  {
+   "id": "EVENT142:0912",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Two Primevals, joint operation.\nProbability of success: 99.97 percent.\nUncertain factors: zero...!"
+  },
+  {
+   "id": "EVENT142:09C9",
+   "indent": [
+    true
+   ],
+   "en": "Kaidou...?"
+  },
+  {
+   "id": "EVENT142:0A28",
+   "indent": [
+    true
+   ],
+   "en": "It's started moving."
+  },
+  {
+   "id": "EVENT142:0A56",
+   "indent": [
+    true
+   ],
+   "en": "There's a Primeval really close by!"
+  },
+  {
+   "id": "EVENT142:0A9E",
+   "indent": [
+    true
+   ],
+   "en": "Let's go..."
+  },
+  {
+   "id": "EVENT142:0ACC",
+   "indent": [
+    true
+   ],
+   "en": "R-right...!"
+  },
+  {
+   "id": "EVENT142:0B55",
+   "indent": [
+    true
+   ],
+   "en": "Was that... Mamoru and Kaidou...?"
+  },
+  {
+   "id": "EVENT142:0BFE",
+   "indent": [
+    true
+   ],
+   "en": "This place is..."
+  },
+  {
+   "id": "EVENT142:0C23",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Just a moment ago, only for an instant,\nthere was a Primeval reading here..."
+  },
+  {
+   "id": "EVENT142:0C70",
+   "indent": [
+    true
+   ],
+   "en": "You must have felt it too..."
+  },
+  {
+   "id": "EVENT142:0CA0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yeah.\nBut now......"
+  },
+  {
+   "id": "EVENT142:0CC5",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "I've been waiting for you..."
+  },
+  {
+   "id": "EVENT142:0D36",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Aah...!\nI didn't feel... anything until now!"
+  },
+  {
+   "id": "EVENT142:0D70",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I can control micro black holes\nat will."
+  },
+  {
+   "id": "EVENT142:0DA8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hiding at the bottom of a gravity well,\nI can slip past even your sensors."
+  },
+  {
+   "id": "EVENT142:0DE7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If I absorb you and seal you in deep darkness,\neven the destruction machine Cain built\nwill be unable to unleash its power."
+  },
+  {
+   "id": "EVENT142:0E63",
+   "indent": [
+    true
+   ],
+   "en": "Even if I really am a destruction machine...!"
+  },
+  {
+   "id": "EVENT142:0EA1",
+   "indent": [
+    true
+   ],
+   "en": "That's not true...!"
+  },
+  {
+   "id": "EVENT142:0EBF",
+   "indent": [
+    true
+   ],
+   "en": "Huh...?!"
+  },
+  {
+   "id": "EVENT142:0EE3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You're not a destruction machine.\nYou were born on the Green Planet. A child of Cain."
+  },
+  {
+   "id": "EVENT142:0F1D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And the thing that Abel of the Red Planet\nmade to be a destruction machine... that's me!"
+  },
+  {
+   "id": "EVENT142:0F6C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Arma, made by Abel. Latio, child of Cain.\nErase you two, the last ones left, and the energy\nthat threatens us 31 Machine Primevals dies out."
+  },
+  {
+   "id": "EVENT142:0FDA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm...!\nI'm...!"
+  },
+  {
+   "id": "EVENT142:0FF6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "My dad is Isamu Amami!\nMy mom is Ai Amami!"
+  },
+  {
+   "id": "EVENT142:1024",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm...!\nI'm...!\nI'm...!"
+  },
+  {
+   "id": "EVENT142:104D",
+   "indent": [
+    true
+   ],
+   "en": "I'm Mamoru Amami, an Earthliiing!"
+  },
+  {
+   "id": "EVENT142:1098",
+   "indent": [
+    true
+   ],
+   "en": "I'll erase you! Black Hole!"
+  },
+  {
+   "id": "EVENT142:12B7",
+   "indent": [
+    true
+   ],
+   "en": "Aaaah!"
+  },
+  {
+   "id": "EVENT142:12E5",
+   "indent": [
+    true
+   ],
+   "en": "Don't worry!"
+  },
+  {
+   "id": "EVENT142:1362",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Arma, living on the blue planet,\nit seems you've developed a sense of kinship."
+  },
+  {
+   "id": "EVENT142:13A2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's not true...!\nI'm a destruction machine.\nMy purpose is to destroy you!"
+  },
+  {
+   "id": "EVENT142:13E3",
+   "indent": [
+    true
+   ],
+   "en": "Oh? Can you destroy me even now?"
+  },
+  {
+   "id": "EVENT142:161A",
+   "indent": [
+    true
+   ],
+   "en": "It's been a while, Ikumi."
+  },
+  {
+   "id": "EVENT142:1640",
+   "indent": [
+    true
+   ],
+   "en": "...Mom."
+  },
+  {
+   "id": "EVENT142:165F",
+   "indent": [
+    true
+   ],
+   "en": "Ikumi......"
+  },
+  {
+   "id": "EVENT142:1683",
+   "indent": [
+    true
+   ],
+   "en": "So the Primeval had fused with Mom..."
+  },
+  {
+   "id": "EVENT142:16B3",
+   "indent": [
+    true
+   ],
+   "en": "I missed you, Ikumi."
+  },
+  {
+   "id": "EVENT142:16DC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Stop this pathetic act.\nThe moment you fused,\nMom's will should have been lost."
+  },
+  {
+   "id": "EVENT142:1728",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No, it's me, your mother.\nI've woken up......"
+  },
+  {
+   "id": "EVENT142:175E",
+   "indent": [
+    true
+   ],
+   "en": "That's far enough!"
+  },
+  {
+   "id": "EVENT142:1852",
+   "indent": [
+    true
+   ],
+   "en": "Your fight is with me!"
+  },
+  {
+   "id": "EVENT142:1879",
+   "indent": [
+    true
+   ],
+   "en": "So you've shown up after all, Soldat."
+  },
+  {
+   "id": "EVENT142:18CC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's just like that time, J...\nwhen we brought Machine World Sublimation\nto the Red Planet!"
+  },
+  {
+   "id": "EVENT142:1907",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Who'd have thought we'd meet again\non a planet at the far end of the galaxy?"
+  },
+  {
+   "id": "EVENT142:1952",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "For me, it's a stroke of luck.\nI'll settle things as a warrior, here and now!\nArma! Take him and fall back!"
+  },
+  {
+   "id": "EVENT142:19AC",
+   "indent": [
+    true
+   ],
+   "en": "...Understood."
+  },
+  {
+   "id": "EVENT142:1BBE",
+   "indent": [
+    true
+   ],
+   "en": "Now I'll finally settle our score from back then!"
+  },
+  {
+   "id": "EVENT142:1BEC",
+   "indent": [
+    true
+   ],
+   "en": "I wonder if you can... someone like you."
+  },
+  {
+   "id": "EVENT142:1C3B",
+   "indent": [
+    true
+   ],
+   "en": "...Hold it right there!"
+  },
+  {
+   "id": "EVENT142:1C5B",
+   "indent": [
+    true
+   ],
+   "en": "Hm...?"
+  },
+  {
+   "id": "EVENT142:1C81",
+   "indent": [
+    true
+   ],
+   "en": "Two on one... isn't that a little dirty...?"
+  },
+  {
+   "id": "EVENT142:1CB2",
+   "indent": [
+    true
+   ],
+   "en": "I need no help!"
+  },
+  {
+   "id": "EVENT142:1CE0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Don't be stupid!\nWho said anything about helping you...!\nThis is my fight! It's got nothing to do with you!"
+  },
+  {
+   "id": "EVENT142:1D32",
+   "indent": [
+    true
+   ],
+   "en": "Tch...! Have it your way!"
+  },
+  {
+   "id": "EVENT142:1D5B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\"J\" and \"G\"...\nI'll erase you both together!"
+  },
+  {
+   "id": "EVENT142:1DF4",
+   "indent": [
+    true
+   ],
+   "en": "Dammit......!"
+  },
+  {
+   "id": "EVENT142:1E19",
+   "indent": [
+    true
+   ],
+   "en": "......Ngh!"
+  },
+  {
+   "id": "EVENT142:1E43",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This is a waste of time.\nIt's time for you to disappear!\nHaaaaaaaaaaah!"
+  },
+  {
+   "id": "EVENT142:1E8A",
+   "indent": [
+    true
+   ],
+   "en": "Tch! It can't be helped. Change of plans!",
+   "note": "Rows 1E8A-1F37 and 1FA6-2053 are repeated branches; translations identical word for word."
+  },
+  {
+   "id": "EVENT142:1EC2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wait, are you running away...?!\nOur fight isn't settled yet...!"
+  },
+  {
+   "id": "EVENT142:1EFF",
+   "indent": [
+    true
+   ],
+   "en": "I have no time to play with the likes of you!"
+  },
+  {
+   "id": "EVENT142:1F37",
+   "indent": [
+    true
+   ],
+   "en": "Get back here!"
+  },
+  {
+   "id": "EVENT142:1F5D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Curse you~! How dare you!\nRemember this, you warriors of \"Red\" and \"Green\"!"
+  },
+  {
+   "id": "EVENT142:1FA6",
+   "indent": [
+    true
+   ],
+   "en": "Tch! It can't be helped. Change of plans!"
+  },
+  {
+   "id": "EVENT142:1FDE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wait, are you running away...?!\nOur fight isn't settled yet...!"
+  },
+  {
+   "id": "EVENT142:201B",
+   "indent": [
+    true
+   ],
+   "en": "I have no time to play with the likes of you!"
+  },
+  {
+   "id": "EVENT142:2053",
+   "indent": [
+    true
+   ],
+   "en": "Get back here!"
+  },
+  {
+   "id": "EVENT142:227E",
+   "indent": [
+    true
+   ],
+   "en": "......The Primeval..."
+  },
+  {
+   "id": "EVENT142:22B1",
+   "indent": [
+    true
+   ],
+   "en": "Kaidou......?"
+  },
+  {
+   "id": "EVENT142:22D9",
+   "indent": [
+    true
+   ],
+   "en": "...I have to go after... the Primeval......"
+  },
+  {
+   "id": "EVENT142:2328",
+   "indent": [
+    true
+   ],
+   "en": "Kaidou......"
+  },
+  {
+   "id": "EVENT142:238B",
+   "indent": [
+    false
+   ],
+   "en": "(Mamoru......)"
+  },
+  {
+   "id": "EVENT142:23D8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'll settle things with you someday!\nUntil we meet again...!"
+  },
+  {
+   "id": "EVENT142:24A1",
+   "indent": [
+    true
+   ],
+   "en": "J...!"
+  }
+ ]
+}

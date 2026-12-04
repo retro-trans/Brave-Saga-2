@@ -1,0 +1,1027 @@
+{
+ "file": "EVENT042.EVD",
+ "rows": [
+  {
+   "id": "EVENT042:0101",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shunpei, and you too, Hiro...\nTake a good look..."
+  },
+  {
+   "id": "EVENT042:012C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That over there\nis the temple of Azrael, ruler of this Sky Garden!"
+  },
+  {
+   "id": "EVENT042:0172",
+   "indent": [
+    true
+   ],
+   "en": "It's more like a courtroom than a temple......"
+  },
+  {
+   "id": "EVENT042:019C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That's where\nlots of people have been judged, isn't it..."
+  },
+  {
+   "id": "EVENT042:01D2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yeah.\nBack when \"Earth\"\nwas called \"Beltarne.\" Probably......"
+  },
+  {
+   "id": "EVENT042:0292",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Listen, Shunpei.\nAzrael is nothing but a lackey of \"Dark Lord Bardot\"!\nNot a god, and not an angel either."
+  },
+  {
+   "id": "EVENT042:02DC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Azrael's exactly the same\nas all the ones you've fought so far.",
+   "note": "Subject (Azrael) restored as the name; Azrael's gender is unknown so no pronoun."
+  },
+  {
+   "id": "EVENT042:0317",
+   "indent": [
+    true
+   ],
+   "en": "Okay......"
+  },
+  {
+   "id": "EVENT042:033B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't you let the words of someone like that\nkeep messing with your head, Shunpei!"
+  },
+  {
+   "id": "EVENT042:0378",
+   "indent": [
+    true
+   ],
+   "en": "...Got it, Sis!"
+  },
+  {
+   "id": "EVENT042:03A4",
+   "indent": [
+    true
+   ],
+   "en": "Let's go, Shunpei...!"
+  },
+  {
+   "id": "EVENT042:03D8",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah!"
+  },
+  {
+   "id": "EVENT042:0480",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Nobody likes an overprotective big sister, y'know.\nShunpei'll be fine..."
+  },
+  {
+   "id": "EVENT042:04C1",
+   "indent": [
+    true
+   ],
+   "en": "Shut up and get moving already!"
+  },
+  {
+   "id": "EVENT042:05B4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "All you have to do is believe in yourself, Shunpei...\nThat will mean believing in everyone..."
+  },
+  {
+   "id": "EVENT042:05F6",
+   "indent": [
+    true
+   ],
+   "en": "Thanks, Baan!"
+  },
+  {
+   "id": "EVENT042:0631",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A believing heart carries hope.\n...Even if that place lies\nin the deepest darkness of despair!"
+  },
+  {
+   "id": "EVENT042:0680",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yeah!\nNo matter what, I'll never give up hope!"
+  },
+  {
+   "id": "EVENT042:06C9",
+   "indent": [
+    true
+   ],
+   "en": "I sense the pulse of an \"Afeta\"..."
+  },
+  {
+   "id": "EVENT042:06F5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...No doubt about it!\nThe \"Afeta of Light\" is inside that one!"
+  },
+  {
+   "id": "EVENT042:0751",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So you have come,\nfoolish humans who defy \"Dark Lord Bardot\"!"
+  },
+  {
+   "id": "EVENT042:079F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Nothing you say...scares me anymore!\nJust as you have Beltarne's \"justice,\"\nI have Earth's \"justice\"...!"
+  },
+  {
+   "id": "EVENT042:0805",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Then why don't we\nsettle this, right here and now!"
+  },
+  {
+   "id": "EVENT042:083C",
+   "indent": [
+    true
+   ],
+   "en": "Settle it...?"
+  },
+  {
+   "id": "EVENT042:085E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yes.\nYour \"justice\" and my \"justice\"...!\nWe shall see which \"justice\" wins...!"
+  },
+  {
+   "id": "EVENT042:08A5",
+   "indent": [
+    true
+   ],
+   "en": "The winner's \"justice\" shall become\nthe true \"Light\"...!"
+  },
+  {
+   "id": "EVENT042:09BB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "O \"Light\"...!\nPass judgment upon the sins\nof the fools gathered in this place!"
+  },
+  {
+   "id": "EVENT042:0A28",
+   "indent": [
+    true
+   ],
+   "en": ".........Ngh!"
+  },
+  {
+   "id": "EVENT042:0A49",
+   "indent": [
+    true
+   ],
+   "en": "Baan! Hang in there...!"
+  },
+  {
+   "id": "EVENT042:0A6C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...It seems my \"justice\" was superior\nto your \"justice\" after all.\nNow then! Are you prepared...?"
+  },
+  {
+   "id": "EVENT042:0AC8",
+   "indent": [
+    true
+   ],
+   "en": "Baan...!"
+  },
+  {
+   "id": "EVENT042:0B09",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oho...!\nTo think you would drive me this far...\nYou are quite capable."
+  },
+  {
+   "id": "EVENT042:0BB9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...However,\npower on this level will never defeat me."
+  },
+  {
+   "id": "EVENT042:0BF1",
+   "indent": [
+    true
+   ],
+   "en": "What...?!"
+  },
+  {
+   "id": "EVENT042:0C16",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This proves that no \"Brave,\" whoever it\nmay be, can ever triumph over our \"justice.\"\n...How unfortunate for you."
+  },
+  {
+   "id": "EVENT042:0C70",
+   "indent": [
+    true
+   ],
+   "en": "......I knew it. You're wrong."
+  },
+  {
+   "id": "EVENT042:0C9F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I am wrong...?\nWhat are you saying, all of a sudden...?"
+  },
+  {
+   "id": "EVENT042:0CD3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "\"Winning,\" \"losing\"...!\nWhy do things like that even exist?!\nThat's...just totally wrong!"
+  },
+  {
+   "id": "EVENT042:0D33",
+   "indent": [
+    true
+   ],
+   "en": "...Shunpei's right."
+  },
+  {
+   "id": "EVENT042:0D5F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You......!\nYou should have fallen! Why are you here?!",
+   "note": "Azrael addressing Hiro/Mach Spherion, who had been downed (Spherion answers next row)."
+  },
+  {
+   "id": "EVENT042:0D9F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "As long as there is hope in this world,\nI will rise again, as many times as it takes..."
+  },
+  {
+   "id": "EVENT042:0DE4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......I see.\nSo this is the power of a Holy Brave..."
+  },
+  {
+   "id": "EVENT042:0E1B",
+   "indent": [
+    true
+   ],
+   "en": "It's the power of humans..."
+  },
+  {
+   "id": "EVENT042:0E40",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Of humans?\nThat's absurd...!"
+  },
+  {
+   "id": "EVENT042:0E6E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "In the old tale of \"Pandora's Box,\"\nevery kind of disaster flew out,\nbut they say hope alone stayed with humans...!"
+  },
+  {
+   "id": "EVENT042:0ED0",
+   "indent": [
+    true
+   ],
+   "en": "Such worthless human drivel...!"
+  },
+  {
+   "id": "EVENT042:0EFE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Each has its own definition of \"justice.\"\nEarth's \"justice,\"\nand Beltarne's \"justice\"...!"
+  },
+  {
+   "id": "EVENT042:0F58",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Why can you not accept\nthat both of them are \"justice\"...!"
+  },
+  {
+   "id": "EVENT042:0F98",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Earth's \"justice\"...I know nothing of it!\nI cannot accept such a thing\nas \"justice\"...!"
+  },
+  {
+   "id": "EVENT042:0FEA",
+   "indent": [
+    true
+   ],
+   "en": "You don't have to accept it..."
+  },
+  {
+   "id": "EVENT042:1015",
+   "indent": [
+    true
+   ],
+   "en": "What...?!"
+  },
+  {
+   "id": "EVENT042:1030",
+   "indent": [
+    true
+   ],
+   "en": "The way things are now, it wouldn't mean anything..."
+  },
+  {
+   "id": "EVENT042:1053",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Not unless you have the \"feeling\" of accepting\nbeings other than yourselves,\nand of trying to understand them......"
+  },
+  {
+   "id": "EVENT042:10A6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Because all beings,\nin the end, are really one..."
+  },
+  {
+   "id": "EVENT042:10E0",
+   "indent": [
+    true
+   ],
+   "en": "All beings are...{F6}one, you say?"
+  },
+  {
+   "id": "EVENT042:1109",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Accepting other beings\nis how we confirm our own existence."
+  },
+  {
+   "id": "EVENT042:113E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......And it's only by\nunderstanding other beings\nthat we can finally understand ourselves..."
+  },
+  {
+   "id": "EVENT042:1197",
+   "indent": [
+    true
+   ],
+   "en": "...Then are you saying YOU can do that?!"
+  },
+  {
+   "id": "EVENT042:11C4",
+   "indent": [
+    true
+   ],
+   "en": "......Yes, I can."
+  },
+  {
+   "id": "EVENT042:11DC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Right now...that \"feeling\" is only words,\nbut everyone's here with me...\nand I believe in that \"feeling\"...!"
+  },
+  {
+   "id": "EVENT042:1234",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's right...Shunpei!\nWith that \"feeling,\" you can surely do it!"
+  },
+  {
+   "id": "EVENT042:126D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Not just Shunpei!\nWe can do it too, for sure...!"
+  },
+  {
+   "id": "EVENT042:12A4",
+   "indent": [
+    true
+   ],
+   "en": "Exactly so...!"
+  },
+  {
+   "id": "EVENT042:12DD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Ngh!\nWhat is this radiance...?!"
+  },
+  {
+   "id": "EVENT042:13A4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, wait...!\nBaan's G-System is activating on its own!"
+  },
+  {
+   "id": "EVENT042:141B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...It's no good!\nNo matter how many times I lock the system,\nthe lock gets forcibly released...!"
+  },
+  {
+   "id": "EVENT042:146D",
+   "indent": [
+    true
+   ],
+   "en": "G-System...?"
+  },
+  {
+   "id": "EVENT042:1499",
+   "indent": [
+    true
+   ],
+   "en": "Great Baan Gaan's combining system!"
+  },
+  {
+   "id": "EVENT042:14CF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whaaa~~~?!\nBut Spherion's combining circuit...!"
+  },
+  {
+   "id": "EVENT042:1508",
+   "indent": [
+    true
+   ],
+   "en": "Is still gone, since you ripped it out!",
+   "note": "Manami completes Long-Long's sentence from 14CF (the circuit... is still gone); deliberate fragment start."
+  },
+  {
+   "id": "EVENT042:1534",
+   "indent": [
+    true
+   ],
+   "en": "Then they can't combine!"
+  },
+  {
+   "id": "EVENT042:1562",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...And that's not all!\nIf the combine command is forced through\nlike this...{F6}who knows what it'll do to the rest...!"
+  },
+  {
+   "id": "EVENT042:15C7",
+   "indent": [
+    true
+   ],
+   "en": "Whoa! This is ba~~~d news!"
+  },
+  {
+   "id": "EVENT042:15FD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Combination ready?!\nNo way......!"
+  },
+  {
+   "id": "EVENT042:165C",
+   "indent": [
+    true
+   ],
+   "en": "Shunpei...! Hiro...!"
+  },
+  {
+   "id": "EVENT042:16C8",
+   "indent": [
+    true
+   ],
+   "en": "...Don't worry, Sis."
+  },
+  {
+   "id": "EVENT042:16F5",
+   "indent": [
+    true
+   ],
+   "en": "We'll be okay, so...!"
+  },
+  {
+   "id": "EVENT042:1787",
+   "indent": [
+    true
+   ],
+   "en": "What do you mean, okay...{F6} you two?!"
+  },
+  {
+   "id": "EVENT042:17F2",
+   "indent": [
+    true
+   ],
+   "en": "Let's go, Baan."
+  },
+  {
+   "id": "EVENT042:1810",
+   "indent": [
+    true
+   ],
+   "en": "Let's go, Spherion."
+  },
+  {
+   "id": "EVENT042:185F",
+   "indent": [
+    true
+   ],
+   "en": "...Wh-what incredible power!"
+  },
+  {
+   "id": "EVENT042:18EF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We did it!\nThe combination worked! Hoorayyy~!"
+  },
+  {
+   "id": "EVENT042:193F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Great Baan Gaan and Spherion,\nno abnormalities found anywhere!\nEverything is functioning normally...!"
+  },
+  {
+   "id": "EVENT042:19ED",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......That guy went and evolved\nBaan's combination data without asking!"
+  },
+  {
+   "id": "EVENT042:1A3F",
+   "indent": [
+    true
+   ],
+   "en": "Evolved...?"
+  },
+  {
+   "id": "EVENT042:1A74",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Even the combination data Spherion had\nis built into Baan now!\nIf that's not evolution, then what is it...!"
+  },
+  {
+   "id": "EVENT042:1ACB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ahaha... Like I'd know that!\n{F6}......Oh, but you know,\nat a time like this, Commander Taiga would say..."
+  },
+  {
+   "id": "EVENT042:1B2E",
+   "indent": [
+    true
+   ],
+   "en": "\"Because he's a Brave!\""
+  },
+  {
+   "id": "EVENT042:1B57",
+   "indent": [
+    true
+   ],
+   "en": "......Like that?"
+  },
+  {
+   "id": "EVENT042:1B75",
+   "indent": [
+    true
+   ],
+   "en": "Bingo!"
+  },
+  {
+   "id": "EVENT042:1B9F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Then he should've done it sooner...\nSome \"Brave\" that is!"
+  },
+  {
+   "id": "EVENT042:1C2A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Even so,\nI cannot accept that you people exist!"
+  },
+  {
+   "id": "EVENT042:1CFA",
+   "indent": [
+    true
+   ],
+   "en": "To prove my \"justice\"...!"
+  },
+  {
+   "id": "EVENT042:1D92",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......",
+   "note": "Post-battle: Great Baan Gaan apologizes to Shunpei for having to settle it by defeating Azrael (Shunpei argued against winning/losing)."
+  },
+  {
+   "id": "EVENT042:1DCE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Are you saying that I...\nthat my \"justice\" has lost......?"
+  },
+  {
+   "id": "EVENT042:1E06",
+   "indent": [
+    true
+   ],
+   "en": "Azrael..."
+  },
+  {
+   "id": "EVENT042:1E23",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "There is no \"victory\" or \"defeat\" in \"justice.\"\nBut... you came to feel toward Shunpei\nthat you \"could not afford to lose\"..."
+  },
+  {
+   "id": "EVENT042:1E7F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "At that moment, your \"justice\"\nhad already ceased to be \"justice\"..."
+  },
+  {
+   "id": "EVENT042:1EED",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So, after all,\nthat boy is the true \"Light\"......"
+  },
+  {
+   "id": "EVENT042:1F32",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Then\nwhat on earth was I......?\nWhy did it come to this...?"
+  },
+  {
+   "id": "EVENT042:1F94",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You're no god, yet you've been judging people...\nIsn't this your punishment for that...?"
+  },
+  {
+   "id": "EVENT042:1FF5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": ".........Heh,\nso in the end, my \"Light\"\nwas nothing but something borrowed..."
+  },
+  {
+   "id": "EVENT042:20A7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\"Afeta of Light\" retrieved.\n.........All that's left is \"Darkness,\" huh."
+  },
+  {
+   "id": "EVENT042:211A",
+   "indent": [
+    true
+   ],
+   "en": "Only the \"Afeta of Darkness\" remains..."
+  },
+  {
+   "id": "EVENT042:214F",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT042:21D0",
+   "indent": [
+    true
+   ],
+   "en": "...Hey, Shunpei."
+  },
+  {
+   "id": "EVENT042:220B",
+   "indent": [
+    true
+   ],
+   "en": "What is it...?"
+  },
+  {
+   "id": "EVENT042:222C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I was just thinking...\nmaybe it'd be better\nif we didn't take back the \"Darkness\"?"
+  },
+  {
+   "id": "EVENT042:227D",
+   "indent": [
+    true
+   ],
+   "en": "...Hmmm, well......"
+  },
+  {
+   "id": "EVENT042:22A3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I mean, doesn't it sound totally \"EEEVIL\"?\nWe'd be fine without just one of them......!"
+  },
+  {
+   "id": "EVENT042:22EE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...We can't do that.\n\"Darkness,\" in its own way,\nis something really important..."
+  },
+  {
+   "id": "EVENT042:233A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\"Darkness\" is important...?\nHow come...?!"
+  },
+  {
+   "id": "EVENT042:2371",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "When \"light\" shines, there's always a \"shadow,\"\nright? One can't exist without the other..."
+  },
+  {
+   "id": "EVENT042:23BF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......I see.\nIf there were only one or the other,\nthe balance would get all messed up..."
+  },
+  {
+   "id": "EVENT042:2411",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Besides, \"darkness\" lets a tired heart rest.\n...Don't you think so, Nanako?"
+  },
+  {
+   "id": "EVENT042:2459",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah...\n...Sorry, I was wrong.\nWe have to take back the \"Darkness\" too!"
+  },
+  {
+   "id": "EVENT042:24A8",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT042:2524",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I wonder what kind of place the area\nruled by the \"Afeta of Darkness\" is...?"
+  },
+  {
+   "id": "EVENT042:2568",
+   "indent": [
+    true
+   ],
+   "en": "Who knows...{F6} We won't know till we go there."
+  },
+  {
+   "id": "EVENT042:25A0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Maybe it's some hellish place\ncrawling with gho-o-o-osts!"
+  },
+  {
+   "id": "EVENT042:25DC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What're you talking about!\nWe've already had ghosts swarming all over!"
+  },
+  {
+   "id": "EVENT042:2617",
+   "indent": [
+    true
+   ],
+   "en": "Oh, right......"
+  },
+  {
+   "id": "EVENT042:2644",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I don't care what kind of place it is.\nI'm used to it by now!\nI'll go anywhere, just watch me...!"
+  },
+  {
+   "id": "EVENT042:268E",
+   "indent": [
+    true
+   ],
+   "en": "......Yes!"
+  },
+  {
+   "id": "EVENT042:26CE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now then...!\nLet's head out for the next area!"
+  },
+  {
+   "id": "EVENT042:2727",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Roger...!\nThe \"Ark\" is launching for the next area!"
+  },
+  {
+   "id": "EVENT042:2792",
+   "speaker": "",
+   "indent": [],
+   "en": "Members newly confirmed this time:",
+   "head": true
+  },
+  {
+   "id": "EVENT042:27B2",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "Luna, Space Development Org. detective.\nRyan, of Dagwon, Space Police Org.",
+   "head": true
+  },
+  {
+   "id": "EVENT042:27EB",
+   "speaker": "",
+   "indent": [
+    true,
+    false
+   ],
+   "en": "Leon Kaiser, Brave of Legendra.\n\nMasaru Osaka, of the VARS Development Div.",
+   "head": true
+  },
+  {
+   "id": "EVENT042:2867",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\n  Testarossa",
+   "note": "Unit-introduction box, same layout as EVENT037:4074. Testarossa spelling unverified (glossary)."
+  }
+ ]
+}

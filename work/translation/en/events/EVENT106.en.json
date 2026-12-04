@@ -1,0 +1,787 @@
+{
+ "file": "EVENT106.EVD",
+ "rows": [
+  {
+   "id": "EVENT106:0097",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This is VARS mobile base \"the Ark.\"\nWe are now beginning our landing.\nAmano Institute, please respond."
+  },
+  {
+   "id": "EVENT106:00FD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hello~\nIsn't anybody there~?"
+  },
+  {
+   "id": "EVENT106:0136",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...This is the Amano Peace\nScience Research Institute.\nThat voice... Manami, is that you?"
+  },
+  {
+   "id": "EVENT106:01B2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "From the sound of it, you're safe, Haruka.\nThat's what matters most."
+  },
+  {
+   "id": "EVENT106:01F9",
+   "indent": [
+    true
+   ],
+   "en": "Haruka! It's me!"
+  },
+  {
+   "id": "EVENT106:0217",
+   "indent": [
+    true
+   ],
+   "en": "Kenta! You're there too?!"
+  },
+  {
+   "id": "EVENT106:0245",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's great to hear you sounding so lively, Haruka.\nIs the Doctor doing well?"
+  },
+  {
+   "id": "EVENT106:027E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Katori!\nI... I..."
+  },
+  {
+   "id": "EVENT106:02A4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Katori! You came back to us!\nYou've no idea how hard it's been\nwhile you were gone. It's a long story, but... Nwoooah!"
+  },
+  {
+   "id": "EVENT106:030F",
+   "indent": [
+    true
+   ],
+   "en": "Grandpa, stop getting in the way!"
+  },
+  {
+   "id": "EVENT106:0334",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ow-ow-ow...\nWhat do you think you're doing, Haruka!"
+  },
+  {
+   "id": "EVENT106:0380",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Doctor~? Haruka~?\nCould somebody, anybody,\ngive us landing clearance~?"
+  },
+  {
+   "id": "EVENT106:03BE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Y-yes!\nAhem! You are cleared to land."
+  },
+  {
+   "id": "EVENT106:0443",
+   "indent": [
+    true
+   ],
+   "en": "Doctor, Haruka, can you hear me?",
+   "note": "Rows 0443-04E1 appear to be an alternate branch of the arrival call (Katori speaking)."
+  },
+  {
+   "id": "EVENT106:046A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Kenta... and you too, Katori......\nI'm so glad you're safe......"
+  },
+  {
+   "id": "EVENT106:04B3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh? Haruka!\n...Wait, are you crying?"
+  },
+  {
+   "id": "EVENT106:04E1",
+   "indent": [
+    true
+   ],
+   "en": "How rude! I am not crying!"
+  },
+  {
+   "id": "EVENT106:05BA",
+   "indent": [
+    true
+   ],
+   "en": "Please stop! Master Wolfgang!"
+  },
+  {
+   "id": "EVENT106:05F1",
+   "indent": [
+    true
+   ],
+   "en": "You've only just gotten back on your feet!"
+  },
+  {
+   "id": "EVENT106:0629",
+   "indent": [
+    true
+   ],
+   "en": "You'll ruin your health!"
+  },
+  {
+   "id": "EVENT106:069D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh!\nIf it isn't Shunpei! Good of you to come."
+  },
+  {
+   "id": "EVENT106:06ED",
+   "indent": [
+    true
+   ],
+   "en": "What's going on?"
+  },
+  {
+   "id": "EVENT106:071A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This patient says he's a scientist,\nso I had him assist my research as rehab,\nbut he's so noisy I can't stand it."
+  },
+  {
+   "id": "EVENT106:079A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Say what you like!\nWhatever anyone says, mechs are all about power!"
+  },
+  {
+   "id": "EVENT106:07E3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Wha~t are you blathering about?!\nPower and nothing but power\nis no goal for a true scientist!"
+  },
+  {
+   "id": "EVENT106:083F",
+   "indent": [
+    true
+   ],
+   "en": "What was that?!"
+  },
+  {
+   "id": "EVENT106:086E",
+   "indent": [
+    true
+   ],
+   "en": "You heard me!"
+  },
+  {
+   "id": "EVENT106:0913",
+   "indent": [
+    true
+   ],
+   "en": "That's enough alrea~dy!",
+   "note": "＃ rendered as '!'; rows 0913-0984 and 0A69-0ADA are branch duplicates and match word for word."
+  },
+  {
+   "id": "EVENT106:0938",
+   "indent": [
+    true
+   ],
+   "en": "Honestly, you two are such children!"
+  },
+  {
+   "id": "EVENT106:0984",
+   "indent": [
+    false
+   ],
+   "en": "(Haruka sure gets scary when she's mad, too...)"
+  },
+  {
+   "id": "EVENT106:0A69",
+   "indent": [
+    true
+   ],
+   "en": "That's enough alrea~dy!"
+  },
+  {
+   "id": "EVENT106:0A8E",
+   "indent": [
+    true
+   ],
+   "en": "Honestly, you two are such children!"
+  },
+  {
+   "id": "EVENT106:0ADA",
+   "indent": [
+    false
+   ],
+   "en": "(Haruka sure gets scary when she's mad, too...)"
+  },
+  {
+   "id": "EVENT106:0BBC",
+   "indent": [
+    true
+   ],
+   "en": "Please stop this! Master Wolfgang!"
+  },
+  {
+   "id": "EVENT106:0BF8",
+   "indent": [
+    true
+   ],
+   "en": "Dr. Amano, we're so sorry, every single time..."
+  },
+  {
+   "id": "EVENT106:0C35",
+   "indent": [
+    true
+   ],
+   "en": "Please, we're begging you, go back to bed!"
+  },
+  {
+   "id": "EVENT106:0CAF",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Katori! Perfect timing!"
+  },
+  {
+   "id": "EVENT106:0CF5",
+   "indent": [
+    true
+   ],
+   "en": "What's the matter?"
+  },
+  {
+   "id": "EVENT106:0D27",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This patient,\nday after day, keeps saying \"mechs are power,\"\nand he just won't let it go."
+  },
+  {
+   "id": "EVENT106:0D77",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What do you mean, won't let it go?!\nWhatever anyone says, mechs are all about power!"
+  },
+  {
+   "id": "EVENT106:0E49",
+   "indent": [
+    true
+   ],
+   "en": "That's enough! Both of you!"
+  },
+  {
+   "id": "EVENT106:0E6B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Perfect timing.\nToday, Katori is going to decide\nwhich of you two is right.",
+   "note": "Kept the Japanese order across lines (who is right / today Katori decides) with 'that' closing the sentence. | review: editorial: reordered the split sentence so it reads naturally in English."
+  },
+  {
+   "id": "EVENT106:0EBF",
+   "indent": [
+    true
+   ],
+   "en": "Oh, now that's a fine idea!"
+  },
+  {
+   "id": "EVENT106:0EED",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Hmm.\nAnswer me, young man.\nWhat is it that a true mech needs...?"
+  },
+  {
+   "id": "EVENT106:0F41",
+   "indent": [
+    true
+   ],
+   "en": "I think it's a \"face.\""
+  },
+  {
+   "id": "EVENT106:0F87",
+   "indent": [
+    true
+   ],
+   "en": "Wha...?!"
+  },
+  {
+   "id": "EVENT106:0FC9",
+   "indent": [
+    true
+   ],
+   "en": "A face...?!"
+  },
+  {
+   "id": "EVENT106:0FF1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes.\nLike a lion, or a tiger, or a dragon.\nThe kind that's on a robot's chest."
+  },
+  {
+   "id": "EVENT106:102D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Guy, over at Dr. Shishioh's place,\neven has one on his left arm, you know."
+  },
+  {
+   "id": "EVENT106:1068",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "They look so cool, don't they? In the Space Guard,\nnone of the members have faces on their chests,\nso I really envy that."
+  },
+  {
+   "id": "EVENT106:10CC",
+   "indent": [
+    true
+   ],
+   "en": "True, I've never designed an animal face, have I."
+  },
+  {
+   "id": "EVENT106:110C",
+   "indent": [
+    true
+   ],
+   "en": "...I have put a drill on one, mind you...",
+   "note": "Wolfgang sheepishly admits he has put a drill on a mech (not a face)."
+  },
+  {
+   "id": "EVENT106:1155",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This old coot is driving me up the wall.\nTake him back to his sickroom."
+  },
+  {
+   "id": "EVENT106:13B4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Sure.\nCome on, let's go, Mr. Old Coot."
+  },
+  {
+   "id": "EVENT106:145B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Who're you calling an old coot, you whelp?!\nC-cut that out, you! See there, Amano?!\nMechs ARE all about power after all~~~...",
+   "note": "review: proofread: stutter capitalisation (C-cut)."
+  },
+  {
+   "id": "EVENT106:1506",
+   "indent": [
+    true
+   ],
+   "en": "...Good grief."
+  },
+  {
+   "id": "EVENT106:15E8",
+   "indent": [
+    true
+   ],
+   "en": "Master Wolfgang~!"
+  },
+  {
+   "id": "EVENT106:1617",
+   "indent": [
+    true
+   ],
+   "en": "Please stop~!"
+  },
+  {
+   "id": "EVENT106:1644",
+   "indent": [
+    true
+   ],
+   "en": "Let's go back to your room~!"
+  },
+  {
+   "id": "EVENT106:16CE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, Katori!\nAnd Shunpei too!"
+  },
+  {
+   "id": "EVENT106:1721",
+   "indent": [
+    true
+   ],
+   "en": "What's going on?"
+  },
+  {
+   "id": "EVENT106:1788",
+   "indent": [
+    true
+   ],
+   "en": "Don't even ask!"
+  },
+  {
+   "id": "EVENT106:17A1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "They're having a huge argument over\n\"what a mech needs\"!\nIt's been like this all the time lately!"
+  },
+  {
+   "id": "EVENT106:17F0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I know! We've got an expert here today.\nSomeone who knows way more about mechs than I do.\nLet's have this expert decide!"
+  },
+  {
+   "id": "EVENT106:1892",
+   "indent": [
+    true
+   ],
+   "en": "And you are...?"
+  },
+  {
+   "id": "EVENT106:18C0",
+   "indent": [
+    true
+   ],
+   "en": "Long-Long?!"
+  },
+  {
+   "id": "EVENT106:1901",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm honored by your invitation~\nDr. Amano, Dr. Wolfgang."
+  },
+  {
+   "id": "EVENT106:1950",
+   "indent": [
+    true
+   ],
+   "en": "Hmm..."
+  },
+  {
+   "id": "EVENT106:197A",
+   "indent": [
+    true
+   ],
+   "en": "Long-Long, please, let's hear it right away."
+  },
+  {
+   "id": "EVENT106:19B4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "OK.\n\"What a true mech needs\"... is......!"
+  },
+  {
+   "id": "EVENT106:1A06",
+   "indent": [
+    true
+   ],
+   "en": "Is...?"
+  },
+  {
+   "id": "EVENT106:1A4A",
+   "indent": [
+    true
+   ],
+   "en": "Is...?"
+  },
+  {
+   "id": "EVENT106:1A7B",
+   "indent": [
+    true
+   ],
+   "en": "It's... \"explosions\"!"
+  },
+  {
+   "id": "EVENT106:1ABC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "\"Explosions\" are art!\n\"Explosions\" are romance!\n\"Explosions\" are what a true mech deserves!"
+  },
+  {
+   "id": "EVENT106:1B23",
+   "indent": [
+    true
+   ],
+   "en": "Art..."
+  },
+  {
+   "id": "EVENT106:1B66",
+   "indent": [
+    true
+   ],
+   "en": "Romance..."
+  },
+  {
+   "id": "EVENT106:1C04",
+   "indent": [
+    true
+   ],
+   "en": "Knock it OFF!"
+  },
+  {
+   "id": "EVENT106:1C54",
+   "indent": [
+    false
+   ],
+   "en": "(...What am I supposed to do...?)"
+  },
+  {
+   "id": "EVENT106:1CC1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shun!\nIf you were watching, you should've stopped them!"
+  },
+  {
+   "id": "EVENT106:1CF6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Y-yes!\nI'm sorry!"
+  },
+  {
+   "id": "EVENT106:1D58",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, if it isn't Shunpei!\nPerfect timing!"
+  },
+  {
+   "id": "EVENT106:1D8F",
+   "indent": [
+    true
+   ],
+   "en": "This time, won't you decide for us?"
+  },
+  {
+   "id": "EVENT106:1DF7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Um... I-I've got something I have to do!\nSorryyy!"
+  },
+  {
+   "id": "EVENT106:1E69",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I've got it!\nThe most important thing for a mech is\nthe ability to sense danger!",
+   "note": "Gag: Katori reacts to Shunpei fleeing the argument (rows 80-82) by concluding danger-sensing is what matters most."
+  },
+  {
+   "id": "EVENT106:1F4F",
+   "indent": [
+    true
+   ],
+   "en": "Katori..."
+  },
+  {
+   "id": "EVENT106:1F7A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Doctor, Haruka, and you too, Dr. Yoshiko...\n...I'm going."
+  },
+  {
+   "id": "EVENT106:1FEB",
+   "indent": [
+    true
+   ],
+   "en": "Katori..."
+  },
+  {
+   "id": "EVENT106:2013",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Katori.\nThis is the final battle, and we can't even\ngive you much support. I'm sorry."
+  },
+  {
+   "id": "EVENT106:2059",
+   "indent": [
+    true
+   ],
+   "en": "Not at all. You've always done so much\nfor me, Doctor."
+  },
+  {
+   "id": "EVENT106:2098",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If only my body were in full shape,\nI'd back you up with my own robots..."
+  },
+  {
+   "id": "EVENT106:20FB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Master Wolfgang,\nplease don't push yourself."
+  },
+  {
+   "id": "EVENT106:213D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Young man. The people dear to you,\nthese fellows and I will protect them,\nno matter what. So go, and set your mind at ease."
+  },
+  {
+   "id": "EVENT106:21D7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We've got not one but two genius scientists here.\nAn excellent doctor, too.\nAnd a level-headed granddaughter."
+  },
+  {
+   "id": "EVENT106:2235",
+   "indent": [
+    true
+   ],
+   "en": "We're cheering you on, too."
+  },
+  {
+   "id": "EVENT106:226D",
+   "indent": [
+    true
+   ],
+   "en": "Go and fight to your heart's content."
+  },
+  {
+   "id": "EVENT106:22AA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Everyone...\nThank you."
+  },
+  {
+   "id": "EVENT106:22CF",
+   "indent": [
+    true
+   ],
+   "en": "Well then, I'm off!"
+  },
+  {
+   "id": "EVENT106:22FD",
+   "indent": [
+    true
+   ],
+   "en": "Katori!"
+  },
+  {
+   "id": "EVENT106:2330",
+   "indent": [
+    true
+   ],
+   "en": "Please come back safe."
+  },
+  {
+   "id": "EVENT106:235E",
+   "indent": [
+    true
+   ],
+   "en": "I will!"
+  },
+  {
+   "id": "EVENT106:23EC",
+   "indent": [
+    true
+   ],
+   "en": "We'll see him that full of life again, right?",
+   "note": "Haruka speaking after Katori left; 'him' = Katori."
+  },
+  {
+   "id": "EVENT106:2420",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Of course we will, you dummy!\n......What are you even saying...?"
+  }
+ ]
+}

@@ -1,0 +1,2617 @@
+{
+ "note": "EXE weapon/attack name table, 653 x 22 bytes at file 0x24A3C (11 full-width chars). en: max 11 chars, CAPITALS, allowed: space and 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ!?+-()@~:/%&#$.mk",
+ "rows": [
+  {
+   "id": 0,
+   "en": "DEFEND"
+  },
+  {
+   "id": 1,
+   "en": "EVADE"
+  },
+  {
+   "id": 2,
+   "en": "KAISER BEAM"
+  },
+  {
+   "id": 3,
+   "en": "K.SWORD"
+  },
+  {
+   "id": 4,
+   "en": "K.BLASTER"
+  },
+  {
+   "id": 5,
+   "en": "THNDR FLASH"
+  },
+  {
+   "id": 6,
+   "en": "D.ARCHERY"
+  },
+  {
+   "id": 7,
+   "en": "1-2 PUNCH"
+  },
+  {
+   "id": 8,
+   "en": "D.ANCHOR"
+  },
+  {
+   "id": 9,
+   "en": "THNDR ARROW"
+  },
+  {
+   "id": 10,
+   "en": "GREAT FLAME"
+  },
+  {
+   "id": 11,
+   "en": "G.FLASHER"
+  },
+  {
+   "id": 12,
+   "en": "G.COSMIC-B"
+  },
+  {
+   "id": 13,
+   "en": "GOD SLICER"
+  },
+  {
+   "id": 14,
+   "en": "GOD SONIC-B"
+  },
+  {
+   "id": 15,
+   "en": "W.CHAINCRSH"
+  },
+  {
+   "id": 16,
+   "en": "SHLDR CRASH"
+  },
+  {
+   "id": 17,
+   "en": "U.CNN BEAM"
+  },
+  {
+   "id": 18,
+   "en": "DINO BLADE"
+  },
+  {
+   "id": 19,
+   "en": "DINO SHIELD"
+  },
+  {
+   "id": 20,
+   "en": "D.TWINBLADE"
+  },
+  {
+   "id": 21,
+   "en": "D.T-STORM"
+  },
+  {
+   "id": 22,
+   "en": "D.T-INFERNO"
+  },
+  {
+   "id": 23,
+   "en": "ENERGY SHOT"
+  },
+  {
+   "id": 24,
+   "en": "TACKLE"
+  },
+  {
+   "id": 25,
+   "en": "BEAM"
+  },
+  {
+   "id": 26,
+   "en": "STOMP"
+  },
+  {
+   "id": 27,
+   "en": "MISSILE"
+  },
+  {
+   "id": 28,
+   "en": "CLAW"
+  },
+  {
+   "id": 29,
+   "en": "HEADBUTT"
+  },
+  {
+   "id": 30,
+   "en": "SPEAR"
+  },
+  {
+   "id": 31,
+   "en": "SUN SLICER"
+  },
+  {
+   "id": 32,
+   "en": "FLAMECANNON"
+  },
+  {
+   "id": 33,
+   "en": "FLAME SWORD"
+  },
+  {
+   "id": 34,
+   "en": "FULL BLAST"
+  },
+  {
+   "id": 35,
+   "en": "F.SWORD CU"
+  },
+  {
+   "id": 36,
+   "en": "GRAN ROCKET"
+  },
+  {
+   "id": 37,
+   "en": "LASER ROD"
+  },
+  {
+   "id": 38,
+   "en": "GRAN CANNON"
+  },
+  {
+   "id": 39,
+   "en": "GREATCANNON"
+  },
+  {
+   "id": 40,
+   "en": "BURN SLICER"
+  },
+  {
+   "id": 41,
+   "en": "G.DSCHARGER"
+  },
+  {
+   "id": 42,
+   "en": "EXT.LADDER"
+  },
+  {
+   "id": 43,
+   "en": "GUARD BLSTR"
+  },
+  {
+   "id": 44,
+   "en": "WTR TORNADO"
+  },
+  {
+   "id": 45,
+   "en": "FRZ TORNADO"
+  },
+  {
+   "id": 46,
+   "en": "FLYING KNEE"
+  },
+  {
+   "id": 47,
+   "en": "GUARD FLASH"
+  },
+  {
+   "id": 48,
+   "en": "THNDRCANNON"
+  },
+  {
+   "id": 49,
+   "en": "PUNCH"
+  },
+  {
+   "id": 50,
+   "en": "SEP.ATTACK"
+  },
+  {
+   "id": 51,
+   "en": "THNDRANCHOR"
+  },
+  {
+   "id": 52,
+   "en": "DRL CRUSHER"
+  },
+  {
+   "id": 53,
+   "en": "THNDR CRASH"
+  },
+  {
+   "id": 54,
+   "en": "GATHR SLASH"
+  },
+  {
+   "id": 55,
+   "en": "F.GALACTICA"
+  },
+  {
+   "id": 56,
+   "en": "CANNON"
+  },
+  {
+   "id": 57,
+   "en": "DARK BLAZER"
+  },
+  {
+   "id": 58,
+   "en": "DEVIL PHONE"
+  },
+  {
+   "id": 59,
+   "en": "D.G.BLADE"
+  },
+  {
+   "id": 60,
+   "en": "EARTHVULCAN"
+  },
+  {
+   "id": 61,
+   "en": "EARTHGRAZER"
+  },
+  {
+   "id": 62,
+   "en": "EARTH FLARE"
+  },
+  {
+   "id": 63,
+   "en": "BR.EARTH-B"
+  },
+  {
+   "id": 64,
+   "en": "LINE SLASH"
+  },
+  {
+   "id": 65,
+   "en": "CROSS SLASH"
+  },
+  {
+   "id": 66,
+   "en": "G.TOMAHAWK"
+  },
+  {
+   "id": 67,
+   "en": "G.CANNON"
+  },
+  {
+   "id": 68,
+   "en": "G.VULCAN"
+  },
+  {
+   "id": 69,
+   "en": "SIMUL.FIRE"
+  },
+  {
+   "id": 70,
+   "en": "GX BUSTER"
+  },
+  {
+   "id": 71,
+   "en": "GREATBUSTER"
+  },
+  {
+   "id": 72,
+   "en": "S.TEMPEST"
+  },
+  {
+   "id": 73,
+   "en": "S.DISPERSE"
+  },
+  {
+   "id": 74,
+   "en": "SABER ARROW"
+  },
+  {
+   "id": 75,
+   "en": "LANDCRUSHER"
+  },
+  {
+   "id": 76,
+   "en": "LAND CANNON"
+  },
+  {
+   "id": 77,
+   "en": "LAND CRASH"
+  },
+  {
+   "id": 78,
+   "en": "C.SCHWERT"
+  },
+  {
+   "id": 79,
+   "en": "C.STURMEN"
+  },
+  {
+   "id": 80,
+   "en": "C.BLITZEN"
+  },
+  {
+   "id": 81,
+   "en": "GRAV.VIPER"
+  },
+  {
+   "id": 82,
+   "en": "VARION SHOT"
+  },
+  {
+   "id": 83,
+   "en": "GRENADE MSL"
+  },
+  {
+   "id": 84,
+   "en": "RED RIFLE"
+  },
+  {
+   "id": 85,
+   "en": "SWORD"
+  },
+  {
+   "id": 86,
+   "en": "CRS SHOOTER"
+  },
+  {
+   "id": 87,
+   "en": "BRUTE FORCE"
+  },
+  {
+   "id": 88,
+   "en": "M.SLICER"
+  },
+  {
+   "id": 89,
+   "en": "M.VULCAN"
+  },
+  {
+   "id": 90,
+   "en": "SIGNAL BEAM"
+  },
+  {
+   "id": 91,
+   "en": "WHEEL SWORD"
+  },
+  {
+   "id": 92,
+   "en": "VERT. SLASH"
+  },
+  {
+   "id": 93,
+   "en": "IMPULSE ATK"
+  },
+  {
+   "id": 94,
+   "en": "K.HURRICANE"
+  },
+  {
+   "id": 95,
+   "en": "KAISER BEAM"
+  },
+  {
+   "id": 96,
+   "en": "K.VULCAN"
+  },
+  {
+   "id": 97,
+   "en": "DRL CRUSHER"
+  },
+  {
+   "id": 98,
+   "en": "G.WHEEL SWD"
+  },
+  {
+   "id": 99,
+   "en": "DOWN CLEAVE"
+  },
+  {
+   "id": 100,
+   "en": "PERF.CANNON"
+  },
+  {
+   "id": 101,
+   "en": "BATTLEBURST"
+  },
+  {
+   "id": 102,
+   "en": "BATL LNCHR"
+  },
+  {
+   "id": 103,
+   "en": "B.GAUNTLET"
+  },
+  {
+   "id": 104,
+   "en": "HYDROCANNON"
+  },
+  {
+   "id": 105,
+   "en": "D.DETONATOR"
+  },
+  {
+   "id": 106,
+   "en": "MISSILE"
+  },
+  {
+   "id": 107,
+   "en": "DIVER ATK"
+  },
+  {
+   "id": 108,
+   "en": "GORYUCANNON"
+  },
+  {
+   "id": 109,
+   "en": "MISSILE"
+  },
+  {
+   "id": 110,
+   "en": "ROCKETPUNCH"
+  },
+  {
+   "id": 111,
+   "en": "HIRYUBLAZER"
+  },
+  {
+   "id": 112,
+   "en": "SPEAR"
+  },
+  {
+   "id": 113,
+   "en": "MIFUNE DUAL"
+  },
+  {
+   "id": 114,
+   "en": "V.SAUCER"
+  },
+  {
+   "id": 115,
+   "en": "BLACKVULCAN"
+  },
+  {
+   "id": 116,
+   "en": "B.SIG.BEAM"
+  },
+  {
+   "id": 117,
+   "en": "B.WHEEL SWD"
+  },
+  {
+   "id": 118,
+   "en": "V.SAUCER X2"
+  },
+  {
+   "id": 119,
+   "en": "SIDEARM"
+  },
+  {
+   "id": 120,
+   "en": "SHOCK BATON"
+  },
+  {
+   "id": 121,
+   "en": "J-BUSTER"
+  },
+  {
+   "id": 122,
+   "en": "MAX CANNON"
+  },
+  {
+   "id": 123,
+   "en": "TIGER FANG"
+  },
+  {
+   "id": 124,
+   "en": "SWORD"
+  },
+  {
+   "id": 125,
+   "en": "SIDEARM"
+  },
+  {
+   "id": 126,
+   "en": "FIRE BUSTER"
+  },
+  {
+   "id": 127,
+   "en": "FIRE SWORD"
+  },
+  {
+   "id": 128,
+   "en": "J-BUSTER"
+  },
+  {
+   "id": 129,
+   "en": "FIRE SWORD"
+  },
+  {
+   "id": 130,
+   "en": "BRN F.SWORD"
+  },
+  {
+   "id": 131,
+   "en": "SHOTGUN"
+  },
+  {
+   "id": 132,
+   "en": "NUNCHAKU"
+  },
+  {
+   "id": 133,
+   "en": "SIDEARM"
+  },
+  {
+   "id": 134,
+   "en": "DUMBBELL"
+  },
+  {
+   "id": 135,
+   "en": "SIDEARM"
+  },
+  {
+   "id": 136,
+   "en": "DRILL"
+  },
+  {
+   "id": 137,
+   "en": "SOCCER BALL"
+  },
+  {
+   "id": 138,
+   "en": "SOCCER BOMB"
+  },
+  {
+   "id": 139,
+   "en": "DRILL PUNCH"
+  },
+  {
+   "id": 140,
+   "en": "TIGERCANNON"
+  },
+  {
+   "id": 141,
+   "en": "TIGER BEAM"
+  },
+  {
+   "id": 142,
+   "en": "KATANA"
+  },
+  {
+   "id": 143,
+   "en": "SHURIKEN"
+  },
+  {
+   "id": 144,
+   "en": "BIG PISTOL"
+  },
+  {
+   "id": 145,
+   "en": "SHOTGUN"
+  },
+  {
+   "id": 146,
+   "en": "SAT.RIFLE"
+  },
+  {
+   "id": 147,
+   "en": "P.BLASTER"
+  },
+  {
+   "id": 148,
+   "en": "C.GATLING"
+  },
+  {
+   "id": 149,
+   "en": "TWIN CANNON"
+  },
+  {
+   "id": 150,
+   "en": ""
+  },
+  {
+   "id": 151,
+   "en": "KUSARIGAMA"
+  },
+  {
+   "id": 152,
+   "en": "SHURIKEN"
+  },
+  {
+   "id": 153,
+   "en": "SHLDRVULCAN"
+  },
+  {
+   "id": 154,
+   "en": "ARM SHOOTER"
+  },
+  {
+   "id": 155,
+   "en": "S.DRGN FANG"
+  },
+  {
+   "id": 156,
+   "en": "ONE STROKE"
+  },
+  {
+   "id": 157,
+   "en": "LAUNCHER"
+  },
+  {
+   "id": 158,
+   "en": "GALE-THNDR"
+  },
+  {
+   "id": 159,
+   "en": "K.JAVELIN"
+  },
+  {
+   "id": 160,
+   "en": "RETRIBUTION"
+  },
+  {
+   "id": 161,
+   "en": "FULL VOLLEY"
+  },
+  {
+   "id": 162,
+   "en": "G.ARCHERY"
+  },
+  {
+   "id": 163,
+   "en": "GOLDENARROW"
+  },
+  {
+   "id": 164,
+   "en": "TRI-LANCER"
+  },
+  {
+   "id": 165,
+   "en": "TRI-SHIELD"
+  },
+  {
+   "id": 166,
+   "en": "TRI-FINISH"
+  },
+  {
+   "id": 167,
+   "en": "GOD FINISH"
+  },
+  {
+   "id": 168,
+   "en": "SMART GUN"
+  },
+  {
+   "id": 169,
+   "en": "MEGA RIFLE"
+  },
+  {
+   "id": 170,
+   "en": "GATL. SHOT"
+  },
+  {
+   "id": 171,
+   "en": "FOOT LNCHR"
+  },
+  {
+   "id": 172,
+   "en": "SHLDR LNCHR"
+  },
+  {
+   "id": 173,
+   "en": "FULL VOLLEY"
+  },
+  {
+   "id": 174,
+   "en": "GALACTICA-B"
+  },
+  {
+   "id": 175,
+   "en": "HIGALACTICA"
+  },
+  {
+   "id": 176,
+   "en": "CAPT. SWORD"
+  },
+  {
+   "id": 177,
+   "en": "SPRL LNCHR"
+  },
+  {
+   "id": 178,
+   "en": "CARROBIT"
+  },
+  {
+   "id": 179,
+   "en": "PIKO HAMMER"
+  },
+  {
+   "id": 180,
+   "en": "MAGNA BURST"
+  },
+  {
+   "id": 181,
+   "en": "GRAND LNCHR"
+  },
+  {
+   "id": 182,
+   "en": "ROCK SPLIT"
+  },
+  {
+   "id": 183,
+   "en": "CROSS ATK"
+  },
+  {
+   "id": 184,
+   "en": "STAR BURN"
+  },
+  {
+   "id": 185,
+   "en": "FIREBLASTER"
+  },
+  {
+   "id": 186,
+   "en": "F.STAR BURN"
+  },
+  {
+   "id": 187,
+   "en": "FIRE BLADE1"
+  },
+  {
+   "id": 188,
+   "en": "LIO SWORD"
+  },
+  {
+   "id": 189,
+   "en": "FIRE BLADE2"
+  },
+  {
+   "id": 190,
+   "en": "F.LIO SWORD"
+  },
+  {
+   "id": 191,
+   "en": "INF. CANNON"
+  },
+  {
+   "id": 192,
+   "en": "DRILL ARM"
+  },
+  {
+   "id": 193,
+   "en": "POWER BURN"
+  },
+  {
+   "id": 194,
+   "en": "MAGMA BLAST"
+  },
+  {
+   "id": 195,
+   "en": "P.DRILL ARM"
+  },
+  {
+   "id": 196,
+   "en": "P.LIO SWORD"
+  },
+  {
+   "id": 197,
+   "en": "S.FIRE BURN"
+  },
+  {
+   "id": 198,
+   "en": "F.MEGA WAVE"
+  },
+  {
+   "id": 199,
+   "en": "S.LIO SWORD"
+  },
+  {
+   "id": 200,
+   "en": "BREAK WHEEL"
+  },
+  {
+   "id": 201,
+   "en": "CANNON"
+  },
+  {
+   "id": 202,
+   "en": "MISSILE"
+  },
+  {
+   "id": 203,
+   "en": "LASER"
+  },
+  {
+   "id": 204,
+   "en": "ARMORVULCAN"
+  },
+  {
+   "id": 205,
+   "en": "FINALBUSTER"
+  },
+  {
+   "id": 206,
+   "en": "FREEZE BEAM"
+  },
+  {
+   "id": 207,
+   "en": "BLZ TYPHOON"
+  },
+  {
+   "id": 208,
+   "en": "DRILLPULSAR"
+  },
+  {
+   "id": 209,
+   "en": "DRILL CRASH"
+  },
+  {
+   "id": 210,
+   "en": "KICK"
+  },
+  {
+   "id": 211,
+   "en": "ARMORBUSTER"
+  },
+  {
+   "id": 212,
+   "en": "L.BLIZZARD"
+  },
+  {
+   "id": 213,
+   "en": "T.WHEEL CUT"
+  },
+  {
+   "id": 214,
+   "en": "S.LINERCRSH"
+  },
+  {
+   "id": 215,
+   "en": "LINERTACKLE"
+  },
+  {
+   "id": 216,
+   "en": "K.MURASAKI"
+  },
+  {
+   "id": 217,
+   "en": "S.SHURIKEN"
+  },
+  {
+   "id": 218,
+   "en": "D.PLASMABRN"
+  },
+  {
+   "id": 219,
+   "en": "K.MURASAKI"
+  },
+  {
+   "id": 220,
+   "en": "S.BIG SHRKN"
+  },
+  {
+   "id": 221,
+   "en": "S.CANNON"
+  },
+  {
+   "id": 222,
+   "en": "GAOH SLASH"
+  },
+  {
+   "id": 223,
+   "en": "S.GUN BEAM"
+  },
+  {
+   "id": 224,
+   "en": "THNDR BURN"
+  },
+  {
+   "id": 225,
+   "en": "PLSMA ARROW"
+  },
+  {
+   "id": 226,
+   "en": "BOLT SHOOT"
+  },
+  {
+   "id": 227,
+   "en": "T.JAVELIN"
+  },
+  {
+   "id": 228,
+   "en": "SPARK THNDR"
+  },
+  {
+   "id": 229,
+   "en": "MOON CUTTER"
+  },
+  {
+   "id": 230,
+   "en": "SWORD"
+  },
+  {
+   "id": 231,
+   "en": "RYAN FLARE"
+  },
+  {
+   "id": 232,
+   "en": "RYAN VULCAN"
+  },
+  {
+   "id": 233,
+   "en": "VULCAN"
+  },
+  {
+   "id": 234,
+   "en": "KID CANNON"
+  },
+  {
+   "id": 235,
+   "en": "SKULL SPLIT"
+  },
+  {
+   "id": 236,
+   "en": "DELTA FLASH"
+  },
+  {
+   "id": 237,
+   "en": "P.BOOMERANG"
+  },
+  {
+   "id": 238,
+   "en": "MACH THRUST"
+  },
+  {
+   "id": 239,
+   "en": "BAAN MAGNUM"
+  },
+  {
+   "id": 240,
+   "en": "BAAN THNDR"
+  },
+  {
+   "id": 241,
+   "en": "DRAGONBURST"
+  },
+  {
+   "id": 242,
+   "en": "BAANKNUCKLE"
+  },
+  {
+   "id": 243,
+   "en": "SPARKCANNON"
+  },
+  {
+   "id": 244,
+   "en": "SIRIUS IMPL"
+  },
+  {
+   "id": 245,
+   "en": "IMPALE NOVA"
+  },
+  {
+   "id": 246,
+   "en": "SABER FANG"
+  },
+  {
+   "id": 247,
+   "en": "LTNG BLADE"
+  },
+  {
+   "id": 248,
+   "en": "GATL.BURST"
+  },
+  {
+   "id": 249,
+   "en": "LANCERSHOOT"
+  },
+  {
+   "id": 250,
+   "en": "CRS IMPACT"
+  },
+  {
+   "id": 251,
+   "en": "DRAGONBREAK"
+  },
+  {
+   "id": 252,
+   "en": "PLSM STRIKE"
+  },
+  {
+   "id": 253,
+   "en": "PHNX STORM"
+  },
+  {
+   "id": 254,
+   "en": "GATL.NEEDLE"
+  },
+  {
+   "id": 255,
+   "en": "SUPRIOR BLD"
+  },
+  {
+   "id": 256,
+   "en": "FIRE FINISH"
+  },
+  {
+   "id": 257,
+   "en": "MACH SHOT"
+  },
+  {
+   "id": 258,
+   "en": "MACH SABER"
+  },
+  {
+   "id": 259,
+   "en": "FIRE WING"
+  },
+  {
+   "id": 260,
+   "en": "STAR BEAM"
+  },
+  {
+   "id": 261,
+   "en": "BRN SPARTAN"
+  },
+  {
+   "id": 262,
+   "en": "STARBLASTER"
+  },
+  {
+   "id": 263,
+   "en": "GREATCANNON"
+  },
+  {
+   "id": 264,
+   "en": "H.FLAMEBRST"
+  },
+  {
+   "id": 265,
+   "en": "BRN LANCER"
+  },
+  {
+   "id": 266,
+   "en": "PHNX BLADE"
+  },
+  {
+   "id": 267,
+   "en": "GREATFINISH"
+  },
+  {
+   "id": 268,
+   "en": "FIRE ARROW"
+  },
+  {
+   "id": 269,
+   "en": "B.SPHERION"
+  },
+  {
+   "id": 270,
+   "en": "CRS FLASHER"
+  },
+  {
+   "id": 271,
+   "en": "SONICTHRUST"
+  },
+  {
+   "id": 272,
+   "en": "BEAM"
+  },
+  {
+   "id": 273,
+   "en": "UPSY-DAISY"
+  },
+  {
+   "id": 274,
+   "en": "V.SAUCER"
+  },
+  {
+   "id": 275,
+   "en": "V.SAUCER X2"
+  },
+  {
+   "id": 276,
+   "en": "SAT.RIFLE"
+  },
+  {
+   "id": 277,
+   "en": "P.BLASTER"
+  },
+  {
+   "id": 278,
+   "en": "CHARGE"
+  },
+  {
+   "id": 279,
+   "en": "CANNON"
+  },
+  {
+   "id": 280,
+   "en": "DRILL"
+  },
+  {
+   "id": 281,
+   "en": "VULCAN"
+  },
+  {
+   "id": 282,
+   "en": "HAND BEAM"
+  },
+  {
+   "id": 283,
+   "en": "MULTI-BEAM"
+  },
+  {
+   "id": 284,
+   "en": "GUIL BLADE"
+  },
+  {
+   "id": 285,
+   "en": "DARK SHOT"
+  },
+  {
+   "id": 286,
+   "en": "DARK SABER"
+  },
+  {
+   "id": 287,
+   "en": "DRKNS FLARE"
+  },
+  {
+   "id": 288,
+   "en": "LINEAR GUN"
+  },
+  {
+   "id": 289,
+   "en": "LIN.CANNON"
+  },
+  {
+   "id": 290,
+   "en": "RCKT LNCHR"
+  },
+  {
+   "id": 291,
+   "en": "TANK GUN"
+  },
+  {
+   "id": 292,
+   "en": "MACHINE GUN"
+  },
+  {
+   "id": 293,
+   "en": "ARM PUNCH"
+  },
+  {
+   "id": 294,
+   "en": "HEAVY M.GUN"
+  },
+  {
+   "id": 295,
+   "en": "IRON CLAW"
+  },
+  {
+   "id": 296,
+   "en": "PBSP"
+  },
+  {
+   "id": 297,
+   "en": "GALIENT BLD"
+  },
+  {
+   "id": 298,
+   "en": "WHIP"
+  },
+  {
+   "id": 299,
+   "en": "LANCE"
+  },
+  {
+   "id": 300,
+   "en": "AXE"
+  },
+  {
+   "id": 301,
+   "en": "MGNSM ARROW"
+  },
+  {
+   "id": 302,
+   "en": "C.GATLING"
+  },
+  {
+   "id": 303,
+   "en": "BEAM"
+  },
+  {
+   "id": 304,
+   "en": "BEAM"
+  },
+  {
+   "id": 305,
+   "en": "ENERGY SHOT"
+  },
+  {
+   "id": 306,
+   "en": "FATAL SWORD"
+  },
+  {
+   "id": 307,
+   "en": "TWIN CANNON"
+  },
+  {
+   "id": 308,
+   "en": "V.COSMIC-C"
+  },
+  {
+   "id": 309,
+   "en": "AXE"
+  },
+  {
+   "id": 310,
+   "en": "BEAM"
+  },
+  {
+   "id": 311,
+   "en": ""
+  },
+  {
+   "id": 312,
+   "en": "GRENADE"
+  },
+  {
+   "id": 313,
+   "en": "J-B GUNMODE"
+  },
+  {
+   "id": 314,
+   "en": "SIDEARM 2"
+  },
+  {
+   "id": 315,
+   "en": "SIDEARM 2"
+  },
+  {
+   "id": 316,
+   "en": "SIDEARM 2"
+  },
+  {
+   "id": 317,
+   "en": "NUNCHAKU 2"
+  },
+  {
+   "id": 318,
+   "en": "SIDEARM 2"
+  },
+  {
+   "id": 319,
+   "en": "DUMBBELL 2"
+  },
+  {
+   "id": 320,
+   "en": "KATANA 2"
+  },
+  {
+   "id": 321,
+   "en": "SHURIKEN 2"
+  },
+  {
+   "id": 322,
+   "en": "SHURIKEN 2"
+  },
+  {
+   "id": 323,
+   "en": "SABER STORM"
+  },
+  {
+   "id": 324,
+   "en": "VERT. SLASH"
+  },
+  {
+   "id": 325,
+   "en": "FIRE SWORD2"
+  },
+  {
+   "id": 326,
+   "en": "G.PIKO HMR"
+  },
+  {
+   "id": 327,
+   "en": "SWORD 2"
+  },
+  {
+   "id": 328,
+   "en": "R.DEFENDER"
+  },
+  {
+   "id": 329,
+   "en": "L.STARFLASH"
+  },
+  {
+   "id": 330,
+   "en": "BISONSHIELD"
+  },
+  {
+   "id": 331,
+   "en": "HORIZ.SLASH"
+  },
+  {
+   "id": 332,
+   "en": "J-BUSTERGUN"
+  },
+  {
+   "id": 333,
+   "en": "GX BUSTER 2"
+  },
+  {
+   "id": 334,
+   "en": "KUSARIGAMA"
+  },
+  {
+   "id": 335,
+   "en": "TRI-SHIELD"
+  },
+  {
+   "id": 336,
+   "en": "SHOVEL SHLD"
+  },
+  {
+   "id": 337,
+   "en": "GALE REND"
+  },
+  {
+   "id": 338,
+   "en": "WYVERN WING"
+  },
+  {
+   "id": 339,
+   "en": "WHL SHOOTER"
+  },
+  {
+   "id": 340,
+   "en": "G.BAAN FWM"
+  },
+  {
+   "id": 341,
+   "en": "K-9 MODE"
+  },
+  {
+   "id": 342,
+   "en": "TANK MODE"
+  },
+  {
+   "id": 343,
+   "en": "GORIMARG"
+  },
+  {
+   "id": 344,
+   "en": "KAISERCROSS"
+  },
+  {
+   "id": 345,
+   "en": "BRKN LANCER"
+  },
+  {
+   "id": 346,
+   "en": "KNIGHT&CAPT"
+  },
+  {
+   "id": 347,
+   "en": "VOID DRAGON"
+  },
+  {
+   "id": 348,
+   "en": "GRAV.MAGNUM"
+  },
+  {
+   "id": 349,
+   "en": "W.WHEEL SWD"
+  },
+  {
+   "id": 350,
+   "en": "MGNM LANCER"
+  },
+  {
+   "id": 351,
+   "en": "FLASH CROSS"
+  },
+  {
+   "id": 352,
+   "en": "T.RAKERCRSH"
+  },
+  {
+   "id": 353,
+   "en": "F.RAKERFLSH"
+  },
+  {
+   "id": 354,
+   "en": "W.CRS IMPCT"
+  },
+  {
+   "id": 355,
+   "en": "G.GAUNTLET"
+  },
+  {
+   "id": 356,
+   "en": "BRKN MAGNUM"
+  },
+  {
+   "id": 357,
+   "en": "DRILL KNEE"
+  },
+  {
+   "id": 358,
+   "en": "HELL&HEAVEN"
+  },
+  {
+   "id": 359,
+   "en": "GOLDION HMR"
+  },
+  {
+   "id": 360,
+   "en": "PRTCT SHADE"
+  },
+  {
+   "id": 361,
+   "en": "GGG PIKOHMR"
+  },
+  {
+   "id": 362,
+   "en": "DOUBLE GUN"
+  },
+  {
+   "id": 363,
+   "en": "W.RIFLE"
+  },
+  {
+   "id": 364,
+   "en": "W.TONFA"
+  },
+  {
+   "id": 365,
+   "en": "MAX TOURON"
+  },
+  {
+   "id": 366,
+   "en": "4000 MAGNUM"
+  },
+  {
+   "id": 367,
+   "en": "MURASAMESWD"
+  },
+  {
+   "id": 368,
+   "en": "MAGIC SPIN"
+  },
+  {
+   "id": 369,
+   "en": "S.CLONE ATK"
+  },
+  {
+   "id": 370,
+   "en": "MURASAMESWD"
+  },
+  {
+   "id": 371,
+   "en": "JET WAPPER"
+  },
+  {
+   "id": 372,
+   "en": "JIAODANJI"
+  },
+  {
+   "id": 373,
+   "en": "DENJANHO"
+  },
+  {
+   "id": 374,
+   "en": "SHAN TOURON"
+  },
+  {
+   "id": 375,
+   "en": "T.BLIZZARD"
+  },
+  {
+   "id": 376,
+   "en": "BRN HURRICN"
+  },
+  {
+   "id": 377,
+   "en": "PUNCH"
+  },
+  {
+   "id": 378,
+   "en": "MARG CANNON"
+  },
+  {
+   "id": 379,
+   "en": "BITE"
+  },
+  {
+   "id": 380,
+   "en": "SOLTRY WAVE"
+  },
+  {
+   "id": 381,
+   "en": "BRKN PHANTM"
+  },
+  {
+   "id": 382,
+   "en": "PRTCT WALL"
+  },
+  {
+   "id": 383,
+   "en": "PLSMA SWORD"
+  },
+  {
+   "id": 384,
+   "en": "ANTI-MESON"
+  },
+  {
+   "id": 385,
+   "en": "J-QUOIT"
+  },
+  {
+   "id": 386,
+   "en": "5X MASER"
+  },
+  {
+   "id": 387,
+   "en": "POWER ARM"
+  },
+  {
+   "id": 388,
+   "en": "MASER"
+  },
+  {
+   "id": 389,
+   "en": "MASER S.MSL"
+  },
+  {
+   "id": 390,
+   "en": "LIGHT&DARK"
+  },
+  {
+   "id": 391,
+   "en": "NGHTMR CRTN"
+  },
+  {
+   "id": 392,
+   "en": "GAIGAR CLAW"
+  },
+  {
+   "id": 393,
+   "en": "FREEZE GUN"
+  },
+  {
+   "id": 394,
+   "en": "FRZ RIFLE"
+  },
+  {
+   "id": 395,
+   "en": "C.THRILLER"
+  },
+  {
+   "id": 396,
+   "en": "MELTING GUN"
+  },
+  {
+   "id": 397,
+   "en": "MELT RIFLE"
+  },
+  {
+   "id": 398,
+   "en": "C.WARMER"
+  },
+  {
+   "id": 399,
+   "en": "MIRROR SHLD"
+  },
+  {
+   "id": 400,
+   "en": "FONDAODAAN"
+  },
+  {
+   "id": 401,
+   "en": "ELECTRO GUN"
+  },
+  {
+   "id": 402,
+   "en": "TIGAO 4"
+  },
+  {
+   "id": 403,
+   "en": "POWER ARM"
+  },
+  {
+   "id": 404,
+   "en": "MASER"
+  },
+  {
+   "id": 405,
+   "en": "MSL LNCHR"
+  },
+  {
+   "id": 406,
+   "en": "POWER ARM"
+  },
+  {
+   "id": 407,
+   "en": "SILVERCROSS"
+  },
+  {
+   "id": 408,
+   "en": "SILVER MOON"
+  },
+  {
+   "id": 409,
+   "en": "FOG GAS"
+  },
+  {
+   "id": 410,
+   "en": "TACKLE"
+  },
+  {
+   "id": 411,
+   "en": "WILL KNIFE"
+  },
+  {
+   "id": 412,
+   "en": "HYPER MODE"
+  },
+  {
+   "id": 413,
+   "en": "PUNCH"
+  },
+  {
+   "id": 414,
+   "en": "FIREKNUCKLE"
+  },
+  {
+   "id": 415,
+   "en": "F.BIRD ATK"
+  },
+  {
+   "id": 416,
+   "en": "WHEEL KICK"
+  },
+  {
+   "id": 417,
+   "en": "T.WHEEL ATK"
+  },
+  {
+   "id": 418,
+   "en": "MISSILE"
+  },
+  {
+   "id": 419,
+   "en": "B.MOTOR CNN"
+  },
+  {
+   "id": 420,
+   "en": "BOOMRNG CUT"
+  },
+  {
+   "id": 421,
+   "en": "BLZ HURRICN"
+  },
+  {
+   "id": 422,
+   "en": "S.SHURIKEN"
+  },
+  {
+   "id": 423,
+   "en": "S.KUNAI"
+  },
+  {
+   "id": 424,
+   "en": "SPIN GALE"
+  },
+  {
+   "id": 425,
+   "en": "SUPER THROW"
+  },
+  {
+   "id": 426,
+   "en": "DRILL CRASH"
+  },
+  {
+   "id": 427,
+   "en": "T.KNUCKLE"
+  },
+  {
+   "id": 428,
+   "en": "THNDR EAGLE"
+  },
+  {
+   "id": 429,
+   "en": "B-FLY DANCE"
+  },
+  {
+   "id": 430,
+   "en": "KICK"
+  },
+  {
+   "id": 431,
+   "en": "SMYSON"
+  },
+  {
+   "id": 432,
+   "en": "RCKT LNCHR"
+  },
+  {
+   "id": 433,
+   "en": "HYPER MODE"
+  },
+  {
+   "id": 434,
+   "en": "BOKKEN"
+  },
+  {
+   "id": 435,
+   "en": "VOID REND"
+  },
+  {
+   "id": 436,
+   "en": "LTNG SLASH"
+  },
+  {
+   "id": 437,
+   "en": "LADDERBLADE"
+  },
+  {
+   "id": 438,
+   "en": "SHINE SHOT"
+  },
+  {
+   "id": 439,
+   "en": "S.VORTEC"
+  },
+  {
+   "id": 440,
+   "en": "D.CHARGER-C"
+  },
+  {
+   "id": 441,
+   "en": "T.LADDER-B"
+  },
+  {
+   "id": 442,
+   "en": "GUN LNCHR"
+  },
+  {
+   "id": 443,
+   "en": "D.CHARGER-C"
+  },
+  {
+   "id": 444,
+   "en": "A.DESTROYER"
+  },
+  {
+   "id": 445,
+   "en": "S.TORNADO"
+  },
+  {
+   "id": 446,
+   "en": "PWR ANCHOR"
+  },
+  {
+   "id": 447,
+   "en": "GATL.BOOST"
+  },
+  {
+   "id": 448,
+   "en": "MAX A.BLOW"
+  },
+  {
+   "id": 449,
+   "en": "VICT.SAUCER"
+  },
+  {
+   "id": 450,
+   "en": "BREASTSPARK"
+  },
+  {
+   "id": 451,
+   "en": "V.SHIELD"
+  },
+  {
+   "id": 452,
+   "en": "V.BARRIER"
+  },
+  {
+   "id": 453,
+   "en": "V.FALCHION"
+  },
+  {
+   "id": 454,
+   "en": "V.KICK"
+  },
+  {
+   "id": 455,
+   "en": "SECRETPUNCH"
+  },
+  {
+   "id": 456,
+   "en": "SUN LASER!"
+  },
+  {
+   "id": 457,
+   "en": "FRYING PAN"
+  },
+  {
+   "id": 458,
+   "en": "SECRET BALL"
+  },
+  {
+   "id": 459,
+   "en": "DETE~CRASH!"
+  },
+  {
+   "id": 460,
+   "en": "MAX MISSILE"
+  },
+  {
+   "id": 461,
+   "en": "SPIKECUTTER"
+  },
+  {
+   "id": 462,
+   "en": "IMPCT FLASH"
+  },
+  {
+   "id": 463,
+   "en": "FLAME NOVA"
+  },
+  {
+   "id": 464,
+   "en": "JET BOOMRNG"
+  },
+  {
+   "id": 465,
+   "en": "FIRE ROD"
+  },
+  {
+   "id": 466,
+   "en": "DYNA BUSTER"
+  },
+  {
+   "id": 467,
+   "en": "FLARE MSL"
+  },
+  {
+   "id": 468,
+   "en": "D.G.BOMBER"
+  },
+  {
+   "id": 469,
+   "en": "D.G.BOMBER2"
+  },
+  {
+   "id": 470,
+   "en": "D.G.FLAME"
+  },
+  {
+   "id": 471,
+   "en": "D.G.NAPALM"
+  },
+  {
+   "id": 472,
+   "en": "D.G.MAGNUM"
+  },
+  {
+   "id": 473,
+   "en": "GAINE SHOT"
+  },
+  {
+   "id": 474,
+   "en": "DRAGON FANG"
+  },
+  {
+   "id": 475,
+   "en": "LTNG SLASH"
+  },
+  {
+   "id": 476,
+   "en": "FLYINGSWORD"
+  },
+  {
+   "id": 477,
+   "en": "KUSARIGAMA"
+  },
+  {
+   "id": 478,
+   "en": "SHURIKEN"
+  },
+  {
+   "id": 479,
+   "en": "SELF CANNON"
+  },
+  {
+   "id": 480,
+   "en": "BEAM CANNON"
+  },
+  {
+   "id": 481,
+   "en": "SWORD"
+  },
+  {
+   "id": 482,
+   "en": "GALIENT SWD"
+  },
+  {
+   "id": 483,
+   "en": "HEAVY M.GUN"
+  },
+  {
+   "id": 484,
+   "en": "ARM PUNCH"
+  },
+  {
+   "id": 485,
+   "en": "G.SLASHCLAW"
+  },
+  {
+   "id": 486,
+   "en": "GUARD"
+  },
+  {
+   "id": 487,
+   "en": "HEAVY M.GUN"
+  },
+  {
+   "id": 488,
+   "en": "GRENADE"
+  },
+  {
+   "id": 489,
+   "en": "PILE BUNKER"
+  },
+  {
+   "id": 490,
+   "en": "GUARD"
+  },
+  {
+   "id": 491,
+   "en": "HEAVY M.GUN"
+  },
+  {
+   "id": 492,
+   "en": "MSL LNCHR"
+  },
+  {
+   "id": 493,
+   "en": "SOLIDSHOOTR"
+  },
+  {
+   "id": 494,
+   "en": "ARM PUNCH"
+  },
+  {
+   "id": 495,
+   "en": "CANNON"
+  },
+  {
+   "id": 496,
+   "en": "SOLIDSHOOTR"
+  },
+  {
+   "id": 497,
+   "en": "INTERNAL MG"
+  },
+  {
+   "id": 498,
+   "en": "IRON CLAW"
+  },
+  {
+   "id": 499,
+   "en": "DEPTHCHARGE"
+  },
+  {
+   "id": 500,
+   "en": "HEAVY M.GUN"
+  },
+  {
+   "id": 501,
+   "en": "ARM PUNCH"
+  },
+  {
+   "id": 502,
+   "en": "PILE BUNKER"
+  },
+  {
+   "id": 503,
+   "en": "GUARD"
+  },
+  {
+   "id": 504,
+   "en": "W.DETONATOR"
+  },
+  {
+   "id": 505,
+   "en": "W.BONFOON"
+  },
+  {
+   "id": 506,
+   "en": "ATOMICFLARE"
+  },
+  {
+   "id": 507,
+   "en": "A.VOLCANO"
+  },
+  {
+   "id": 508,
+   "en": "BALLOONBOMB"
+  },
+  {
+   "id": 509,
+   "en": "JELLY BOMB"
+  },
+  {
+   "id": 510,
+   "en": "AQUA BLAST"
+  },
+  {
+   "id": 511,
+   "en": "VACUUMSLASH"
+  },
+  {
+   "id": 512,
+   "en": "DEATH HRCL"
+  },
+  {
+   "id": 513,
+   "en": "ATOMIC WIND"
+  },
+  {
+   "id": 514,
+   "en": "VIPER KISS"
+  },
+  {
+   "id": 515,
+   "en": "ANCND DANCE"
+  },
+  {
+   "id": 516,
+   "en": "BIG MOUTH"
+  },
+  {
+   "id": 517,
+   "en": "LIGHT VEIL"
+  },
+  {
+   "id": 518,
+   "en": "LIGHT BLADE"
+  },
+  {
+   "id": 519,
+   "en": "JUDGMENT"
+  },
+  {
+   "id": 520,
+   "en": "DEATHPLANET"
+  },
+  {
+   "id": 521,
+   "en": "DEATHSHIELD"
+  },
+  {
+   "id": 522,
+   "en": "SPIRITFLYER"
+  },
+  {
+   "id": 523,
+   "en": "SOUL EATER"
+  },
+  {
+   "id": 524,
+   "en": "GOD EYE"
+  },
+  {
+   "id": 525,
+   "en": "GOD WEAPON"
+  },
+  {
+   "id": 526,
+   "en": "GOD FINAL"
+  },
+  {
+   "id": 527,
+   "en": "TACKLE"
+  },
+  {
+   "id": 528,
+   "en": "TURRET"
+  },
+  {
+   "id": 529,
+   "en": "TACKLE"
+  },
+  {
+   "id": 530,
+   "en": "TACKLE"
+  },
+  {
+   "id": 531,
+   "en": "BEAM"
+  },
+  {
+   "id": 532,
+   "en": "HEAT RAY"
+  },
+  {
+   "id": 533,
+   "en": "?"
+  },
+  {
+   "id": 534,
+   "en": "?"
+  },
+  {
+   "id": 535,
+   "en": "?"
+  },
+  {
+   "id": 536,
+   "en": "?"
+  },
+  {
+   "id": 537,
+   "en": "?"
+  },
+  {
+   "id": 538,
+   "en": "?"
+  },
+  {
+   "id": 539,
+   "en": "SHOCKWAVE"
+  },
+  {
+   "id": 540,
+   "en": "ABSORB????"
+  },
+  {
+   "id": 541,
+   "en": "BIO PLASMA"
+  },
+  {
+   "id": 542,
+   "en": "PUNCH"
+  },
+  {
+   "id": 543,
+   "en": "ACID"
+  },
+  {
+   "id": 544,
+   "en": "SAND"
+  },
+  {
+   "id": 545,
+   "en": "M.BLACKHOLE"
+  },
+  {
+   "id": 546,
+   "en": "SNORT"
+  },
+  {
+   "id": 547,
+   "en": "SHOCK(BEAT)"
+  },
+  {
+   "id": 548,
+   "en": "LIGHT SHOT"
+  },
+  {
+   "id": 549,
+   "en": "J-BUSTER"
+  },
+  {
+   "id": 550,
+   "en": "SHOCK BATON"
+  },
+  {
+   "id": 551,
+   "en": "MAG LNCHR"
+  },
+  {
+   "id": 552,
+   "en": "20mm CANNON"
+  },
+  {
+   "id": 553,
+   "en": "MISSILE POD"
+  },
+  {
+   "id": 554,
+   "en": "20mmGATLING"
+  },
+  {
+   "id": 555,
+   "en": "ANTI-CB MSL"
+  },
+  {
+   "id": 556,
+   "en": "TWIN LINEAR"
+  },
+  {
+   "id": 557,
+   "en": "6X RCKT POD"
+  },
+  {
+   "id": 558,
+   "en": "LINEAR GUN"
+  },
+  {
+   "id": 559,
+   "en": "MISSILE POD"
+  },
+  {
+   "id": 560,
+   "en": "MACHINE GUN"
+  },
+  {
+   "id": 561,
+   "en": "BARRAGE"
+  },
+  {
+   "id": 562,
+   "en": "GOBAKU"
+  },
+  {
+   "id": 563,
+   "en": "TAIL"
+  },
+  {
+   "id": 564,
+   "en": "SCYTHE"
+  },
+  {
+   "id": 565,
+   "en": "UPSY-DAISY"
+  },
+  {
+   "id": 566,
+   "en": "FIREBALL"
+  },
+  {
+   "id": 567,
+   "en": "BARRIER"
+  },
+  {
+   "id": 568,
+   "en": "REFRACT RAY"
+  },
+  {
+   "id": 569,
+   "en": "SHOCKWAVE"
+  },
+  {
+   "id": 570,
+   "en": "ARM PUNCH"
+  },
+  {
+   "id": 571,
+   "en": "SOLIDSHOOTR"
+  },
+  {
+   "id": 572,
+   "en": "SWORD"
+  },
+  {
+   "id": 573,
+   "en": "MISSILE"
+  },
+  {
+   "id": 574,
+   "en": "STRETCH ARM"
+  },
+  {
+   "id": 575,
+   "en": "LASER"
+  },
+  {
+   "id": 576,
+   "en": "LASER"
+  },
+  {
+   "id": 577,
+   "en": "PEG"
+  },
+  {
+   "id": 578,
+   "en": "SPEW"
+  },
+  {
+   "id": 579,
+   "en": "SCRATCH"
+  },
+  {
+   "id": 580,
+   "en": "?"
+  },
+  {
+   "id": 581,
+   "en": "TORNADO"
+  },
+  {
+   "id": 582,
+   "en": "THRUST"
+  },
+  {
+   "id": 583,
+   "en": "GUARD"
+  },
+  {
+   "id": 584,
+   "en": "SLASH"
+  },
+  {
+   "id": 585,
+   "en": "SPEW"
+  },
+  {
+   "id": 586,
+   "en": "POISON SPEW"
+  },
+  {
+   "id": 587,
+   "en": "BITE"
+  },
+  {
+   "id": 588,
+   "en": "SLASH"
+  },
+  {
+   "id": 589,
+   "en": "TIME DRAIN"
+  },
+  {
+   "id": 590,
+   "en": "BEAM"
+  },
+  {
+   "id": 591,
+   "en": "SINGLE BEAM"
+  },
+  {
+   "id": 592,
+   "en": "BITE"
+  },
+  {
+   "id": 593,
+   "en": "SPIT WATER"
+  },
+  {
+   "id": 594,
+   "en": "RAY"
+  },
+  {
+   "id": 595,
+   "en": "NEEDLE"
+  },
+  {
+   "id": 596,
+   "en": "SHURIKEN"
+  },
+  {
+   "id": 597,
+   "en": "FACE PUNCH"
+  },
+  {
+   "id": 598,
+   "en": "SODRA FLASH"
+  },
+  {
+   "id": 599,
+   "en": "FACE PUNCH"
+  },
+  {
+   "id": 600,
+   "en": "SODRASLICER"
+  },
+  {
+   "id": 601,
+   "en": "FACE PUNCH"
+  },
+  {
+   "id": 602,
+   "en": "BR.SODRA-B"
+  },
+  {
+   "id": 603,
+   "en": "FACE PUNCH"
+  },
+  {
+   "id": 604,
+   "en": "SODRA SLASH"
+  },
+  {
+   "id": 605,
+   "en": "FACE PUNCH"
+  },
+  {
+   "id": 606,
+   "en": "SO-BUSTER"
+  },
+  {
+   "id": 607,
+   "en": "FACE PUNCH"
+  },
+  {
+   "id": 608,
+   "en": "SODRACANNON"
+  },
+  {
+   "id": 609,
+   "en": "FACE PUNCH"
+  },
+  {
+   "id": 610,
+   "en": "SOIYA BLADE"
+  },
+  {
+   "id": 611,
+   "en": "FACE PUNCH"
+  },
+  {
+   "id": 612,
+   "en": "SODRANBREAK"
+  },
+  {
+   "id": 613,
+   "en": "POISON SPEW"
+  },
+  {
+   "id": 614,
+   "en": "BITE"
+  },
+  {
+   "id": 615,
+   "en": "SOUL EATER"
+  },
+  {
+   "id": 616,
+   "en": "BOKKEN"
+  },
+  {
+   "id": 617,
+   "en": "HYPERBOKKEN"
+  },
+  {
+   "id": 618,
+   "en": "ORB BEAM"
+  },
+  {
+   "id": 619,
+   "en": "NECRO ATK"
+  },
+  {
+   "id": 620,
+   "en": "HAND FIRE"
+  },
+  {
+   "id": 621,
+   "en": "HAND SHOT"
+  },
+  {
+   "id": 622,
+   "en": "SNAKE ATK"
+  },
+  {
+   "id": 623,
+   "en": "BEAM"
+  },
+  {
+   "id": 624,
+   "en": "BITE"
+  },
+  {
+   "id": 625,
+   "en": "ATK+50%"
+  },
+  {
+   "id": 626,
+   "en": "DEF+50%"
+  },
+  {
+   "id": 627,
+   "en": "HIT+50%"
+  },
+  {
+   "id": 628,
+   "en": "EVA+50%"
+  },
+  {
+   "id": 629,
+   "en": "ATK&DEF+25%"
+  },
+  {
+   "id": 630,
+   "en": "HIT&EVA+25%"
+  },
+  {
+   "id": 631,
+   "en": "RANGE+1"
+  },
+  {
+   "id": 632,
+   "en": "EXP X2"
+  },
+  {
+   "id": 633,
+   "en": "CP X2"
+  },
+  {
+   "id": 634,
+   "en": "VALUE ERROR"
+  },
+  {
+   "id": 635,
+   "en": "VALUE ERROR"
+  },
+  {
+   "id": 636,
+   "en": "VALUE ERROR"
+  },
+  {
+   "id": 637,
+   "en": "VALUE ERROR"
+  },
+  {
+   "id": 638,
+   "en": "MOVE+1"
+  },
+  {
+   "id": 639,
+   "en": "WAIT-50%"
+  },
+  {
+   "id": 640,
+   "en": "HP+1/3"
+  },
+  {
+   "id": 641,
+   "en": "EP+1/3"
+  },
+  {
+   "id": 642,
+   "en": "HP+2/3"
+  },
+  {
+   "id": 643,
+   "en": "EP+2/3"
+  },
+  {
+   "id": 644,
+   "en": "CURE STATUS"
+  },
+  {
+   "id": 645,
+   "en": "HP&EP+25%"
+  },
+  {
+   "id": 646,
+   "en": "HP FULL"
+  },
+  {
+   "id": 647,
+   "en": "EP FULL"
+  },
+  {
+   "id": 648,
+   "en": "ALL HP+25%"
+  },
+  {
+   "id": 649,
+   "en": "ALL EP+25%"
+  },
+  {
+   "id": 650,
+   "en": "ALL HP+50%"
+  },
+  {
+   "id": 651,
+   "en": "ALL EP+50%"
+  },
+  {
+   "id": 652,
+   "en": "ALL CURE"
+  }
+ ]
+}

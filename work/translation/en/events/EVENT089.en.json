@@ -1,0 +1,31 @@
+{
+ "file": "EVENT089.EVD",
+ "rows": [
+  {
+   "id": "EVENT089:0028",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You shouldn't be here.\nThis is a bug.\nPlease report it properly.",
+   "note": "review: consistency: identical line (same speaker, same Japanese) unified to its first occurrence EVENT052:0048"
+  },
+  {
+   "id": "EVENT089:007E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "  Other\n  Main Ep. 45"
+  },
+  {
+   "id": "EVENT089:00A4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "  Other\n  Main Ep. 46"
+  }
+ ]
+}

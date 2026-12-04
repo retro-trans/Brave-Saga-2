@@ -1,0 +1,524 @@
+{
+ "file": "EVENT012.EVD",
+ "rows": [
+  {
+   "id": "EVENT012:0067",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well?\nYou don't have the strength left to fight back,\ndo you?"
+  },
+  {
+   "id": "EVENT012:00D5",
+   "indent": [
+    true
+   ],
+   "en": "Ngh... Not yet! I can still fight!"
+  },
+  {
+   "id": "EVENT012:0103",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Then show me!\nLet's see how far your power\ncan get you against this Red Geist!"
+  },
+  {
+   "id": "EVENT012:0198",
+   "indent": [
+    true
+   ],
+   "en": "......Master!"
+  },
+  {
+   "id": "EVENT012:01CD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Special particles are being emitted\nfrom the Zonders' bodies?!"
+  },
+  {
+   "id": "EVENT012:0216",
+   "indent": [
+    true
+   ],
+   "en": "No doubt about it."
+  },
+  {
+   "id": "EVENT012:02B0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Whenever a Zonder appears, we measure Z0,\na special particle that should never be\ndetectable on the Earth's surface."
+  },
+  {
+   "id": "EVENT012:0312",
+   "indent": [
+    true
+   ],
+   "en": "Particle Z0, huh..."
+  },
+  {
+   "id": "EVENT012:0350",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Well then,\nwhy not use particle Z0\nto build a Zonder detector?"
+  },
+  {
+   "id": "EVENT012:0390",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "With a little luck,\nwe might even get the jump on the Zonders."
+  },
+  {
+   "id": "EVENT012:03FD",
+   "indent": [
+    true
+   ],
+   "en": "I know that! I don't need you to tell me!"
+  },
+  {
+   "id": "EVENT012:04A5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now then... playtime is over.\nGive up and prepare to die!"
+  },
+  {
+   "id": "EVENT012:0518",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I am Advenger!\nAs a Brave of Legendra,\nI shall never give up, to the very end!"
+  },
+  {
+   "id": "EVENT012:056E",
+   "indent": [
+    true
+   ],
+   "en": "...Then fall, and do it gracefully!"
+  },
+  {
+   "id": "EVENT012:05C5",
+   "indent": [
+    true
+   ],
+   "en": "So it's you......",
+   "note": "Redlone greets a newcomer; from rows 38/40 likely the Phantom Lady (blue AT). Kept neutral 'So it's you'."
+  },
+  {
+   "id": "EVENT012:05DE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Very well.\nI'll leave the finishing blow to you."
+  },
+  {
+   "id": "EVENT012:0657",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A new enemy...?!\nAt this rate......!"
+  },
+  {
+   "id": "EVENT012:06BB",
+   "indent": [
+    true
+   ],
+   "en": "......?!"
+  },
+  {
+   "id": "EVENT012:0746",
+   "indent": [
+    true
+   ],
+   "en": "Aaah!"
+  },
+  {
+   "id": "EVENT012:087D",
+   "indent": [
+    true
+   ],
+   "en": "Fyana!"
+  },
+  {
+   "id": "EVENT012:0901",
+   "indent": [
+    true
+   ],
+   "en": "......!"
+  },
+  {
+   "id": "EVENT012:0916",
+   "indent": [
+    true
+   ],
+   "en": "...A dream......"
+  },
+  {
+   "id": "EVENT012:0988",
+   "indent": [
+    true
+   ],
+   "en": "But this feeling isn't a dream..."
+  },
+  {
+   "id": "EVENT012:0B75",
+   "indent": [
+    true
+   ],
+   "en": "What's wrong?"
+  },
+  {
+   "id": "EVENT012:0B9E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That one...\nThat blue AT has shown up..."
+  },
+  {
+   "id": "EVENT012:0BF0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...He's right!\nAT unit signal detected in Sector D-02!",
+   "note": "'He's right' = Long-Long confirming Chirico (male)."
+  },
+  {
+   "id": "EVENT012:0C30",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Looks like...\nthere are lots of other robots there too."
+  },
+  {
+   "id": "EVENT012:0C7A",
+   "indent": [
+    true
+   ],
+   "en": "I'll put it up on the monitor!"
+  },
+  {
+   "id": "EVENT012:0D0B",
+   "indent": [
+    true
+   ],
+   "en": "That's... Advenger!"
+  },
+  {
+   "id": "EVENT012:0D30",
+   "indent": [
+    true
+   ],
+   "en": "Hey, that red robot... isn't it...?!"
+  },
+  {
+   "id": "EVENT012:0D6A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That's Red Geist?!\nWhat's he doing here...?"
+  },
+  {
+   "id": "EVENT012:0E49",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Manami!\nWe have to help him fast, or Advenger will...!"
+  },
+  {
+   "id": "EVENT012:0EAD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...You're right.\nLong-Long, switch the comms over!"
+  },
+  {
+   "id": "EVENT012:0F0B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Everyone, move out...!\nOur mission: \"Rescue our comrade.\"\nI won't accept failure...!"
+  },
+  {
+   "id": "EVENT012:0FFB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Go ahead and try!\nLet's see how far your power gets you\nagainst me, risen from the depths of hell!"
+  },
+  {
+   "id": "EVENT012:1097",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!",
+   "note": "[unified with EVENT002:1BE4]"
+  },
+  {
+   "id": "EVENT012:10BF",
+   "indent": [
+    true
+   ],
+   "en": "...Damn it!"
+  },
+  {
+   "id": "EVENT012:10DF",
+   "indent": [
+    true
+   ],
+   "en": "Forgive me... Master!"
+  },
+  {
+   "id": "EVENT012:1113",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's her, all right...\nBut why...?!"
+  },
+  {
+   "id": "EVENT012:1149",
+   "indent": [
+    true
+   ],
+   "en": "That's enough for today. I'll pull back."
+  },
+  {
+   "id": "EVENT012:1180",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'll leave the rest of the command to you.\n...Do as you please."
+  },
+  {
+   "id": "EVENT012:12E4",
+   "indent": [
+    true
+   ],
+   "en": "...H-hey, isn't something kinda weird here?"
+  },
+  {
+   "id": "EVENT012:131C",
+   "indent": [
+    true
+   ],
+   "en": "Yeah..."
+  },
+  {
+   "id": "EVENT012:1340",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, Advenger!\nWhy are we shaking so much?"
+  },
+  {
+   "id": "EVENT012:1371",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...W-well, the truth is,\nI have no idea either......"
+  },
+  {
+   "id": "EVENT012:13B1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Geez, who was it?!\n\"Let's head back to Earth to kill time\"\n......who went and said that?!",
+   "note": "Kept the Japanese 3-line structure (who was it / quote / who said that); his self-realization comes in row 46."
+  },
+  {
+   "id": "EVENT012:1463",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Sorry,\nthat was me......"
+  },
+  {
+   "id": "EVENT012:14C5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Well, whatever the reason,\nit looks like coming back was the right call."
+  },
+  {
+   "id": "EVENT012:1503",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah.\n...Something seems weird about the Earth."
+  },
+  {
+   "id": "EVENT012:1541",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right!\nI've had this reeeally bad\nfeeling about it too!"
+  },
+  {
+   "id": "EVENT012:16F4",
+   "indent": [
+    true
+   ],
+   "en": "Hey! Takuya...?!"
+  },
+  {
+   "id": "EVENT012:189F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ah, wait, you two!\nDon't leave me behind!"
+  },
+  {
+   "id": "EVENT012:1A23",
+   "indent": [
+    true
+   ],
+   "en": "M-masters...?!"
+  },
+  {
+   "id": "EVENT012:1AB4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I see.\nSo you got caught up\nin the strange events on Earth too."
+  },
+  {
+   "id": "EVENT012:1B00",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "By the time I came to, I'd been separated\nnot only from my masters,\nbut from all our other comrades as well."
+  },
+  {
+   "id": "EVENT012:1B8E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That was rotten luck.\nComing back at a time like that..."
+  },
+  {
+   "id": "EVENT012:1BD7",
+   "indent": [
+    true
+   ],
+   "en": "...Yes, it truly was."
+  },
+  {
+   "id": "EVENT012:1C1A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh...?\nIsn't it lucky you didn't turn\nback into a Power Stone, at least?"
+  },
+  {
+   "id": "EVENT012:1C78",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Oh right, when a Brave of Legendra\nruns completely out of power,\nit turns back into a Power Stone, huh?",
+   "note": "Long-Long's general statement about Braves; 'it' for the generic Brave."
+  },
+  {
+   "id": "EVENT012:1CD8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That I could reunite with you all like this\nmust surely be the guidance\nof the King of Legendra!"
+  },
+  {
+   "id": "EVENT012:1D37",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Right. Let's look for your other comrades\ntogether. Glad to have you, Advenger!"
+  },
+  {
+   "id": "EVENT012:1DA8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "With truth on a heart of love, shine on!\nThe green light of justice! The Brave of justice,\nSecret Detective, shrouded in mystery, is here!"
+  },
+  {
+   "id": "EVENT012:1E33",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Why?!\nWhy isn't anyone here...?!"
+  },
+  {
+   "id": "EVENT012:1E5D",
+   "indent": [
+    true
+   ],
+   "en": "And I went to all the trouble of showing up~~~!"
+  },
+  {
+   "id": "EVENT012:1E88",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "OK!\nI'll let you off the hook for today..."
+  },
+  {
+   "id": "EVENT012:1EDE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You lucky devils...!\nFwahahahahaha......Farewell!"
+  }
+ ]
+}

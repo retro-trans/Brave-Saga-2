@@ -1,0 +1,671 @@
+{
+ "file": "EVENT112.EVD",
+ "rows": [
+  {
+   "id": "EVENT112:0033",
+   "speaker": "",
+   "indent": [],
+   "en": "You shouldn't be able to get in here!",
+   "head": true,
+   "note": "Stray head narration at file start (same text in EVENT107-111); matched EVENT107:0049 wording."
+  },
+  {
+   "id": "EVENT112:00DC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......So,\ndid you meet the fellow Ken people\nyou were looking for?"
+  },
+  {
+   "id": "EVENT112:0126",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No, not yet.\nI came back here before I reached\nthe planet where my people are."
+  },
+  {
+   "id": "EVENT112:0186",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I'm sorry.\nAll for the sake of our \"Earth\"......"
+  },
+  {
+   "id": "EVENT112:01C7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Don't worry about it.\nMy people's planet won't run away.\nRight now, \"Earth\" matters more than me."
+  },
+  {
+   "id": "EVENT112:022E",
+   "indent": [
+    true
+   ],
+   "en": "...Let's fight together, Ryan."
+  },
+  {
+   "id": "EVENT112:0261",
+   "indent": [
+    true
+   ],
+   "en": "Right...!"
+  },
+  {
+   "id": "EVENT112:0294",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Right now, \"Earth\" matters more.\nIsn't that so, everyone...!"
+  },
+  {
+   "id": "EVENT112:02D3",
+   "indent": [
+    true
+   ],
+   "en": "Yes...!"
+  },
+  {
+   "id": "EVENT112:02F4",
+   "indent": [
+    true
+   ],
+   "en": "...Well, I guess so."
+  },
+  {
+   "id": "EVENT112:0329",
+   "indent": [
+    true
+   ],
+   "en": "We'll join forces and take back \"Earth\", I say!"
+  },
+  {
+   "id": "EVENT112:036E",
+   "indent": [
+    true
+   ],
+   "en": "But we have to be careful."
+  },
+  {
+   "id": "EVENT112:03AA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That's right!\nThey're the ones who wiped out the\nSpace Police Organization HQ in an instant!"
+  },
+  {
+   "id": "EVENT112:040D",
+   "indent": [
+    true
+   ],
+   "en": "Right...!"
+  },
+  {
+   "id": "EVENT112:047A",
+   "indent": [
+    true
+   ],
+   "en": "......What's this?"
+  },
+  {
+   "id": "EVENT112:04AF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What's up, Ryan!\nSomethin' bugging you?"
+  },
+  {
+   "id": "EVENT112:04F1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I feel like I've forgotten something.\nSomething important......{F6}I can't remember..."
+  },
+  {
+   "id": "EVENT112:053E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "C'mon, don't talk like some old geezer!\n...Or are you already that old?"
+  },
+  {
+   "id": "EVENT112:058F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What a thing to say, En...!\nI'm not a geezer, I'm Ryan!\nI may not look it, but I'm still young......{F6}Ah!"
+  },
+  {
+   "id": "EVENT112:0620",
+   "indent": [
+    true
+   ],
+   "en": "I remember now..."
+  },
+  {
+   "id": "EVENT112:0647",
+   "indent": [
+    true
+   ],
+   "en": "It's Gunkid...!",
+   "note": "Speaker is En in the data although Ryan just said he remembered; kept as En guessing/blurting the answer."
+  },
+  {
+   "id": "EVENT112:0674",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I left Gunkid behind at the ruined\nSpace Police Organization HQ!\nThe kid may be crying right now..."
+  },
+  {
+   "id": "EVENT112:06D1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't worry so much!\nYou told Gunkid to come to Earth, right?"
+  },
+  {
+   "id": "EVENT112:071A",
+   "indent": [
+    true
+   ],
+   "en": "......Yes."
+  },
+  {
+   "id": "EVENT112:073F",
+   "indent": [
+    true
+   ],
+   "en": "Then the kid'll be back sooner or later!"
+  },
+  {
+   "id": "EVENT112:077E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Gunkid, huh......\nThe kid may be closer than we think."
+  },
+  {
+   "id": "EVENT112:07BE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yeah.\nI can almost hear that\nhorrendous crying already...!"
+  },
+  {
+   "id": "EVENT112:0816",
+   "indent": [
+    true
+   ],
+   "en": ".........Gunkid..."
+  },
+  {
+   "id": "EVENT112:0852",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What's wrong, Ryan?\nAre you worried about Gunkid after all?"
+  },
+  {
+   "id": "EVENT112:089A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "N-no...\nI was wondering what would happen if Gunkid\nfound out I'd gone ahead to Earth alone..."
+  },
+  {
+   "id": "EVENT112:0906",
+   "indent": [
+    true
+   ],
+   "en": "...Hm. Gunkid would bawl and wail like mad, no?",
+   "note": "Ryuu's line: subject (Gunkid) restored by name to avoid a pronoun."
+  },
+  {
+   "id": "EVENT112:093C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Whoa! We've gotta avoid that no matter what...!\nAfter all, Gunkid's crying has\nterrifying destructive power...!"
+  },
+  {
+   "id": "EVENT112:09AB",
+   "indent": [
+    true
+   ],
+   "en": "......If only we could..."
+  },
+  {
+   "id": "EVENT112:09ED",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Cut it out.\nIt's like I can almost hear that\nhorrendous crying already......"
+  },
+  {
+   "id": "EVENT112:0A52",
+   "indent": [
+    true
+   ],
+   "en": "Yo! Papa Ryan!"
+  },
+  {
+   "id": "EVENT112:0A81",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "En...!\nHow many times do I have to tell you\nnot to call me that?!"
+  },
+  {
+   "id": "EVENT112:0AC2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Gunkid likes it,\nso what's the harm...!"
+  },
+  {
+   "id": "EVENT112:0B06",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There's plenty of harm...!\nBesides, I'm still single!"
+  },
+  {
+   "id": "EVENT112:0B3D",
+   "indent": [
+    true
+   ],
+   "en": "......Is that the issue here?"
+  },
+  {
+   "id": "EVENT112:0B6F",
+   "indent": [
+    true
+   ],
+   "en": "To me, it's a huge issue!"
+  },
+  {
+   "id": "EVENT112:0B9D",
+   "indent": [
+    true
+   ],
+   "en": "Oh, okay......"
+  },
+  {
+   "id": "EVENT112:0BCA",
+   "indent": [
+    true
+   ],
+   "en": "So you understand, En!"
+  },
+  {
+   "id": "EVENT112:0BF4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Heheh...!\nSee ya! Papa Ryan!"
+  },
+  {
+   "id": "EVENT112:0C69",
+   "indent": [
+    true
+   ],
+   "en": "Hey, you! En!"
+  },
+  {
+   "id": "EVENT112:0CC5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Brother,\nwhat exactly is \"God\", I wonder..."
+  },
+  {
+   "id": "EVENT112:0D09",
+   "indent": [
+    true
+   ],
+   "en": "\"God\", hm...{F6}That's a difficult question."
+  },
+  {
+   "id": "EVENT112:0D40",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This area is ruled\nby a \"light\" so radiant it seems divine.\nBut I......"
+  },
+  {
+   "id": "EVENT112:0D87",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "In that \"light\",\nfor some reason... I find it hard to breathe."
+  },
+  {
+   "id": "EVENT112:0DCD",
+   "indent": [
+    true
+   ],
+   "en": "Serious..."
+  },
+  {
+   "id": "EVENT112:0DF8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Is that... because I once\nsteeped myself in evil...?"
+  },
+  {
+   "id": "EVENT112:0E34",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No matter how much I repent,\nwill \"God\" never forgive me now?"
+  },
+  {
+   "id": "EVENT112:0E96",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That is absolutely not true, Serious!\nYou recognized your own mistakes\nand splendidly broke free of the path of evil!",
+   "note": "review: editorial: 'That is absolutely not so!' read stiffly; reordered 'splendidly' for flow. Meaning unchanged."
+  },
+  {
+   "id": "EVENT112:0EF2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If \"God\" won't forgive you,\nthen I, your brother, will forgive you...!\n...So don't make such a sad face!"
+  },
+  {
+   "id": "EVENT112:0F52",
+   "indent": [
+    true
+   ],
+   "en": "Brother..."
+  },
+  {
+   "id": "EVENT112:0F7A",
+   "indent": [
+    true
+   ],
+   "en": "Lord Walt... no wait, Lord Eta~!"
+  },
+  {
+   "id": "EVENT112:0FCB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Ahhn!\nSharanla is jealous of this brotherly love~~!\nEven brothers mustn't get that close~!"
+  },
+  {
+   "id": "EVENT112:1077",
+   "indent": [
+    true
+   ],
+   "en": "Stay my very own Lord Eta~!"
+  },
+  {
+   "id": "EVENT112:10BF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ho ho ho,\nmy, quite the ardent romance, I see."
+  },
+  {
+   "id": "EVENT112:1155",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Marrying Lord Walter\nin a church like this one\nis Sharanla's dreeeam~"
+  },
+  {
+   "id": "EVENT112:1196",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...But for now, I'll wait.\nI want our honeymoon to be in Legendra."
+  },
+  {
+   "id": "EVENT112:11FD",
+   "indent": [
+    true
+   ],
+   "en": "Sharanla..."
+  },
+  {
+   "id": "EVENT112:1235",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But I can't wait all that long!\nIf you keep me waiting too long,\nSharanla will turn into a granny!"
+  },
+  {
+   "id": "EVENT112:128F",
+   "indent": [
+    true
+   ],
+   "en": "...*slump*!"
+  },
+  {
+   "id": "EVENT112:12B6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh, enough~! Stop worrying!\nAll I have to do is hurry up and beat\nthis \"Dark Lord Bardot\" fellow, right!"
+  },
+  {
+   "id": "EVENT112:1328",
+   "indent": [
+    true
+   ],
+   "en": "Yes-shara!"
+  },
+  {
+   "id": "EVENT112:135D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'll take 'em down, I'll take 'em down...\nThat's all I have to do, right?! Geez!"
+  },
+  {
+   "id": "EVENT112:13A5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Never fear, Lord Eta~\nI won't let you fight all alone, Lord Eta.\nI'll help you too."
+  },
+  {
+   "id": "EVENT112:13F2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I may not look it, but Sharanla is\n\"the Strongest Beauty in the Universe\"~"
+  },
+  {
+   "id": "EVENT112:1457",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ho ho ho!\nMy, you truly make a fine couple."
+  },
+  {
+   "id": "EVENT112:1494",
+   "indent": [
+    true
+   ],
+   "en": "Yes, truly..."
+  },
+  {
+   "id": "EVENT112:14D7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Do you really think so?!\nYou two......?!"
+  },
+  {
+   "id": "EVENT112:1519",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Of course, young lord...!\nJii is most envious, I must say."
+  },
+  {
+   "id": "EVENT112:1578",
+   "indent": [
+    true
+   ],
+   "en": "Super h-{F6}a-{F6}p-{F6}py~"
+  },
+  {
+   "id": "EVENT112:161C",
+   "indent": [
+    true
+   ],
+   "en": "The time for the final battle has come at last."
+  },
+  {
+   "id": "EVENT112:165A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We're almost there.\nLet's give it our all! Senpai!",
+   "note": "Rai addresses En (En answers next) -> 'Senpai' per Rai convention."
+  },
+  {
+   "id": "EVENT112:1692",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I know, I know...!\nEveryone, you're all ready for this, right!"
+  },
+  {
+   "id": "EVENT112:16C8",
+   "indent": [
+    true
+   ],
+   "en": "You bet! Darn right I am!"
+  },
+  {
+   "id": "EVENT112:16F5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I wanna end this fight fast\nand get back to peaceful school life!"
+  },
+  {
+   "id": "EVENT112:173C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm in the middle of my research, too.\nIf I don't get back to it soon,\nmy research cockroaches will overrun the town!"
+  },
+  {
+   "id": "EVENT112:1797",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ugh......!\nTh-that would be a problem......"
+  },
+  {
+   "id": "EVENT112:17DD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yes... So,\nlet's hurry up and defeat \"Dark Lord Bardot\"."
+  },
+  {
+   "id": "EVENT112:181E",
+   "indent": [
+    true
+   ],
+   "en": "Yeah...!"
+  },
+  {
+   "id": "EVENT112:183A",
+   "indent": [
+    true
+   ],
+   "en": "Take care of yourself...{F6}Kai."
+  },
+  {
+   "id": "EVENT112:1864",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, thanks...{F6}Luna."
+  },
+  {
+   "id": "EVENT112:1894",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Just you wait, Dark Lord Bardot!\nAs long as we're around,\nyou're not getting this planet!"
+  }
+ ]
+}

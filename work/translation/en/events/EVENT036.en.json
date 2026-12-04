@@ -1,0 +1,734 @@
+{
+ "file": "EVENT036.EVD",
+ "rows": [
+  {
+   "id": "EVENT036:003F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So they have finally\nforced their way in this far..."
+  },
+  {
+   "id": "EVENT036:0074",
+   "indent": [
+    true
+   ],
+   "en": "Walter..."
+  },
+  {
+   "id": "EVENT036:0091",
+   "indent": [
+    true
+   ],
+   "en": "Yes, sire...!"
+  },
+  {
+   "id": "EVENT036:00AC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I judged you a fine knight,\nand that is why I granted you your present rank..."
+  },
+  {
+   "id": "EVENT036:00F0",
+   "indent": [
+    true
+   ],
+   "en": "Yes, sire...!"
+  },
+  {
+   "id": "EVENT036:010B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And yet you do nothing but fail...\nDo not disappoint me any further."
+  },
+  {
+   "id": "EVENT036:014E",
+   "indent": [
+    true
+   ],
+   "en": "Y-yes, sire...!"
+  },
+  {
+   "id": "EVENT036:01C4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Never mind the rest, but the damage\nto Fire Jumbo...{F6} it's bad.\nRepairing this is going to take some time."
+  },
+  {
+   "id": "EVENT036:021F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......I see.\nGuess I pushed it a li~ttle too hard this time."
+  },
+  {
+   "id": "EVENT036:026C",
+   "indent": [
+    true
+   ],
+   "en": "Is it really going to be okay...?"
+  },
+  {
+   "id": "EVENT036:0299",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't make such a worried face, Shunpei!\nFire Jumbo will be fine, I'm telling you!"
+  },
+  {
+   "id": "EVENT036:02D8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That guy, back when we fought\nthe vicious aliens of the Sargasso,\ncame back to life from the bottom of the sea!"
+  },
+  {
+   "id": "EVENT036:0337",
+   "indent": [
+    true
+   ],
+   "en": "From the bottom of the sea...?"
+  },
+  {
+   "id": "EVENT036:035E",
+   "indent": [
+    true
+   ],
+   "en": "Yeah...!"
+  },
+  {
+   "id": "EVENT036:0371",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Besides, even if I can't become\nFire Dagwon,\nI can still fight."
+  },
+  {
+   "id": "EVENT036:03A6",
+   "indent": [
+    true
+   ],
+   "en": "For a while, I'll just give it my all as Dag Fire!"
+  },
+  {
+   "id": "EVENT036:0432",
+   "indent": [
+    true
+   ],
+   "en": "Welcome back, Lord Walter!"
+  },
+  {
+   "id": "EVENT036:045A",
+   "indent": [
+    true
+   ],
+   "en": "Mm."
+  },
+  {
+   "id": "EVENT036:04BD",
+   "indent": [
+    true
+   ],
+   "en": "Welcome home."
+  },
+  {
+   "id": "EVENT036:04DD",
+   "indent": [
+    true
+   ],
+   "en": "Mm......"
+  },
+  {
+   "id": "EVENT036:0524",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Young master?\nYou look pale. Is something troubling you...?"
+  },
+  {
+   "id": "EVENT036:0560",
+   "indent": [
+    true
+   ],
+   "en": "Jii."
+  },
+  {
+   "id": "EVENT036:0581",
+   "indent": [
+    true
+   ],
+   "en": "Yes?"
+  },
+  {
+   "id": "EVENT036:059A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Our House of Walzac has been,\nsince the days of our ancient ancestors,\na line of knights in service to Master Seed..."
+  },
+  {
+   "id": "EVENT036:05E1",
+   "indent": [
+    true
+   ],
+   "en": "...Isn't that right?"
+  },
+  {
+   "id": "EVENT036:060A",
+   "indent": [
+    true
+   ],
+   "en": "Yes, that is so."
+  },
+  {
+   "id": "EVENT036:0627",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Since ancient times... each head of the\nWalzac family, in the name of Master Seed,\nhas built an ideal paradise of water and green."
+  },
+  {
+   "id": "EVENT036:0684",
+   "indent": [
+    true
+   ],
+   "en": "...Or so Jii has been told."
+  },
+  {
+   "id": "EVENT036:06AE",
+   "indent": [
+    true
+   ],
+   "en": "......I see."
+  },
+  {
+   "id": "EVENT036:06CE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Then I...!\nOn the honor of the House of Walzac,\nI shall crush the evil \"Mekemeke Gang\"!"
+  },
+  {
+   "id": "EVENT036:071A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...No!\nI MUST crush them!"
+  },
+  {
+   "id": "EVENT036:0752",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Bravo!\nJust what I'd expect of you, young lord!\nMost admirable...!"
+  },
+  {
+   "id": "EVENT036:07F0",
+   "indent": [
+    true
+   ],
+   "en": "What a quiet town it is."
+  },
+  {
+   "id": "EVENT036:081A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...How odd.\nThe town is so well kept, and yet\nthere isn't a single person in sight..."
+  },
+  {
+   "id": "EVENT036:088C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I bet...\neveryone's taking the day off today~"
+  },
+  {
+   "id": "EVENT036:08C8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I came down from the Ark thinking\nI might find some news of Brother...\nBut it seems I was wrong to count on it."
+  },
+  {
+   "id": "EVENT036:093B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...It can't be helped.\nLet's go back to the Ar......"
+  },
+  {
+   "id": "EVENT036:0BE5",
+   "indent": [
+    true
+   ],
+   "en": "Oh my! Look at all these people...!"
+  },
+  {
+   "id": "EVENT036:0C26",
+   "indent": [
+    true
+   ],
+   "en": "You people...!"
+  },
+  {
+   "id": "EVENT036:0C4F",
+   "indent": [
+    true
+   ],
+   "en": "...So everyone was playing hide-and-seek."
+  },
+  {
+   "id": "EVENT036:0C89",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This is Royal Guard No. 2!\nSuspicious persons found on Walzac Street!\nThey appear to be with the \"Mekemeke Gang\"!"
+  },
+  {
+   "id": "EVENT036:0D41",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The \"Mekemeke Gang,\" you say?!\n...Right, understood!\nI'll be there at once!",
+   "note": "review: proofread: comma inside the closing quote."
+  },
+  {
+   "id": "EVENT036:0DA5",
+   "indent": [
+    true
+   ],
+   "en": "Young master, you are heading out, I take it."
+  },
+  {
+   "id": "EVENT036:0DCD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Indeed...!\nAt last the evil clutches of the \"Mekemeke\nGang\" have reached even my castle town!",
+   "note": "Line broken inside the quoted name to fit 276 px."
+  },
+  {
+   "id": "EVENT036:0E36",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "As head of the House of Walzac,\nI cannot let this pass...!"
+  },
+  {
+   "id": "EVENT036:0F99",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Everyone! The time to sortie has come...!\nWe shall unite our strength and\ndefeat the evil \"Mekemeke Gang\"!"
+  },
+  {
+   "id": "EVENT036:0FED",
+   "indent": [
+    true
+   ],
+   "en": "......All for justice and love!"
+  },
+  {
+   "id": "EVENT036:11E9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You've got nowhere left to run!\nGive it up...!\nYou \"Mekemeke Gang\" scum!"
+  },
+  {
+   "id": "EVENT036:1244",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Honestly! How many times must I say it?!\nSharanla knows nothing about any\n\"Mekemeke Gang\"! I'm Lord Walter's fiancee!",
+   "note": "Third-person 'Sharanla' kept as in earlier events; line 2/3 re-broken to fit."
+  },
+  {
+   "id": "EVENT036:12AB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Unless we break the spell cast on Brother,\nnothing we say will do any good!"
+  },
+  {
+   "id": "EVENT036:12F4",
+   "indent": [
+    true
+   ],
+   "en": "Then what are we supposed to do~?"
+  },
+  {
+   "id": "EVENT036:131E",
+   "indent": [
+    true
+   ],
+   "en": "Like this!"
+  },
+  {
+   "id": "EVENT036:134A",
+   "indent": [
+    true
+   ],
+   "en": "You're up, Captain...!"
+  },
+  {
+   "id": "EVENT036:1371",
+   "indent": [
+    true
+   ],
+   "en": "Aye aye, Acting Captain!"
+  },
+  {
+   "id": "EVENT036:1451",
+   "indent": [
+    true
+   ],
+   "en": "...Quite a crowd."
+  },
+  {
+   "id": "EVENT036:1478",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Acting Captain...!\nLooks like your wayward brother's shown up!"
+  },
+  {
+   "id": "EVENT036:14DD",
+   "indent": [
+    true
+   ],
+   "en": "Lord Walteeer!"
+  },
+  {
+   "id": "EVENT036:14FC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Indeed...!\nI am the messenger of justice and love!\nNone other than Walter Walzac himself!"
+  },
+  {
+   "id": "EVENT036:153E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Prepare yourselves,\nyou evil \"Mekemeke Gang\"...!",
+   "note": "review: editorial: 'evil organization \"Mekemeke Gang\"' was unidiomatic; matches 'the evil \"Mekemeke Gang\"' used elsewhere in the scene."
+  },
+  {
+   "id": "EVENT036:1570",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, Walter!\nYou're the one who'd better prepare yourself!"
+  },
+  {
+   "id": "EVENT036:15A2",
+   "indent": [
+    true
+   ],
+   "en": "Wha?!"
+  },
+  {
+   "id": "EVENT036:15B8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Please...!\nRemember us...!"
+  },
+  {
+   "id": "EVENT036:165D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I shall free Lord Walter\nfrom that wicked spell!\nWith the P-O-W-E-R of Sharanla's love~"
+  },
+  {
+   "id": "EVENT036:16AE",
+   "indent": [
+    true
+   ],
+   "en": "Regain your righteous heart, Brother...!"
+  },
+  {
+   "id": "EVENT036:171F",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......",
+   "note": "Baan / Baan Gaan apologize to Shunpei (presumably for having to strike Walter); kept literal 'Sorry, Shunpei', no pronoun for Baan. | review: editorial: stock defeat line aligned to corpus majority 'I'm sorry, Shunpei......'."
+  },
+  {
+   "id": "EVENT036:1744",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......",
+   "note": "review: editorial: as 171F."
+  },
+  {
+   "id": "EVENT036:176C",
+   "indent": [
+    true
+   ],
+   "en": "Dwaaahhh~~~!"
+  },
+  {
+   "id": "EVENT036:17C3",
+   "indent": [
+    true
+   ],
+   "en": "......What on earth am I doing?"
+  },
+  {
+   "id": "EVENT036:17F2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......I am a knight\nsworn in loyalty to Master Seed,\nfighting the evil \"Mekemeke Gang\"......"
+  },
+  {
+   "id": "EVENT036:183E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...No, wait,\nwas it King Butcho I swore loyalty to?"
+  },
+  {
+   "id": "EVENT036:1884",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I don't know!\nWhy don't I know something this important?!"
+  },
+  {
+   "id": "EVENT036:18D0",
+   "indent": [
+    true
+   ],
+   "en": "Lord Walter...?"
+  },
+  {
+   "id": "EVENT036:1900",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What's the matter, Lord Walter?!\nAre you feeling unwell...?!"
+  },
+  {
+   "id": "EVENT036:1943",
+   "indent": [
+    true
+   ],
+   "en": "I-I am......"
+  },
+  {
+   "id": "EVENT036:197A",
+   "indent": [
+    true
+   ],
+   "en": "...Shara?"
+  },
+  {
+   "id": "EVENT036:19AF",
+   "indent": [
+    true
+   ],
+   "en": "I-I am......"
+  },
+  {
+   "id": "EVENT036:19E6",
+   "indent": [
+    true
+   ],
+   "en": "Lord Walter...?"
+  },
+  {
+   "id": "EVENT036:1A17",
+   "indent": [
+    true
+   ],
+   "en": "...Stay away!"
+  },
+  {
+   "id": "EVENT036:1A76",
+   "indent": [
+    true
+   ],
+   "en": "Lord Walteeer!"
+  },
+  {
+   "id": "EVENT036:1AA1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So Lord Walter is still\nin the grip of evil power..."
+  },
+  {
+   "id": "EVENT036:1B18",
+   "indent": [
+    true
+   ],
+   "en": "...By the look of you, you have failed again."
+  },
+  {
+   "id": "EVENT036:1B48",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Master Seed...!\nThere is something I must ask you!"
+  },
+  {
+   "id": "EVENT036:1B7E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...What is it?\nSpeak..."
+  },
+  {
+   "id": "EVENT036:1BAA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Is Master Seed the one and only king\nthat I, Walter Walzac, have sworn loyalty to?"
+  },
+  {
+   "id": "EVENT036:1BF1",
+   "indent": [
+    true
+   ],
+   "en": "Why do you ask such a thing...?"
+  },
+  {
+   "id": "EVENT036:1C17",
+   "indent": [
+    true
+   ],
+   "en": "...W-well, that is... um......"
+  },
+  {
+   "id": "EVENT036:1C3F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "In the end, you are but one cast out of paradise...\nPerhaps it was a mistake to try\nusing humans to manage humans......"
+  },
+  {
+   "id": "EVENT036:1C96",
+   "indent": [
+    true
+   ],
+   "en": "My paradise has no further need of you."
+  },
+  {
+   "id": "EVENT036:1CC6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Master Seed?\nWhat did you just say...?"
+  },
+  {
+   "id": "EVENT036:1CEF",
+   "indent": [
+    true
+   ],
+   "en": "I said... you are of no further use to me!"
+  },
+  {
+   "id": "EVENT036:1D75",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Ngh!\nI-I am......"
+  },
+  {
+   "id": "EVENT036:1DAC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Ah,\nmy sanctuary has been stained with blood again."
+  },
+  {
+   "id": "EVENT036:1DE6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Well, no matter.\nTo wash away the stain of blood,\none need only shed even more blood..."
+  },
+  {
+   "id": "EVENT036:1E24",
+   "indent": [
+    true
+   ],
+   "en": "The blood of the Braves...!"
+  }
+ ]
+}

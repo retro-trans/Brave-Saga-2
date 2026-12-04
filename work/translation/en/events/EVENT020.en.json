@@ -1,0 +1,943 @@
+{
+ "file": "EVENT020.EVD",
+ "rows": [
+  {
+   "id": "EVENT020:0015",
+   "indent": [
+    true
+   ],
+   "en": "The Reaper's Mansion...?"
+  },
+  {
+   "id": "EVENT020:005D",
+   "indent": [
+    true
+   ],
+   "en": "...That's right."
+  },
+  {
+   "id": "EVENT020:0076",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Far beyond the desolate wastelands...\nin a land on the border of this world and the next,\nstands the Reaper's Mansion."
+  },
+  {
+   "id": "EVENT020:00CD",
+   "indent": [
+    true
+   ],
+   "en": "I'm not scared... I'm not scared..."
+  },
+  {
+   "id": "EVENT020:00FE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Never go near the Reaper's Mansion...\nNever go near... the Reaper's Mansion!\nOnce you open its heavy doors, it's all over..."
+  },
+  {
+   "id": "EVENT020:015F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Something... something\nterrible will happen to you!"
+  },
+  {
+   "id": "EVENT020:0197",
+   "indent": [
+    true
+   ],
+   "en": "I'm not scared... I'm not scared..."
+  },
+  {
+   "id": "EVENT020:01B9",
+   "indent": [
+    true
+   ],
+   "en": "Let me out of heeeeere!"
+  },
+  {
+   "id": "EVENT020:0361",
+   "indent": [
+    true
+   ],
+   "en": "So they've come...!"
+  },
+  {
+   "id": "EVENT020:03EA",
+   "indent": [
+    true
+   ],
+   "en": "...Shizuma?!"
+  },
+  {
+   "id": "EVENT020:043A",
+   "indent": [
+    true
+   ],
+   "en": "...He's gone."
+  },
+  {
+   "id": "EVENT020:0497",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Well, look at you, Shizuma,\nyou said \"I'm not taking any detours,\"\nbut you're totally fired up~!"
+  },
+  {
+   "id": "EVENT020:04F6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I just tried thinking positively,\nlike you told me to.",
+   "note": "'You' = Long-Long (row 0497 is the line he answers); assumed the positive-thinking advice came from her earlier."
+  },
+  {
+   "id": "EVENT020:055C",
+   "indent": [
+    true
+   ],
+   "en": "Positively...?"
+  },
+  {
+   "id": "EVENT020:0578",
+   "indent": [
+    true
+   ],
+   "en": "Any enemy that comes at me,\nI'll crush every last one!"
+  },
+  {
+   "id": "EVENT020:05B4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That's no different\nfrom usual...",
+   "note": "Manami: 'that's no different (from how he always is)' - jab at Shizuma's attitude."
+  },
+  {
+   "id": "EVENT020:06FA",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!",
+   "note": "Shizuma defeat/retreat quote. [unified with EVENT002:1BE4]"
+  },
+  {
+   "id": "EVENT020:0773",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoever goes near the Reaper's Mansion\nwill surely meet their death!"
+  },
+  {
+   "id": "EVENT020:07BA",
+   "indent": [
+    true
+   ],
+   "en": "I'm not scared... I'm not scared..."
+  },
+  {
+   "id": "EVENT020:0874",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm perfectly healthy!\nI have no need for a doctor!"
+  },
+  {
+   "id": "EVENT020:08BA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You can say that all you want,\nMaster Wolfgang, but your body\nis a complete wreck."
+  },
+  {
+   "id": "EVENT020:090D",
+   "indent": [
+    true
+   ],
+   "en": "Please... just lie quietly and rest."
+  },
+  {
+   "id": "EVENT020:095F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Master Wolfgang,\nyou're not young anymore, you know..."
+  },
+  {
+   "id": "EVENT020:0994",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shut up!\nIf I say I don't need one, I don't need one!"
+  },
+  {
+   "id": "EVENT020:09F2",
+   "indent": [
+    true
+   ],
+   "en": "Hey, you there!"
+  },
+  {
+   "id": "EVENT020:0A1C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This is a hospital.\nPlease keep it down a little!"
+  },
+  {
+   "id": "EVENT020:0A5C",
+   "indent": [
+    true
+   ],
+   "en": "Uh...... yes."
+  },
+  {
+   "id": "EVENT020:0AB7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Sheesh,\nhe's finally shut up..."
+  },
+  {
+   "id": "EVENT020:0AF2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I knew it. Having Dr. Yoshiko\ngo in there was the right call."
+  },
+  {
+   "id": "EVENT020:0B35",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "For a cranky old coot like that,\na reeeeeally painful shot is just the thing!"
+  },
+  {
+   "id": "EVENT020:0BA3",
+   "indent": [
+    true
+   ],
+   "en": "Pfft! Oh, Grandpa...!"
+  },
+  {
+   "id": "EVENT020:0DA6",
+   "indent": [
+    true
+   ],
+   "en": "The Minus Energy detector...!"
+  },
+  {
+   "id": "EVENT020:0E5A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A tremendous Minus Energy reading!\n...And it's mighty close, too!"
+  },
+  {
+   "id": "EVENT020:1030",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh, come on...!\nWhy does it always happen right when\nKenta and Katori are both away?!"
+  },
+  {
+   "id": "EVENT020:1080",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Not to worry!\nFor times just like this,\nI've got some bodyguards all set up!"
+  },
+  {
+   "id": "EVENT020:1107",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I'm counting on you!\nAmano Rescue Team temporary members\nNo. 1 and No. 2...!"
+  },
+  {
+   "id": "EVENT020:1145",
+   "speaker": "？？？",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You got it!\nJust leave it to us!",
+   "note": "??? = Fire En/Power Joe unrevealed; 'us' since two bodyguards were addressed."
+  },
+  {
+   "id": "EVENT020:1199",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...The Reaper commands a red demon and a gold one,\nand drags anyone who goes near the mansion\ndown into Hell."
+  },
+  {
+   "id": "EVENT020:11F8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Never go near the Reaper's Mansion...\nNever go near... the Reaper's Mansion!"
+  },
+  {
+   "id": "EVENT020:124A",
+   "indent": [
+    true
+   ],
+   "en": "I'm not scared... I'm not scared..."
+  },
+  {
+   "id": "EVENT020:12ED",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Hey,\nthere's just one thing that's buggin' me.\nWhich of us is No. 1, and which is No. 2?"
+  },
+  {
+   "id": "EVENT020:1341",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "How should I know!\nWho cares which one's which!"
+  },
+  {
+   "id": "EVENT020:1391",
+   "indent": [
+    true
+   ],
+   "en": "...Well, fair enough."
+  },
+  {
+   "id": "EVENT020:1401",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Putting all the information together,\nwe've located our destination:\nthe mysterious research facility."
+  },
+  {
+   "id": "EVENT020:1447",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The closer we get to it,\nthe more often our friends the enemy show up."
+  },
+  {
+   "id": "EVENT020:148F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So that research facility\nmust be the enemy's......"
+  },
+  {
+   "id": "EVENT020:14C6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Home base... that's the obvious\nconclusion, I guess, but......\nSomething about it just bugs me."
+  },
+  {
+   "id": "EVENT020:151A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You too, Manami...?\nTruth is... it bugs me too."
+  },
+  {
+   "id": "EVENT020:1545",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We should be nearing the enemy's stronghold,\nbut I don't sense any intense Minus Energy.\nInstead of Minus Energy, it's more like......",
+   "note": "Katori is Fighbird; he senses energy. Line trails off, answered by Manami in 15C1."
+  },
+  {
+   "id": "EVENT020:15C1",
+   "indent": [
+    true
+   ],
+   "en": "You're sensing Plus Energy...?"
+  },
+  {
+   "id": "EVENT020:15F5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Yes.\nI can't get a clear feel for it, though..."
+  },
+  {
+   "id": "EVENT020:169E",
+   "indent": [
+    true
+   ],
+   "en": "What...?",
+   "note": "Manami 'What...?' - reaction, likely to an alert/arrival; kept bare as in source."
+  },
+  {
+   "id": "EVENT020:16B5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Destination sighted with the naked eye!\nWhat do we do...?\nKeep closing in?"
+  },
+  {
+   "id": "EVENT020:16F9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Sis!\nThat's no enemy research facility!\nThat's...!"
+  },
+  {
+   "id": "EVENT020:1754",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Long-Long...!\nSend the image over here!"
+  },
+  {
+   "id": "EVENT020:1785",
+   "indent": [
+    true
+   ],
+   "en": "Just sent it...!"
+  },
+  {
+   "id": "EVENT020:17CC",
+   "indent": [
+    true
+   ],
+   "en": "This is...?!"
+  },
+  {
+   "id": "EVENT020:1802",
+   "indent": [
+    true
+   ],
+   "en": "That's the Amano Peace\nScience Research Institute!"
+  },
+  {
+   "id": "EVENT020:1899",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Multiple energy readings confirmed\naround the Amano Institute!\nLooks like there's fighting going on!",
+   "note": "Used 'Inst.' abbreviation to fit the full name on one line. | review: editorial: glossary short form 'Amano Institute' instead of 'Research Inst.' (full name given in 1802)"
+  },
+  {
+   "id": "EVENT020:18ED",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Fighting...?!\nWho in the world would be fighting there?!"
+  },
+  {
+   "id": "EVENT020:192E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Umm... this reading is Bardot's goons, right?\nAnd this other ID code is..."
+  },
+  {
+   "id": "EVENT020:19A7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's the Brave Police!\nPower Joe's fighting!"
+  },
+  {
+   "id": "EVENT020:19E4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shunpei, there's someone else!\nThat's...?!"
+  },
+  {
+   "id": "EVENT020:1A23",
+   "indent": [
+    true
+   ],
+   "en": "That's... Fire En?!"
+  },
+  {
+   "id": "EVENT020:1AE0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Oh?!\nThat voice... it's Shunpei, ain't it!"
+  },
+  {
+   "id": "EVENT020:1B0E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Fire En!\nPower Joe!\nWhat are you two doing here...?!"
+  },
+  {
+   "id": "EVENT020:1B66",
+   "indent": [
+    true
+   ],
+   "en": "What're we doin'? ...We're the bodyguards!"
+  },
+  {
+   "id": "EVENT020:1B8F",
+   "indent": [
+    true
+   ],
+   "en": "Bodyguards...?"
+  },
+  {
+   "id": "EVENT020:1BC9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah!\nSuits us perfectly, don't it?"
+  },
+  {
+   "id": "EVENT020:1BF4",
+   "indent": [
+    true
+   ],
+   "en": "Y-yeah......"
+  },
+  {
+   "id": "EVENT020:1C53",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I believed you were safe,\n...Fire En!"
+  },
+  {
+   "id": "EVENT020:1C8C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well, duh!\nI'm the immortal Dagwon, man."
+  },
+  {
+   "id": "EVENT020:1D1D",
+   "indent": [
+    true
+   ],
+   "en": "I was worried about you, Power Joe!"
+  },
+  {
+   "id": "EVENT020:1D46",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh, look who it is...\nif it ain't McCrane!\nWhat happened to the rest of the Build Team...?"
+  },
+  {
+   "id": "EVENT020:1D97",
+   "indent": [
+    true
+   ],
+   "en": "We still... haven't been able to find them."
+  },
+  {
+   "id": "EVENT020:1DC2",
+   "indent": [
+    true
+   ],
+   "en": "...Jeez, those guys sure know how to make you worry."
+  },
+  {
+   "id": "EVENT020:1DFE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Looks like you've gotten right at home here,\nMister Power Joe!"
+  },
+  {
+   "id": "EVENT020:1E3F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah...!\nThe great Power Joe here\ncan get thrown into any world and be just fine!"
+  },
+  {
+   "id": "EVENT020:1E93",
+   "indent": [
+    true
+   ],
+   "en": "...Must be nice bein' a tough kung-fu boy."
+  },
+  {
+   "id": "EVENT020:1EC2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You say somethin'?\nGunMax...!"
+  },
+  {
+   "id": "EVENT020:1EF1",
+   "indent": [
+    true
+   ],
+   "en": "I was complimentin' ya! Said you're GREAT!"
+  },
+  {
+   "id": "EVENT020:1F27",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well, if it ain't Knight-boy!\nYou been doin' okay...?"
+  },
+  {
+   "id": "EVENT020:1F5D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yes.\nI see your manner of speech hasn't changed either."
+  },
+  {
+   "id": "EVENT020:1FA0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well, if it ain't Knight-boy!\nYou been doin' okay...?"
+  },
+  {
+   "id": "EVENT020:1FD6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yes.\nI see your manner of speech hasn't changed either."
+  },
+  {
+   "id": "EVENT020:2036",
+   "indent": [
+    true
+   ],
+   "en": "Oi! Fire En!"
+  },
+  {
+   "id": "EVENT020:2054",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ye haven't gone and forgotten\n\"The Notorious Detectives, En & Geki,\"\nhave ye?!"
+  },
+  {
+   "id": "EVENT020:209C",
+   "indent": [
+    true
+   ],
+   "en": "Ugh... You're here too?!"
+  },
+  {
+   "id": "EVENT020:20C4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Of course I am...!\nYer partner is none other than\nthe great Drill Geki!"
+  },
+  {
+   "id": "EVENT020:2109",
+   "indent": [
+    true
+   ],
+   "en": "......Why do I suddenly feel so worn out...",
+   "note": "Fire En's tired reaction to Geki's partner claim. 2036-2109 and 2141-2214 are branch duplicates (Drill Geki vs Dag Drill)."
+  },
+  {
+   "id": "EVENT020:2141",
+   "indent": [
+    true
+   ],
+   "en": "Oi! Fire En!"
+  },
+  {
+   "id": "EVENT020:215F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ye haven't gone and forgotten\n\"The Notorious Detectives, En & Geki,\"\nhave ye?!"
+  },
+  {
+   "id": "EVENT020:21A7",
+   "indent": [
+    true
+   ],
+   "en": "Ugh... You're here too?!"
+  },
+  {
+   "id": "EVENT020:21CF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Of course I am...!\nYer partner is none other than\nthe great Dag Drill!"
+  },
+  {
+   "id": "EVENT020:2214",
+   "indent": [
+    true
+   ],
+   "en": "......Why do I suddenly feel so worn out..."
+  },
+  {
+   "id": "EVENT020:2261",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Long time no see, senpai!\nI made sure to bring\nyour vehicles along too!"
+  },
+  {
+   "id": "EVENT020:22AE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So that means\nI can combine into Fire Dagwon again!"
+  },
+  {
+   "id": "EVENT020:22EE",
+   "indent": [
+    true
+   ],
+   "en": "You sure can!"
+  },
+  {
+   "id": "EVENT020:2312",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "All right!\nLet's show 'em what we've got!"
+  },
+  {
+   "id": "EVENT020:23FD",
+   "indent": [
+    true
+   ],
+   "en": "The Reaper's Mansion..."
+  },
+  {
+   "id": "EVENT020:242D",
+   "indent": [
+    true
+   ],
+   "en": "I'm not scared... I'm not scared..."
+  },
+  {
+   "id": "EVENT020:248E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Hmmm, this is a fine mess.\nNot only Katori, but now\nKenta has gone missing too..."
+  },
+  {
+   "id": "EVENT020:24F1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...No.\nTo be precise... perhaps it's we\nwho have gone missing...",
+   "note": "Amano suspects they (the institute) were transported, not Katori/Kenta. | review: editorial: removed redundant 'who are the ones who've'"
+  },
+  {
+   "id": "EVENT020:2579",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...The problem right now is\nthat we're completely defenseless!"
+  },
+  {
+   "id": "EVENT020:25BF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Aaargh!\nIf I'd known this would happen,\nI'd never have sent Katori off to space!"
+  },
+  {
+   "id": "EVENT020:263C",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "That's the place...",
+   "note": "Rows 263C-268B: unidentified speakers (flashback of En and Power Joe arriving to offer bodyguard service, cf. 2906/293A). Kept neutral, no pronouns."
+  },
+  {
+   "id": "EVENT020:2664",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT020:268B",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "...Well then, shall we go?"
+  },
+  {
+   "id": "EVENT020:2791",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Hmmm,\noh, what am I to do..."
+  },
+  {
+   "id": "EVENT020:2819",
+   "indent": [
+    true
+   ],
+   "en": "Wh-what's that...?",
+   "note": "review: proofread: stutter capitalization (cf. 'Y-yeah')"
+  },
+  {
+   "id": "EVENT020:28B5",
+   "indent": [
+    true
+   ],
+   "en": "...It's you two!"
+  },
+  {
+   "id": "EVENT020:2906",
+   "indent": [
+    true
+   ],
+   "en": "Yo! Need a bodyguard?"
+  },
+  {
+   "id": "EVENT020:293A",
+   "indent": [
+    true
+   ],
+   "en": "Sign up now and we'll cut you a deal!"
+  },
+  {
+   "id": "EVENT020:2991",
+   "indent": [
+    true
+   ],
+   "en": "The Reaper's Mansiooon~~~!"
+  },
+  {
+   "id": "EVENT020:29BF",
+   "indent": [
+    true
+   ],
+   "en": "I'm not scared... I'm not scared..."
+  },
+  {
+   "id": "EVENT020:29E4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hana! Grandma!\nDinner's ready!"
+  },
+  {
+   "id": "EVENT020:2A21",
+   "indent": [
+    true
+   ],
+   "en": "Coming~!"
+  },
+  {
+   "id": "EVENT020:2A33",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Grandma,\nlet's play the scary-story game again later, okay?"
+  },
+  {
+   "id": "EVENT020:2A67",
+   "indent": [
+    true
+   ],
+   "en": "...Yes, let's."
+  }
+ ]
+}

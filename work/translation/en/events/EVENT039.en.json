@@ -1,0 +1,1386 @@
+{
+ "file": "EVENT039.EVD",
+ "rows": [
+  {
+   "id": "EVENT039:0051",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Whoa~~~!\nEveryone's all beat up!\nWhat in the world happened here...?"
+  },
+  {
+   "id": "EVENT039:00A4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I don't know the details, but\njudging from the state of things,\nthere must have been a fierce battle..."
+  },
+  {
+   "id": "EVENT039:0101",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Another war, huh...\n...Aww, man!\nIsn't there a world without war somewhere...?"
+  },
+  {
+   "id": "EVENT039:0142",
+   "speaker": "？？？",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...One of the few survivors of the Ken race,\nMister Ryan......"
+  },
+  {
+   "id": "EVENT039:018D",
+   "indent": [
+    true
+   ],
+   "en": "Who's there...?!"
+  },
+  {
+   "id": "EVENT039:01A6",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "Come to me..."
+  },
+  {
+   "id": "EVENT039:03DF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...To you?\nYou want me to go in there...?"
+  },
+  {
+   "id": "EVENT039:040D",
+   "speaker": "？？？",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I have a matter of great importance for you...\nPlease, come to me."
+  },
+  {
+   "id": "EVENT039:045F",
+   "indent": [
+    true
+   ],
+   "en": "......Very well."
+  },
+  {
+   "id": "EVENT039:048E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whaaat?!\nN-No, don't do it, Ryan...!"
+  },
+  {
+   "id": "EVENT039:04CC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Don't worry.\nIf, by some chance, I don't come back,\ngo to En and the others. Got it...?!"
+  },
+  {
+   "id": "EVENT039:052D",
+   "indent": [
+    true
+   ],
+   "en": "Ryan...!"
+  },
+  {
+   "id": "EVENT039:081F",
+   "indent": [
+    true
+   ],
+   "en": "Where am I......?"
+  },
+  {
+   "id": "EVENT039:0839",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "Thank you for coming, Mister Ryan..."
+  },
+  {
+   "id": "EVENT039:0972",
+   "indent": [
+    true
+   ],
+   "en": "Was it you who called me here...?"
+  },
+  {
+   "id": "EVENT039:09A3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "My name is Azrael.\n...Others call me\n\"Azrael the Radiant.\""
+  },
+  {
+   "id": "EVENT039:09ED",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Then, Azrael.\nWhat do you want with me...?\nIf you're challenging me to a duel, I accept..."
+  },
+  {
+   "id": "EVENT039:0A3E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A duel? Heavens, no...\nI only wish to borrow your strength."
+  },
+  {
+   "id": "EVENT039:0A83",
+   "indent": [
+    true
+   ],
+   "en": "My strength...?"
+  },
+  {
+   "id": "EVENT039:0AAA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yes.\nI would like you to lend me a hand\nin restoring my homeland."
+  },
+  {
+   "id": "EVENT039:0AF0",
+   "indent": [
+    true
+   ],
+   "en": "Restoring... a homeland......"
+  },
+  {
+   "id": "EVENT039:0B19",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I hear your homeland, the planet \"Ken,\"\nwas destroyed by the Ark aliens\nin a single instant."
+  },
+  {
+   "id": "EVENT039:0B6B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right. My beautiful homeland, \"Ken,\"\nwas turned into a planet of ice by\nthe Ark aliens' diabolical science..."
+  },
+  {
+   "id": "EVENT039:0BD4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...My people had our home planet\nstolen from us by rebels, and we were\nexiled to the far reaches of space."
+  },
+  {
+   "id": "EVENT039:0C2F",
+   "indent": [
+    true
+   ],
+   "en": "Exiled...?"
+  },
+  {
+   "id": "EVENT039:0C64",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Having lost many comrades and our home,\nmy people swore revenge on the rebels\nand endured a long, bitter wandering."
+  },
+  {
+   "id": "EVENT039:0CCB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "And then... at long last,\nwe were able to return to our home planet.\nBut......"
+  },
+  {
+   "id": "EVENT039:0D0F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The homeland we finally reached...\nhad become a planet we didn't recognize.\nAt the hands of the rebels...!"
+  },
+  {
+   "id": "EVENT039:0D6D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......I understand well enough.\nTo take your homeland back from the rebels,\nyou need my strength. Is that it?",
+   "note": "review: editorial: 'I understand your story well' read unnatural; question restated as a spoken check."
+  },
+  {
+   "id": "EVENT039:0DC9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Precisely, Mister Ryan.\n......What do you say?\nWill you entrust your strength to me?"
+  },
+  {
+   "id": "EVENT039:0E16",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "As one who has also lost a homeland,\nyou, of all people...\nshould understand how we feel."
+  },
+  {
+   "id": "EVENT039:0E60",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Besides,\nI hold your abilities as one of the Ken race\nin very high regard!"
+  },
+  {
+   "id": "EVENT039:0EA9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I see... So you intend\nto use me as your \"sword\"..."
+  },
+  {
+   "id": "EVENT039:0EFD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Use you? Heavens, no!\nI merely hoped I might have your help..."
+  },
+  {
+   "id": "EVENT039:0F40",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Hmph!\nWhat nonsense...!"
+  },
+  {
+   "id": "EVENT039:0F72",
+   "indent": [
+    true
+   ],
+   "en": "Mister Ryan...?"
+  },
+  {
+   "id": "EVENT039:0F95",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I, Ryan...!\nOn my pride as one of the Ken race,\nI'll never lend my strength to the likes of you!"
+  },
+  {
+   "id": "EVENT039:0FD8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Me losing my homeland and\nyou being exiled from yours are\ncompletely different matters...!"
+  },
+  {
+   "id": "EVENT039:1024",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "True, I too have comrades I fight beside.\n......But\nrevenge is a private fight... a fight for oneself."
+  },
+  {
+   "id": "EVENT039:1075",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I can't trust anyone who'd borrow others' strength\nto carry out their revenge.\nAnd I won't trust my life to someone I can't trust!"
+  },
+  {
+   "id": "EVENT039:10E3",
+   "indent": [
+    true
+   ],
+   "en": "...It seems nothing I say will sway you."
+  },
+  {
+   "id": "EVENT039:110F",
+   "indent": [
+    true
+   ],
+   "en": "That's right...!"
+  },
+  {
+   "id": "EVENT039:1132",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I see.\nThen it can't be helped..."
+  },
+  {
+   "id": "EVENT039:1413",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Ngh!\nWhat is this......?!"
+  },
+  {
+   "id": "EVENT039:143D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Didn't I tell you?\nI hold your abilities as one of the Ken race\nin very high regard..."
+  },
+  {
+   "id": "EVENT039:1489",
+   "indent": [
+    true
+   ],
+   "en": "What do you plan to do once you have me...?"
+  },
+  {
+   "id": "EVENT039:14B7",
+   "indent": [
+    true
+   ],
+   "en": "The Lion of Strength..."
+  },
+  {
+   "id": "EVENT039:14D8",
+   "indent": [
+    true
+   ],
+   "en": "......The Lion... of Strength?"
+  },
+  {
+   "id": "EVENT039:14FD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "\"The Magician's Lion\" and \"the Lion of Strength\"...\nGuarded by these two paired lions,\nmy homeland... my sanctuary will be complete."
+  },
+  {
+   "id": "EVENT039:1561",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Mister Ryan,\nyou are going to become\nthat \"Lion of Strength\"...!"
+  },
+  {
+   "id": "EVENT039:15A8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ngh...!\nLike I'd ever become such a thing...!"
+  },
+  {
+   "id": "EVENT039:15D5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "\"The Magician's Lion\" is already in my hands.\nAll that remains is to seal you into the earth\nas \"the Lion of Strength\"...!"
+  },
+  {
+   "id": "EVENT039:1639",
+   "indent": [
+    true
+   ],
+   "en": "This homeland of yours... what is it...?"
+  },
+  {
+   "id": "EVENT039:1662",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Our homeland...\nIts name was once \"Beltarne,\"\nbut I hear it's now called \"Earth\"..."
+  },
+  {
+   "id": "EVENT039:16B7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "E-ea... rth......?\n...So... that's how... it is......"
+  },
+  {
+   "id": "EVENT039:1747",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Hmm. For a \"Lion of Strength,\"\nthis is practically a........."
+  },
+  {
+   "id": "EVENT039:178C",
+   "indent": [
+    true
+   ],
+   "en": "......Well, no matter."
+  },
+  {
+   "id": "EVENT039:1855",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...And that's all!\nEnd of Ryan's report!"
+  },
+  {
+   "id": "EVENT039:188C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I think it's safe to assume\nthat this \"Azrael\"\nis the one ruling this area."
+  },
+  {
+   "id": "EVENT039:18EF",
+   "indent": [
+    true
+   ],
+   "en": "And what about the \"Magician's Lion\"...?"
+  },
+  {
+   "id": "EVENT039:1923",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Since the \"Lion of Strength\" turned out to be Ryan,\nthe \"Magician's Lion\" is most likely\na lion-type robot too."
+  },
+  {
+   "id": "EVENT039:1989",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Someone who hasn't joined up with us yet,\nand a lion... that'd be......",
+   "note": "review: editorial: awkward 'If we're talking about someone...and a lion'; trailing line kept for Shunpei's answer."
+  },
+  {
+   "id": "EVENT039:19E3",
+   "indent": [
+    true
+   ],
+   "en": "It's Leon Kaiser...!"
+  },
+  {
+   "id": "EVENT039:1A0B",
+   "indent": [
+    true
+   ],
+   "en": "We've gotta tell Takuya and the others, quick!"
+  },
+  {
+   "id": "EVENT039:1A3F",
+   "indent": [
+    true
+   ],
+   "en": "...So where are Takuya and the others, anyway?"
+  },
+  {
+   "id": "EVENT039:1A70",
+   "indent": [
+    true
+   ],
+   "en": "They rushed off ages ago."
+  },
+  {
+   "id": "EVENT039:1AB3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whaaaat?!\nWhy didn't you tell us?!"
+  },
+  {
+   "id": "EVENT039:1AEC",
+   "indent": [
+    true
+   ],
+   "en": "There wasn't time for that, was there?"
+  },
+  {
+   "id": "EVENT039:1B16",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...At times like this,\nTakuya and the others are always\nespecially quick off the mark."
+  },
+  {
+   "id": "EVENT039:1B5D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah...\nThe way they move is downright superhuman..."
+  },
+  {
+   "id": "EVENT039:1B96",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...But will they be okay?\nIf enemies attack them, won't they be in danger?"
+  },
+  {
+   "id": "EVENT039:1BDB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "They should be fine against small fry.\nI did send an escort along, just in case..."
+  },
+  {
+   "id": "EVENT039:1CBF",
+   "indent": [
+    true
+   ],
+   "en": "An escort... you mean Shizuma...?"
+  },
+  {
+   "id": "EVENT039:1CEB",
+   "indent": [
+    true
+   ],
+   "en": "...Sounds like he's in for a rough time......"
+  },
+  {
+   "id": "EVENT039:1D14",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "He'll be fine!\nIn life, everything's a learning experience...!"
+  },
+  {
+   "id": "EVENT039:1D95",
+   "indent": [
+    true
+   ],
+   "en": "You're sure this is the right hill...?"
+  },
+  {
+   "id": "EVENT039:1DC2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yes.\nIf Kazuki and the others guessed right, that is."
+  },
+  {
+   "id": "EVENT039:1E67",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...West-northwest?\nThat's a pretty odd direction, isn't it...?"
+  },
+  {
+   "id": "EVENT039:1EA6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The reason's simple...!\nIt's because the \"Lion of Strength\" was\nin the east-southeast!"
+  },
+  {
+   "id": "EVENT039:1EEA",
+   "indent": [
+    true
+   ],
+   "en": "The \"Lion of Strength\"... in the east-southeast?"
+  },
+  {
+   "id": "EVENT039:1F25",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\"Strength\" and \"the Magician\"...\nI see. You picked up on the tarot cards.",
+   "note": "Rows 80-88 are a flashback Shizuma recalls (row 89 'back then'). Tarot names: Strength / the Magician; lions use glossary 'the Lion of Strength' / 'the Magician's Lion'."
+  },
+  {
+   "id": "EVENT039:1F6C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Right!\n\"The Magician\" and \"Strength\"\nare both names of tarot cards!"
+  },
+  {
+   "id": "EVENT039:1FB4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "With tarot cards,\neach card has all sorts of meanings.\nStars, colors, numbers, directions... Neat, huh?"
+  },
+  {
+   "id": "EVENT039:2013",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "\"Strength\" is the card for east-southeast...\nand \"the Magician\" stands for west-northwest! And\nthe Lion of Strength really was east-southeast...",
+   "note": "Third line abbreviates east-southeast to ESE to fit; full form used in line 1. | review: editorial: 'ESE' abbreviation in speech spelled out."
+  },
+  {
+   "id": "EVENT039:2071",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So it only makes sense to figure\nthe Magician's Lion is to the west-northwest, right?"
+  },
+  {
+   "id": "EVENT039:20B9",
+   "indent": [
+    true
+   ],
+   "en": "Impressive that you knew all that."
+  },
+  {
+   "id": "EVENT039:20E7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Actually, I......\nI really like fortune-telling and good-luck charms,\nso I read books about them a lot......Hehe!"
+  },
+  {
+   "id": "EVENT039:2169",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...And so-o-o!\nListen up, Dran!\nSet course for \"west-northwest\"~~~!"
+  },
+  {
+   "id": "EVENT039:21BD",
+   "indent": [
+    true
+   ],
+   "en": "Understood...!"
+  },
+  {
+   "id": "EVENT039:2211",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Back then,\nI thought it was a pretty credible theory, but......"
+  },
+  {
+   "id": "EVENT039:225F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It is faint, but I sense the Power Stone resonating.\nThere is no doubt that Leon Kaiser\nis somewhere near here."
+  },
+  {
+   "id": "EVENT039:22B2",
+   "indent": [
+    true
+   ],
+   "en": "Well, if that's true, then fine, but......"
+  },
+  {
+   "id": "EVENT039:22F0",
+   "indent": [
+    true
+   ],
+   "en": "What's this feeling...?!"
+  },
+  {
+   "id": "EVENT039:2318",
+   "indent": [
+    true
+   ],
+   "en": "Something's coming......!"
+  },
+  {
+   "id": "EVENT039:235F",
+   "indent": [
+    true
+   ],
+   "en": "...Hey, how 'bout a match with me!"
+  },
+  {
+   "id": "EVENT039:2399",
+   "indent": [
+    true
+   ],
+   "en": "That's......!"
+  },
+  {
+   "id": "EVENT039:23D0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You lot want the Magician's Lion, right?\nBeat me and I'll hand it right over!\nC'mon, let's have a match...!"
+  },
+  {
+   "id": "EVENT039:2423",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Lemme see,\nhow 'bout a fun little game of \"tag\"?\nMake it to your goal in one piece, and you win!"
+  },
+  {
+   "id": "EVENT039:247F",
+   "indent": [
+    true
+   ],
+   "en": "And if we do not make it......?"
+  },
+  {
+   "id": "EVENT039:24B0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...If you don't make it,\nthis place just becomes your grave, that's all...!\nWhaddaya say? Sounds fun, don't it...?"
+  },
+  {
+   "id": "EVENT039:2509",
+   "indent": [
+    true
+   ],
+   "en": "...Who the hell are you?!"
+  },
+  {
+   "id": "EVENT039:252F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Who cares about that?!\nAre we doin' this or not?! Well?!"
+  },
+  {
+   "id": "EVENT039:25B6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No, Goldran!\nDon't you fall for that guy's taunts!"
+  },
+  {
+   "id": "EVENT039:2607",
+   "indent": [
+    true
+   ],
+   "en": "He's a human, remember!",
+   "note": "Dai: Braves (Goldran series) must not fight humans; Gouma has Shizuma's human body."
+  },
+  {
+   "id": "EVENT039:2627",
+   "indent": [
+    true
+   ],
+   "en": "Understood! Master...!",
+   "note": "Goldran answers Takuya (who told him not to rise to Gouma's bait); 'Master' singular since Takuya gave the order. | review: proofread: ……＃ = 3 dots + '!'."
+  },
+  {
+   "id": "EVENT039:266C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Hey,\nsomething about how that guy looks bugs me......"
+  },
+  {
+   "id": "EVENT039:26A6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yeah,\nhe looks exactly like Big Bro Shizuma!"
+  },
+  {
+   "id": "EVENT039:26DB",
+   "indent": [
+    true
+   ],
+   "en": "We have to contact Manami!"
+  },
+  {
+   "id": "EVENT039:279A",
+   "indent": [
+    true
+   ],
+   "en": "An enemy showed up...?!"
+  },
+  {
+   "id": "EVENT039:27EA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yep!\nAnd get this, the guy......",
+   "note": "Long-Long relays Dai's call to Manami at base."
+  },
+  {
+   "id": "EVENT039:2825",
+   "indent": [
+    true
+   ],
+   "en": "......He looks just like Shizuma...?"
+  },
+  {
+   "id": "EVENT039:284C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Could he be Shizuma's twin big brother?\nOr maybe... his little brother?"
+  },
+  {
+   "id": "EVENT039:2896",
+   "indent": [
+    true
+   ],
+   "en": "......!"
+  },
+  {
+   "id": "EVENT039:28FB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Everyone!\nEmergency sortie, hurry...!",
+   "note": "review: proofread: ……＃ = 3 dots + '!'."
+  },
+  {
+   "id": "EVENT039:2921",
+   "indent": [
+    true
+   ],
+   "en": "R-roger...!"
+  },
+  {
+   "id": "EVENT039:29BC",
+   "indent": [
+    true
+   ],
+   "en": "So you're finally ready to take me on...!"
+  },
+  {
+   "id": "EVENT039:29E8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Yeah.\nNo way in hell I'm losing to the likes of you...!"
+  },
+  {
+   "id": "EVENT039:2A22",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Hmph!\nLet's see how long you can hold out\nagainst my attacks!"
+  },
+  {
+   "id": "EVENT039:2CD4",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT039:2CF9",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT039:2D1E",
+   "indent": [
+    true
+   ],
+   "en": "......Ngh!"
+  },
+  {
+   "id": "EVENT039:2D42",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What, finished already?!\nI got no use for weaklings...!\nGo on, get lost!"
+  },
+  {
+   "id": "EVENT039:2D84",
+   "indent": [
+    true
+   ],
+   "en": "You'll pay for this...!",
+   "note": "Rows 2CD4-2E20 are battle defeat/retreat quotes; 2DAC is Shizuma taunting a retreating Gouma; 2E20 is Gouma when the party reaches the goal of the 'tag' game."
+  },
+  {
+   "id": "EVENT039:2DAC",
+   "indent": [
+    true
+   ],
+   "en": "What, finished already...?"
+  },
+  {
+   "id": "EVENT039:2DCF",
+   "indent": [
+    true
+   ],
+   "en": "Hmph! You'll pay for this!"
+  },
+  {
+   "id": "EVENT039:2DF2",
+   "indent": [
+    true
+   ],
+   "en": "Tch! You'll pay for this!"
+  },
+  {
+   "id": "EVENT039:2E20",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Tch...!\nYou actually made it?!\nWhat a drag!"
+  },
+  {
+   "id": "EVENT039:2ED8",
+   "indent": [
+    true
+   ],
+   "en": "So this is the Magician's Lion..."
+  },
+  {
+   "id": "EVENT039:2F2A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...No doubt about it!\nThis statue is Leon Kaiser!"
+  },
+  {
+   "id": "EVENT039:2F60",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Allll right...!\nTime to chant the revival spell again!\nIt's been ages!"
+  },
+  {
+   "id": "EVENT039:2FA0",
+   "indent": [
+    true
+   ],
+   "en": "Yeah!"
+  },
+  {
+   "id": "EVENT039:2FFD",
+   "indent": [
+    true
+   ],
+   "en": "O Brave who guards the golden power!",
+   "note": "Revival spell split across 3 rows, wording matches EVENT033:42BE."
+  },
+  {
+   "id": "EVENT039:3022",
+   "indent": [
+    true
+   ],
+   "en": "Rise again now...!"
+  },
+  {
+   "id": "EVENT039:3043",
+   "indent": [
+    true
+   ],
+   "en": "And appear before me~~~!"
+  },
+  {
+   "id": "EVENT039:30D6",
+   "indent": [
+    true
+   ],
+   "en": "Beast King Combine! Leon Kaiser!"
+  },
+  {
+   "id": "EVENT039:310B",
+   "indent": [
+    true
+   ],
+   "en": "Yesss!"
+  },
+  {
+   "id": "EVENT039:3129",
+   "indent": [
+    true
+   ],
+   "en": "Welcome back to life, Leon Kaiser!"
+  },
+  {
+   "id": "EVENT039:316E",
+   "indent": [
+    true
+   ],
+   "en": "That makes every Brave of Legendra here!"
+  },
+  {
+   "id": "EVENT039:31AA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Masters?{F6}\nUp until now, I........."
+  },
+  {
+   "id": "EVENT039:3209",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A guy called Azrael sealed you away\nand turned you into a stone statue.\nOne named \"the Magician's Lion\"...!"
+  },
+  {
+   "id": "EVENT039:3269",
+   "indent": [
+    true
+   ],
+   "en": "\"The Magician's Lion\"...?"
+  },
+  {
+   "id": "EVENT039:329A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That must've been rough, huh?\nJust standing around in a pla-a-ace like this,\nspaced out the whole time!"
+  },
+  {
+   "id": "EVENT039:32F6",
+   "indent": [
+    true
+   ],
+   "en": "You're okay now."
+  },
+  {
+   "id": "EVENT039:3327",
+   "indent": [
+    true
+   ],
+   "en": "So I was here, all this time......"
+  },
+  {
+   "id": "EVENT039:3349",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Better enjoy celebrating\nwhile you still can..."
+  },
+  {
+   "id": "EVENT039:3392",
+   "indent": [
+    true
+   ],
+   "en": "That voice...!"
+  },
+  {
+   "id": "EVENT039:33BA",
+   "indent": [
+    true
+   ],
+   "en": "Wh-what the~?!"
+  },
+  {
+   "id": "EVENT039:33E0",
+   "indent": [
+    true
+   ],
+   "en": "Look at that...!"
+  },
+  {
+   "id": "EVENT039:3489",
+   "indent": [
+    true
+   ],
+   "en": "That's......?!"
+  },
+  {
+   "id": "EVENT039:34A7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Dammit!\nThis was a trap?!"
+  },
+  {
+   "id": "EVENT039:351A",
+   "indent": [
+    true
+   ],
+   "en": "A trap...?"
+  },
+  {
+   "id": "EVENT039:353D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We got set up!\nThat creep Azrael sealed monsters away\ntogether with Leon Kaiser!"
+  },
+  {
+   "id": "EVENT039:3593",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So you mean,\nbecause we broke Leon Kaiser's seal,\nthose monsters showed up...?"
+  },
+  {
+   "id": "EVENT039:35E3",
+   "indent": [
+    true
+   ],
+   "en": "Yeah......"
+  },
+  {
+   "id": "EVENT039:3603",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Grrr~~~!\nThat Azrael...!\nAlways pulling such nitpicky little tricks!"
+  },
+  {
+   "id": "EVENT039:3644",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "C'mon, c'mon...!\nKeep dawdlin' and you'll end up as their prey!"
+  },
+  {
+   "id": "EVENT039:368D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Masters...!\nI grant you leave. Give me your command!"
+  },
+  {
+   "id": "EVENT039:36C8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Allll right!\nLeon Kaiser!\nTake down those monsters!"
+  },
+  {
+   "id": "EVENT039:3706",
+   "indent": [
+    true
+   ],
+   "en": "Though I kinda feel like\nthere are way too many enemies..."
+  },
+  {
+   "id": "EVENT039:3742",
+   "indent": [
+    true
+   ],
+   "en": "If we team up with everyone, we'll be fine for sure!"
+  },
+  {
+   "id": "EVENT039:377E",
+   "indent": [
+    true
+   ],
+   "en": "Understood!"
+  },
+  {
+   "id": "EVENT039:3825",
+   "indent": [
+    true
+   ],
+   "en": "Leon Kaiser! At your service!"
+  },
+  {
+   "id": "EVENT039:3891",
+   "indent": [
+    true
+   ],
+   "en": "Leon Kaiser!"
+  },
+  {
+   "id": "EVENT039:38B9",
+   "indent": [
+    true
+   ],
+   "en": "Leon Kaiser!"
+  },
+  {
+   "id": "EVENT039:38E3",
+   "indent": [
+    true
+   ],
+   "en": "Leon Kaiser!"
+  },
+  {
+   "id": "EVENT039:3910",
+   "indent": [
+    true
+   ],
+   "en": "I rejoice to see you safe and sound!"
+  },
+  {
+   "id": "EVENT039:393C",
+   "indent": [
+    true
+   ],
+   "en": "You were so late in arriving that I grew worried!"
+  },
+  {
+   "id": "EVENT039:3974",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Every Brave of Legendra, all together!\nNow this is how it oughta be!"
+  },
+  {
+   "id": "EVENT039:39C0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Awright...!\nLet's have ourselves some monster huntin'!"
+  },
+  {
+   "id": "EVENT039:3A7F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "After \"Strength,\" now even \"the Magician\"......\nYou certainly do keep me entertained.\nAnd what's more......{F6}Godeath's trump card...",
+   "note": "Azrael speaking; Godeath's trump card = Gouma (Shizuma's body). No pronoun for Azrael."
+  },
+  {
+   "id": "EVENT039:3AD3",
+   "indent": [
+    true
+   ],
+   "en": "Things are getting rather interesting......"
+  },
+  {
+   "id": "EVENT039:3B43",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That bastard......!\nNext time we meet, he's finished!"
+  },
+  {
+   "id": "EVENT039:3B8C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Shizuma,\nhe is most likely......"
+  },
+  {
+   "id": "EVENT039:3BD0",
+   "indent": [
+    true
+   ],
+   "en": "......I know."
+  },
+  {
+   "id": "EVENT039:3BF2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The way that guy looks......\nThere's no doubt about it. That's my body...!"
+  }
+ ]
+}

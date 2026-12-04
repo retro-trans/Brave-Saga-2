@@ -1,0 +1,1561 @@
+{
+ "file": "EVENT030.EVD",
+ "rows": [
+  {
+   "id": "EVENT030:0814",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Damn it!\nWere we a step too late?!",
+   "note": "Event opens mid-scene with no prior context; read as Sky Max fearing they arrived too late. Speaker plural 'we' assumed (Max Team)."
+  },
+  {
+   "id": "EVENT030:0D89",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You...{F6} You said you'd have it\nfully tuned up... didn't you?!"
+  },
+  {
+   "id": "EVENT030:0DC8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yeah.\nI did say that, but..."
+  },
+  {
+   "id": "EVENT030:0E0D",
+   "indent": [
+    true
+   ],
+   "en": "Then why isn't it fixed yet?!"
+  },
+  {
+   "id": "EVENT030:0E3B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "S-sorry...!\nWe still can't find what's causing one fault,\nand we're looking into it now...",
+   "note": "review: editorial: removed doubled 'still ... still' and the clumsy 'cause of,' ending; meaning kept (one fault of unknown cause still under investigation)."
+  },
+  {
+   "id": "EVENT030:0E8F",
+   "indent": [
+    true
+   ],
+   "en": "...What was that?!"
+  },
+  {
+   "id": "EVENT030:0EA7",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma...!"
+  },
+  {
+   "id": "EVENT030:0EDF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What are you getting so worked up for?\nBlaming Satoru isn't going to get\nVarion's maintenance done any faster."
+  },
+  {
+   "id": "EVENT030:0F42",
+   "indent": [
+    true
+   ],
+   "en": "......Hmph!"
+  },
+  {
+   "id": "EVENT030:0F64",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I've found the cause of Varion's malfunction.\nJust as I thought... it's an internal problem..."
+  },
+  {
+   "id": "EVENT030:0FB1",
+   "indent": [
+    true
+   ],
+   "en": "Really...?!"
+  },
+  {
+   "id": "EVENT030:0FEB",
+   "indent": [
+    true
+   ],
+   "en": "......What do you mean?"
+  },
+  {
+   "id": "EVENT030:1051",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Evil organization, \"Mekemeke Gang\"!\nNo matter what vile tricks you use,\nI... won't lose! I will not lose~!",
+   "note": "Amnesiac Walter brands the heroes 'Mekemeke Gang' (glossary term); quotes kept since the Japanese uses 「」."
+  },
+  {
+   "id": "EVENT030:10BE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Walter!\nYou're one of us!"
+  },
+  {
+   "id": "EVENT030:10F2",
+   "indent": [
+    true
+   ],
+   "en": "Please remember, Walter!"
+  },
+  {
+   "id": "EVENT030:112B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You just won't quit, evil \"Mekemeke Gang\"!\nI am the hero of justice and love!\nNone other than Walter Walzac himself!"
+  },
+  {
+   "id": "EVENT030:1199",
+   "indent": [
+    true
+   ],
+   "en": "...Lord Walter!"
+  },
+  {
+   "id": "EVENT030:11CE",
+   "indent": [
+    true
+   ],
+   "en": "Silence! I don't know you, I don't know you!"
+  },
+  {
+   "id": "EVENT030:12CE",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......",
+   "note": "Baan Gaan apologises to Shunpei before (presumably) Sky Goldran knocks Walter out; kept literal."
+  },
+  {
+   "id": "EVENT030:12FE",
+   "indent": [
+    true
+   ],
+   "en": "W-w-w-w-wait...!"
+  },
+  {
+   "id": "EVENT030:1324",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "\"W-w-w-w-wait...!\"\n...Never has anyone waited when told that!\nGale-Thunder Slash!"
+  },
+  {
+   "id": "EVENT030:137C",
+   "indent": [
+    true
+   ],
+   "en": "Whoaaaaaah?!"
+  },
+  {
+   "id": "EVENT030:140C",
+   "indent": [
+    true
+   ],
+   "en": "A disturbance of consciousness caused by\na mismatch between memory and emotion...?"
+  },
+  {
+   "id": "EVENT030:144C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Right.\nAnd the cause of it lies with\n\"Shizuma\" and the \"Afeta\"..."
+  },
+  {
+   "id": "EVENT030:148D",
+   "indent": [
+    true
+   ],
+   "en": "What did you say......?"
+  },
+  {
+   "id": "EVENT030:14AF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Shizuma,\ndon't you think you've \"changed\"?"
+  },
+  {
+   "id": "EVENT030:14EC",
+   "indent": [
+    true
+   ],
+   "en": "Not really......?"
+  },
+  {
+   "id": "EVENT030:1516",
+   "indent": [
+    true
+   ],
+   "en": "Then you're fine."
+  },
+  {
+   "id": "EVENT030:153C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "As Shizuma got the \"Afeta\" back,\nVarion's memory data, in other words\nits \"memories\", started changing too.",
+   "note": "Varion gender unknown: 'its' used throughout for Varion (rows 153C-16BD, 1FD9)."
+  },
+  {
+   "id": "EVENT030:1597",
+   "indent": [
+    true
+   ],
+   "en": "Its \"memories\" changed...?"
+  },
+  {
+   "id": "EVENT030:15C2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "As its sealed memories reawaken,\n\"emotions\" are starting to bud\ninside Varion at the same time."
+  },
+  {
+   "id": "EVENT030:161E",
+   "indent": [
+    true
+   ],
+   "en": "Varion has \"emotions\"...?"
+  },
+  {
+   "id": "EVENT030:1646",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Varion doesn't know\nthat its \"emotions\" were sealed\naway along with its \"memories\"."
+  },
+  {
+   "id": "EVENT030:168B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That's why\nthe \"emotions\" now breaking free confused it."
+  },
+  {
+   "id": "EVENT030:16BD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The gap between the self it thought\nit should be and the self it is now\nis what's making the confusion grow."
+  },
+  {
+   "id": "EVENT030:172A",
+   "indent": [
+    true
+   ],
+   "en": "To think it'd be thrown off by its own\nassumptions and self-suggestion..."
+  },
+  {
+   "id": "EVENT030:1762",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That just shows how earnest and stiff\nthat partner of yours is..."
+  },
+  {
+   "id": "EVENT030:17BF",
+   "indent": [
+    true
+   ],
+   "en": "Varion......"
+  },
+  {
+   "id": "EVENT030:186F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Deckerd is...!\nDeckerd isn't just some robot!\nHe's my... friend...",
+   "note": "[unified with EVENT017:2350]"
+  },
+  {
+   "id": "EVENT030:18C1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A friend...?\nYou mean that robot...?",
+   "note": "review: editorial: 'That robot... is?' was broken English; Shizuma doubting that robot could be a friend."
+  },
+  {
+   "id": "EVENT030:190B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That's right!\nDeckerd is my precious friend!\nHe's just the same as a human...!"
+  },
+  {
+   "id": "EVENT030:1985",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So please,\nhurry up and save Deckerd...!"
+  },
+  {
+   "id": "EVENT030:1A25",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...The old me would probably\nhave thought the same thing you do.",
+   "note": "Regina speaking to Shizuma (row 1A5F reply). [unified with EVENT018:3865]"
+  },
+  {
+   "id": "EVENT030:1A5F",
+   "indent": [
+    true
+   ],
+   "en": "......So you're saying it's different now?",
+   "note": "[unified with EVENT018:389F]"
+  },
+  {
+   "id": "EVENT030:1AC6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Because now I know too...\nthat the Super AI they have\nholds a \"heart\", the same as a human.",
+   "note": "[unified with EVENT018:3906]"
+  },
+  {
+   "id": "EVENT030:1B13",
+   "indent": [
+    true
+   ],
+   "en": "A heart...?"
+  },
+  {
+   "id": "EVENT030:1B36",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You don't understand...?\nIt means a \"heart\" isn't something\nyou can coldly calculate so easily."
+  },
+  {
+   "id": "EVENT030:1B75",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "For Tomonaga,\nno matter how wonderful a robot might be,\nit could never take Deckerd's place."
+  },
+  {
+   "id": "EVENT030:1BB6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...It's the same for me.\nNo matter how high-performance a robot is,\nit could never take Duke's place."
+  },
+  {
+   "id": "EVENT030:1C19",
+   "indent": [
+    true
+   ],
+   "en": ".........Why?",
+   "note": "[unified with EVENT018:3A59]"
+  },
+  {
+   "id": "EVENT030:1C46",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Because just like Yuta\nloves Deckerd,\nI love Duke too."
+  },
+  {
+   "id": "EVENT030:1C8C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And you...\ndon't you love your own partner...?",
+   "note": "[unified with EVENT018:3ACC]"
+  },
+  {
+   "id": "EVENT030:1D49",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes...!\nThose two are called Magna and Flash!\nMagna's the big brother, Flash is the little one."
+  },
+  {
+   "id": "EVENT030:1D9C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Good grief.\nFirst a friend robot, now brother robots.\n...You're a strange bunch.",
+   "note": "[unified with EVENT019:16CB]"
+  },
+  {
+   "id": "EVENT030:1DE8",
+   "indent": [
+    true
+   ],
+   "en": "Is it weird... for robots to have brothers?"
+  },
+  {
+   "id": "EVENT030:1E55",
+   "indent": [
+    true
+   ],
+   "en": "You really like Varion, don't you, Shizuma?",
+   "note": "[unified with EVENT026:20B8]"
+  },
+  {
+   "id": "EVENT030:1E7F",
+   "indent": [
+    true
+   ],
+   "en": "......Ngh?!"
+  },
+  {
+   "id": "EVENT030:1EA2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Huh? You haven't noticed it yourself?\nI can't speak for anyone else, but...\nyou can't fool a mechanic's eyes.",
+   "note": "[unified with EVENT026:2105]"
+  },
+  {
+   "id": "EVENT030:1EF7",
+   "indent": [
+    true
+   ],
+   "en": "......"
+  },
+  {
+   "id": "EVENT030:1F6A",
+   "indent": [
+    true
+   ],
+   "en": "......What's going to happen to Varion?"
+  },
+  {
+   "id": "EVENT030:1F93",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "There's nothing we can do.\nIt's not a program, after all...\nThis is Varion's own problem..."
+  },
+  {
+   "id": "EVENT030:1FD9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Unless Varion itself realizes the difference\nbetween \"thinking\" and \"feeling\",\nwe're completely out of options."
+  },
+  {
+   "id": "EVENT030:20CB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ow, ow...!\nI totally botched the landing!"
+  },
+  {
+   "id": "EVENT030:2102",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hmph!\nThat's 'cause you're a klutz!"
+  },
+  {
+   "id": "EVENT030:2136",
+   "indent": [
+    true
+   ],
+   "en": "...Not my fault."
+  },
+  {
+   "id": "EVENT030:2161",
+   "indent": [
+    true
+   ],
+   "en": "...H-hey!"
+  },
+  {
+   "id": "EVENT030:2197",
+   "indent": [
+    true
+   ],
+   "en": "That's...!"
+  },
+  {
+   "id": "EVENT030:21CF",
+   "indent": [
+    true
+   ],
+   "en": "So you've shown yourselves,\nSpace Pirate Geisters!"
+  },
+  {
+   "id": "EVENT030:222E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Gyaah...!\n...E-Exkaiser?!"
+  },
+  {
+   "id": "EVENT030:2263",
+   "indent": [
+    true
+   ],
+   "en": "Wasn't that guy supposed to have died in space?!"
+  },
+  {
+   "id": "EVENT030:22AA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I cannot die and leave villains\nlike you free to run rampant!\nI'll come back as many times as it takes!"
+  },
+  {
+   "id": "EVENT030:22F7",
+   "indent": [
+    true
+   ],
+   "en": "...Exkaiser is right!"
+  },
+  {
+   "id": "EVENT030:2353",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...And until the light of our lives goes out,\nwe won't let you villains have your way!"
+  },
+  {
+   "id": "EVENT030:2410",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Manami...!\nI-i-i-i-it's te-e-errible~!"
+  },
+  {
+   "id": "EVENT030:2459",
+   "indent": [
+    true
+   ],
+   "en": "What happened?!"
+  },
+  {
+   "id": "EVENT030:24BB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...A huuuge dinosaur\njust fell out of the sky!"
+  },
+  {
+   "id": "EVENT030:2509",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Uhh, let's see,\nthere's a Triceratops, and a Pteranodon,\nand then..."
+  },
+  {
+   "id": "EVENT030:25AB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Those guys are called the Geisters!\nAnyway... I'm heading over there right now......"
+  },
+  {
+   "id": "EVENT030:2604",
+   "indent": [
+    true
+   ],
+   "en": "......I'm going out!"
+  },
+  {
+   "id": "EVENT030:2630",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma...?!"
+  },
+  {
+   "id": "EVENT030:268C",
+   "indent": [
+    true
+   ],
+   "en": "...That knucklehead!"
+  },
+  {
+   "id": "EVENT030:2737",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma?!"
+  },
+  {
+   "id": "EVENT030:275A",
+   "indent": [
+    true
+   ],
+   "en": "...Stop! That's reckless!"
+  },
+  {
+   "id": "EVENT030:2784",
+   "indent": [
+    true
+   ],
+   "en": "...Shut up!"
+  },
+  {
+   "id": "EVENT030:279A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "When one of you can't move,\nthe other one picks up the slack...\nThat's what partners are for, isn't it!",
+   "note": "Shizuma means Varion and himself. Varion's gender is unknown, so no pronoun: 'picks up the slack'."
+  },
+  {
+   "id": "EVENT030:2834",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Varion can't move right now...!\nIf not me, then who else\nis gonna back Varion up?!"
+  },
+  {
+   "id": "EVENT030:28BD",
+   "indent": [
+    true
+   ],
+   "en": "Varion...?"
+  },
+  {
+   "id": "EVENT030:2906",
+   "speaker": "",
+   "indent": [
+    false,
+    false,
+    false
+   ],
+   "en": "My name is Varion...\nI am the memory of warriors...\nThat which records the age-old\nhistory of the war with the demons...",
+   "head": true,
+   "note": "review: accuracy: Varion repeats its EVENT003:06B8 self-description (same Japanese); lines 2-4 aligned word for word with it."
+  },
+  {
+   "id": "EVENT030:295A",
+   "speaker": "",
+   "indent": [
+    false,
+    false,
+    false
+   ],
+   "en": "My mission is to protect the \"Final Blade.\"\nThe \"Final Blade\" is\n\"final,\" and yet not \"final.\"\nWith a soul within, it shall become \"the strongest.\"",
+   "head": true
+  },
+  {
+   "id": "EVENT030:29B5",
+   "speaker": "",
+   "indent": [
+    false,
+    false,
+    false
+   ],
+   "en": "Protect the \"Final Blade\"...\nProtect the \"Final Blade\"...\nProtect the \"Final Blade\"...\nProtect the \"Final Blade\"...",
+   "head": true
+  },
+  {
+   "id": "EVENT030:2A21",
+   "speaker": "",
+   "indent": [
+    false,
+    false,
+    false
+   ],
+   "en": "Pro...tect the \"Final... Blade\"...\nProt...... the \"Final... Blade\"...\nProtect... the \"Last...\"...\nProtect... the \"Last...\"...",
+   "head": true
+  },
+  {
+   "id": "EVENT030:2A93",
+   "speaker": "",
+   "indent": [
+    false,
+    false,
+    false
+   ],
+   "en": "Protect... \"...\"...\nProtect... \"...ma\"...\nProtect... \"...zuma\"...\nProtect... \"Shizuma\"...",
+   "head": true,
+   "note": "Name surfaces letter by letter: '...ma' -> '...zuma' -> 'Shizuma', as in the Japanese."
+  },
+  {
+   "id": "EVENT030:2ADB",
+   "speaker": "",
+   "indent": [],
+   "en": "Protect \"Shizuma\"...!",
+   "head": true
+  },
+  {
+   "id": "EVENT030:2B41",
+   "indent": [
+    true
+   ],
+   "en": "I will protect Shizuma...!"
+  },
+  {
+   "id": "EVENT030:2E10",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Shizuma,\nI will protect you..."
+  },
+  {
+   "id": "EVENT030:2E46",
+   "indent": [
+    true
+   ],
+   "en": "...Varion......{F6}is that you?"
+  },
+  {
+   "id": "EVENT030:2E71",
+   "indent": [
+    true
+   ],
+   "en": "Together with the ancient power\nthat has awakened within me...!"
+  },
+  {
+   "id": "EVENT030:2E9E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shizuma... let us fight together.\nAnd let us strike down Bardot!"
+  },
+  {
+   "id": "EVENT030:2EDD",
+   "indent": [
+    true
+   ],
+   "en": "...You got it!"
+  },
+  {
+   "id": "EVENT030:2F1D",
+   "indent": [
+    true
+   ],
+   "en": "Varion has become Victorion...!"
+  },
+  {
+   "id": "EVENT030:2F47",
+   "indent": [
+    true
+   ],
+   "en": "That's amazing, Shizuma!"
+  },
+  {
+   "id": "EVENT030:2FB7",
+   "indent": [
+    true
+   ],
+   "en": "...Let's go! Victorion!"
+  },
+  {
+   "id": "EVENT030:2FDC",
+   "indent": [
+    true
+   ],
+   "en": "Understood, Shizuma!"
+  },
+  {
+   "id": "EVENT030:3055",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......",
+   "note": "Baan Gaan apologizing to Shunpei with no visible cause; it sits among the conditional battle quotes (retreat lines follow), so it is likely Baan Gaan's defeat quote. Kept plain."
+  },
+  {
+   "id": "EVENT030:3080",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hmph!\nI'll let you off easy for today!",
+   "note": "Rows 104-119 are alternative retreat quotes for the four Geisters, repeated per condition; identical Japanese kept identical in English."
+  },
+  {
+   "id": "EVENT030:30BD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ah, hey!\nRunning away's not fair!"
+  },
+  {
+   "id": "EVENT030:30F8",
+   "indent": [
+    true
+   ],
+   "en": "I'm going home too......",
+   "note": "Thunder Geist is childlike; kept simple 'I'm going home too' rather than broken English."
+  },
+  {
+   "id": "EVENT030:3128",
+   "indent": [
+    true
+   ],
+   "en": "...Don't think you've won this!"
+  },
+  {
+   "id": "EVENT030:3165",
+   "indent": [
+    true
+   ],
+   "en": "...Don't think you've won this!"
+  },
+  {
+   "id": "EVENT030:3199",
+   "indent": [
+    true
+   ],
+   "en": "I'm going home too......"
+  },
+  {
+   "id": "EVENT030:31C9",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Pulling back already?!"
+  },
+  {
+   "id": "EVENT030:31FB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'll let you off easy for today!\n...You'd better be grateful!"
+  },
+  {
+   "id": "EVENT030:3248",
+   "indent": [
+    true
+   ],
+   "en": "Uh-oh! Time to pull back!"
+  },
+  {
+   "id": "EVENT030:3279",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'll let you off easy for today!\n...You'd better be grateful!"
+  },
+  {
+   "id": "EVENT030:32C0",
+   "indent": [
+    true
+   ],
+   "en": "I'm going home too......"
+  },
+  {
+   "id": "EVENT030:32F0",
+   "indent": [
+    true
+   ],
+   "en": "...Don't think you've won this!"
+  },
+  {
+   "id": "EVENT030:332A",
+   "indent": [
+    true
+   ],
+   "en": "...Retreat! ...Retreat!"
+  },
+  {
+   "id": "EVENT030:335E",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Pulling back already?!"
+  },
+  {
+   "id": "EVENT030:3390",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'll let you off easy for today!\n...You'd better be grateful!"
+  },
+  {
+   "id": "EVENT030:33D7",
+   "indent": [
+    true
+   ],
+   "en": "...Don't think you've won this!"
+  },
+  {
+   "id": "EVENT030:3453",
+   "indent": [
+    true
+   ],
+   "en": "Varion..."
+  },
+  {
+   "id": "EVENT030:3480",
+   "indent": [
+    true
+   ],
+   "en": "This is my true form...{F6}Shizuma."
+  },
+  {
+   "id": "EVENT030:34B6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Program check OK!\nThere are no abnormalities anywhere...!"
+  },
+  {
+   "id": "EVENT030:34F7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So once you made up your mind, you shook it all off?\nYou really don't do anything by halves,\ndo you!"
+  },
+  {
+   "id": "EVENT030:3552",
+   "indent": [
+    true
+   ],
+   "en": "Do you mean that my personality is extreme?"
+  },
+  {
+   "id": "EVENT030:3585",
+   "indent": [
+    true
+   ],
+   "en": "Oh my, you catch on quick!"
+  },
+  {
+   "id": "EVENT030:35B9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I take this to be payback\nfor my once assessing Manami as\n\"a strange type of human.\""
+  },
+  {
+   "id": "EVENT030:3617",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hmm, the balance between the emotion circuit\nand the thought circuit still seems a bit shaky...\nWhat do you think, Shizuma?"
+  },
+  {
+   "id": "EVENT030:3675",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......I'm used to it by now.\nSo it's fine..."
+  },
+  {
+   "id": "EVENT030:36AE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Each time Shizuma gets back an \"Afeta,\"\nVarion should become more emotional.\n...Something to look forward to, Shizuma."
+  },
+  {
+   "id": "EVENT030:3707",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT030:3756",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Good work pursuing the Geisters...\nGod Max!"
+  },
+  {
+   "id": "EVENT030:3797",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Not at all.\nMy apologies for arriving so late."
+  },
+  {
+   "id": "EVENT030:37D3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So...\nwere those all of the Geisters\nthat fled to this planet?"
+  },
+  {
+   "id": "EVENT030:381B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...No.\nThe four Geister commanders are not\nthe only ones who have come to Earth."
+  },
+  {
+   "id": "EVENT030:3864",
+   "indent": [
+    true
+   ],
+   "en": "So he came here as well, after all..."
+  },
+  {
+   "id": "EVENT030:3894",
+   "indent": [
+    true
+   ],
+   "en": "...Yes."
+  },
+  {
+   "id": "EVENT030:38B8",
+   "indent": [
+    true
+   ],
+   "en": "Dino Geist, the leader of the\nSpace Pirate Geisters...!"
+  },
+  {
+   "id": "EVENT030:3952",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hi there, Mr. Space Pirate!\nHave you been doing well~?",
+   "note": "Gaap's onee-kotoba rendered campy ('Mr. Space Pirate', '~')."
+  },
+  {
+   "id": "EVENT030:398B",
+   "indent": [
+    true
+   ],
+   "en": "And who the hell are you...?"
+  },
+  {
+   "id": "EVENT030:39B5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Small fry should keep quiet!\nMy business is with\nthat big lug over there!"
+  },
+  {
+   "id": "EVENT030:3A02",
+   "indent": [
+    true
+   ],
+   "en": "You called Lord Dino Geist a \"big lug\"?!"
+  },
+  {
+   "id": "EVENT030:3A36",
+   "indent": [
+    true
+   ],
+   "en": "What do you want with me?"
+  },
+  {
+   "id": "EVENT030:3A61",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Say, why don't you team up with me?\n...If you do,\nI'll tell you about a fascinating \"treasure.\""
+  },
+  {
+   "id": "EVENT030:3AB2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A fascinating \"treasure,\" you say?\n...Now that is an interesting tale."
+  },
+  {
+   "id": "EVENT030:3AF2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Isn't it, though?\nIt's about a pair of swords called\nthe \"Final Blade\" and the \"Dark Sword\"..."
+  },
+  {
+   "id": "EVENT030:3B3A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "They say whoever gets hold of\nthose swords will gain the greatest\npower in all of history!"
+  },
+  {
+   "id": "EVENT030:3B89",
+   "indent": [
+    true
+   ],
+   "en": "The greatest power in history...{F6}Not bad."
+  },
+  {
+   "id": "EVENT030:3BBE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Now, since I told you about the \"treasure,\"\nyou're going to help me out.\nSo we can rule this \"Beltarne\"...!"
+  },
+  {
+   "id": "EVENT030:3C19",
+   "indent": [
+    true
+   ],
+   "en": "......I refuse."
+  },
+  {
+   "id": "EVENT030:3C41",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Excuse me?!\n......Do you really think\nyou're in a position to say that?!"
+  },
+  {
+   "id": "EVENT030:3C95",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hmph...!\nYou dared to meddle with MY Earth!\nI'd sooner die than team up with you lot!"
+  },
+  {
+   "id": "EVENT030:3CE4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Here's my thanks for tearing Earth apart!\nTake this!",
+   "note": "review: editorial: 'Here's' since the attack follows ('Take this!')."
+  },
+  {
+   "id": "EVENT030:3D41",
+   "indent": [
+    true
+   ],
+   "en": "Waaaaaaghhh!"
+  },
+  {
+   "id": "EVENT030:3DC1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That hick pirate!\nHumiliating me like that...\nHe's got some nerve..."
+  },
+  {
+   "id": "EVENT030:3E04",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Just this once,\neven I have to admit that was a bit rough..."
+  },
+  {
+   "id": "EVENT030:3E47",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, come on!\nGodeath, aren't you here?"
+  },
+  {
+   "id": "EVENT030:3E88",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Ugh, honestly!\nNever around when it really counts!\n...Where could Godeath have gone?"
+  },
+  {
+   "id": "EVENT030:42E2",
+   "indent": [
+    true
+   ],
+   "en": "Wh-what's going on...?!"
+  },
+  {
+   "id": "EVENT030:4545",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The \"Final Blade\" and the \"Dark Sword\"... eh?\nThat sounds like quite an interesting \"treasure\"...!"
+  },
+  {
+   "id": "EVENT030:4585",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Listen up...!\nOur goal this time is revenge\non the Space Police Kaisers!",
+   "note": "Dino Geist addressing his Geister subordinates."
+  },
+  {
+   "id": "EVENT030:45C9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But... with \"treasure\" right in front of us,\nthere's no reason to let it slip by!\nSeize both the \"Final Blade\" and \"Dark Sword\"!"
+  },
+  {
+   "id": "EVENT030:4620",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "In the name of the Space Pirate Geisters...!\nNuhahahaha, nuhahahahaha...!"
+  },
+  {
+   "id": "EVENT030:46C9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Just as I thought.\nThere's no obvious damage anywhere,\nbut every part of the body has hit its limit.",
+   "note": "Manami inspecting King Loader (named in the next row); 'the body' = its frame."
+  },
+  {
+   "id": "EVENT030:471E",
+   "indent": [
+    true
+   ],
+   "en": "We've been fighting one battle after another lately."
+  },
+  {
+   "id": "EVENT030:474A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Exkaiser's damage isn't a problem,\nbut King Loader\nneeds a proper overhaul."
+  },
+  {
+   "id": "EVENT030:47B4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I'm sorry.\nIf only I had acted a little more carefully..."
+  },
+  {
+   "id": "EVENT030:4802",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Manami,\nyou can repair King Loader, can't you?\nOnce it's fixed, it can fight again, right?"
+  },
+  {
+   "id": "EVENT030:486A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Of course...!\nI'll get King Loader fixed, I promise...\nSo don't worry, Kouta."
+  },
+  {
+   "id": "EVENT030:48CB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But... the repairs are still\ngonna take time, right?\nAnd in the meantime, Exkaiser..."
+  },
+  {
+   "id": "EVENT030:493C",
+   "indent": [
+    true
+   ],
+   "en": "...I have no choice but to call Dragon Jet."
+  },
+  {
+   "id": "EVENT030:4972",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That would be a big help.\nI'll do the repairs as fast as I can..."
+  },
+  {
+   "id": "EVENT030:49BB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Big Bro Katori,\nshouldn't you ask for an overhaul\nof the Fire Jet too?"
+  },
+  {
+   "id": "EVENT030:4A12",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Yeah.\nI'll try getting in touch with the Doctor."
+  },
+  {
+   "id": "EVENT030:4A86",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Well then,\nI'm counting on you to repair\nthe Fire Jet, Doctor...!"
+  },
+  {
+   "id": "EVENT030:4AD5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I know, I know!\n...Now, you just watch.\nI'll have it looking good as new!"
+  },
+  {
+   "id": "EVENT030:4B1D",
+   "indent": [
+    true
+   ],
+   "en": "Oh, there you go again... talking big!"
+  },
+  {
+   "id": "EVENT030:4B50",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I can't let myself lose\nto Manami or Dr. Shishioh!"
+  },
+  {
+   "id": "EVENT030:4B94",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, Grandpa!\nWhat about the Fire Shuttle...?"
+  },
+  {
+   "id": "EVENT030:4BCA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No need to worry! It's in perfect shape!\nIt's ready to launch any time...!"
+  },
+  {
+   "id": "EVENT030:4C18",
+   "indent": [
+    true
+   ],
+   "en": "All right!"
+  },
+  {
+   "id": "EVENT030:4C3A",
+   "indent": [
+    true
+   ],
+   "en": "Thank you, Doctor!"
+  },
+  {
+   "id": "EVENT030:4C68",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Not at all, not at all!\nThis much is a piece of cake!"
+  },
+  {
+   "id": "EVENT030:4CB1",
+   "indent": [
+    true
+   ],
+   "en": "Be careful, Katori..."
+  },
+  {
+   "id": "EVENT030:4CDF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You're the only ones\nwho can protect this Earth...!"
+  },
+  {
+   "id": "EVENT030:4D22",
+   "indent": [
+    true
+   ],
+   "en": "Yes, sir...!"
+  },
+  {
+   "id": "EVENT030:4DAE",
+   "indent": [
+    true
+   ],
+   "en": "Did you call Dragon Jet with that light just now?"
+  },
+  {
+   "id": "EVENT030:4DE9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Yes.\nNow I can combine\ninto Dragon Kaiser."
+  },
+  {
+   "id": "EVENT030:4E41",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Dino Geist is a tough enemy.\nWe have to be careful too.",
+   "note": "Shunpei: 'we' = the kids/team including himself; kept 'We'."
+  },
+  {
+   "id": "EVENT030:4E8C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yes.\nMost likely, his target is me."
+  },
+  {
+   "id": "EVENT030:4EC6",
+   "indent": [
+    true
+   ],
+   "en": "You, Exkaiser...?",
+   "note": "Kouta's surprised echo 'Exkaiser is (the target)?'; rendered as 'You, Exkaiser...?' since he is talking to Exkaiser."
+  },
+  {
+   "id": "EVENT030:4EF6",
+   "indent": [
+    true
+   ],
+   "en": "He wants a final showdown with me..."
+  },
+  {
+   "id": "EVENT030:4F3C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't you dare lose to Dino Geist!\nExkaiser!"
+  },
+  {
+   "id": "EVENT030:4F81",
+   "indent": [
+    true
+   ],
+   "en": "I know, Kouta!"
+  }
+ ]
+}

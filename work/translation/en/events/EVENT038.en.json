@@ -1,0 +1,1189 @@
+{
+ "file": "EVENT038.EVD",
+ "rows": [
+  {
+   "id": "EVENT038:002B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......So, Seed has been beaten as well.\nTruly, what a useless, pathetic lot..."
+  },
+  {
+   "id": "EVENT038:0084",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Once... the proud \"Bardot clan\" ruled\nthis land. Where has all that shining\nglory gone off to, I wonder......"
+  },
+  {
+   "id": "EVENT038:00DD",
+   "indent": [
+    true
+   ],
+   "en": "The Afeta that remain... \"Light\" and \"Darkness\"..."
+  },
+  {
+   "id": "EVENT038:0102",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Those two are a class above the small fry so far.\n...Lord Bardot's own direct retainers, so to speak.\nThey won't be beaten so easily, I daresay..."
+  },
+  {
+   "id": "EVENT038:016E",
+   "indent": [
+    true
+   ],
+   "en": "......And yet, something does bother me..."
+  },
+  {
+   "id": "EVENT038:0194",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "I'll go and take care of it...!"
+  },
+  {
+   "id": "EVENT038:01D1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "W-wait...!\nYou're still not......"
+  },
+  {
+   "id": "EVENT038:01F9",
+   "speaker": "？？？",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That's what you always say! How long\nare you gonna keep me waiting?!\nI'm sick and tired of waiting...!"
+  },
+  {
+   "id": "EVENT038:0242",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What are you saying?!\nThink long and hard about your role!\nIt is not yet time for you to make your move!"
+  },
+  {
+   "id": "EVENT038:0293",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "Tchhh~~~!"
+  },
+  {
+   "id": "EVENT038:02B9",
+   "indent": [
+    true
+   ],
+   "en": "...Good grief. That one's finally settled down."
+  },
+  {
+   "id": "EVENT038:02FD",
+   "indent": [
+    true
+   ],
+   "en": "...Figured you'd be here."
+  },
+  {
+   "id": "EVENT038:0341",
+   "indent": [
+    true
+   ],
+   "en": "Yes."
+  },
+  {
+   "id": "EVENT038:0360",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This ain't no place for an injured person\nto be hangin' around. Nothin' but graves\nas far as the eye can see... it's depressin'."
+  },
+  {
+   "id": "EVENT038:03BF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......You're right.\nBut it still weighs on my mind,\nso I just ended up......"
+  },
+  {
+   "id": "EVENT038:0402",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well, tellin' you not to worry is askin'\ntoo much, I guess. This guy's special,\nafter all......"
+  },
+  {
+   "id": "EVENT038:049A",
+   "indent": [
+    true
+   ],
+   "en": "This guy...{F6} he was a friend of yours,\nright, Luna?"
+  },
+  {
+   "id": "EVENT038:04CE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yes, he was a brave warrior. So brave\nI'd have liked to welcome him into\nthe Space Police Organization..."
+  },
+  {
+   "id": "EVENT038:0542",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Those wretched things.\nIsn't there some way to drive them off...?"
+  },
+  {
+   "id": "EVENT038:0582",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Nuh-uh, no way!\nNo crazy stuff, ya hear...!"
+  },
+  {
+   "id": "EVENT038:05B7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I know.\nIf only I weren't injured like this, I could\nfight a little... It's just a bit frustrating."
+  },
+  {
+   "id": "EVENT038:0610",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ya don't gotta worry so much!\nThese guys can't do a thiiing!\nLeavin' 'em alone is the smart move here!"
+  },
+  {
+   "id": "EVENT038:0672",
+   "indent": [
+    true
+   ],
+   "en": "I suppose so..."
+  },
+  {
+   "id": "EVENT038:0694",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...C'mon, don't wanna make that injury worse.\nLet's head inside......"
+  },
+  {
+   "id": "EVENT038:06D0",
+   "indent": [
+    true
+   ],
+   "en": "...All right."
+  },
+  {
+   "id": "EVENT038:073A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Sorry 'bout this.\nIf it was fixin' machines or somethin',\nthat'd be my specialty of specialties, but..."
+  },
+  {
+   "id": "EVENT038:077A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "When it comes to people's injuries\nand sickness, I'm totally hopeless..."
+  },
+  {
+   "id": "EVENT038:07B0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's not true.\nI really am grateful to you, you know."
+  },
+  {
+   "id": "EVENT038:07E8",
+   "indent": [
+    true
+   ],
+   "en": "Grateful...?"
+  },
+  {
+   "id": "EVENT038:0804",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The Space Police Organization HQ was wiped out,\nthe few of us who got away are scattered,\nand on top of that, I was hurt escaping..."
+  },
+  {
+   "id": "EVENT038:0867",
+   "indent": [
+    true
+   ],
+   "en": "And you've worked so hard nursing someone like me."
+  },
+  {
+   "id": "EVENT038:08AE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What're ya talkin' nonsense for?\nLike I could just leave somebody who's hurt!\nI'm only doin' what anybody would."
+  },
+  {
+   "id": "EVENT038:08F9",
+   "indent": [
+    true
+   ],
+   "en": "So ya don't gotta go thankin' me, got it?!"
+  },
+  {
+   "id": "EVENT038:0928",
+   "indent": [
+    true
+   ],
+   "en": "You really are a funny one...!"
+  },
+  {
+   "id": "EVENT038:0955",
+   "indent": [
+    true
+   ],
+   "en": "Y-ya think...?"
+  },
+  {
+   "id": "EVENT038:0972",
+   "indent": [
+    true
+   ],
+   "en": "I'm lucky someone like you was in this world."
+  },
+  {
+   "id": "EVENT038:09A9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Me?\nHow come......?"
+  },
+  {
+   "id": "EVENT038:09D2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The silence that rules this land\nsaps our will to go on,\nand slowly eats away at our lives..."
+  },
+  {
+   "id": "EVENT038:0A24",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yeah, that's true.\nThis ain't a place for the livin'.\nIt's where the dead end up."
+  },
+  {
+   "id": "EVENT038:0A6F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If I'd been the only one trapped in this world,\nI might never have broken free of its spell."
+  },
+  {
+   "id": "EVENT038:0AC0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Don't get so serious about it!\n......Any minute now, Boss Sis and the\nothers'll show up with tons of friends!"
+  },
+  {
+   "id": "EVENT038:0B0D",
+   "indent": [
+    true
+   ],
+   "en": "Then we can say bye-bye to this no-fun place!"
+  },
+  {
+   "id": "EVENT038:0B56",
+   "indent": [
+    true
+   ],
+   "en": "What...?!"
+  },
+  {
+   "id": "EVENT038:0B77",
+   "indent": [
+    true
+   ],
+   "en": "Wh-whoa......!"
+  },
+  {
+   "id": "EVENT038:0B95",
+   "indent": [
+    true
+   ],
+   "en": "What is it...?!"
+  },
+  {
+   "id": "EVENT038:0BB9",
+   "indent": [
+    true
+   ],
+   "en": "L-look out the window!"
+  },
+  {
+   "id": "EVENT038:0C07",
+   "indent": [
+    true
+   ],
+   "en": "What on earth......"
+  },
+  {
+   "id": "EVENT038:0C34",
+   "indent": [
+    true
+   ],
+   "en": "That's...?!"
+  },
+  {
+   "id": "EVENT038:0C4F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...It's Boss Sis!\nThat's Boss Sis's \"Ark\", no mistake!\nBoss Sis came for us!"
+  },
+  {
+   "id": "EVENT038:0CCE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...The \"Ark\"?\nHow is that fortress an ark...?"
+  },
+  {
+   "id": "EVENT038:0D00",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What're ya sayin'!\nAny way ya look at it, it's an \"Ark\"!"
+  },
+  {
+   "id": "EVENT038:0D35",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "R-right...\nNow that you mention it, it is...{F6} sort of."
+  },
+  {
+   "id": "EVENT038:0D65",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's just like the blueprints Boss Sis showed me!\nShe finally went and finished it!"
+  },
+  {
+   "id": "EVENT038:0EA1",
+   "indent": [
+    true
+   ],
+   "en": "What is it you wanted to show us...?"
+  },
+  {
+   "id": "EVENT038:0ECE",
+   "indent": [
+    true
+   ],
+   "en": "...This. Take a good look."
+  },
+  {
+   "id": "EVENT038:0F15",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey!\nIsn't that Ryan?!"
+  },
+  {
+   "id": "EVENT038:0F3F",
+   "indent": [
+    true
+   ],
+   "en": "Why is he here...?"
+  },
+  {
+   "id": "EVENT038:0FEC",
+   "indent": [
+    true
+   ],
+   "en": "...Who cares? Rescuing him comes first, right?!"
+  },
+  {
+   "id": "EVENT038:101A",
+   "indent": [
+    true
+   ],
+   "en": "R-right... you're right."
+  },
+  {
+   "id": "EVENT038:1060",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...It's no good!\nThere are no life signs...!"
+  },
+  {
+   "id": "EVENT038:10A6",
+   "indent": [
+    true
+   ],
+   "en": "Are you saying he's dead...?"
+  },
+  {
+   "id": "EVENT038:10D0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Don't give up!\nWe don't know that for sure yet."
+  },
+  {
+   "id": "EVENT038:110C",
+   "indent": [
+    true
+   ],
+   "en": ".........Dammit!",
+   "note": "6 x … = 9 dots."
+  },
+  {
+   "id": "EVENT038:1187",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Wait, En...!\nDon't go charging out there without a plan!\nBesides, as you are now, there's nothing you......"
+  },
+  {
+   "id": "EVENT038:11DE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Shut up!\nOne of our own is going through hell there,\nand you want me to just sit back and watch?!"
+  },
+  {
+   "id": "EVENT038:1279",
+   "indent": [
+    true
+   ],
+   "en": "En...!"
+  },
+  {
+   "id": "EVENT038:12D7",
+   "indent": [
+    true
+   ],
+   "en": "Ryan...!"
+  },
+  {
+   "id": "EVENT038:1364",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Tch...!\nMore of 'em crawling out again!"
+  },
+  {
+   "id": "EVENT038:13A2",
+   "indent": [
+    true
+   ],
+   "en": "What now, at a time like this?!"
+  },
+  {
+   "id": "EVENT038:13CC",
+   "indent": [
+    true
+   ],
+   "en": "En...!"
+  },
+  {
+   "id": "EVENT038:13EF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......?!\nThat voice... Luna, is that you?!\nWhat're you doing in a place like this?!"
+  },
+  {
+   "id": "EVENT038:144B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'll explain the details later.\nRight now, anyway......"
+  },
+  {
+   "id": "EVENT038:147A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I get it!\nIf Luna's here, that means...!"
+  },
+  {
+   "id": "EVENT038:14AD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't worry, I brought it with me.\nThe Fire Shovel...!"
+  },
+  {
+   "id": "EVENT038:155B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "All riiight!\nNow I can combine into Power Dagwon!\nThanks, Luna!"
+  },
+  {
+   "id": "EVENT038:159C",
+   "indent": [
+    true
+   ],
+   "en": "...You're welcome."
+  },
+  {
+   "id": "EVENT038:15D0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Once I'm Power Dagwon, this fight is mine!\nLet's go, everyone...!"
+  },
+  {
+   "id": "EVENT038:1717",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hang on, Ryan!\nI'm coming to save you right now...!"
+  },
+  {
+   "id": "EVENT038:179B",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......",
+   "note": "Same line for Baan and Baan Gaan (alternate forms, probably defeat/retreat quote); context not visible in the slice."
+  },
+  {
+   "id": "EVENT038:17C0",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT038:1836",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So that means the only ones here\nare Masaru and Luna...?"
+  },
+  {
+   "id": "EVENT038:1875",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah, that's right.\nThere's that Ken-race guy too, but\nlooks like he's dead or somethin'......"
+  },
+  {
+   "id": "EVENT038:18C0",
+   "indent": [
+    true
+   ],
+   "en": "Ryan......"
+  },
+  {
+   "id": "EVENT038:18E1",
+   "indent": [
+    true
+   ],
+   "en": "...He'll be fine."
+  },
+  {
+   "id": "EVENT038:199A",
+   "indent": [
+    true
+   ],
+   "en": "B-Boss Sis...!"
+  },
+  {
+   "id": "EVENT038:19BB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ryan is still alive, I'm sure of it.\n...After all, he's a Brave too!"
+  },
+  {
+   "id": "EVENT038:1A0B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......You're right.\nRyan's an important member\nof Brave Dagwon, after all!"
+  },
+  {
+   "id": "EVENT038:1A85",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Boss Siiiiiiis!\nI've been dyin' to see ya, for real!"
+  },
+  {
+   "id": "EVENT038:1AC3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Sorry about that.\nI'd completely forgotten all about you."
+  },
+  {
+   "id": "EVENT038:1B05",
+   "indent": [
+    true
+   ],
+   "en": "Aw, that's just cruel~~~!"
+  },
+  {
+   "id": "EVENT038:1BB9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...By the time I got here,\nit was already like this..."
+  },
+  {
+   "id": "EVENT038:1BFD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...It looks just like the sword\nthe Ark aliens used before,\nthe one from a dead Ken-race warrior...",
+   "note": "Refers to the dead Ken-race person's sword the Ark aliens wielded (BS1); Ryan now looks the same (a lifeless sword). Rows 120-149 are a near-identical branch (Yoku says this line, no Gunkid); rendered identically."
+  },
+  {
+   "id": "EVENT038:1C48",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Indeed... I can't detect any life signs.\nThis is truly a \"state of death.\""
+  },
+  {
+   "id": "EVENT038:1C91",
+   "indent": [
+    true
+   ],
+   "en": "Did Ryan manage to meet the rest\nof the Ken race, I wonder..."
+  },
+  {
+   "id": "EVENT038:1CCA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Who knows.\nEither way, now that it's come to this..."
+  },
+  {
+   "id": "EVENT038:1D1F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey nowww!\nWhat good'll it do if we give up like that?!"
+  },
+  {
+   "id": "EVENT038:1D5C",
+   "indent": [
+    true
+   ],
+   "en": "But still......"
+  },
+  {
+   "id": "EVENT038:1D81",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Now listen up, ya hear?!\nA Brave, y'see,\nnever, ever dies!"
+  },
+  {
+   "id": "EVENT038:1DC7",
+   "indent": [
+    true
+   ],
+   "en": "A Brave... huh..."
+  },
+  {
+   "id": "EVENT038:1DED",
+   "indent": [
+    true
+   ],
+   "en": "...Geki's right."
+  },
+  {
+   "id": "EVENT038:1E1C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No way Ryan's dead!\nRyan is... our comrade!\nOne of Brave Dagwon, after all!"
+  },
+  {
+   "id": "EVENT038:1E8B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Pull yourself together, Ryan!\nThis is no time to be sleepin' here!"
+  },
+  {
+   "id": "EVENT038:1EC0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Looking at you... I bet you haven't even\nmet the rest of the Ken race yet, have you?!\n...Are you really OK with that?!"
+  },
+  {
+   "id": "EVENT038:1F22",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You plan on sleepin' like this forever?!\nIn this empty graveyard, forever......!\nThat's not like you at all!"
+  },
+  {
+   "id": "EVENT038:1F95",
+   "indent": [
+    true
+   ],
+   "en": "En......"
+  },
+  {
+   "id": "EVENT038:1FB8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...We're...!\nWe're Dagwon, aren't we...!"
+  },
+  {
+   "id": "EVENT038:2081",
+   "indent": [
+    true
+   ],
+   "en": "I......?"
+  },
+  {
+   "id": "EVENT038:20AF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yaaay! Yaaay!\nRyan came back to life...!"
+  },
+  {
+   "id": "EVENT038:20F1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Came back to life...?\nI did......?"
+  },
+  {
+   "id": "EVENT038:2126",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Rather than 'came back to life,'\nit'd be more accurate to say 'woke up.'"
+  },
+  {
+   "id": "EVENT038:217B",
+   "indent": [
+    true
+   ],
+   "en": "Who cares which one it is!"
+  },
+  {
+   "id": "EVENT038:21BA",
+   "indent": [
+    true
+   ],
+   "en": "That's right!"
+  },
+  {
+   "id": "EVENT038:21DC",
+   "indent": [
+    true
+   ],
+   "en": "...Ryan's safe, and that's what counts."
+  },
+  {
+   "id": "EVENT038:221C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Just like I told ya, eh?!\n...A Brave never, ever dies!"
+  },
+  {
+   "id": "EVENT038:225F",
+   "indent": [
+    true
+   ],
+   "en": "Yes...!"
+  },
+  {
+   "id": "EVENT038:228B",
+   "indent": [
+    true
+   ],
+   "en": "...So a new battle had begun once again."
+  },
+  {
+   "id": "EVENT038:22D2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah!\nLend me your power again!\nRyan...!"
+  },
+  {
+   "id": "EVENT038:2316",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Of course!\nI entrust my power to you...!"
+  },
+  {
+   "id": "EVENT038:2350",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Heheh...!\nI'm gonna use it without holdin' back!\nYou'd better be ready!"
+  },
+  {
+   "id": "EVENT038:239D",
+   "indent": [
+    true
+   ],
+   "en": "Right!"
+  },
+  {
+   "id": "EVENT038:243A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...By the time I got here,\nit was already like this..."
+  },
+  {
+   "id": "EVENT038:2476",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...It looks just like the sword\nthe Ark aliens used before,\nthe one from a dead Ken-race warrior."
+  },
+  {
+   "id": "EVENT038:24BD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Indeed... I can't detect any life signs.\nThis is truly a \"state of death.\""
+  },
+  {
+   "id": "EVENT038:2506",
+   "indent": [
+    true
+   ],
+   "en": "Did Ryan manage to meet the rest\nof the Ken race, I wonder..."
+  },
+  {
+   "id": "EVENT038:253F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Who knows.\nEither way, now that it's come to this..."
+  },
+  {
+   "id": "EVENT038:2594",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey nowww!\nWhat good'll it do if we give up like that?!"
+  },
+  {
+   "id": "EVENT038:25D1",
+   "indent": [
+    true
+   ],
+   "en": "But still......"
+  },
+  {
+   "id": "EVENT038:25F6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Now listen up, ya hear?!\nA Brave, y'see,\nnever, ever dies!"
+  },
+  {
+   "id": "EVENT038:263C",
+   "indent": [
+    true
+   ],
+   "en": "A Brave... huh..."
+  },
+  {
+   "id": "EVENT038:2662",
+   "indent": [
+    true
+   ],
+   "en": "...Geki's right."
+  },
+  {
+   "id": "EVENT038:2691",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No way Ryan's dead!\nRyan is... our comrade!\nOne of Brave Dagwon, after all!"
+  },
+  {
+   "id": "EVENT038:2700",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Pull yourself together, Ryan!\nThis is no time to be sleepin' here!"
+  },
+  {
+   "id": "EVENT038:2735",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Looking at you... I bet you haven't even\nmet the rest of the Ken race yet, have you?!\n...Are you really OK with that?!"
+  },
+  {
+   "id": "EVENT038:2797",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You plan on sleepin' like this forever?!\nIn this empty graveyard, forever......!\nThat's not like you at all!"
+  },
+  {
+   "id": "EVENT038:280A",
+   "indent": [
+    true
+   ],
+   "en": "En......"
+  },
+  {
+   "id": "EVENT038:282D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...We're...!\nWe're Dagwon, aren't we...!"
+  },
+  {
+   "id": "EVENT038:28EA",
+   "indent": [
+    true
+   ],
+   "en": "I......?"
+  },
+  {
+   "id": "EVENT038:2910",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "All riiight...!\nLooks like you really did come back to life!"
+  },
+  {
+   "id": "EVENT038:2954",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Came back to life...?\nI did......?"
+  },
+  {
+   "id": "EVENT038:2989",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Rather than 'came back to life,'\nit'd be more accurate to say 'woke up.'"
+  },
+  {
+   "id": "EVENT038:29DE",
+   "indent": [
+    true
+   ],
+   "en": "Who cares which one it is!"
+  },
+  {
+   "id": "EVENT038:2A1D",
+   "indent": [
+    true
+   ],
+   "en": "That's right!"
+  },
+  {
+   "id": "EVENT038:2A3F",
+   "indent": [
+    true
+   ],
+   "en": "...Ryan's safe, and that's what counts."
+  },
+  {
+   "id": "EVENT038:2A7F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Just like I told ya, eh?!\n...A Brave never, ever dies!"
+  },
+  {
+   "id": "EVENT038:2AC2",
+   "indent": [
+    true
+   ],
+   "en": "Yes...!"
+  },
+  {
+   "id": "EVENT038:2AEE",
+   "indent": [
+    true
+   ],
+   "en": "...So a new battle had begun once again."
+  },
+  {
+   "id": "EVENT038:2B35",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah!\nLend me your power again!\nRyan...!"
+  },
+  {
+   "id": "EVENT038:2B79",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Of course!\nI entrust my power to you...!"
+  },
+  {
+   "id": "EVENT038:2BB3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Heheh...!\nI'm gonna use it without holdin' back!\nYou'd better be ready!"
+  },
+  {
+   "id": "EVENT038:2C00",
+   "indent": [
+    true
+   ],
+   "en": "Right!"
+  },
+  {
+   "id": "EVENT038:2C36",
+   "speaker": "？？？",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Hmph!\nThat damn old geezer Godeath!\nSo it's my turn after all, huh...",
+   "note": "??? is presumably Brea (calls Godeath an old geezer); kept unnamed and no pronoun."
+  }
+ ]
+}

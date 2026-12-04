@@ -1,0 +1,645 @@
+{
+ "file": "EVENT110.EVD",
+ "rows": [
+  {
+   "id": "EVENT110:0032",
+   "speaker": "",
+   "indent": [],
+   "en": "You shouldn't be able to get in here!",
+   "head": true,
+   "note": "Lone head row at the start of the event (probably a blocked-area message); translated literally."
+  },
+  {
+   "id": "EVENT110:007E",
+   "indent": [
+    true
+   ],
+   "en": "You look well. Are you keeping at it?"
+  },
+  {
+   "id": "EVENT110:00B3",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, I am."
+  },
+  {
+   "id": "EVENT110:00DA",
+   "indent": [
+    true
+   ],
+   "en": "I see. So you are."
+  },
+  {
+   "id": "EVENT110:010E",
+   "indent": [
+    true
+   ],
+   "en": "You look well. Are you keeping at it?",
+   "note": "Repeat-talk lines: 010E matches 007E word for word; 0DF5/0EFC and 0EA4/1015 also match."
+  },
+  {
+   "id": "EVENT110:0143",
+   "indent": [
+    true
+   ],
+   "en": "Dad, we already talked about that."
+  },
+  {
+   "id": "EVENT110:0173",
+   "indent": [
+    true
+   ],
+   "en": "I see. So we already talked."
+  },
+  {
+   "id": "EVENT110:0224",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Whether it's the \"Zonder\" or\n\"Dark Lord Bardot,\" what's unsettling\nis that we don't know what the enemy is after."
+  },
+  {
+   "id": "EVENT110:0273",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "According to what Manami and the others\nlearned from Varion, it's to\n\"regain control,\" but..."
+  },
+  {
+   "id": "EVENT110:02D3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What do they plan to do once they have control...\nLong-Long, can you tell anything\nfrom what they've done so far?"
+  },
+  {
+   "id": "EVENT110:0331",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What they've done so far? Well,\nthey built dangerous stuff like the Gobaku,\nthey brought Redlone back to life..."
+  },
+  {
+   "id": "EVENT110:037F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...And then, on the other hand,\nthey built an amusement park, and helped\nbring about the Deloyer ceasefire..."
+  },
+  {
+   "id": "EVENT110:03D6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Deloyer's the part I understand least.\nWhy would they help with a ceasefire...?"
+  },
+  {
+   "id": "EVENT110:0431",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Couldn't it be that Bardot sees the \"Braves\"\nas enemies, but has no intention\nof wiping out humanity?"
+  },
+  {
+   "id": "EVENT110:0495",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Hmm.\nNo, that's certainly an interesting point."
+  },
+  {
+   "id": "EVENT110:04C2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Our enemies, the Zonderians,\ncreated Zonder Robos by implanting\nZonder Metal in human beings."
+  },
+  {
+   "id": "EVENT110:050F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "They specifically chose people with stress...\nthat is, people filled with hatred or sorrow."
+  },
+  {
+   "id": "EVENT110:055A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Human stress, eh...\nSounds a lot like Minus Energy to me."
+  },
+  {
+   "id": "EVENT110:0590",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Come to think of it, Draias planned nearly\nevery evil scheme so humans were involved.",
+   "note": "Draias's gender not in glossary; no pronoun used."
+  },
+  {
+   "id": "EVENT110:05D3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Why, even the Devil Tower from that\nfinal operation was built by people\nthey'd kidnapped and forced to work!"
+  },
+  {
+   "id": "EVENT110:0632",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So Bardot fits the pattern too: invading\nthe human world, but needing humans\nat the same time. Is that it?"
+  },
+  {
+   "id": "EVENT110:0695",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What's more, they've made contact with humans\nat a political level twice: the Deloyer\nceasefire, and King Marder of Arst."
+  },
+  {
+   "id": "EVENT110:0703",
+   "indent": [
+    true
+   ],
+   "en": "What are you trying to say?"
+  },
+  {
+   "id": "EVENT110:072B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That fighting isn't the only way\nto protect the Earth.\n......That's what I'm saying."
+  },
+  {
+   "id": "EVENT110:0773",
+   "indent": [
+    true
+   ],
+   "en": "You mean......"
+  },
+  {
+   "id": "EVENT110:0798",
+   "indent": [
+    true
+   ],
+   "en": "Peace negotiations with Bardot."
+  },
+  {
+   "id": "EVENT110:07CB",
+   "indent": [
+    true
+   ],
+   "en": "Peace negotiations...?!"
+  },
+  {
+   "id": "EVENT110:0802",
+   "indent": [
+    true
+   ],
+   "en": "No way! That's totally impossible!"
+  },
+  {
+   "id": "EVENT110:0831",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Shouldn't we at least try approaching them?\nBefore it comes to an all-out war,\nI want to take every step we can."
+  },
+  {
+   "id": "EVENT110:0884",
+   "indent": [
+    true
+   ],
+   "en": "After all, a military's foremost duty\nis not to fight!"
+  },
+  {
+   "id": "EVENT110:08BA",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(A military's foremost duty is not to fight...\nColonel Takasugi sure comes up with\nsome amazing ideas......)"
+  },
+  {
+   "id": "EVENT110:0912",
+   "indent": [
+    true
+   ],
+   "en": "Not fighting is a soldier's job."
+  },
+  {
+   "id": "EVENT110:0946",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Sure, fighting Bardot's army and the\nPrimevals on two fronts is bad tactics.\n......Still, I don't like it."
+  },
+  {
+   "id": "EVENT110:09A3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I believe peace negotiations with Bardot\nwill come to nothing."
+  },
+  {
+   "id": "EVENT110:09D2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Because a world where they don't exist...\nthat was our \"Earth\"...!"
+  },
+  {
+   "id": "EVENT110:0A7B",
+   "indent": [
+    true
+   ],
+   "en": "You're from GGG, if I recall..."
+  },
+  {
+   "id": "EVENT110:0AAA",
+   "indent": [
+    true
+   ],
+   "en": "Geki Hyuuma, GGG Mobile Unit\nOperations Advisor, sir!"
+  },
+  {
+   "id": "EVENT110:0AFB",
+   "indent": [
+    true
+   ],
+   "en": "...So, what can I do for you?"
+  },
+  {
+   "id": "EVENT110:0B28",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Colonel, about what you said earlier...\num...{F6}\n\"Not fighting is...\" something-or-other..."
+  },
+  {
+   "id": "EVENT110:0B7C",
+   "indent": [
+    true
+   ],
+   "en": "\"Not fighting is a soldier's job\"{F6}...?"
+  },
+  {
+   "id": "EVENT110:0BB6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm the type who likes a fight, but...\nI think those are fine words."
+  },
+  {
+   "id": "EVENT110:0C2C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This Dr. Amano...\nhow does he make a living?"
+  },
+  {
+   "id": "EVENT110:0C6F",
+   "indent": [
+    true
+   ],
+   "en": "Dr. Amano, that's Kenta's grandpa, right?"
+  },
+  {
+   "id": "EVENT110:0CA4",
+   "indent": [
+    true
+   ],
+   "en": "That's right, Kenta's grandpa."
+  },
+  {
+   "id": "EVENT110:0CD5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "When he started the rescue team,\nhe said he sold a mountain, but I've\ngot no idea how he makes money."
+  },
+  {
+   "id": "EVENT110:0D2E",
+   "indent": [
+    true
+   ],
+   "en": "I see. So Dr. Amano's an Ama-teur."
+  },
+  {
+   "id": "EVENT110:0D77",
+   "indent": [
+    true
+   ],
+   "en": "...Is that supposed to be a pun?"
+  },
+  {
+   "id": "EVENT110:0DA2",
+   "indent": [
+    true
+   ],
+   "en": "Funny, isn't it?"
+  },
+  {
+   "id": "EVENT110:0DCD",
+   "indent": [
+    true
+   ],
+   "en": "It's not funny~."
+  },
+  {
+   "id": "EVENT110:0DF5",
+   "indent": [
+    true
+   ],
+   "en": "I see. So it's not funny."
+  },
+  {
+   "id": "EVENT110:0E16",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Actually, at the last meeting, Geki and I\nhad a real Geki-clash of opinions."
+  },
+  {
+   "id": "EVENT110:0E70",
+   "indent": [
+    true
+   ],
+   "en": "...That's supposed to be a pun too{F6}...right?"
+  },
+  {
+   "id": "EVENT110:0EA4",
+   "indent": [
+    true
+   ],
+   "en": "Well? Funny, isn't it?"
+  },
+  {
+   "id": "EVENT110:0ED3",
+   "indent": [
+    true
+   ],
+   "en": "I said it's not funny."
+  },
+  {
+   "id": "EVENT110:0EFC",
+   "indent": [
+    true
+   ],
+   "en": "I see. So it's not funny."
+  },
+  {
+   "id": "EVENT110:0F1D",
+   "indent": [
+    true
+   ],
+   "en": "A tiger caught a roe! (Taiga Koutarou)"
+  },
+  {
+   "id": "EVENT110:0F46",
+   "indent": [
+    true
+   ],
+   "en": "Shh, shh! Oh, lay low! (Shishioh Leo)"
+  },
+  {
+   "id": "EVENT110:0F81",
+   "indent": [
+    true
+   ],
+   "en": "Stop it already...!"
+  },
+  {
+   "id": "EVENT110:0FA7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So on that island, you picked up a hero. Hiro!\nSakashita? More like seek-a-shita."
+  },
+  {
+   "id": "EVENT110:0FE6",
+   "indent": [
+    true
+   ],
+   "en": "Are those all supposed to be puns...?"
+  },
+  {
+   "id": "EVENT110:1015",
+   "indent": [
+    true
+   ],
+   "en": "Well? Funny, isn't it?"
+  },
+  {
+   "id": "EVENT110:1044",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ugh~,\nI keep telling you, it's NOT funny!"
+  },
+  {
+   "id": "EVENT110:1079",
+   "indent": [
+    true
+   ],
+   "en": "I see. Well, your father thinks it's funny."
+  },
+  {
+   "id": "EVENT110:10AB",
+   "indent": [
+    true
+   ],
+   "en": "Knock yourself out... then."
+  },
+  {
+   "id": "EVENT110:10DE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Listen.\nHelp Manami out, and do your best.\nManami's only human, you know. Hu-Manami."
+  },
+  {
+   "id": "EVENT110:112F",
+   "indent": [
+    true
+   ],
+   "en": "...That's supposed to be a pun too, right?"
+  },
+  {
+   "id": "EVENT110:115B",
+   "indent": [
+    true
+   ],
+   "en": "Man, am I good, or what? V for victory!"
+  },
+  {
+   "id": "EVENT110:1186",
+   "indent": [
+    true
+   ],
+   "en": "......V."
+  },
+  {
+   "id": "EVENT110:11D1",
+   "indent": [
+    true
+   ],
+   "en": "Hey, Hiro..."
+  },
+  {
+   "id": "EVENT110:11F6",
+   "indent": [
+    true
+   ],
+   "en": "What is it, Shunpei?"
+  },
+  {
+   "id": "EVENT110:121D",
+   "indent": [
+    true
+   ],
+   "en": "...Is Karla really dead?"
+  },
+  {
+   "id": "EVENT110:1249",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT110:126C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But... Baan died once,\nand still came back to life just fine!\nMaybe Karla could too...!",
+   "note": "Baan's gender is unknown: repeated the name instead of he/she."
+  },
+  {
+   "id": "EVENT110:12C7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Karla...\nno, I don't know where Stella is.\nSpherion probably doesn't know either......"
+  },
+  {
+   "id": "EVENT110:131E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Stella...?\nSo that's Karla's real name."
+  },
+  {
+   "id": "EVENT110:135B",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT110:13A5",
+   "indent": [
+    true
+   ],
+   "en": "You're going...?"
+  },
+  {
+   "id": "EVENT110:13CF",
+   "indent": [
+    true
+   ],
+   "en": "Yeah...!"
+  },
+  {
+   "id": "EVENT110:13F2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Seiji...{F6} you're still an unseasoned child.\nBut that's exactly why you have\nlimitless potential."
+  },
+  {
+   "id": "EVENT110:143C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The universe gives birth to all kinds of life,\nand that life, chasing all kinds of possibilities,\ncarries on from past to present to future."
+  },
+  {
+   "id": "EVENT110:14AF",
+   "indent": [
+    true
+   ],
+   "en": "Dad..."
+  },
+  {
+   "id": "EVENT110:14D4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Life carrying on beyond time and space is\nthe law of the universe. There are as many\nuniverses as stars, as lives. Never forget it..."
+  },
+  {
+   "id": "EVENT110:1540",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Okay, I understand...!\nWe'll take back our \"Earth\"\nwith our own hands, just watch!"
+  }
+ ]
+}

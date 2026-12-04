@@ -1,0 +1,709 @@
+{
+ "file": "EVENT113.EVD",
+ "rows": [
+  {
+   "id": "EVENT113:005E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You shouldn't be here.\nThis is a bug.\nPlease report it properly."
+  },
+  {
+   "id": "EVENT113:00B4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Other\nTalk Event 1: \"Where Are the Cores?\""
+  },
+  {
+   "id": "EVENT113:00E6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Other\nTalk Event 2: \"Boom\""
+  },
+  {
+   "id": "EVENT113:0113",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Other\nTalk Event 3: \"Ikumi Kaidou\""
+  },
+  {
+   "id": "EVENT113:0145",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Other\nTalk Event 4: \"A New Species\""
+  },
+  {
+   "id": "EVENT113:0175",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Other\nTalk Event 5: \"Before the Battle -GGG-\""
+  },
+  {
+   "id": "EVENT113:01AD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Other\nTalk Event 6: \"Children of the Stars\""
+  },
+  {
+   "id": "EVENT113:02B4",
+   "indent": [
+    true
+   ],
+   "en": "Twenty-eight in all, eh..."
+  },
+  {
+   "id": "EVENT113:02D9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Counting the three already destroyed,\nthat makes thirty-one...!"
+  },
+  {
+   "id": "EVENT113:0313",
+   "indent": [
+    true
+   ],
+   "en": "...No doubt about it, then."
+  },
+  {
+   "id": "EVENT113:0339",
+   "indent": [
+    true
+   ],
+   "en": "The 31 Machine Primevals..."
+  },
+  {
+   "id": "EVENT113:036B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Their landing points... just like with EI-01,\nwe couldn't track them all the way..."
+  },
+  {
+   "id": "EVENT113:03AC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "They were smashed down to their cores.\nThey shouldn't be able to regenerate that easily."
+  },
+  {
+   "id": "EVENT113:03F0",
+   "indent": [
+    true
+   ],
+   "en": "Let's hope so..."
+  },
+  {
+   "id": "EVENT113:041C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "At the very least...\nwe've escaped Earth's immediate destruction."
+  },
+  {
+   "id": "EVENT113:04BC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hurry and measure where the Primeval cores fell!\nIf we can predict where they'll revive,\nwe can deal with them...!"
+  },
+  {
+   "id": "EVENT113:0587",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah~!\nHow ya been, Mamoru?"
+  },
+  {
+   "id": "EVENT113:05BD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah! I'm doing great.\nBut... are you okay, Mic?\nThis is where they fix you guys, right?"
+  },
+  {
+   "id": "EVENT113:0619",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Aaall riiight~!\nMic is totally fine, ya know~!"
+  },
+  {
+   "id": "EVENT113:0659",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Really...?\nYou're not broken anywhere...?"
+  },
+  {
+   "id": "EVENT113:0692",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "HAHAHA...!\nThere's nothing wrong with Mic at all."
+  },
+  {
+   "id": "EVENT113:06D7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What we are doing right now is what\nhumans would call a health checkup."
+  },
+  {
+   "id": "EVENT113:072B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A checkup...?\nAww, so that's all it was!\nI got all worried."
+  },
+  {
+   "id": "EVENT113:0773",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Mamoru is so kind, ya know~!\nMic's so touched he's gonna cry, ya know~~~!",
+   "note": "review: proofread: stray comma before the result clause"
+  },
+  {
+   "id": "EVENT113:07D6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Now, now... don't you go saying whatever you like!\nHonestly, always spouting such glib talk...\nI wonder who he takes after......",
+   "note": "review: accuracy: restored subject (Liger wonders aloud)"
+  },
+  {
+   "id": "EVENT113:08B2",
+   "indent": [
+    true
+   ],
+   "en": "Hey! You doin' good, Mamoru?"
+  },
+  {
+   "id": "EVENT113:08E5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah! I'm doing great.\nYou're okay too, right, Mic?"
+  },
+  {
+   "id": "EVENT113:092A",
+   "indent": [
+    true
+   ],
+   "en": "Yeah! I'm feelin' awesome...!"
+  },
+  {
+   "id": "EVENT113:09DD",
+   "indent": [
+    true
+   ],
+   "en": "Commander..."
+  },
+  {
+   "id": "EVENT113:0A03",
+   "indent": [
+    true
+   ],
+   "en": "......Hm?"
+  },
+  {
+   "id": "EVENT113:0A26",
+   "indent": [
+    true
+   ],
+   "en": "The results of that investigation are in."
+  },
+  {
+   "id": "EVENT113:0A5B",
+   "indent": [
+    true
+   ],
+   "en": "Let's hear it."
+  },
+  {
+   "id": "EVENT113:0A85",
+   "indent": [
+    true
+   ],
+   "en": "Yes, sir."
+  },
+  {
+   "id": "EVENT113:0A9A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "About the boy named Ikumi Kaidou...\nas we suspected, he isn't Mrs. Kaidou's real son."
+  },
+  {
+   "id": "EVENT113:0ADF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Eight years ago... he was found at Mount Aso\nin Kyushu, and was later adopted."
+  },
+  {
+   "id": "EVENT113:0B2D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......I see.\nGood work, Entouji."
+  },
+  {
+   "id": "EVENT113:0BC5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "8 years ago... Mamoru came to the Amamis in\nHokkaido, and around the same time, at Mount Aso in\nKyushu, Ikumi came to Mrs. Kaidou......"
+  },
+  {
+   "id": "EVENT113:0C39",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "North and south, eh...\nIt's as if they appeared to protect Japan."
+  },
+  {
+   "id": "EVENT113:0CE4",
+   "indent": [
+    true
+   ],
+   "en": "...The decisive battle is almost here, isn't it."
+  },
+  {
+   "id": "EVENT113:0D14",
+   "indent": [
+    true
+   ],
+   "en": "Yeah...!"
+  },
+  {
+   "id": "EVENT113:0D39",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Do your best, Guy...\nBut please, take care of yourself...\n...Otherwise, I......"
+  },
+  {
+   "id": "EVENT113:0D9C",
+   "indent": [
+    true
+   ],
+   "en": "Hey, hang in there! Mikoto...!"
+  },
+  {
+   "id": "EVENT113:0DDB",
+   "indent": [
+    true
+   ],
+   "en": "...Thanks, I'm all right now."
+  },
+  {
+   "id": "EVENT113:0E0C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Are you feeling sick or something?\nShouldn't you go to the infirmary?"
+  },
+  {
+   "id": "EVENT113:0E53",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm fine.\nI'm just a little worn out, that's all..."
+  },
+  {
+   "id": "EVENT113:0E94",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We've had battle after battle lately.\nDon't push yourself too hard, Mikoto..."
+  },
+  {
+   "id": "EVENT113:0EDD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I know.\nYou're the one who should take care of yourself, Guy."
+  },
+  {
+   "id": "EVENT113:0F1D",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah!"
+  },
+  {
+   "id": "EVENT113:0F50",
+   "indent": [
+    true
+   ],
+   "en": "......Ngh!"
+  },
+  {
+   "id": "EVENT113:0F74",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(Dad... Mom...\nthe big battle is about to begin.)"
+  },
+  {
+   "id": "EVENT113:0FA6",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(I... I'll support Guy right to the end,\nso... please, cheer me on.)"
+  },
+  {
+   "id": "EVENT113:1091",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The last Primevals mean to strike back all at once.\nIf Kaidou and I don't go now, something awful\nwill happen. ......That's the feeling I get!"
+  },
+  {
+   "id": "EVENT113:10FF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This may be a journey you can never return from.\nEven so, will you go...?"
+  },
+  {
+   "id": "EVENT113:114C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I want to protect everyone......\nMy dad... my mom...\nand my friends!"
+  },
+  {
+   "id": "EVENT113:118C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I won't let us be wiped out like the other planets!\nIf my power can protect the Earth I love,\n...then I'll fight!",
+   "note": "[unified with EVENT045:0D60]"
+  },
+  {
+   "id": "EVENT113:11F5",
+   "indent": [
+    true
+   ],
+   "en": "Mamoru..."
+  },
+  {
+   "id": "EVENT113:1220",
+   "indent": [
+    true
+   ],
+   "en": "Let's fight too, everyone!"
+  },
+  {
+   "id": "EVENT113:1248",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Right!\nIn 24 hours from this moment,\nOrbit Base will launch!",
+   "note": "[unified with EVENT045:0E1C]"
+  },
+  {
+   "id": "EVENT113:1299",
+   "indent": [
+    true
+   ],
+   "en": "All hands, prepare to sortie!"
+  },
+  {
+   "id": "EVENT113:1316",
+   "indent": [
+    true
+   ],
+   "en": "Your mom back home was really worried, Kaidou."
+  },
+  {
+   "id": "EVENT113:134E",
+   "indent": [
+    true
+   ],
+   "en": "Are you sure you don't want to see her...?"
+  },
+  {
+   "id": "EVENT113:1381",
+   "indent": [
+    true
+   ],
+   "en": "I pity you..."
+  },
+  {
+   "id": "EVENT113:13AF",
+   "indent": [
+    true
+   ],
+   "en": "Huh?"
+  },
+  {
+   "id": "EVENT113:13D1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We aren't children of Earth.\nSomeday the time to part will come..."
+  },
+  {
+   "id": "EVENT113:1406",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So... I've lived without loving anyone,\nand without letting anyone love me.\nIf I'm gone, no one will grieve for me."
+  },
+  {
+   "id": "EVENT113:1453",
+   "indent": [
+    true
+   ],
+   "en": "That way, I won't have to suffer like you."
+  },
+  {
+   "id": "EVENT113:148A",
+   "indent": [
+    true
+   ],
+   "en": "Kaidou......"
+  },
+  {
+   "id": "EVENT113:14B9",
+   "indent": [
+    true
+   ],
+   "en": "Kaidou......"
+  },
+  {
+   "id": "EVENT113:14D3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Cheer up.\nThat's King J-Der we're talking about!\nNo way it'd go down that easily!",
+   "note": "[unified with EVENT047:2FEE]"
+  },
+  {
+   "id": "EVENT113:1515",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right!\nThat Soldat J guy\nwas Guy's rival, wasn't he...?"
+  },
+  {
+   "id": "EVENT113:1556",
+   "indent": [
+    true
+   ],
+   "en": "I'm sure they're okay!"
+  },
+  {
+   "id": "EVENT113:157B",
+   "indent": [
+    true
+   ],
+   "en": "Yeah......"
+  },
+  {
+   "id": "EVENT113:1597",
+   "indent": [
+    true
+   ],
+   "en": "Mamoru."
+  },
+  {
+   "id": "EVENT113:15B4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A while back... when Exkaiser was going home\nto space, I asked,\n\"We'll meet again, right?\"...",
+   "note": "Exkaiser gender unknown: no he/she; repeated the name instead (rows 15B4-1720, 1689 ends '... Exkaiser said'). [unified with EVENT047:310E]"
+  },
+  {
+   "id": "EVENT113:15FB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And Exkaiser answered,\n\"That is a promise I cannot make.\"",
+   "note": "[unified with EVENT047:3155]"
+  },
+  {
+   "id": "EVENT113:1635",
+   "indent": [
+    true
+   ],
+   "en": "Exkaiser said something like that...?"
+  },
+  {
+   "id": "EVENT113:1658",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Yeah.\nBut then Exkaiser went on and said this.",
+   "note": "[unified with EVENT047:31CE]"
+  },
+  {
+   "id": "EVENT113:1689",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "\"Wherever I am in the universe, I will watch\nover you. Please, never forget\nthat I am there in your heart\"......",
+   "note": "[unified with EVENT047:31FF]"
+  },
+  {
+   "id": "EVENT113:16DD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So I wasn't sad, even when\nwe couldn't see each other.\nWell... at first, I was a little lonely..."
+  },
+  {
+   "id": "EVENT113:1720",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Somewhere out in space, Exkaiser is fighting hard.\nNo matter what happens,\nExkaiser will never lose."
+  },
+  {
+   "id": "EVENT113:176B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "And Exkaiser is in my heart.\nAs long as I don't forget Exkaiser,\nwe'll always be together..."
+  },
+  {
+   "id": "EVENT113:17C1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Exkaiser was inside you, Kouta.\nJust like Baan was inside me..."
+  },
+  {
+   "id": "EVENT113:17FF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And then Exkaiser came back.\n......A miracle happened.",
+   "note": "[unified with EVENT047:3391]"
+  },
+  {
+   "id": "EVENT113:183B",
+   "indent": [
+    true
+   ],
+   "en": "Kouta..."
+  },
+  {
+   "id": "EVENT113:1854",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Inside you too, Mamoru,\nI'm sure... Kaidou is there.\nSo cheer up......",
+   "note": "Rows 1854/18BE and 1899/18FD are repeated branches; identical wording. | review: editorial: word order read awkwardly; same text as repeated row 18BE [unified with EVENT047:3402]"
+  },
+  {
+   "id": "EVENT113:1899",
+   "indent": [
+    true
+   ],
+   "en": "Thank you, Kouta.",
+   "note": "[unified with EVENT047:3455]"
+  },
+  {
+   "id": "EVENT113:18BE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Inside you too, Mamoru,\nI'm sure... Kaidou is there.\nSo cheer up......",
+   "note": "review: editorial: repeat of 1854, kept word for word [unified with EVENT047:3402]"
+  },
+  {
+   "id": "EVENT113:18FD",
+   "indent": [
+    true
+   ],
+   "en": "Thank you, Kouta.",
+   "note": "[unified with EVENT047:3455]"
+  }
+ ]
+}

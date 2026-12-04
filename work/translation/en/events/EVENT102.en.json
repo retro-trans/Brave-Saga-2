@@ -1,0 +1,1136 @@
+{
+ "file": "EVENT102.EVD",
+ "rows": [
+  {
+   "id": "EVENT102:0085",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You shouldn't be here.\nThis is a bug.\nPlease report it properly.",
+   "note": "Debug fallback, same wording as EVENT052:0048 / EVENT101:00CF."
+  },
+  {
+   "id": "EVENT102:00DB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Other\nTalk Event 1: \"In the Empty Room 1\""
+  },
+  {
+   "id": "EVENT102:010F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Other\nTalk Event 2: \"Dogs and Shampoo\""
+  },
+  {
+   "id": "EVENT102:0141",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Other\nTalk Event 3: \"What Shunpei Left Behind\""
+  },
+  {
+   "id": "EVENT102:0174",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Other\nTalk Event 4: \"What's an Autograph?\""
+  },
+  {
+   "id": "EVENT102:01A8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Other\nTalk Event 5: \"Let's Stay Normal!\""
+  },
+  {
+   "id": "EVENT102:01DA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Other\nTalk Event 6: \"Someone I'll Always Love\""
+  },
+  {
+   "id": "EVENT102:020F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Other\nTalk Event 7: \"The Brat\""
+  },
+  {
+   "id": "EVENT102:02D8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Y'know, here inside the base...\nit used to be... way livelier, huh?\nThere were all kinds of people around!"
+  },
+  {
+   "id": "EVENT102:032C",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah, you're right."
+  },
+  {
+   "id": "EVENT102:0358",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shunpei...\nWhere in the world did he go...?"
+  },
+  {
+   "id": "EVENT102:039F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It'll be okay, Kenta!\nEven back during the last battle,\nShunpei made it back just fine, didn't he?"
+  },
+  {
+   "id": "EVENT102:03FA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I guess so.\nYou're right, Big Bro Katori...!"
+  },
+  {
+   "id": "EVENT102:045A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I wish he'd hurry up and come back...\nWithout Shunpei, it's miracle-level boring!"
+  },
+  {
+   "id": "EVENT102:051E",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Kouta!"
+  },
+  {
+   "id": "EVENT102:0564",
+   "indent": [
+    true
+   ],
+   "en": "Hey, have you seen Mario?"
+  },
+  {
+   "id": "EVENT102:0593",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Nope.\nI haven't... Did something happen?",
+   "note": "Mario (Kouta's pet) has no settled gender: no he/she used for Mario anywhere in this scene."
+  },
+  {
+   "id": "EVENT102:05CC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yeah.\nMario's gotten totally filthy,\nso I figured it was time for a shampoo..."
+  },
+  {
+   "id": "EVENT102:061F",
+   "indent": [
+    true
+   ],
+   "en": "So... Mario ran off on you."
+  },
+  {
+   "id": "EVENT102:0652",
+   "indent": [
+    true
+   ],
+   "en": "Mario totally hates shampoo. It's such a pain."
+  },
+  {
+   "id": "EVENT102:068A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Urunyan back at my house hated\nshampoo too, now that I think about it..."
+  },
+  {
+   "id": "EVENT102:06CC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Being all clean feels so nice, though.\nWhy do they hate it so much?",
+   "note": "'they' = pets/dogs generally (Mario, Urunyan)."
+  },
+  {
+   "id": "EVENT102:0719",
+   "indent": [
+    true
+   ],
+   "en": "...I have no idea at all."
+  },
+  {
+   "id": "EVENT102:0749",
+   "indent": [
+    true
+   ],
+   "en": "Well, we're not dogs or cats, after all."
+  },
+  {
+   "id": "EVENT102:0787",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey, Shadow-Maru.\nIf anyone could understand how a dog\nfeels, it'd be you, right?"
+  },
+  {
+   "id": "EVENT102:07D9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Little Boss,\nI know I keep sayin' this,\nbut I'm not a dog, I'm a..."
+  },
+  {
+   "id": "EVENT102:0823",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A wolf, right?\nI know, I know."
+  },
+  {
+   "id": "EVENT102:0850",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But wolves are in the dog family, aren't they?\nSo... you could understand\nat least a little, couldn't you?"
+  },
+  {
+   "id": "EVENT102:08B1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Me,\nI do like gettin' my body nice and clean."
+  },
+  {
+   "id": "EVENT102:08F7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You do...?\nThen next time, I'll wash you!"
+  },
+  {
+   "id": "EVENT102:093D",
+   "indent": [
+    true
+   ],
+   "en": "Wha......?!"
+  },
+  {
+   "id": "EVENT102:0968",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Perfect timing!\nLet's give Shadow-Maru a shampoo right now!"
+  },
+  {
+   "id": "EVENT102:09AE",
+   "indent": [
+    true
+   ],
+   "en": "L-Little Boss...!"
+  },
+  {
+   "id": "EVENT102:09DB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Well... Shadow-Maru, you're always\nhiding in tight spots and up in the ceiling,\nso you get dirty really fast."
+  },
+  {
+   "id": "EVENT102:0A3A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Urk...!\nW-well, that's......"
+  },
+  {
+   "id": "EVENT102:0A70",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Kouta,\nI'll help out too, of course."
+  },
+  {
+   "id": "EVENT102:0AAC",
+   "indent": [
+    true
+   ],
+   "en": "Okay...!"
+  },
+  {
+   "id": "EVENT102:0AF6",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(Th-this is bad...\nAt this rate,\nthere'll be no escaping that shampoo...)"
+  },
+  {
+   "id": "EVENT102:0B34",
+   "indent": [
+    false
+   ],
+   "en": "(I've gotta do something......!)"
+  },
+  {
+   "id": "EVENT102:0B8F",
+   "indent": [
+    true
+   ],
+   "en": "Ugh... Ahem! Ahem!"
+  },
+  {
+   "id": "EVENT102:0BC0",
+   "indent": [
+    true
+   ],
+   "en": "What's wrong, Shadow-Maru...?"
+  },
+  {
+   "id": "EVENT102:0BF5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Seems I've caught a bit of a cold...\nHack, hack...!"
+  },
+  {
+   "id": "EVENT102:0C24",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...It's a real shame,\nbut in this state, a shampoo's out of the question...\nHack, hack!"
+  },
+  {
+   "id": "EVENT102:0C7A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...You just hate shampoo,\ndon't you, Shadow-Maru..."
+  },
+  {
+   "id": "EVENT102:0CDC",
+   "indent": [
+    true
+   ],
+   "en": "Urk......!"
+  },
+  {
+   "id": "EVENT102:0D4B",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Shizuma..."
+  },
+  {
+   "id": "EVENT102:0D70",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT102:0D98",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Um, did a toy robot...\nget dropped around here, by any chance?"
+  },
+  {
+   "id": "EVENT102:0DD7",
+   "indent": [
+    true
+   ],
+   "en": "......Dunno."
+  },
+  {
+   "id": "EVENT102:0E01",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "O-oh, I see...\nSorry to bother you. Thank you."
+  },
+  {
+   "id": "EVENT102:0E4E",
+   "indent": [
+    true
+   ],
+   "en": "......What's it look like?"
+  },
+  {
+   "id": "EVENT102:0E8F",
+   "indent": [
+    true
+   ],
+   "en": "Huh...?"
+  },
+  {
+   "id": "EVENT102:0EB8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The toy you're looking for...\nwhat does it look like...?"
+  },
+  {
+   "id": "EVENT102:0EF5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Uh, um...\nIt's... a robot about 15 centimeters tall,\nand it's... something Shunpei left behind."
+  },
+  {
+   "id": "EVENT102:0F3E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Oh, but even if I say \"Shunpei,\"\nyou wouldn't know who that is, would you?"
+  },
+  {
+   "id": "EVENT102:0F7F",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT102:0FA7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Shunpei is\nManami's little brother...\nand he's my childhood friend."
+  },
+  {
+   "id": "EVENT102:0FEC",
+   "indent": [
+    true
+   ],
+   "en": ".........So what?"
+  },
+  {
+   "id": "EVENT102:1017",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...There are only two robots\nlike it in the whole world."
+  },
+  {
+   "id": "EVENT102:1047",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Shunpei has one...\nand the other... is with a friend\nof Shunpei's who went back to space."
+  },
+  {
+   "id": "EVENT102:1096",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The day Shunpei disappeared...\nwhen I got to the place we'd agreed to meet,\nthat robot was the only thing lying there..."
+  },
+  {
+   "id": "EVENT102:10EC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "He always took such good care of it,\nand then he goes and drops it...\nShunpei, you...... klutz!"
+  },
+  {
+   "id": "EVENT102:1180",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma...?"
+  },
+  {
+   "id": "EVENT102:11A2",
+   "indent": [
+    true
+   ],
+   "en": "...I saw something like that\nin the passage up ahead."
+  },
+  {
+   "id": "EVENT102:11DB",
+   "indent": [
+    true
+   ],
+   "en": "Th-thank you...!"
+  },
+  {
+   "id": "EVENT102:11FF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......If it matters to you,\ndon't go dropping it again...",
+   "note": "Shizuma tells Nanako (who now holds it) not to drop it again, even though Shunpei dropped it; kept as in the source."
+  },
+  {
+   "id": "EVENT102:1240",
+   "indent": [
+    true
+   ],
+   "en": "Okay, I'll be careful...!"
+  },
+  {
+   "id": "EVENT102:1297",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Shunpei, you dummy!\nYou always said, \"This is the only VARS like Baan!\"\nand treated it like a treasure...!",
+   "note": "Shunpei's quoted words in 「」 -> double quotes."
+  },
+  {
+   "id": "EVENT102:12F5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh well!\nWhen I see Shunpei again,\nI'll whip it out and give him a big surprise!"
+  },
+  {
+   "id": "EVENT102:13B9",
+   "indent": [
+    true
+   ],
+   "en": "Hey, Rai..."
+  },
+  {
+   "id": "EVENT102:13E1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What is it,\nManabu...?"
+  },
+  {
+   "id": "EVENT102:1414",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Heh-heh...!\nActually, there's something I wanna ask you."
+  },
+  {
+   "id": "EVENT102:1451",
+   "indent": [
+    true
+   ],
+   "en": "A favor... from me?"
+  },
+  {
+   "id": "EVENT102:14A8",
+   "indent": [
+    true
+   ],
+   "en": "...So, did you get the autograph...?",
+   "note": "Scene cut between rows 72 and 73 (Ryuu now asks Gaku about the autograph); rows 77+ show Rai bringing Gaku to Katori and Kenta."
+  },
+  {
+   "id": "EVENT102:14DB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Nah, not yet.\n...Big Bro Katori says\nhe doesn't know how to write Earth letters..."
+  },
+  {
+   "id": "EVENT102:1532",
+   "indent": [
+    true
+   ],
+   "en": "I see......"
+  },
+  {
+   "id": "EVENT102:155A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...W-well, it can't be helped!\nThere are all sorts of Earth scripts,\nand, um... they're really hard to learn..."
+  },
+  {
+   "id": "EVENT102:1611",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...So, the thing is,\nManabu here says\nhe'd like your autograph, Katori..."
+  },
+  {
+   "id": "EVENT102:167F",
+   "indent": [
+    true
+   ],
+   "en": "Big Bro Katori's... autograph?!"
+  },
+  {
+   "id": "EVENT102:16B0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah, that's right!\n'Cause you're in the Space Guard,\nright, Big Bro Katori?"
+  },
+  {
+   "id": "EVENT102:16F9",
+   "indent": [
+    true
+   ],
+   "en": "Yes, that's right."
+  },
+  {
+   "id": "EVENT102:1723",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The Space Guard is so cool!\nI mean, they're heroes who are always\nout there protecting the universe!"
+  },
+  {
+   "id": "EVENT102:1792",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So... please!\nGimme your autograph!"
+  },
+  {
+   "id": "EVENT102:17C8",
+   "indent": [
+    true
+   ],
+   "en": "Uh, umm......"
+  },
+  {
+   "id": "EVENT102:17F4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Why not?\nGive him your autograph, Big Bro Katori."
+  },
+  {
+   "id": "EVENT102:1856",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Sure.\nI don't mind that, but......"
+  },
+  {
+   "id": "EVENT102:18A7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Um... I'm sorry,\nbut what is an \"autograph\"?"
+  },
+  {
+   "id": "EVENT102:18E2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "An autograph is when you write your name\non a piece of paper like this,\nwith a pen or a brush!"
+  },
+  {
+   "id": "EVENT102:1920",
+   "indent": [
+    true
+   ],
+   "en": "Wouldn't my name stamp do instead?"
+  },
+  {
+   "id": "EVENT102:1950",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Hmmm~, that's not quite the same thing.\nHaven't you ever seen one somewhere...?"
+  },
+  {
+   "id": "EVENT102:19BE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I know!\nI've got one I just got the other day."
+  },
+  {
+   "id": "EVENT102:19FB",
+   "indent": [
+    true
+   ],
+   "en": "Use this one as a model when you write it!"
+  },
+  {
+   "id": "EVENT102:1A24",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So I should use this as a model.\nUnderstood...!"
+  },
+  {
+   "id": "EVENT102:1A66",
+   "indent": [
+    true
+   ],
+   "en": "...There! All done!"
+  },
+  {
+   "id": "EVENT102:1ACE",
+   "indent": [
+    true
+   ],
+   "en": "Yaaay! Thanks!"
+  },
+  {
+   "id": "EVENT102:1B1B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Aaaaagh~~~!\nWhat the heck is this?!"
+  },
+  {
+   "id": "EVENT102:1B64",
+   "indent": [
+    true
+   ],
+   "en": "......This is Guy's autograph...",
+   "note": "Manabu's model autograph is Guy's (from his GGG visit), so Katori copied Guy's name."
+  },
+  {
+   "id": "EVENT102:1BA4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No, Big Bro Katori!\nYou've gotta write your own name!"
+  },
+  {
+   "id": "EVENT102:1BEB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh...? Is that so?\nYou told me to use this as a model...\nso I just..."
+  },
+  {
+   "id": "EVENT102:1C32",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Man... I'm kinda wiped out.\nForget it for today..."
+  },
+  {
+   "id": "EVENT102:1CDC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ah, please wait!\nManabu...!"
+  },
+  {
+   "id": "EVENT102:1DA4",
+   "indent": [
+    true
+   ],
+   "en": "...Seiji."
+  },
+  {
+   "id": "EVENT102:1DCE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What's up, Hikaru?\nYou seem kinda down..."
+  },
+  {
+   "id": "EVENT102:1E0A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I'm sorry.\nUmm, well...\nfor saying all those selfish things..."
+  },
+  {
+   "id": "EVENT102:1E5A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What, you were worried about that?\n...That's not like you, Hikaru!"
+  },
+  {
+   "id": "EVENT102:1EBD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Hey!\nWhat do you mean, \"not like me\"?!"
+  },
+  {
+   "id": "EVENT102:1EFC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's it, that's it!\nGetting mad like that is way more\nlike the usual you. That's better!"
+  },
+  {
+   "id": "EVENT102:1F45",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Seiji!\nHere I am, trying to be serious for once...!"
+  },
+  {
+   "id": "EVENT102:1F7F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The Earth's anything but normal right now!\nSo at least we should stay normal!"
+  },
+  {
+   "id": "EVENT102:1FB6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Besides, every~thing you said to me\nwas the truth.\nYou've got no reason at all to apologize...!"
+  },
+  {
+   "id": "EVENT102:2018",
+   "indent": [
+    true
+   ],
+   "en": "Seiji..."
+  },
+  {
+   "id": "EVENT102:2042",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh, I understand ve~ry well.\nIn your mind, Seiji,\nit's normal for me to be angry all the time!"
+  },
+  {
+   "id": "EVENT102:2096",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Well,\nI guess it kinda comes down to that......or not..."
+  },
+  {
+   "id": "EVENT102:20D6",
+   "indent": [
+    true
+   ],
+   "en": "That's because...",
+   "note": "One sentence cut across 20D6/20FB ('That's because... / it's your fault...'); split at the matching point."
+  },
+  {
+   "id": "EVENT102:20FB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "it's your fault, Seiji,\nfor always doing stuff\nthat makes me mad!"
+  },
+  {
+   "id": "EVENT102:215E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Y-yes, ma'am!\n......Sorry.",
+   "note": "'ma'am' is safe: Hikaru is female in the glossary."
+  },
+  {
+   "id": "EVENT102:21A4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey... Sakurakoji and the others\nare safe, right...?"
+  },
+  {
+   "id": "EVENT102:21E4",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah."
+  },
+  {
+   "id": "EVENT102:220B",
+   "indent": [
+    true
+   ],
+   "en": "And we haven't seen any sign of Yanchar either..."
+  },
+  {
+   "id": "EVENT102:2242",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Don't worry about it!\nThere's no way Yanchar\nwould croak that easily!"
+  },
+  {
+   "id": "EVENT102:2295",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...You're right.\nYanchar's a captain of Braves\ntoo, after all."
+  },
+  {
+   "id": "EVENT102:2328",
+   "indent": [
+    true
+   ],
+   "en": "...Hey, Manami?"
+  },
+  {
+   "id": "EVENT102:235C",
+   "indent": [
+    true
+   ],
+   "en": "What is it, Nanako?"
+  },
+  {
+   "id": "EVENT102:238A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Even now,\ndo you... love my big brother?"
+  },
+  {
+   "id": "EVENT102:23C7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Of course I do.\nAnd I always will... forever and ever."
+  },
+  {
+   "id": "EVENT102:23FD",
+   "indent": [
+    true
+   ],
+   "en": "I see..."
+  },
+  {
+   "id": "EVENT102:243C",
+   "indent": [
+    true
+   ],
+   "en": "...Hey, Nanako?"
+  },
+  {
+   "id": "EVENT102:2470",
+   "indent": [
+    true
+   ],
+   "en": "Yes...?"
+  },
+  {
+   "id": "EVENT102:2496",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Could it be...\nthat you love Shunpei?"
+  },
+  {
+   "id": "EVENT102:24E7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...What?!\nWhaaat...?!\nWh-why would I ever love Shunpei...?!"
+  },
+  {
+   "id": "EVENT102:2532",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ahaha...!\nI'm kidding, just kidding!"
+  },
+  {
+   "id": "EVENT102:256C",
+   "indent": [
+    true
+   ],
+   "en": "Manami!"
+  },
+  {
+   "id": "EVENT102:25CF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...It's finally time.\nThat bastard... I swear I'll take him down!"
+  },
+  {
+   "id": "EVENT102:2622",
+   "indent": [
+    true
+   ],
+   "en": "...You are seriously itching for a fight,\nyou know that?!"
+  },
+  {
+   "id": "EVENT102:265D",
+   "indent": [
+    true
+   ],
+   "en": "Got a problem with that...?"
+  },
+  {
+   "id": "EVENT102:2685",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Not at all!\nI just... love rowdy little brats."
+  },
+  {
+   "id": "EVENT102:26C9",
+   "indent": [
+    true
+   ],
+   "en": "Wh-what's that supposed to mean...!"
+  },
+  {
+   "id": "EVENT102:26ED",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You cause trouble after trouble,\nyou go wild and wreck the mechs...\nYou're really... never boring!"
+  },
+  {
+   "id": "EVENT102:2742",
+   "indent": [
+    true
+   ],
+   "en": "...Mind your own business!"
+  },
+  {
+   "id": "EVENT102:278A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You cause trouble after trouble,\nyou go wild and wreck the mechs...\nYou're really... never boring!",
+   "note": "Repeat of 26ED/2742 (branch); kept word for word."
+  },
+  {
+   "id": "EVENT102:27DF",
+   "indent": [
+    true
+   ],
+   "en": "...Mind your own business!"
+  },
+  {
+   "id": "EVENT102:2805",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I'm counting on you, you know.\nShizuma......"
+  },
+  {
+   "id": "EVENT102:283A",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  }
+ ]
+}

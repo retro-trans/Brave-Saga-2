@@ -1,0 +1,377 @@
+{
+ "file": "EVENT123.EVD",
+ "rows": [
+  {
+   "id": "EVENT123:0035",
+   "indent": [
+    true
+   ],
+   "en": "So Pegasus Saber's Brave Stone is here?"
+  },
+  {
+   "id": "EVENT123:0070",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yes, there's no doubt about it.\nSomewhere around here,\nPegasus Saber's Brave Stone lies sleeping."
+  },
+  {
+   "id": "EVENT123:00C1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Alright!\nThen let's get right to it..."
+  },
+  {
+   "id": "EVENT123:00F6",
+   "indent": [
+    true
+   ],
+   "en": "Seiji...!"
+  },
+  {
+   "id": "EVENT123:0204",
+   "indent": [
+    true
+   ],
+   "en": "It's Bardot's monsters!"
+  },
+  {
+   "id": "EVENT123:0232",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There are too many monsters!\nSeiji, if they surround us, we'll be in danger...!"
+  },
+  {
+   "id": "EVENT123:0275",
+   "indent": [
+    true
+   ],
+   "en": "I know!"
+  },
+  {
+   "id": "EVENT123:029B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This is Seiji!\nArk, please respond...!"
+  },
+  {
+   "id": "EVENT123:0332",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Eeew~!\nThere's a whole swarm of\ngross things crawling around...!"
+  },
+  {
+   "id": "EVENT123:03AA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Geez!\nGaap's been beaten, so why\ndo these things keep showing up...!"
+  },
+  {
+   "id": "EVENT123:03F2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I guess... unless we beat Bardot,\nthe monsters won't completely\ngo away either..."
+  },
+  {
+   "id": "EVENT123:044D",
+   "indent": [
+    true
+   ],
+   "en": "...Well, that's about the size of it."
+  },
+  {
+   "id": "EVENT123:0471",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Um~~~ hello?\nEnough chit-chat already.\nHurry up and send backup......"
+  },
+  {
+   "id": "EVENT123:04BE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Sorry, sorry.\nI totally forgot about you.\nI'll send everyone out right away, so don't worry!"
+  },
+  {
+   "id": "EVENT123:0508",
+   "indent": [
+    true
+   ],
+   "en": "Thanks, Manami!"
+  },
+  {
+   "id": "EVENT123:05F4",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Seiji......!",
+   "note": "Da-Garn / Da-Garn X defeat quotes (05F4, 0620): identical text kept identical."
+  },
+  {
+   "id": "EVENT123:0620",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Seiji......!"
+  },
+  {
+   "id": "EVENT123:06A3",
+   "indent": [
+    true
+   ],
+   "en": "...This is really the place, right?"
+  },
+  {
+   "id": "EVENT123:06DA",
+   "indent": [
+    true
+   ],
+   "en": "Yes...!"
+  },
+  {
+   "id": "EVENT123:0705",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Okay...!\nI'm trusting your word, Da-Garn!"
+  },
+  {
+   "id": "EVENT123:0740",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Awaken, O Brave who sleeps on the battlefield!\nWake from your long slumber and fight!\nProtect the Earth together with your friends!"
+  },
+  {
+   "id": "EVENT123:0973",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Where... am I...?\nWhat happened to me......?"
+  },
+  {
+   "id": "EVENT123:09AC",
+   "indent": [
+    true
+   ],
+   "en": "Pegasus Saber!"
+  },
+  {
+   "id": "EVENT123:09DA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Captain?\nIs this a dream...?\nI feel as if I've been asleep for a long time..."
+  },
+  {
+   "id": "EVENT123:0A31",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It is no dream.\nAll of this is really happening..."
+  },
+  {
+   "id": "EVENT123:0A74",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Da-Garn...?\nSo you're safe as well."
+  },
+  {
+   "id": "EVENT123:0AB3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Pegasus Saber!\nOur \"Earth\" is\nin big trouble again!"
+  },
+  {
+   "id": "EVENT123:0AF1",
+   "indent": [
+    true
+   ],
+   "en": "You'll lend us your strength, right...?"
+  },
+  {
+   "id": "EVENT123:0B25",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Of course, Captain!\nNow! Give me your orders...!"
+  },
+  {
+   "id": "EVENT123:0B70",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Work with Da-Garn here and our other friends,\nand find Land Bison and Ga-Ohn,\nwho are still sleeping somewhere on this planet!"
+  },
+  {
+   "id": "EVENT123:0BCB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And then... we'll all combine our strength\nand protect our \"Earth\"...!"
+  },
+  {
+   "id": "EVENT123:0C18",
+   "indent": [
+    true
+   ],
+   "en": "Roger...!"
+  },
+  {
+   "id": "EVENT123:0C7F",
+   "indent": [
+    true
+   ],
+   "en": "...This is really the place, right?",
+   "note": "Rows 32-46 repeat rows 17-31 (Da-Garn X variant of the awakening scene); English copied word for word."
+  },
+  {
+   "id": "EVENT123:0CB6",
+   "indent": [
+    true
+   ],
+   "en": "Yes...!"
+  },
+  {
+   "id": "EVENT123:0CE2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Okay...!\nI'm trusting your word, Da-Garn!"
+  },
+  {
+   "id": "EVENT123:0D1D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Awaken, O Brave who sleeps on the battlefield!\nWake from your long slumber and fight!\nProtect the Earth together with your friends!"
+  },
+  {
+   "id": "EVENT123:0F49",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Where... am I...?\nWhat happened to me......?"
+  },
+  {
+   "id": "EVENT123:0F82",
+   "indent": [
+    true
+   ],
+   "en": "Pegasus Saber!"
+  },
+  {
+   "id": "EVENT123:0FB0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Captain?\nIs this a dream...?\nI feel as if I've been asleep for a long time..."
+  },
+  {
+   "id": "EVENT123:1007",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It is no dream.\nAll of this is really happening..."
+  },
+  {
+   "id": "EVENT123:104B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Da-Garn...?\nSo you're safe as well."
+  },
+  {
+   "id": "EVENT123:108A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Pegasus Saber!\nOur \"Earth\" is\nin big trouble again!"
+  },
+  {
+   "id": "EVENT123:10C8",
+   "indent": [
+    true
+   ],
+   "en": "You'll lend us your strength, right...?"
+  },
+  {
+   "id": "EVENT123:10FC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Of course, Captain!\nNow! Give me your orders...!"
+  },
+  {
+   "id": "EVENT123:1147",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Work with Da-Garn here and our other friends,\nand find Land Bison and Ga-Ohn,\nwho are still sleeping somewhere on this planet!"
+  },
+  {
+   "id": "EVENT123:11A2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And then... we'll all combine our strength\nand protect our \"Earth\"...!"
+  },
+  {
+   "id": "EVENT123:11EF",
+   "indent": [
+    true
+   ],
+   "en": "Roger...!"
+  }
+ ]
+}

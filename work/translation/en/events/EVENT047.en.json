@@ -1,0 +1,1157 @@
+{
+ "file": "EVENT047.EVD",
+ "rows": [
+  {
+   "id": "EVENT047:002B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Absorption complete.\nInformation gathering and command relay finished.\nReleasing terminal functions..."
+  },
+  {
+   "id": "EVENT047:0071",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Commencing fusion...\nActivating final plan...!",
+   "note": "review: editorial: 'Final plan, activating' unnatural word order."
+  },
+  {
+   "id": "EVENT047:016A",
+   "indent": [
+    true
+   ],
+   "en": "Ultra-high-density energy detected\non Jupiter's surface!"
+  },
+  {
+   "id": "EVENT047:019D",
+   "indent": [
+    true
+   ],
+   "en": "Ultra... high-density energy, you say?!"
+  },
+  {
+   "id": "EVENT047:01CE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Z-Master, fuse!\nRestoration and recombination, commencing...!"
+  },
+  {
+   "id": "EVENT047:0293",
+   "indent": [
+    true
+   ],
+   "en": "What is that...?!"
+  },
+  {
+   "id": "EVENT047:02DC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Be careful...!\nThat is... the union of all 31 Machine\nPrimevals: the Z-Master!"
+  },
+  {
+   "id": "EVENT047:0323",
+   "indent": [
+    true
+   ],
+   "en": "Z-Master!"
+  },
+  {
+   "id": "EVENT047:0343",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The Primevals are thirty-one, yet one being.\n...Each of them is a part of the Z-Master,\nruler of Machine World Sublimation everywhere!"
+  },
+  {
+   "id": "EVENT047:03A6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The one controlling the Z-Master's whole body\nis the Heart Primeval at its center.\nIf we hit that......!"
+  },
+  {
+   "id": "EVENT047:03F4",
+   "indent": [
+    true
+   ],
+   "en": "We can win...!"
+  },
+  {
+   "id": "EVENT047:041C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...O ye weak of heart,\nhow long will you go on struggling in vain..."
+  },
+  {
+   "id": "EVENT047:04F3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "OH!\nGravity field deflection rate increasing!"
+  },
+  {
+   "id": "EVENT047:0527",
+   "indent": [
+    true
+   ],
+   "en": "What...?!"
+  },
+  {
+   "id": "EVENT047:0544",
+   "indent": [
+    true
+   ],
+   "en": "Behind the Orbit Base, range 250!",
+   "note": "２５０ kept as a bare range figure ('range 250'); unit not stated in the source."
+  },
+  {
+   "id": "EVENT047:056D",
+   "indent": [
+    true
+   ],
+   "en": "Just when we're this damn busy,\nit's one thing after another...!"
+  },
+  {
+   "id": "EVENT047:05A0",
+   "indent": [
+    true
+   ],
+   "en": "The ES Window is opening!"
+  },
+  {
+   "id": "EVENT047:0679",
+   "indent": [
+    true
+   ],
+   "en": "Prepare to intercept...!"
+  },
+  {
+   "id": "EVENT047:06A6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't talk nonsense...!\nThe whole Mobile Unit is out on sortie!"
+  },
+  {
+   "id": "EVENT047:06E9",
+   "indent": [
+    true
+   ],
+   "en": "Don't shoot us, nooooo!"
+  },
+  {
+   "id": "EVENT047:072A",
+   "indent": [
+    true
+   ],
+   "en": "That voice...?!"
+  },
+  {
+   "id": "EVENT047:07CA",
+   "indent": [
+    true
+   ],
+   "en": "So it was Manami and her crew...!"
+  },
+  {
+   "id": "EVENT047:07FB",
+   "indent": [
+    true
+   ],
+   "en": "...I'd thank you not to startle us like that."
+  },
+  {
+   "id": "EVENT047:087B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......I'm sorry.\nWe never imagined we'd get\nthrown all the way out here, either..."
+  },
+  {
+   "id": "EVENT047:08CB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What?!\nThen if you'd been off by just a bit more..."
+  },
+  {
+   "id": "EVENT047:090E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Right into the Orbit Base, KA-BOOOOM!\n......Something like that!"
+  },
+  {
+   "id": "EVENT047:09C8",
+   "indent": [
+    true
+   ],
+   "en": "Good grief......"
+  },
+  {
+   "id": "EVENT047:09F5",
+   "indent": [
+    true
+   ],
+   "en": "Dangerous young ladies, as always..."
+  },
+  {
+   "id": "EVENT047:0A20",
+   "indent": [
+    true
+   ],
+   "en": "We'll pay you back in full\nfor all the trouble we caused!"
+  },
+  {
+   "id": "EVENT047:0A4B",
+   "indent": [
+    true
+   ],
+   "en": "What's the battle situation right now...?"
+  },
+  {
+   "id": "EVENT047:0A7E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The GGG team and King J-Der\npurified all 31 Machine Primevals.\nHowever......"
+  },
+  {
+   "id": "EVENT047:0ACD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The 31 Primevals began recombining in orbit\naround Jupiter! ...And as a result, the Z-Master,\nruler of all Machine World Sublimation, appeared!",
+   "note": "Line break moved: 'in orbit / around Jupiter!' spills into line 2 to fit 3 lines."
+  },
+  {
+   "id": "EVENT047:0B2F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Attacking the Z-Master\nfrom outside has no effect!\nDamage... zero!"
+  },
+  {
+   "id": "EVENT047:0B7A",
+   "indent": [
+    true
+   ],
+   "en": "A barrier system...?!"
+  },
+  {
+   "id": "EVENT047:0C02",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Nope... its total energy is just\nway, way off the charts...!\nIt's like dissolving a sugar cube in the ocean!"
+  },
+  {
+   "id": "EVENT047:0C61",
+   "indent": [
+    true
+   ],
+   "en": "So the enemy's not so sweet, huh..."
+  },
+  {
+   "id": "EVENT047:0CA1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hiromi...!\nAnalyze the Z-Master's energy flow!\nThere's gotta be a way in somewhere...!"
+  },
+  {
+   "id": "EVENT047:0CF2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "To take down a thing like that,\nthe quickest way is to hit it from the inside!"
+  },
+  {
+   "id": "EVENT047:0D49",
+   "indent": [
+    true
+   ],
+   "en": "Roger...!"
+  },
+  {
+   "id": "EVENT047:0D91",
+   "indent": [
+    true
+   ],
+   "en": "I've found a spot where we can get\ninside the Z-Master!"
+  },
+  {
+   "id": "EVENT047:0DD5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...What will you do,\nCommander Taiga......?!"
+  },
+  {
+   "id": "EVENT047:0E82",
+   "indent": [
+    true
+   ],
+   "en": "It seems there's... no other way."
+  },
+  {
+   "id": "EVENT047:0EAB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm staking the survival of all life\nin the universe on you Braves...!"
+  },
+  {
+   "id": "EVENT047:0EF1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I have only one order for you!\nCome back alive!\n.........That is all."
+  },
+  {
+   "id": "EVENT047:0F5D",
+   "indent": [
+    true
+   ],
+   "en": "Let's go, everyone!"
+  },
+  {
+   "id": "EVENT047:0F83",
+   "indent": [
+    true
+   ],
+   "en": "We're gonna beat the Z-Master!"
+  },
+  {
+   "id": "EVENT047:0FA4",
+   "indent": [
+    true
+   ],
+   "en": ".........",
+   "note": "6 ellipsis chars -> 9 dots."
+  },
+  {
+   "id": "EVENT047:0FED",
+   "indent": [
+    true
+   ],
+   "en": "Braves, climb aboard!"
+  },
+  {
+   "id": "EVENT047:1024",
+   "indent": [
+    true
+   ],
+   "en": "I'm counting on you...!"
+  },
+  {
+   "id": "EVENT047:1045",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We'll charge into the Z-Master\nwith the J-Ark at full power."
+  },
+  {
+   "id": "EVENT047:107B",
+   "indent": [
+    true
+   ],
+   "en": "Kaidou..."
+  },
+  {
+   "id": "EVENT047:109E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Destroying the Z-Master...\nThat is what we have lived on for, until this day."
+  },
+  {
+   "id": "EVENT047:10F8",
+   "indent": [
+    true
+   ],
+   "en": "Let's go, Braves!"
+  },
+  {
+   "id": "EVENT047:118A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The J-Ark, the GGG team and the VARS team\nhave entered the Z-Master...!"
+  },
+  {
+   "id": "EVENT047:11DB",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(All of you, you'd better come back...!\nThe last big fish...\nwe still haven't taken down!)"
+  },
+  {
+   "id": "EVENT047:1306",
+   "indent": [
+    true
+   ],
+   "en": "That's the Heart Primeval!"
+  },
+  {
+   "id": "EVENT047:1330",
+   "indent": [
+    true
+   ],
+   "en": "All riiight!"
+  },
+  {
+   "id": "EVENT047:1366",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Minus Thoughts bring ruin to the universe...\nLife must be sublimated into Zonders,\nMachine World life free of Minus Thoughts."
+  },
+  {
+   "id": "EVENT047:13FA",
+   "indent": [
+    true
+   ],
+   "en": "You still don't understand?!"
+  },
+  {
+   "id": "EVENT047:1428",
+   "indent": [
+    true
+   ],
+   "en": "King J-Der!"
+  },
+  {
+   "id": "EVENT047:1453",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The negative emotions called Minus Thoughts\nare the very proof that we are alive...!\nWhat is life without them?!"
+  },
+  {
+   "id": "EVENT047:14BE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Which is exactly why life must move on\nto the next dimension, fused with the Machine World."
+  },
+  {
+   "id": "EVENT047:1503",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I sense it... fierce hatred and rage.\nYou are the source of overflowing Minus Thoughts...\nYou who lead the cosmos to chaos...... perish...!"
+  },
+  {
+   "id": "EVENT047:156E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Struggling and flailing is the essence of life...!\nWe, the living, will show you how we struggle!"
+  },
+  {
+   "id": "EVENT047:15BB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What the universe needs isn't your\nMachine World Sublimation! It's our burning courage!"
+  },
+  {
+   "id": "EVENT047:15FE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If you call that Minus Thoughts,\nthen the one who should perish is... Z-Master!\nIt's yooou!",
+   "note": "Kept the source order: 'the one who should perish is... Z-Master! / It's yooou!'"
+  },
+  {
+   "id": "EVENT047:16C8",
+   "indent": [
+    true
+   ],
+   "en": "Machine World Sublimation is evolution's destiny."
+  },
+  {
+   "id": "EVENT047:16F0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Those who refuse to accept it\nand keep giving off Minus Thoughts\nhave no right to coexist with the great cosmos..."
+  },
+  {
+   "id": "EVENT047:174A",
+   "indent": [
+    true
+   ],
+   "en": "Now... perish...!"
+  },
+  {
+   "id": "EVENT047:17D7",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry... everyone!"
+  },
+  {
+   "id": "EVENT047:17F7",
+   "indent": [
+    true
+   ],
+   "en": "Big Bro Guy!"
+  },
+  {
+   "id": "EVENT047:181A",
+   "indent": [
+    true
+   ],
+   "en": "I perish... but......"
+  },
+  {
+   "id": "EVENT047:18AB",
+   "indent": [
+    true
+   ],
+   "en": "J...!"
+  },
+  {
+   "id": "EVENT047:18D7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Guy... we will settle things someday.\nSo don't you die...!"
+  },
+  {
+   "id": "EVENT047:1913",
+   "indent": [
+    true
+   ],
+   "en": "Kaidou...!"
+  },
+  {
+   "id": "EVENT047:192F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Latio,\nrelease your power and escape."
+  },
+  {
+   "id": "EVENT047:1964",
+   "indent": [
+    true
+   ],
+   "en": "What about you, Kaidou...?!"
+  },
+  {
+   "id": "EVENT047:1981",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Don't worry.\nTake care of everyone on Earth... for me."
+  },
+  {
+   "id": "EVENT047:19B3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Okay...!\nSo don't you die either, Kaidou!"
+  },
+  {
+   "id": "EVENT047:19E3",
+   "indent": [
+    true
+   ],
+   "en": "Thank you... my friend from Earth."
+  },
+  {
+   "id": "EVENT047:1A54",
+   "indent": [
+    true
+   ],
+   "en": "J... Arma..."
+  },
+  {
+   "id": "EVENT047:1A78",
+   "indent": [
+    true
+   ],
+   "en": "We shall be together until the very end."
+  },
+  {
+   "id": "EVENT047:1AA3",
+   "indent": [
+    true
+   ],
+   "en": "With this, our purpose will be fulfilled."
+  },
+  {
+   "id": "EVENT047:1AE0",
+   "indent": [
+    true
+   ],
+   "en": "Mom..."
+  },
+  {
+   "id": "EVENT047:1B27",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No energy readings from the Z-Master!\nIts annihilation is confirmed...!",
+   "note": "review: proofread: 'the Z-Master' as everywhere else in the scene."
+  },
+  {
+   "id": "EVENT047:1B63",
+   "indent": [
+    true
+   ],
+   "en": "And the Braves...?!"
+  },
+  {
+   "id": "EVENT047:1C4A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...They're alive!\nOur Braves are alive and well!"
+  },
+  {
+   "id": "EVENT047:1C87",
+   "indent": [
+    true
+   ],
+   "en": "Guy..."
+  },
+  {
+   "id": "EVENT047:1CE1",
+   "indent": [
+    true
+   ],
+   "en": "Two powers... made one..."
+  },
+  {
+   "id": "EVENT047:1D0C",
+   "indent": [
+    true
+   ],
+   "en": "Gem Gil Gan Go Gufo..."
+  },
+  {
+   "id": "EVENT047:1D33",
+   "indent": [
+    true
+   ],
+   "en": "Wiiiiiii-taaa!"
+  },
+  {
+   "id": "EVENT047:1DEE",
+   "indent": [
+    true
+   ],
+   "en": "The universe has been saved from\nthe threat of Machine World Sublimation!"
+  },
+  {
+   "id": "EVENT047:1E28",
+   "indent": [
+    true
+   ],
+   "en": "Which leaves only......"
+  },
+  {
+   "id": "EVENT047:1EE3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The one enemy left is Dark Lord Bardot!\nEveryone, we're pressing right on!\n...Got it?!"
+  },
+  {
+   "id": "EVENT047:1F2F",
+   "indent": [
+    true
+   ],
+   "en": "Roger...!"
+  },
+  {
+   "id": "EVENT047:1F54",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Bardot!\nI swear I'll take you down...!"
+  },
+  {
+   "id": "EVENT047:203F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Then,\nthe real reason you all came to space is......"
+  },
+  {
+   "id": "EVENT047:208C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yes.\nIt's to defeat \"Dark Lord Bardot.\""
+  },
+  {
+   "id": "EVENT047:20C7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...The king of the demons.\nSo the time has finally come..."
+  },
+  {
+   "id": "EVENT047:2109",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Earth is... more or less back to normal.\n......But only on the surface."
+  },
+  {
+   "id": "EVENT047:214F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The worlds that lost their dimensional balance\nare still all jumbled up together on Earth...!"
+  },
+  {
+   "id": "EVENT047:218D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Melkia, Arst, Deloyer,\nand... Nouvelle Tokio!"
+  },
+  {
+   "id": "EVENT047:21BD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If Earth were completely back to normal,\ntheir worlds would have to be back\nin their own dimensions too, wouldn't they...!"
+  },
+  {
+   "id": "EVENT047:221E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "At this rate, space itself will come under strain,\nand not just Earth... there's a danger\nit could make this whole universe collapse."
+  },
+  {
+   "id": "EVENT047:2286",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It's back to normal on the surface,\nyet the dimensional balance is still upset...\nHmmm, a curious phenomenon indeed..."
+  },
+  {
+   "id": "EVENT047:22DE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...In a case like this,\nI can think of only one cause!"
+  },
+  {
+   "id": "EVENT047:2316",
+   "indent": [
+    true
+   ],
+   "en": "So what's this cause of yours...?"
+  },
+  {
+   "id": "EVENT047:233F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It means the one who upset the dimensional\nbalance is still here in this space."
+  },
+  {
+   "id": "EVENT047:23A7",
+   "indent": [
+    true
+   ],
+   "en": "The one who upset the dimensional balance...?"
+  },
+  {
+   "id": "EVENT047:23DE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Most likely,\nit's the \"Dark Sword\"...\nThe \"Soul Eater,\" without a doubt."
+  },
+  {
+   "id": "EVENT047:242E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......You mean the \"sword\" that, when the\nDemon Lair collapsed, flew off to join\n\"Dark Lord Bardot\"...?"
+  },
+  {
+   "id": "EVENT047:2490",
+   "indent": [
+    true
+   ],
+   "en": "Yes......"
+  },
+  {
+   "id": "EVENT047:252A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The \"Dark Sword\" and the \"Final Blade\"\naren't really swords with a physical form.\nCalling them \"swords\" is just a metaphor..."
+  },
+  {
+   "id": "EVENT047:258F",
+   "indent": [
+    true
+   ],
+   "en": "A metaphor...?"
+  },
+  {
+   "id": "EVENT047:2619",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Correct.\nTo describe the \"sword\" accurately,\nit would be something like \"power\"......"
+  },
+  {
+   "id": "EVENT047:2671",
+   "indent": [
+    true
+   ],
+   "en": "\"Power,\" huh... That's an abstract word."
+  },
+  {
+   "id": "EVENT047:26A7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Most likely, to pass it down as a legend,\nthey borrowed the image of a weapon: the \"sword\"...",
+   "note": "review: editorial: 'they used a weapon, the \"sword,\" as the image' garbled; Masaru's next line picks up 'image'."
+  },
+  {
+   "id": "EVENT047:26F8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "With a \"sword,\" even if the image shifts some,\nfolks can still picture it easy enough."
+  },
+  {
+   "id": "EVENT047:2741",
+   "indent": [
+    true
+   ],
+   "en": "People back then were really smart, huh..."
+  },
+  {
+   "id": "EVENT047:280A",
+   "indent": [
+    true
+   ],
+   "en": "If the word \"sword\" is just a metaphor......"
+  },
+  {
+   "id": "EVENT047:28B9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Then,\nthe \"Final Blade\" is......?"
+  },
+  {
+   "id": "EVENT047:28F9",
+   "indent": [
+    true
+   ],
+   "en": "......It's me."
+  },
+  {
+   "id": "EVENT047:2913",
+   "indent": [
+    true
+   ],
+   "en": "I am the \"Final Blade\" itself."
+  },
+  {
+   "id": "EVENT047:2A00",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We'll stay right here\nand get ready to intercept \"Dark Lord Bardot.\""
+  },
+  {
+   "id": "EVENT047:2A46",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Mm.\nWe can't let that fiend\nget any closer to Earth, after all."
+  },
+  {
+   "id": "EVENT047:2A97",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Of course!\nWe at GGG will back you all the way!"
+  },
+  {
+   "id": "EVENT047:2AD9",
+   "indent": [
+    true
+   ],
+   "en": "We're counting on you...!"
+  },
+  {
+   "id": "EVENT047:2B55",
+   "indent": [
+    true
+   ],
+   "en": "......So the \"sword\" has returned.",
+   "note": "review: proofread: lower-case 'sword' as in the preceding metaphor discussion (110-119)."
+  },
+  {
+   "id": "EVENT047:2F26",
+   "indent": [
+    true
+   ],
+   "en": "O my homeland... wait a little longer......"
+  },
+  {
+   "id": "EVENT047:2FC6",
+   "indent": [
+    true
+   ],
+   "en": "Kaidou......"
+  },
+  {
+   "id": "EVENT047:2FEE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Cheer up.\nThat's King J-Der we're talking about!\nNo way it'd go down that easily!"
+  },
+  {
+   "id": "EVENT047:303E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right!\nThat Soldat J guy\nwas Guy's rival, wasn't he...?"
+  },
+  {
+   "id": "EVENT047:308D",
+   "indent": [
+    true
+   ],
+   "en": "I'm sure they're okay!",
+   "note": "'they' = King J-Der/Soldat J and Kaidou (subject unstated; Yuta means the whole J-Ark crew)."
+  },
+  {
+   "id": "EVENT047:30B7",
+   "indent": [
+    true
+   ],
+   "en": "Yeah......"
+  },
+  {
+   "id": "EVENT047:30DD",
+   "indent": [
+    true
+   ],
+   "en": "Mamoru."
+  },
+  {
+   "id": "EVENT047:310E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A while back... when Exkaiser was going home\nto space, I asked,\n\"We'll meet again, right?\"...",
+   "note": "Exkaiser is gender: unknown; Kouta's rows avoid he/him by repeating the name."
+  },
+  {
+   "id": "EVENT047:3155",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And Exkaiser answered,\n\"That is a promise I cannot make.\""
+  },
+  {
+   "id": "EVENT047:319D",
+   "indent": [
+    true
+   ],
+   "en": "Exkaiser said something like that...?"
+  },
+  {
+   "id": "EVENT047:31CE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Yeah.\nBut then Exkaiser went on and said this."
+  },
+  {
+   "id": "EVENT047:31FF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "\"Wherever I am in the universe, I will watch\nover you. Please, never forget\nthat I am there in your heart\"......"
+  },
+  {
+   "id": "EVENT047:3253",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So I wasn't sad, even when\nwe couldn't see each other.\nWell... at first, I was a little lonely..."
+  },
+  {
+   "id": "EVENT047:3296",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Somewhere out in space, Exkaiser is fighting hard.\nNo matter what happens,\nExkaiser will never lose."
+  },
+  {
+   "id": "EVENT047:32E1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "And Exkaiser is in my heart.\nAs long as I don't forget Exkaiser,\nwe'll always be together..."
+  },
+  {
+   "id": "EVENT047:3345",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Exkaiser was inside you, Kouta.\nJust like Baan was inside me..."
+  },
+  {
+   "id": "EVENT047:3391",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And then Exkaiser came back.\n......A miracle happened."
+  },
+  {
+   "id": "EVENT047:33DB",
+   "indent": [
+    true
+   ],
+   "en": "Kouta..."
+  },
+  {
+   "id": "EVENT047:3402",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Inside you too, Mamoru,\nI'm sure... Kaidou is there.\nSo cheer up......"
+  },
+  {
+   "id": "EVENT047:3455",
+   "indent": [
+    true
+   ],
+   "en": "Thank you, Kouta."
+  }
+ ]
+}

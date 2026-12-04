@@ -1,0 +1,837 @@
+{
+ "file": "EVENT136.EVD",
+ "rows": [
+  {
+   "id": "EVENT136:006C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The robots our Shadow Army sent out\nto restore Japan to its rightful ways\nhave all been destroyed by Might Gaine,"
+  },
+  {
+   "id": "EVENT136:00C3",
+   "indent": [
+    true
+   ],
+   "en": "and not a single one is left."
+  },
+  {
+   "id": "EVENT136:00EB",
+   "indent": [
+    true
+   ],
+   "en": "......Hmph!"
+  },
+  {
+   "id": "EVENT136:010B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...What's more,\never since the great quake hit Nouvelle Tokio,\nvisitors here at \"Oedo Land\" have been dwindling."
+  },
+  {
+   "id": "EVENT136:015C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......No, it's worse!\nIt's next to zero, and our finances are in ruin."
+  },
+  {
+   "id": "EVENT136:0198",
+   "indent": [
+    true
+   ],
+   "en": "......Mmgh!"
+  },
+  {
+   "id": "EVENT136:01B9",
+   "indent": [
+    true
+   ],
+   "en": "At this rate, our very survival is at stake...!"
+  },
+  {
+   "id": "EVENT136:01F3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Hmph!\nBaaah! I, Shogun Mifune, still have\nwhat it takes to make the whole world gasp!"
+  },
+  {
+   "id": "EVENT136:0243",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now that it's come to this, it seems\nour only move is to put THAT plan into action."
+  },
+  {
+   "id": "EVENT136:0286",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......I call it...\n\"Operation Back-from-the-Dead\nGame-Turning Grand Slam Homer\"!"
+  },
+  {
+   "id": "EVENT136:02CE",
+   "indent": [
+    true
+   ],
+   "en": "Ooh!"
+  },
+  {
+   "id": "EVENT136:02E9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Listen well...!\nFrom now on, use every means possible\nto bring customers into \"Oedo Land\"!"
+  },
+  {
+   "id": "EVENT136:0342",
+   "indent": [
+    true
+   ],
+   "en": "Gather 'em, gather 'em, gaaather 'em all~!"
+  },
+  {
+   "id": "EVENT136:0370",
+   "indent": [
+    true
+   ],
+   "en": "Yes, sire!"
+  },
+  {
+   "id": "EVENT136:039B",
+   "indent": [
+    true
+   ],
+   "en": "A man silently... goes for broke!"
+  },
+  {
+   "id": "EVENT136:0435",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Come on, Hana!\nDon't be shy, eat as much as you like!\nAfter all, every bit of this is freeee!"
+  },
+  {
+   "id": "EVENT136:0493",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...B-but...\nCan I really eat this much......?"
+  },
+  {
+   "id": "EVENT136:04C6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No proooblem!\nThis much is a piece of cake...!"
+  },
+  {
+   "id": "EVENT136:0559",
+   "indent": [
+    true
+   ],
+   "en": "Wait up, Big Bro Katoriii!"
+  },
+  {
+   "id": "EVENT136:063E",
+   "indent": [
+    true
+   ],
+   "en": "To think \"Oedo Land\" exists in this world..."
+  },
+  {
+   "id": "EVENT136:067B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Even so, free admission plus\nall-you-can-eat and all-you-can-drink these days?\nThat's unbelievably generous service."
+  },
+  {
+   "id": "EVENT136:06DE",
+   "indent": [
+    true
+   ],
+   "en": "I wonder if they can even turn a profit...?"
+  },
+  {
+   "id": "EVENT136:0714",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I bet it's a present from\nthe most important person here!"
+  },
+  {
+   "id": "EVENT136:0758",
+   "indent": [
+    true
+   ],
+   "en": "What a generous owner they must be."
+  },
+  {
+   "id": "EVENT136:078B",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(......Huh?\n\"Oedo Land\"... isn't that......)"
+  },
+  {
+   "id": "EVENT136:0825",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Heh heh~!\nCheck it out, a ninja's autograph!"
+  },
+  {
+   "id": "EVENT136:086E",
+   "indent": [
+    true
+   ],
+   "en": "An autograph...?"
+  },
+  {
+   "id": "EVENT136:0895",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yes!\nI got it over there just a minute ago."
+  },
+  {
+   "id": "EVENT136:08CC",
+   "indent": [
+    true
+   ],
+   "en": "You got an autograph too, Katori...?"
+  },
+  {
+   "id": "EVENT136:08FF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yep.\nBig Bro Katori's gone and convinced himself\nthey're real ninjas!"
+  },
+  {
+   "id": "EVENT136:0954",
+   "indent": [
+    true
+   ],
+   "en": "Wow, I'm really touched...!",
+   "note": "[unified with EVENT109:110A]"
+  },
+  {
+   "id": "EVENT136:09A9",
+   "indent": [
+    true
+   ],
+   "en": "An earthquake?!"
+  },
+  {
+   "id": "EVENT136:09D1",
+   "indent": [
+    true
+   ],
+   "en": "I'm not scared... I'm not scared..."
+  },
+  {
+   "id": "EVENT136:0ABC",
+   "indent": [
+    true
+   ],
+   "en": "Maito...!"
+  },
+  {
+   "id": "EVENT136:0AED",
+   "indent": [
+    true
+   ],
+   "en": "What on earth is this?!"
+  },
+  {
+   "id": "EVENT136:0F25",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hmph!\nEveryone, liiisten up, and listen well!"
+  },
+  {
+   "id": "EVENT136:101C",
+   "indent": [
+    true
+   ],
+   "en": "That's Shogun Mifune!"
+  },
+  {
+   "id": "EVENT136:1096",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I aaam\nShogun Mifune, who shall lead Japan aright!"
+  },
+  {
+   "id": "EVENT136:10D0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "As of this very moment, everything\nwithin a 3 km radius of \"Oedo Land\"\nis my territory, an independent nation!"
+  },
+  {
+   "id": "EVENT136:1129",
+   "indent": [
+    true
+   ],
+   "en": "You are all its first and most honored citizens!"
+  },
+  {
+   "id": "EVENT136:1157",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Don't even think about escaping.\nAnyone who flees will be executed on the spot!\nNwahahahahaha...!"
+  },
+  {
+   "id": "EVENT136:129C",
+   "indent": [
+    true
+   ],
+   "en": "Independeeent...?!"
+  },
+  {
+   "id": "EVENT136:12C6",
+   "indent": [
+    true
+   ],
+   "en": "That's crazy...!"
+  },
+  {
+   "id": "EVENT136:12EF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......But what is\nShogun Mifune doing here?!"
+  },
+  {
+   "id": "EVENT136:1350",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's it...!\n\"Oedo Land\" was\nShogun Mifune's hideout!"
+  },
+  {
+   "id": "EVENT136:13A3",
+   "indent": [
+    true
+   ],
+   "en": "Whaaat? No way...!"
+  },
+  {
+   "id": "EVENT136:13D0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This was aaall a setup!\nHe lured in guests with over-the-top service\njust to force them to become his citizens!"
+  },
+  {
+   "id": "EVENT136:1432",
+   "indent": [
+    true
+   ],
+   "en": "I won't let him get away with this!"
+  },
+  {
+   "id": "EVENT136:1466",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Move out, Brave Express team!\nDestination: \"Oedo Land\"!",
+   "note": "review: proofread: vocative after the command joined with a comma instead of a split exclamation."
+  },
+  {
+   "id": "EVENT136:14A1",
+   "indent": [
+    true
+   ],
+   "en": "Roger!"
+  },
+  {
+   "id": "EVENT136:14ED",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Nwahhahhahhahhahha...!\nNow Japan can rest easy!"
+  },
+  {
+   "id": "EVENT136:1599",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Terrible news, sire!\nJust now, people began fleeing the country\nen masse from the castle town!"
+  },
+  {
+   "id": "EVENT136:15DC",
+   "indent": [
+    true
+   ],
+   "en": "...F-fleeing the country, you say?!"
+  },
+  {
+   "id": "EVENT136:1605",
+   "indent": [
+    true
+   ],
+   "en": "Someone appears to be leading them!"
+  },
+  {
+   "id": "EVENT136:163B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Graaah!\nWretches who defy me are unforgivable...!\nI shall punish them personally!"
+  },
+  {
+   "id": "EVENT136:1688",
+   "indent": [
+    true
+   ],
+   "en": "Yes, sire...!"
+  },
+  {
+   "id": "EVENT136:1747",
+   "indent": [
+    true
+   ],
+   "en": "Long-Long?!"
+  },
+  {
+   "id": "EVENT136:176C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Okaaay!\nWe can get outside this way!"
+  },
+  {
+   "id": "EVENT136:17AC",
+   "indent": [
+    true
+   ],
+   "en": "Come on, hurry to somewhere safe...!"
+  },
+  {
+   "id": "EVENT136:17D7",
+   "indent": [
+    true
+   ],
+   "en": "Thank you!"
+  },
+  {
+   "id": "EVENT136:17F9",
+   "indent": [
+    true
+   ],
+   "en": "Okay, let's go, Hana!"
+  },
+  {
+   "id": "EVENT136:182D",
+   "indent": [
+    true
+   ],
+   "en": "O-okay..."
+  },
+  {
+   "id": "EVENT136:1854",
+   "indent": [
+    true
+   ],
+   "en": "This way...!"
+  },
+  {
+   "id": "EVENT136:18E0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yuta here!\nEveryone over here got evacuated safely!"
+  },
+  {
+   "id": "EVENT136:1922",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Roger...!\nYuta, Manabu, you two get to safety too, quick!"
+  },
+  {
+   "id": "EVENT136:195E",
+   "indent": [
+    true
+   ],
+   "en": "Roger!"
+  },
+  {
+   "id": "EVENT136:19E1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "OK!\nThere's nobody left back here!"
+  },
+  {
+   "id": "EVENT136:1A3E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hmph! So it's you lot...!\nThe vile villains stirring up the world\nand leading the people astray!"
+  },
+  {
+   "id": "EVENT136:1AAC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What of it?!\nI will never accept a nation like this!\nNever!"
+  },
+  {
+   "id": "EVENT136:1AFA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Silence, silence, siiilence!\nRun your mouth while you still can!"
+  },
+  {
+   "id": "EVENT136:1B30",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'll teach you what happens\nto those who defy\nShogun Mifune!"
+  },
+  {
+   "id": "EVENT136:1B91",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You're the one who'll be taught a lesson,\nShogun Mifune!"
+  },
+  {
+   "id": "EVENT136:1BD2",
+   "indent": [
+    true
+   ],
+   "en": "Whaaat...?!"
+  },
+  {
+   "id": "EVENT136:1C00",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Shogun Mifune!\nIn the name of the Brave Express team,\nI won't let you get away with any more of this!"
+  },
+  {
+   "id": "EVENT136:1C5F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So YOU were the Brave Express team!\nCurse you, you impudent puuup~~!"
+  },
+  {
+   "id": "EVENT136:1CA9",
+   "indent": [
+    true
+   ],
+   "en": "Come on!"
+  },
+  {
+   "id": "EVENT136:1CCF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Hmph!\nDo you really think you can beat\nthe great Shogun Mifune?!"
+  },
+  {
+   "id": "EVENT136:1D37",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Lord Mifune!\nPreparations are complete...!"
+  },
+  {
+   "id": "EVENT136:1D72",
+   "indent": [
+    true
+   ],
+   "en": "......Good."
+  },
+  {
+   "id": "EVENT136:1EA6",
+   "indent": [
+    true
+   ],
+   "en": "......So he ran!"
+  },
+  {
+   "id": "EVENT136:1EF5",
+   "indent": [
+    true
+   ],
+   "en": "Wh-what...?!"
+  },
+  {
+   "id": "EVENT136:1F4F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Funuhahahahahahaha...!\nBehold...!\nThis is the Shogun Robo!"
+  },
+  {
+   "id": "EVENT136:1F89",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Saving it for the very last moment,\nI kept it hidden away in secret!"
+  },
+  {
+   "id": "EVENT136:2019",
+   "indent": [
+    true
+   ],
+   "en": "Time to strike back, Gaine...!",
+   "note": "Maito talking to Gaine over the radio; Gaine's Voice answers in the next row."
+  },
+  {
+   "id": "EVENT136:203D",
+   "indent": [
+    true
+   ],
+   "en": "Roger! I'm all set on this end!"
+  },
+  {
+   "id": "EVENT136:207A",
+   "indent": [
+    true
+   ],
+   "en": "Come on, Kenta, you get outside too, quick...!"
+  },
+  {
+   "id": "EVENT136:20AC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I know, I know!\nThe rest is up to you, Big Bro Katori!"
+  },
+  {
+   "id": "EVENT136:210B",
+   "indent": [
+    true
+   ],
+   "en": "Let's go, Shunpei...!"
+  },
+  {
+   "id": "EVENT136:213D",
+   "indent": [
+    true
+   ],
+   "en": "Right!"
+  },
+  {
+   "id": "EVENT136:2215",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Might Gaine!\nThis time, I won't let you leave here alive!"
+  },
+  {
+   "id": "EVENT136:224D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's my line!\nShogun Mifune!\nToday, I'm not letting you get away with it!"
+  },
+  {
+   "id": "EVENT136:230A",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, everyone......",
+   "note": "Maito's defeat quote (battle branch); 2356 is an identical repeat, kept word for word. Shunpei's 'Maito...!' replies (232F/237B) likewise identical."
+  },
+  {
+   "id": "EVENT136:232F",
+   "indent": [
+    true
+   ],
+   "en": "Maito...!"
+  },
+  {
+   "id": "EVENT136:2356",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, everyone......"
+  },
+  {
+   "id": "EVENT136:237B",
+   "indent": [
+    true
+   ],
+   "en": "Maito...!"
+  },
+  {
+   "id": "EVENT136:23A1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I-impossiiible...!\nNot the great Shogun Mifune......!",
+   "note": "＃ after the trailing ellipsis rendered as '!' per convention; second line is Mifune's unfinished 'This Shogun Mifune...' rendered as 'Not the great Shogun Mifune......!'. | review: proofread: stutter capitalization (I-impossible)."
+  },
+  {
+   "id": "EVENT136:2485",
+   "indent": [
+    true
+   ],
+   "en": "We did it!"
+  },
+  {
+   "id": "EVENT136:24AB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You actually beat Shogun Mifune...\nThat's amazing, everyone!"
+  },
+  {
+   "id": "EVENT136:24F0",
+   "indent": [
+    true
+   ],
+   "en": "Evil never prospers in this world... right?"
+  },
+  {
+   "id": "EVENT136:252A",
+   "indent": [
+    true
+   ],
+   "en": "Yeah!"
+  },
+  {
+   "id": "EVENT136:254F",
+   "indent": [
+    true
+   ],
+   "en": "You got it!"
+  },
+  {
+   "id": "EVENT136:2576",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "After this, I doubt Shogun Mifune\nwill ever do anything evil again...",
+   "note": "Maito's line; trailing ... kept."
+  },
+  {
+   "id": "EVENT136:25C0",
+   "indent": [
+    true
+   ],
+   "en": "Yeah."
+  },
+  {
+   "id": "EVENT136:25F4",
+   "indent": [
+    true
+   ],
+   "en": "Good work, everyone!"
+  },
+  {
+   "id": "EVENT136:260F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "They say we're heading out soon!\nHurry on back~!"
+  },
+  {
+   "id": "EVENT136:2653",
+   "indent": [
+    true
+   ],
+   "en": "Roger...!"
+  },
+  {
+   "id": "EVENT136:2734",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Cu-curse you!\nThat blasted Might Gaine......!\nI'll have my revenge for this, I swear it!"
+  },
+  {
+   "id": "EVENT136:2775",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Might Gaine!\nJust you waaait~~~!"
+  }
+ ]
+}

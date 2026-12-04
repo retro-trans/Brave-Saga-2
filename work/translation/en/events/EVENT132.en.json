@@ -1,0 +1,688 @@
+{
+ "file": "EVENT132.EVD",
+ "rows": [
+  {
+   "id": "EVENT132:00C6",
+   "indent": [
+    true
+   ],
+   "en": "Commander, what's the plan?"
+  },
+  {
+   "id": "EVENT132:00F4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Right, let me explain.\nThe Primevals all emerge from ES Windows\nopened in Earth's satellite orbit."
+  },
+  {
+   "id": "EVENT132:0153",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whenever one of these opens,\nit creates a powerful gravity field anomaly."
+  },
+  {
+   "id": "EVENT132:0188",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We've confirmed that pattern twice before,\nbut this time we've finally managed\nto spot the warning signs beforehand."
+  },
+  {
+   "id": "EVENT132:01E2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Until now they've always beaten us to the punch,\nbut this time it ain't gonna go that way."
+  },
+  {
+   "id": "EVENT132:022F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This time, the moment the ES Window opens,\nthe GGG Brave Robo Corps will launch\nan all-out attack."
+  },
+  {
+   "id": "EVENT132:0281",
+   "indent": [
+    true
+   ],
+   "en": "We've asked the VARS team to help us, too."
+  },
+  {
+   "id": "EVENT132:02BD",
+   "indent": [
+    true
+   ],
+   "en": "What's the operation's timetable?"
+  },
+  {
+   "id": "EVENT132:02EF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "According to our observations, the ES Window\nwon't be fully open for another 735 minutes\nor so."
+  },
+  {
+   "id": "EVENT132:0339",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hm.\nThen the Ark should arrive in plenty of time."
+  },
+  {
+   "id": "EVENT132:0393",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "OH, NO!\nThe ES Window's gravity field change rate\nis rising sharply!",
+   "note": "Swan's English exclamation kept in caps as in the source; no desu accent per convention."
+  },
+  {
+   "id": "EVENT132:03E0",
+   "indent": [
+    true
+   ],
+   "en": "What did you say?"
+  },
+  {
+   "id": "EVENT132:03FC",
+   "indent": [
+    true
+   ],
+   "en": "Damn it, the enemy's fast too!"
+  },
+  {
+   "id": "EVENT132:04AC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What's this?!\nA massive gravity field anomaly\non the orbital plane?!"
+  },
+  {
+   "id": "EVENT132:04EE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's started?!\nThat's at least half a day ahead of schedule!"
+  },
+  {
+   "id": "EVENT132:051D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Mm...\nThe enemy attacked sooner than we predicted."
+  },
+  {
+   "id": "EVENT132:055C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We took too long getting ready.\nAt this rate, we won't make it in time...!"
+  },
+  {
+   "id": "EVENT132:077D",
+   "indent": [
+    true
+   ],
+   "en": "Can't we go any faster?"
+  },
+  {
+   "id": "EVENT132:07A9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Don't ask the impossible!\nThe atmospheric exit sequence\nis sooo delicate!"
+  },
+  {
+   "id": "EVENT132:07F8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If we panic and change our course or speed,\nworst case, we'll end up an artificial\nsatellite ourselves."
+  },
+  {
+   "id": "EVENT132:0848",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No way!\nSo all we can do is sit and watch?!"
+  },
+  {
+   "id": "EVENT132:0871",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Calm yourselves!\nOur interception preparations\nare already complete!"
+  },
+  {
+   "id": "EVENT132:08A7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Right!\nAs of now, all GGG personnel\nwill go to Level One battle stations!"
+  },
+  {
+   "id": "EVENT132:08E5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't worry, Shunpei.\nWe've got courage!"
+  },
+  {
+   "id": "EVENT132:091A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shunpei...\nLet's trust everyone at GGG for now."
+  },
+  {
+   "id": "EVENT132:0957",
+   "indent": [
+    true
+   ],
+   "en": "R-right..."
+  },
+  {
+   "id": "EVENT132:098B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We're breaking through the ionosphere.\nI'm cutting communications for a while."
+  },
+  {
+   "id": "EVENT132:09F9",
+   "indent": [
+    true
+   ],
+   "en": "ES Window deflection rate, 100 percent!"
+  },
+  {
+   "id": "EVENT132:0A27",
+   "indent": [
+    true
+   ],
+   "en": "Enemy emerging!",
+   "note": "review: editorial: operator report; 'The enemy is appearing' was stiff"
+  },
+  {
+   "id": "EVENT132:0B3B",
+   "indent": [
+    true
+   ],
+   "en": "Aah!"
+  },
+  {
+   "id": "EVENT132:0B54",
+   "indent": [
+    true
+   ],
+   "en": "That form again!"
+  },
+  {
+   "id": "EVENT132:0B74",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's probably the form they use\nfor interstellar travel.\nIf we're going to strike, now's our chance!",
+   "note": "review: editorial: line breaks split the sentences mid-phrase"
+  },
+  {
+   "id": "EVENT132:0D88",
+   "indent": [
+    true
+   ],
+   "en": "Guyyy!"
+  },
+  {
+   "id": "EVENT132:0DA2",
+   "indent": [
+    true
+   ],
+   "en": "...Damn it all!"
+  },
+  {
+   "id": "EVENT132:0DC2",
+   "indent": [
+    true
+   ],
+   "en": "The operation... has failed?!"
+  },
+  {
+   "id": "EVENT132:0DFB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Cain's Legacy, eliminated.\nMachine World Sublimation, commencing."
+  },
+  {
+   "id": "EVENT132:11CE",
+   "indent": [
+    true
+   ],
+   "en": "Great work, everyone!",
+   "note": "GaoGaiGar (Guy) thanking the team after the first wave."
+  },
+  {
+   "id": "EVENT132:1297",
+   "indent": [
+    true
+   ],
+   "en": "First enemy wave confirmed broken down!"
+  },
+  {
+   "id": "EVENT132:12CB",
+   "indent": [
+    true
+   ],
+   "en": "Did we get them?!"
+  },
+  {
+   "id": "EVENT132:12F1",
+   "indent": [
+    true
+   ],
+   "en": "Not yet! The second wave is coming!"
+  },
+  {
+   "id": "EVENT132:1326",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Blast it!\nIsn't there any unit that can go out\nand back them up?!",
+   "note": "Hyuuma asks whether any unit can sortie in support; 'them' = the units already fighting."
+  },
+  {
+   "id": "EVENT132:1365",
+   "indent": [
+    true
+   ],
+   "en": "What's this...?!"
+  },
+  {
+   "id": "EVENT132:137D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "An unidentified giant object is closing fast!\nPutting it on the main screen...!"
+  },
+  {
+   "id": "EVENT132:13E7",
+   "indent": [
+    true
+   ],
+   "en": "A white battleship!"
+  },
+  {
+   "id": "EVENT132:1412",
+   "indent": [
+    true
+   ],
+   "en": "That's...!"
+  },
+  {
+   "id": "EVENT132:142D",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "It's been a long time, Cyborg Guy!",
+   "note": "??? is J-Der (Pizza/Soldat J), revealed two rows later."
+  },
+  {
+   "id": "EVENT132:1454",
+   "indent": [
+    true
+   ],
+   "en": "That voice...!"
+  },
+  {
+   "id": "EVENT132:1471",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "Heh heh heh heh heh...!"
+  },
+  {
+   "id": "EVENT132:1494",
+   "indent": [
+    true
+   ],
+   "en": "You're Pizza, of the Four Machine Kings!"
+  },
+  {
+   "id": "EVENT132:1666",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What I am now is J-Der, one with Soldat J!\nI have cast away the name Pizza."
+  },
+  {
+   "id": "EVENT132:16AB",
+   "indent": [
+    true
+   ],
+   "en": "What?!"
+  },
+  {
+   "id": "EVENT132:16C9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "J-Ark, confirmed alive.\nSubsequent actions, unpredictable..."
+  },
+  {
+   "id": "EVENT132:1704",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Contact made with the cyborg body.\n\"G\" and \"J\"...\n\"Green\" and \"Red\"...",
+   "note": "Pagliaccio's analytic fragments; G/J and Green/Red left implicit as in the source."
+  },
+  {
+   "id": "EVENT132:18BF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Curse them...!\nMy chance to settle the score\nfrom my homeworld...!"
+  },
+  {
+   "id": "EVENT132:18F2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "J! Fall back for now.\nThere'll be another chance!"
+  },
+  {
+   "id": "EVENT132:1928",
+   "indent": [
+    true
+   ],
+   "en": "Kh! I have no choice, then..."
+  },
+  {
+   "id": "EVENT132:194A",
+   "indent": [
+    true
+   ],
+   "en": "Withdrawing from the battle line for now.",
+   "note": "Tomoro's katakana robotic speech -> plain formal English, as in earlier Tomoro rows."
+  },
+  {
+   "id": "EVENT132:197A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Curse them...!\nMy chance to settle the score\nfrom my homeworld...!",
+   "note": "review: accuracy: same as 18BF (repeated branch line)"
+  },
+  {
+   "id": "EVENT132:19B0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "J! Fall back for now.\nThere'll be another chance!"
+  },
+  {
+   "id": "EVENT132:19E6",
+   "indent": [
+    true
+   ],
+   "en": "Kh! I have no choice, then..."
+  },
+  {
+   "id": "EVENT132:1A0B",
+   "indent": [
+    true
+   ],
+   "en": "Withdrawing from the battle line for now."
+  },
+  {
+   "id": "EVENT132:1A3F",
+   "indent": [
+    true
+   ],
+   "en": "Guyyy!"
+  },
+  {
+   "id": "EVENT132:1A59",
+   "indent": [
+    true
+   ],
+   "en": "...Damn it all!"
+  },
+  {
+   "id": "EVENT132:1A7A",
+   "indent": [
+    true
+   ],
+   "en": "The operation... has failed?!"
+  },
+  {
+   "id": "EVENT132:1AA1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Kh...\nCyborg Guy...\nDid I overestimate him?!"
+  },
+  {
+   "id": "EVENT132:1AD8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "There are too many.\nOn our own, no matter how much we attack,\nsome of them will get away."
+  },
+  {
+   "id": "EVENT132:1B1F",
+   "indent": [
+    true
+   ],
+   "en": "Stopping their atmospheric entry is impossible."
+  },
+  {
+   "id": "EVENT132:1B50",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The Earth...!\nMom!"
+  },
+  {
+   "id": "EVENT132:1B8C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Cain's Legacy and the calamity Abel left behind,\neliminated.\nMachine World Sublimation, commencing.",
+   "note": "Matches earlier pairing: Cain's Legacy / 'the calamity Abel left behind' (EVENT031:33CC)."
+  },
+  {
+   "id": "EVENT132:1F6E",
+   "indent": [
+    true
+   ],
+   "en": "OH! GREAT!"
+  },
+  {
+   "id": "EVENT132:1F8F",
+   "indent": [
+    true
+   ],
+   "en": "All enemy units confirmed broken down!"
+  },
+  {
+   "id": "EVENT132:1FBB",
+   "indent": [
+    true
+   ],
+   "en": "We did it!"
+  },
+  {
+   "id": "EVENT132:1FD9",
+   "indent": [
+    true
+   ],
+   "en": "Thank goodness!"
+  },
+  {
+   "id": "EVENT132:1FF4",
+   "indent": [
+    true
+   ],
+   "en": "The operation's a success!"
+  },
+  {
+   "id": "EVENT132:2016",
+   "indent": [
+    true
+   ],
+   "en": "A victory... for humanity!"
+  },
+  {
+   "id": "EVENT132:2048",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We will settle this someday!\n...Farewell, Guy!"
+  },
+  {
+   "id": "EVENT132:207C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Pizza... no, Soldat J!\nSo he really isn't like the 31 Primevals..."
+  },
+  {
+   "id": "EVENT132:2188",
+   "indent": [
+    true
+   ],
+   "en": "What...?!"
+  },
+  {
+   "id": "EVENT132:21A6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's the cores!\nThe enemy cores are still intact...!"
+  },
+  {
+   "id": "EVENT132:22B0",
+   "indent": [
+    true
+   ],
+   "en": "Remaining: 28..."
+  },
+  {
+   "id": "EVENT132:2372",
+   "indent": [
+    true
+   ],
+   "en": "Twenty-eight in all, eh...",
+   "note": "[unified with EVENT113:02B4]"
+  },
+  {
+   "id": "EVENT132:23B1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Counting the three already destroyed,\nthat makes thirty-one...!",
+   "note": "[unified with EVENT113:02D9]"
+  },
+  {
+   "id": "EVENT132:23EB",
+   "indent": [
+    true
+   ],
+   "en": "...No doubt about it, then."
+  },
+  {
+   "id": "EVENT132:2411",
+   "indent": [
+    true
+   ],
+   "en": "The 31 Machine Primevals..."
+  },
+  {
+   "id": "EVENT132:2443",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Their landing points... just like with EI-01,\nwe couldn't track them all the way...",
+   "note": "[unified with EVENT113:036B]"
+  },
+  {
+   "id": "EVENT132:2484",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "They were smashed down to their cores.\nThey shouldn't be able to regenerate that easily.",
+   "note": "[unified with EVENT113:03AC]"
+  },
+  {
+   "id": "EVENT132:24C8",
+   "indent": [
+    true
+   ],
+   "en": "Let's hope so...",
+   "note": "[unified with EVENT113:03F0]"
+  },
+  {
+   "id": "EVENT132:24F4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "At the very least...\nwe've escaped Earth's immediate destruction."
+  }
+ ]
+}

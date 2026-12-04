@@ -1,0 +1,764 @@
+{
+ "file": "EVENT139.EVD",
+ "rows": [
+  {
+   "id": "EVENT139:00C6",
+   "indent": [
+    true
+   ],
+   "en": "Emergency alert?!"
+  },
+  {
+   "id": "EVENT139:00E4",
+   "indent": [
+    true
+   ],
+   "en": "What happened?!"
+  },
+  {
+   "id": "EVENT139:0111",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "According to a report from a civilian,\nan unidentified giant robot has appeared."
+  },
+  {
+   "id": "EVENT139:015C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Location: near Onioshidashi, Mt. Asama.\nNumber of targets: two to four!"
+  },
+  {
+   "id": "EVENT139:01A2",
+   "indent": [
+    true
+   ],
+   "en": "The ruins of the castle of that monster,\nBrea or whatever it was called...!"
+  },
+  {
+   "id": "EVENT139:01D7",
+   "indent": [
+    true
+   ],
+   "en": "Mobile Unit, emergency launch!"
+  },
+  {
+   "id": "EVENT139:0201",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Roger!\nGuy, move out!"
+  },
+  {
+   "id": "EVENT139:0223",
+   "indent": [
+    true
+   ],
+   "en": "OK, Mikoto!"
+  },
+  {
+   "id": "EVENT139:025A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Um...\nCommander, what about me?"
+  },
+  {
+   "id": "EVENT139:028B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You're staying behind.\nDoesn't look like this involves the Zonders.\nRight?"
+  },
+  {
+   "id": "EVENT139:02D6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Right, I don't sense anything.\nBut..."
+  },
+  {
+   "id": "EVENT139:0306",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I know you're worried about Guy and the others,\nbut sometimes, holding steady and staying put\nis an important quality for a GGG member too."
+  },
+  {
+   "id": "EVENT139:0371",
+   "indent": [
+    true
+   ],
+   "en": "Y-yes, sir!"
+  },
+  {
+   "id": "EVENT139:03BF",
+   "indent": [
+    true
+   ],
+   "en": "Hey, is there really treasure out here?!"
+  },
+  {
+   "id": "EVENT139:0401",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Shut up!\nWord is there was a huge jewel buried\nin one of the rocks around here!"
+  },
+  {
+   "id": "EVENT139:0443",
+   "indent": [
+    true
+   ],
+   "en": "Just shut up and look!"
+  },
+  {
+   "id": "EVENT139:0478",
+   "indent": [
+    true
+   ],
+   "en": "Tch!"
+  },
+  {
+   "id": "EVENT139:0492",
+   "speaker": "？？？",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I heard a monster shows up at the railway gun\nwreck, so I came to look, and... who are these guys?!\nTalk about poor luck!"
+  },
+  {
+   "id": "EVENT139:04FB",
+   "indent": [
+    true
+   ],
+   "en": "M... Monster?!"
+  },
+  {
+   "id": "EVENT139:052C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Poor luck, you say?!\nWho the hell said that? Come on out!"
+  },
+  {
+   "id": "EVENT139:059D",
+   "indent": [
+    true
+   ],
+   "en": "What?!"
+  },
+  {
+   "id": "EVENT139:05B8",
+   "speaker": "？？？",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I've got no time to waste on petty thieves!\nBesides, why would I just stroll out there,\nyou big lug!"
+  },
+  {
+   "id": "EVENT139:0612",
+   "indent": [
+    true
+   ],
+   "en": "Why you!"
+  },
+  {
+   "id": "EVENT139:068E",
+   "indent": [
+    true
+   ],
+   "en": "Wh-who're you calling a monster?!"
+  },
+  {
+   "id": "EVENT139:06DC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Calling the Space Pirate Geisters\npetty thieves? That's some greeting!"
+  },
+  {
+   "id": "EVENT139:0746",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Big lug?!\nSo what if I'm big?!"
+  },
+  {
+   "id": "EVENT139:079C",
+   "indent": [
+    true
+   ],
+   "en": "I ain't poor~!!"
+  },
+  {
+   "id": "EVENT139:07D2",
+   "indent": [
+    true
+   ],
+   "en": "Equip!"
+  },
+  {
+   "id": "EVENT139:0812",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh well, guess there's no choice.\nWhite one! Black one! You're up!"
+  },
+  {
+   "id": "EVENT139:0868",
+   "indent": [
+    true
+   ],
+   "en": "Got it, Big Sis Renais!"
+  },
+  {
+   "id": "EVENT139:08A7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yes, Renais!\nBut please call me \"AnRyu,\" okay?"
+  },
+  {
+   "id": "EVENT139:097D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Readings at the site have increased.\nSeven now!"
+  },
+  {
+   "id": "EVENT139:09CB",
+   "indent": [
+    true
+   ],
+   "en": "Wh-what's this...?!"
+  },
+  {
+   "id": "EVENT139:09F5",
+   "indent": [
+    true
+   ],
+   "en": "GS-Ride readings detected from three of them!"
+  },
+  {
+   "id": "EVENT139:0A29",
+   "indent": [
+    true
+   ],
+   "en": "What?!"
+  },
+  {
+   "id": "EVENT139:0A46",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And two of those three appear to be\nthe same type as HyoRyu and EnRyu!"
+  },
+  {
+   "id": "EVENT139:0A7F",
+   "indent": [
+    true
+   ],
+   "en": "Aren't those just Guy and the others?"
+  },
+  {
+   "id": "EVENT139:0AAE",
+   "indent": [
+    true
+   ],
+   "en": "Put the satellite feed on screen!"
+  },
+  {
+   "id": "EVENT139:0B8C",
+   "indent": [
+    true
+   ],
+   "en": "Whoa-haaa!"
+  },
+  {
+   "id": "EVENT139:0BA7",
+   "indent": [
+    true
+   ],
+   "en": "Wh... What the hell are these guys?!"
+  },
+  {
+   "id": "EVENT139:0BCF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Renais...!\nAnd the French Brave Robos too!"
+  },
+  {
+   "id": "EVENT139:0C00",
+   "indent": [
+    true
+   ],
+   "en": "Three minutes until the Mobile Unit arrives!"
+  },
+  {
+   "id": "EVENT139:0CE6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You two!\nLet's wrap this up fast!"
+  },
+  {
+   "id": "EVENT139:0DC5",
+   "indent": [
+    true
+   ],
+   "en": "My... own... inexperience...",
+   "note": "Defeat lines 0DC5-0E3D (Renais/KouRyu/AnRyu) kept short."
+  },
+  {
+   "id": "EVENT139:0DF5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Big Sis Renais,\nI'm sorry... for making you worry so much."
+  },
+  {
+   "id": "EVENT139:0E3D",
+   "indent": [
+    true
+   ],
+   "en": "Renais... I'm sorry..."
+  },
+  {
+   "id": "EVENT139:0EAA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "C... Captain!\nWhat in the world are those?!"
+  },
+  {
+   "id": "EVENT139:0EDD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Robots of the same type as us.\nOur brothers... no, perhaps I should say sisters."
+  },
+  {
+   "id": "EVENT139:0F1A",
+   "indent": [
+    true
+   ],
+   "en": "Is this really the time for calm analysis?!"
+  },
+  {
+   "id": "EVENT139:0F44",
+   "indent": [
+    true
+   ],
+   "en": "You're... Renais! Renais, isn't it?!"
+  },
+  {
+   "id": "EVENT139:0F6C",
+   "indent": [
+    true
+   ],
+   "en": "Long time no see, Mr. Full Cyborg."
+  },
+  {
+   "id": "EVENT139:0FA4",
+   "indent": [
+    true
+   ],
+   "en": "Gwah! This is as far as I go!"
+  },
+  {
+   "id": "EVENT139:0FCF",
+   "indent": [
+    true
+   ],
+   "en": "You... Don't you forget this!"
+  },
+  {
+   "id": "EVENT139:0FFB",
+   "indent": [
+    true
+   ],
+   "en": "I said I ain't poor~!"
+  },
+  {
+   "id": "EVENT139:102C",
+   "indent": [
+    true
+   ],
+   "en": "Damn you... You'll pay for this!"
+  },
+  {
+   "id": "EVENT139:1103",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "She's an agent of \"Chasseur.\"\nShe's Dr. Liger's daughter, which also makes her\nGuy's cousin."
+  },
+  {
+   "id": "EVENT139:114E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "\"Chasseur\"...\nThe anti-special-crime organization\nthe French government formed in secret, right?"
+  },
+  {
+   "id": "EVENT139:11AC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "She was tracking an agent of a criminal group\nwhen that Bardot invasion began, and it seems\nshe lost contact with her HQ."
+  },
+  {
+   "id": "EVENT139:120D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So... even now that most of the barriers are gone\nand contact's restored, she's kept operating on\nthe surface on her own, huh?"
+  },
+  {
+   "id": "EVENT139:1269",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right.\nThis time, it seems she was investigating reports\nof a monster at the site of the Gobaku's wreck."
+  },
+  {
+   "id": "EVENT139:12B6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Its range and destructive power do make it a threat.\nIt's only natural that not just France but every\ncountry would want to know where it went."
+  },
+  {
+   "id": "EVENT139:1321",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "OH! I feel a little guilty about this.\nAfter all, the Gobaku was recovered\nby Manami and VARS."
+  },
+  {
+   "id": "EVENT139:1371",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We've even been keeping the recovery\nsecret on our end...\nWhat are we going to tell Renais?"
+  },
+  {
+   "id": "EVENT139:13C4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We'll tell her the truth, if only to get her help.\n...Still, they're taking their sweet time."
+  },
+  {
+   "id": "EVENT139:1410",
+   "indent": [
+    true
+   ],
+   "en": "She's going to introduce herself, right?"
+  },
+  {
+   "id": "EVENT139:1441",
+   "indent": [
+    true
+   ],
+   "en": "I'll go take a look!"
+  },
+  {
+   "id": "EVENT139:14D3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Honestly...\nSkipping out on introductions over personal\nfeelings... She's just like my big brother."
+  },
+  {
+   "id": "EVENT139:153E",
+   "indent": [
+    true
+   ],
+   "en": "Personal feelings?"
+  },
+  {
+   "id": "EVENT139:15D7",
+   "indent": [
+    true
+   ],
+   "en": "Renais!"
+  },
+  {
+   "id": "EVENT139:15FD",
+   "indent": [
+    true
+   ],
+   "en": "Let go of me, you machine doll!"
+  },
+  {
+   "id": "EVENT139:1631",
+   "indent": [
+    true
+   ],
+   "en": "Renais..."
+  },
+  {
+   "id": "EVENT139:1656",
+   "indent": [
+    true
+   ],
+   "en": "I was out of line, Guy."
+  },
+  {
+   "id": "EVENT139:1685",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Renais,\nI'm proud of this body,\nbecause it has the power to protect what matters."
+  },
+  {
+   "id": "EVENT139:16C4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And I have never once thought\nthat I'm not human."
+  },
+  {
+   "id": "EVENT139:170E",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT139:173B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Our Brave Robos at GGG,\nand the robots of VARS, too...\nI think of them as human."
+  },
+  {
+   "id": "EVENT139:1782",
+   "indent": [
+    true
+   ],
+   "en": "Because... they have hearts."
+  },
+  {
+   "id": "EVENT139:179E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What separates humans from everything else\nisn't the body, it's the heart! That's what I believe."
+  },
+  {
+   "id": "EVENT139:17F2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The pain of having to live in a body\nmade by the man who abandoned my mother...\nYou could never understand it..."
+  },
+  {
+   "id": "EVENT139:1853",
+   "indent": [
+    true
+   ],
+   "en": "Renais..."
+  },
+  {
+   "id": "EVENT139:18F6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "My brother's a brilliant scientist,\nbut his private life's full of problems.\nHe's got 28 kids all over the world."
+  },
+  {
+   "id": "EVENT139:196D",
+   "indent": [
+    true
+   ],
+   "en": "Twenty-eight! ...Really?"
+  },
+  {
+   "id": "EVENT139:198E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Mm...\nNaturally, plenty of them hate him for it."
+  },
+  {
+   "id": "EVENT139:19C0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But my brother loves every one of his kids.\nAnd that goes for Renais, of course.\nThat much I can say for sure!"
+  },
+  {
+   "id": "EVENT139:1A5D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm KouRyu!\nNice to meet ya~\nBig Bro EnRyu and Big Bro HyoRyu!"
+  },
+  {
+   "id": "EVENT139:1AA5",
+   "indent": [
+    true
+   ],
+   "en": "B-Big Bro?!"
+  },
+  {
+   "id": "EVENT139:1ACD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm AnRyu.\nI look forward to working with you, dear brothers."
+  },
+  {
+   "id": "EVENT139:1B0F",
+   "indent": [
+    true
+   ],
+   "en": "L-likewise, I look forward to working with you."
+  },
+  {
+   "id": "EVENT139:1B3D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What should I call you?\n\"Honored Brother\" sounds too distant...\nBut \"Big Bro\" like KouRyu says is..."
+  },
+  {
+   "id": "EVENT139:1BA1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "N-No... I'll leave that up to you.\nMore importantly, we'll have to introduce you\nto our juniors, FuuRyu and RaiRyu, later."
+  },
+  {
+   "id": "EVENT139:1BFD",
+   "indent": [
+    true
+   ],
+   "en": "Wow, yaaay~"
+  },
+  {
+   "id": "EVENT139:1C26",
+   "indent": [
+    true
+   ],
+   "en": "I'm looking forward to it."
+  },
+  {
+   "id": "EVENT139:1C51",
+   "indent": [
+    true
+   ],
+   "en": "This family sure got big..."
+  },
+  {
+   "id": "EVENT139:1CEE",
+   "indent": [
+    true
+   ],
+   "en": "Railway gun, railway gun..."
+  },
+  {
+   "id": "EVENT139:1D3F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\"Find it even if you gotta search every blade\nof grass\"... I've never even seen one!",
+   "note": "Full meaning kept (quoting Dino Geist's order); line break moved for width."
+  },
+  {
+   "id": "EVENT139:1DA9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Who the heck told Lord Dino Geist\nabout the railway gun anyway...?"
+  },
+  {
+   "id": "EVENT139:1E11",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shut up and search!\nThose are Lord Dino Geist's orders!"
+  },
+  {
+   "id": "EVENT139:1E6E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, hey...\nwhat's \"poor luck\" mean~~...?"
+  }
+ ]
+}

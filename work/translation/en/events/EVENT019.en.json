@@ -1,0 +1,1580 @@
+{
+ "file": "EVENT019.EVD",
+ "rows": [
+  {
+   "id": "EVENT019:0061",
+   "indent": [
+    true
+   ],
+   "en": "So yer Shunpei, are ya!",
+   "note": "Rows 0061-07D6 and 080E-0E64 are two variants of the same scene (Shunpei met Crinn/Rocky vs. Deckerd); shared lines kept identical. Giorgio's Kyushu dialect rendered as country drawl, matching EVENT015/016."
+  },
+  {
+   "id": "EVENT019:0095",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Y-yes!\nThat's right... but who are you...?"
+  },
+  {
+   "id": "EVENT019:00CA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I've heard all about ya\nfrom Crinn and Rocky."
+  },
+  {
+   "id": "EVENT019:0119",
+   "indent": [
+    true
+   ],
+   "en": "From Crinn and Rocky...?"
+  },
+  {
+   "id": "EVENT019:013D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yup.\nHe pops up outta nowhere, vanishes just as quick.\nA real will-o'-the-wisp, that Shunpei is."
+  },
+  {
+   "id": "EVENT019:0189",
+   "indent": [
+    true
+   ],
+   "en": "...That's what the two of 'em were sayin'."
+  },
+  {
+   "id": "EVENT019:01C0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Well, I'll be!\nNever figured I'd meet the famous Shunpei\nin a place like this! I'm plumb amazed!"
+  },
+  {
+   "id": "EVENT019:020D",
+   "indent": [
+    true
+   ],
+   "en": "Will-o'-the-wisp?!"
+  },
+  {
+   "id": "EVENT019:0236",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Well, that's one way to put it.\nThat makes a plain old \"lost kid\"\nsound like some kind of \"hero.\""
+  },
+  {
+   "id": "EVENT019:0280",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Still,\nhavin' to fight when ya're this young...\nYa sure have had it rough, huh."
+  },
+  {
+   "id": "EVENT019:02DA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It hasn't been rough at all.\nI've got Sis and all my friends with me...!"
+  },
+  {
+   "id": "EVENT019:0311",
+   "indent": [
+    true
+   ],
+   "en": "Right, Sis?"
+  },
+  {
+   "id": "EVENT019:033F",
+   "indent": [
+    true
+   ],
+   "en": "...That's right!"
+  },
+  {
+   "id": "EVENT019:0367",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Well said!\nSeein' as you're real Braves,\nI got a favor to ask ya!"
+  },
+  {
+   "id": "EVENT019:03BE",
+   "indent": [
+    true
+   ],
+   "en": "A favor...?"
+  },
+  {
+   "id": "EVENT019:03E3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Out past this desert,\n\"a new research facility's been spotted\"...\nor so the rumor goes."
+  },
+  {
+   "id": "EVENT019:0439",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "My buddies... Crinn and them,\nthey said they'd go scout that facility\nand crossed the desert, but not a peep since!"
+  },
+  {
+   "id": "EVENT019:04B2",
+   "indent": [
+    true
+   ],
+   "en": "Crinn and the others......?"
+  },
+  {
+   "id": "EVENT019:04DE",
+   "indent": [
+    true
+   ],
+   "en": "...I don't like the sound of that."
+  },
+  {
+   "id": "EVENT019:0509",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, I'm kind of worried about them."
+  },
+  {
+   "id": "EVENT019:053B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Would ya take me\nacross to the other side of the desert?"
+  },
+  {
+   "id": "EVENT019:05A2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Sis... I'm asking you too, please!\nIf Rocky hadn't helped me,\nI might not even be here right now."
+  },
+  {
+   "id": "EVENT019:05F2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...And Crinn is the one\nwho taught me something really important!\nThe two of them are, to me..."
+  },
+  {
+   "id": "EVENT019:066A",
+   "indent": [
+    true
+   ],
+   "en": "...people who mean the world to you, right?"
+  },
+  {
+   "id": "EVENT019:069D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah!\nSo......!"
+  },
+  {
+   "id": "EVENT019:06C8",
+   "indent": [
+    true
+   ],
+   "en": "I'm beggin' ya...!"
+  },
+  {
+   "id": "EVENT019:06EF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Of course it's OK!\nWe'll all go barging into\nthat shady so-called research lab!"
+  },
+  {
+   "id": "EVENT019:074E",
+   "indent": [
+    true
+   ],
+   "en": "Thanks, Sis!"
+  },
+  {
+   "id": "EVENT019:077F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Paying back a kindness done to my little brother\nis just what a big sister does!"
+  },
+  {
+   "id": "EVENT019:07D6",
+   "indent": [
+    true
+   ],
+   "en": "Well then, let's get movin' right away!"
+  },
+  {
+   "id": "EVENT019:080E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...So yer the Shunpei\nthat Mister Deckerd\nwas talkin' about!"
+  },
+  {
+   "id": "EVENT019:085B",
+   "indent": [
+    true
+   ],
+   "en": "Yes."
+  },
+  {
+   "id": "EVENT019:087B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I heard all about you and that kid Yuta\nfrom Mister Deckerd."
+  },
+  {
+   "id": "EVENT019:08D6",
+   "indent": [
+    true
+   ],
+   "en": "From Deckerd...?"
+  },
+  {
+   "id": "EVENT019:08F8",
+   "indent": [
+    true
+   ],
+   "en": "Yup."
+  },
+  {
+   "id": "EVENT019:090C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "He said the both of ya are usually crybabies,\nbut when it counts, ya get unbelievably brave.\nTrue Braves, he called ya.",
+   "note": "review: accuracy: restored subject 'He' (Deckerd) on the quoted report"
+  },
+  {
+   "id": "EVENT019:0975",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Well, I'll be!\nNever figured I'd meet the famous Shunpei\nin a place like this! I'm plumb amazed!"
+  },
+  {
+   "id": "EVENT019:09C9",
+   "indent": [
+    true
+   ],
+   "en": "G-gee, that's kinda embarrassing..."
+  },
+  {
+   "id": "EVENT019:09F6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Don't get bashful.\nIf you're a Brave too, then pull yourself together!"
+  },
+  {
+   "id": "EVENT019:0A32",
+   "indent": [
+    true
+   ],
+   "en": "O-okay...!"
+  },
+  {
+   "id": "EVENT019:0A58",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Still,\nhavin' to fight when ya're this young...\nYa sure have had it rough, huh."
+  },
+  {
+   "id": "EVENT019:0AB2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It hasn't been rough at all.\nI've got Sis and all my friends with me...!"
+  },
+  {
+   "id": "EVENT019:0AE9",
+   "indent": [
+    true
+   ],
+   "en": "Right, Sis?"
+  },
+  {
+   "id": "EVENT019:0B17",
+   "indent": [
+    true
+   ],
+   "en": "...That's right!"
+  },
+  {
+   "id": "EVENT019:0B3F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Well said!\nSeein' as you're real Braves,\nI got a favor to ask ya!"
+  },
+  {
+   "id": "EVENT019:0B96",
+   "indent": [
+    true
+   ],
+   "en": "A favor...?"
+  },
+  {
+   "id": "EVENT019:0BBB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Out past this desert,\n\"a new research facility's been spotted\"...\nor so the rumor goes."
+  },
+  {
+   "id": "EVENT019:0C11",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "My buddies said they'd go scout that facility\nand headed across the desert,\nbut there ain't been a peep from 'em since!"
+  },
+  {
+   "id": "EVENT019:0C85",
+   "indent": [
+    true
+   ],
+   "en": "No word from them...?"
+  },
+  {
+   "id": "EVENT019:0CAC",
+   "indent": [
+    true
+   ],
+   "en": "...I don't like the sound of that."
+  },
+  {
+   "id": "EVENT019:0CD7",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, I'm kind of worried about them."
+  },
+  {
+   "id": "EVENT019:0D09",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Would ya take me\nacross to the other side of the desert?"
+  },
+  {
+   "id": "EVENT019:0D70",
+   "indent": [
+    true
+   ],
+   "en": "Sis, I'm asking you too, please!"
+  },
+  {
+   "id": "EVENT019:0D9E",
+   "indent": [
+    true
+   ],
+   "en": "I'm beggin' ya...!"
+  },
+  {
+   "id": "EVENT019:0DC5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Of course it's OK!\nWe'll all go barging into\nthat shady so-called research lab!",
+   "note": "review: editorial: same as 06EF (identical branch line)"
+  },
+  {
+   "id": "EVENT019:0E1F",
+   "indent": [
+    true
+   ],
+   "en": "Thanks, Sis!"
+  },
+  {
+   "id": "EVENT019:0E64",
+   "indent": [
+    true
+   ],
+   "en": "Well then, let's get movin' right away!"
+  },
+  {
+   "id": "EVENT019:0EFD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What's wrong...?\nYou're in a real sour mood!"
+  },
+  {
+   "id": "EVENT019:0F30",
+   "indent": [
+    true
+   ],
+   "en": "Nothing......"
+  },
+  {
+   "id": "EVENT019:0F5F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I get it!\nShunpei came back and took Manami away,\nso you're feeling lonely, huh!"
+  },
+  {
+   "id": "EVENT019:0FB7",
+   "indent": [
+    true
+   ],
+   "en": "That's got nothin' to do with it."
+  },
+  {
+   "id": "EVENT019:101E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah, ri~ght...!\nShizuma, you've been in a bad mood\nthis whole time!"
+  },
+  {
+   "id": "EVENT019:1070",
+   "indent": [
+    true
+   ],
+   "en": "Or are you saying there's some other reason?"
+  },
+  {
+   "id": "EVENT019:10A1",
+   "indent": [
+    true
+   ],
+   "en": "I... just hate taking detours, that's all."
+  },
+  {
+   "id": "EVENT019:10DD",
+   "indent": [
+    true
+   ],
+   "en": "A detour... You mean the lab we're headed to?"
+  },
+  {
+   "id": "EVENT019:1123",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT019:1142",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You dummy!\nCan't you think a little more positively?\nKeep that up and you'll totally lose out in life!"
+  },
+  {
+   "id": "EVENT019:11AF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Fine, then.\nWhy don't you tell me all about\nthis \"positive thinking\" of yours."
+  },
+  {
+   "id": "EVENT019:1200",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "My way of thinking...?\nSure, I'll tell you all about it!\nFirst off... let's see, think of it like this."
+  },
+  {
+   "id": "EVENT019:1244",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What kind of place is the lab we're heading to?\nThe hideout of a mad scientist\nwho got kicked out of the academic world...?"
+  },
+  {
+   "id": "EVENT019:1294",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Or a secret lab run by an international crime ring?\n...What're they cooking up there day and night?\nShady drugs? Weapons? Creatures?"
+  },
+  {
+   "id": "EVENT019:131D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ooooh~~~!\n...Aah, geez!\nJust thinking about it gives me a thrill!"
+  },
+  {
+   "id": "EVENT019:137B",
+   "indent": [
+    true
+   ],
+   "en": "......I just don't get it."
+  },
+  {
+   "id": "EVENT019:13BA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I mean, come on!\nThat shady lab we're headed to\ncould be the enemy's home base, right?"
+  },
+  {
+   "id": "EVENT019:1416",
+   "indent": [
+    true
+   ],
+   "en": "Hey... can't you think of any enemy like that?"
+  },
+  {
+   "id": "EVENT019:1449",
+   "indent": [
+    true
+   ],
+   "en": "......No."
+  },
+  {
+   "id": "EVENT019:1472",
+   "indent": [
+    true
+   ],
+   "en": "Oh, okay then......"
+  },
+  {
+   "id": "EVENT019:14DC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, so this is where you were, Shizuma?\nI've been looking all over for you!"
+  },
+  {
+   "id": "EVENT019:1518",
+   "indent": [
+    true
+   ],
+   "en": "......What do you want?"
+  },
+  {
+   "id": "EVENT019:153F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This is my little brother.\nI hadn't introduced you two yet, right?"
+  },
+  {
+   "id": "EVENT019:1592",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm Shunpei Serizawa.\nNice to meet you, Shizuma!"
+  },
+  {
+   "id": "EVENT019:15CC",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT019:15F0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "He's still pretty unreliable, but look after him.\nFeel free to whip him into shape."
+  },
+  {
+   "id": "EVENT019:1639",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I see.\nSo those robots are yours......"
+  },
+  {
+   "id": "EVENT019:1678",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes...!\nThose two are called Magna and Flash!\nMagna's the big brother, Flash is the little one."
+  },
+  {
+   "id": "EVENT019:16CB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Good grief.\nFirst a friend robot, now brother robots.\n...You're a strange bunch."
+  },
+  {
+   "id": "EVENT019:1717",
+   "indent": [
+    true
+   ],
+   "en": "Is it weird... for robots to have brothers?"
+  },
+  {
+   "id": "EVENT019:1750",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I've never really thought about it.\nBesides... they may look like robots,\nbut strictly speaking, they're a kind of life form.",
+   "note": "review: accuracy: restored Manami's subject"
+  },
+  {
+   "id": "EVENT019:17AA",
+   "indent": [
+    true
+   ],
+   "en": "............A life form, huh."
+  },
+  {
+   "id": "EVENT019:181A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There it is!\nOver here...!"
+  },
+  {
+   "id": "EVENT019:1864",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Careful!\n...That thing's a monster!\nNo telling what kind of weird magic it'll use!"
+  },
+  {
+   "id": "EVENT019:18B3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Oh, honestly!\nYou people just won't listen to reason!"
+  },
+  {
+   "id": "EVENT019:19D7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Sharanla did it!\nI can't afford to lose in a place like this!"
+  },
+  {
+   "id": "EVENT019:1AF5",
+   "indent": [
+    true
+   ],
+   "en": "An enemy attack?!"
+  },
+  {
+   "id": "EVENT019:1B32",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Nah, nah!\nThis is a distress signal!"
+  },
+  {
+   "id": "EVENT019:1B7D",
+   "indent": [
+    true
+   ],
+   "en": "This is...{F6}27th...{F6}Unit......{F6}...wiped out..."
+  },
+  {
+   "id": "EVENT019:1BD5",
+   "indent": [
+    true
+   ],
+   "en": "Ugh, it cut out..."
+  },
+  {
+   "id": "EVENT019:1C07",
+   "indent": [
+    true
+   ],
+   "en": "The signal's coming from surprisingly close by."
+  },
+  {
+   "id": "EVENT019:1C98",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Let's go check it out...!\nSomething terrible might be happening!"
+  },
+  {
+   "id": "EVENT019:1CDD",
+   "indent": [
+    true
+   ],
+   "en": "Long-Long...!"
+  },
+  {
+   "id": "EVENT019:1D1D",
+   "indent": [
+    true
+   ],
+   "en": "Leave it to meee~!"
+  },
+  {
+   "id": "EVENT019:1D3F",
+   "indent": [
+    true
+   ],
+   "en": "A detour... from a detour."
+  },
+  {
+   "id": "EVENT019:1DD8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...What in the world\nhappened here?",
+   "note": "Giorgio (Kyushu/Bonar dialect, gender unknown): folksy drawl as in EVENT015/016; no he/she used."
+  },
+  {
+   "id": "EVENT019:1E1D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Pull yourself together!\nWhat on earth happened?!"
+  },
+  {
+   "id": "EVENT019:1E4B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...A monster!\nA monster showed up......!"
+  },
+  {
+   "id": "EVENT019:1EA2",
+   "indent": [
+    true
+   ],
+   "en": "A monster...?"
+  },
+  {
+   "id": "EVENT019:1ED9",
+   "indent": [
+    true
+   ],
+   "en": "What kind of monster showed up?!"
+  },
+  {
+   "id": "EVENT019:1F05",
+   "indent": [
+    true
+   ],
+   "en": "A red... devil!"
+  },
+  {
+   "id": "EVENT019:1F3E",
+   "indent": [
+    true
+   ],
+   "en": "...A red devil?"
+  },
+  {
+   "id": "EVENT019:1F66",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right, a devil!\nIts ears were looong and pointy...\nAnd instead of a scythe...... Eeeeeek!"
+  },
+  {
+   "id": "EVENT019:1FC2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ain't that terrifyin'!\nA devil with long ears...!"
+  },
+  {
+   "id": "EVENT019:1FF2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "And it controls fire-breathing carrots at will,\nand swings a giant hammer around... urgh!\nJust rememberin' it gives me the shiiivers!",
+   "note": "Speaker is the Fed. Soldier; casual dropped-g ('rememberin'') for a panicked grunt."
+  },
+  {
+   "id": "EVENT019:2065",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Fire-breathing carrots?\nA giant hammer?"
+  },
+  {
+   "id": "EVENT019:20A4",
+   "indent": [
+    true
+   ],
+   "en": "Wait...... could that be...!"
+  },
+  {
+   "id": "EVENT019:20D3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey!\nWhich way did that monster go?!"
+  },
+  {
+   "id": "EVENT019:212E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I-I dunno!\nI don't know nothin'!"
+  },
+  {
+   "id": "EVENT019:21C0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Eeeeeek!\nI-it's the deviiil!"
+  },
+  {
+   "id": "EVENT019:21FD",
+   "indent": [
+    true
+   ],
+   "en": "A devil...?"
+  },
+  {
+   "id": "EVENT019:2276",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "N-no, that ain't it...!\nThat's......!"
+  },
+  {
+   "id": "EVENT019:22EA",
+   "indent": [
+    true
+   ],
+   "en": "We've got you cornered, monster!"
+  },
+  {
+   "id": "EVENT019:2329",
+   "indent": [
+    true
+   ],
+   "en": "Sharanla is not a monsteeer!"
+  },
+  {
+   "id": "EVENT019:2380",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A monster...?\nIs that the red devil the Federation forces\nwere talking about?!"
+  },
+  {
+   "id": "EVENT019:23C3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's Dougram...!\nAnd...... Sharanla?!"
+  },
+  {
+   "id": "EVENT019:2400",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's Dougram...!\nMy buddy's in that thing...!\nCrinn's the one pilotin' it!"
+  },
+  {
+   "id": "EVENT019:2456",
+   "indent": [
+    true
+   ],
+   "en": "The one being chased is... Sharanla?!"
+  },
+  {
+   "id": "EVENT019:24F2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So the \"monster\" really was\nSharanla's Usarin MkII after all."
+  },
+  {
+   "id": "EVENT019:2550",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh no!\nWe have to stop Crinn!"
+  },
+  {
+   "id": "EVENT019:25A1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh no!\nWe have to stop him!"
+  },
+  {
+   "id": "EVENT019:25DB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We gotta stop them Federation boys too!\nThey're comin' in big numbers\nto wipe out the monster...!"
+  },
+  {
+   "id": "EVENT019:26C5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Looks like the monster isn't\nthe only thing they're out to wipe out..."
+  },
+  {
+   "id": "EVENT019:2711",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Wh-what the...?!\nThe ones backin' the Federation forces\nare the real monsters, ain't they!"
+  },
+  {
+   "id": "EVENT019:2812",
+   "indent": [
+    true
+   ],
+   "en": "Sis...!"
+  },
+  {
+   "id": "EVENT019:283D",
+   "indent": [
+    true
+   ],
+   "en": "I know, I know...!"
+  },
+  {
+   "id": "EVENT019:286E",
+   "indent": [
+    true
+   ],
+   "en": "Long-Long...!"
+  },
+  {
+   "id": "EVENT019:28D7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Sortie preparations all complete!\nWe're good to go anytime...!"
+  },
+  {
+   "id": "EVENT019:2910",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Impressive.\nYou've got good instincts...!",
+   "note": "Manami praising Long-Long for having anticipated the sortie."
+  },
+  {
+   "id": "EVENT019:2A70",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Crinn, wait!\nShe's not an enemy...!"
+  },
+  {
+   "id": "EVENT019:2AAE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That voice...?!\nIs that you, Shunpei?!"
+  },
+  {
+   "id": "EVENT019:2AE0",
+   "indent": [
+    true
+   ],
+   "en": "Crinn! It's me...!"
+  },
+  {
+   "id": "EVENT019:2B10",
+   "indent": [
+    true
+   ],
+   "en": "That voice... Giorgio!"
+  },
+  {
+   "id": "EVENT019:2B31",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Crinn, please...!\nWon't ya believe what this kid...\nwhat Shunpei's tellin' ya?!"
+  },
+  {
+   "id": "EVENT019:2B80",
+   "indent": [
+    true
+   ],
+   "en": "Shunpei...?"
+  },
+  {
+   "id": "EVENT019:2B9C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Please, wait!\nShe's not an enemy...!"
+  },
+  {
+   "id": "EVENT019:2BD0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Crinn!\nThe real monsters we have to defeat\nare the ones behind the Federation forces!"
+  },
+  {
+   "id": "EVENT019:2C1D",
+   "indent": [
+    true
+   ],
+   "en": "Please, trust me...!"
+  },
+  {
+   "id": "EVENT019:2C4C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...All right, Shunpei!\nI'll believe what you say...!"
+  },
+  {
+   "id": "EVENT019:2C83",
+   "indent": [
+    true
+   ],
+   "en": "Thank you, Crinn...!"
+  },
+  {
+   "id": "EVENT019:2D07",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!"
+  },
+  {
+   "id": "EVENT019:2D2F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "N-no waaay!\nLord Walteeeeer!"
+  },
+  {
+   "id": "EVENT019:2DD0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, oh dear~\nSharanla is so scaaared!"
+  },
+  {
+   "id": "EVENT019:2E0E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "H-hey...!\nCut it out! Let go of me, Sharanla!"
+  },
+  {
+   "id": "EVENT019:2E6C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Aha~\nSharanla is so happy~"
+  },
+  {
+   "id": "EVENT019:2EAE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ho ho ho!\nIt seems the young couple is busy\nwhispering sweet nothings."
+  },
+  {
+   "id": "EVENT019:2EEC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Cap'n! Cap'n!\nSomethin's wrong with the Earth!"
+  },
+  {
+   "id": "EVENT019:2F6E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What is it, Captain Shark...?\nIt's not like you to panic like that."
+  },
+  {
+   "id": "EVENT019:2FA6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This ain't the time to be stallin', Cap'n!\nSee it with your own eyes!"
+  },
+  {
+   "id": "EVENT019:3009",
+   "indent": [
+    true
+   ],
+   "en": "Whazzat...?"
+  },
+  {
+   "id": "EVENT019:3043",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Whoaaaaa?!\nTh-th-th-th-the Earth is...!\nIt's split opeeeen......!"
+  },
+  {
+   "id": "EVENT019:30BD",
+   "indent": [
+    true
+   ],
+   "en": "Mmmmm...",
+   "note": "review: proofread: …… = 3 dots, not 5"
+  },
+  {
+   "id": "EVENT019:30F5",
+   "indent": [
+    true
+   ],
+   "en": "Shara...?"
+  },
+  {
+   "id": "EVENT019:3121",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Where are you~?\nLord Walt... I mean, Lord Eta~~~!"
+  },
+  {
+   "id": "EVENT019:31EE",
+   "indent": [
+    true
+   ],
+   "en": "Colonel...!"
+  },
+  {
+   "id": "EVENT019:324C",
+   "indent": [
+    true
+   ],
+   "en": "Captain...!"
+  },
+  {
+   "id": "EVENT019:32B0",
+   "indent": [
+    true
+   ],
+   "en": "Shara?"
+  },
+  {
+   "id": "EVENT019:32FC",
+   "indent": [
+    true
+   ],
+   "en": "...Captain...?",
+   "note": "She finds Captain Shark's Power Stone (confirmed by rows 166-167)."
+  },
+  {
+   "id": "EVENT019:33B8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So that's when\nyou got separated from Walter and the others."
+  },
+  {
+   "id": "EVENT019:3410",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes-shara...\nThe only thing left beside me\nwas the Captain's Power Stone."
+  },
+  {
+   "id": "EVENT019:3462",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I bet... Captain Shark\nwas protecting you, Sharanla."
+  },
+  {
+   "id": "EVENT019:34BA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I made a vow in my heart!\nI swore I'd never cry until I hand\nthis Power Stone over to Lord Walter!"
+  },
+  {
+   "id": "EVENT019:351A",
+   "indent": [
+    true
+   ],
+   "en": "...Then why don't you come along with us?"
+  },
+  {
+   "id": "EVENT019:3561",
+   "indent": [
+    true
+   ],
+   "en": "With you and the others, Shunpei...?"
+  },
+  {
+   "id": "EVENT019:3592",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "In a world this dangerous,\nit's not safe for a girl to be all alone.\nAnd besides......"
+  },
+  {
+   "id": "EVENT019:35FF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If you stick with us,\nI think we'll find Walter and the Colonel,\nwherever they've gone, a lot sooner."
+  },
+  {
+   "id": "EVENT019:3668",
+   "indent": [
+    true
+   ],
+   "en": "Yes-shara!"
+  },
+  {
+   "id": "EVENT019:3692",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Boy, the world sure is a funny place.\nTo think a cute li'l gal like this\nwas ridin' around in that red devil..."
+  },
+  {
+   "id": "EVENT019:36FF",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah."
+  },
+  {
+   "id": "EVENT019:3726",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "My sexy, lovey-dovey, sha-la-la-la-la~\n...charms have drawn\nso many gentlemen to me......",
+   "note": "Sharanla misreads Giorgio's remark as men being drawn to her; the sentence trails off. ＠ = '~'."
+  },
+  {
+   "id": "EVENT019:378D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Um, I kinda feel like\nthat's not what they meant..."
+  },
+  {
+   "id": "EVENT019:3802",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But this sexy, lovey-dovey, sha-la-la-la-la~\n...me\nbelongs to Lord Walter alone..."
+  },
+  {
+   "id": "EVENT019:3846",
+   "indent": [
+    true
+   ],
+   "en": "Oh... I'm such a sinful wo-man~"
+  },
+  {
+   "id": "EVENT019:3895",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Anyway,\nwe need to get these people to the field hospital..."
+  },
+  {
+   "id": "EVENT019:3902",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shunpei,\nain't no need to go savin' gov'ment troops!"
+  },
+  {
+   "id": "EVENT019:395F",
+   "indent": [
+    true
+   ],
+   "en": "That won't do, Giorgio!",
+   "note": "review: editorial: 'We can't do that' read as refusing to help the wounded; Crinn is rejecting Giorgio's suggestion"
+  },
+  {
+   "id": "EVENT019:3992",
+   "indent": [
+    true
+   ],
+   "en": "I can't just leave hurt people lying there."
+  },
+  {
+   "id": "EVENT019:39CC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Transporting and guarding the wounded, huh...\nMaito and Guard Diver would be\nthe right ones for that."
+  },
+  {
+   "id": "EVENT019:3A1D",
+   "indent": [
+    true
+   ],
+   "en": "Right...!"
+  },
+  {
+   "id": "EVENT019:3AAB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Maito...!\nAll of the wounded have been taken in."
+  },
+  {
+   "id": "EVENT019:3B15",
+   "indent": [
+    true
+   ],
+   "en": "Good work, Guard Diver!"
+  },
+  {
+   "id": "EVENT019:3B4C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Not at all!\nI was built with saving human lives\nas my primary purpose...!"
+  },
+  {
+   "id": "EVENT019:3B93",
+   "indent": [
+    true
+   ],
+   "en": "Oh no, the medicine...!"
+  },
+  {
+   "id": "EVENT019:3BB9",
+   "indent": [
+    true
+   ],
+   "en": "...I'll go get it!"
+  },
+  {
+   "id": "EVENT019:3C36",
+   "indent": [
+    true
+   ],
+   "en": "Y-you're...!"
+  },
+  {
+   "id": "EVENT019:3C5C",
+   "indent": [
+    true
+   ],
+   "en": "M... Maito...!"
+  },
+  {
+   "id": "EVENT019:3C8A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Sally.\nAre you working a part-time job here...?",
+   "note": "Sally is known for part-time jobs (Might Gaine); she half-denies it next row (volunteering)."
+  },
+  {
+   "id": "EVENT019:3CDF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yes.\nOh, I mean, no...!\nI just thought I could help out somehow..."
+  },
+  {
+   "id": "EVENT019:3D2B",
+   "indent": [
+    true
+   ],
+   "en": "That's really admirable of you, Sally..."
+  },
+  {
+   "id": "EVENT019:3D5A",
+   "indent": [
+    true
+   ],
+   "en": "...Oh, I'm not admirable or anything..."
+  },
+  {
+   "id": "EVENT019:3D8E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "By the way... Sally,\ndidn't you have something to do...?"
+  },
+  {
+   "id": "EVENT019:3DCC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh no, I almost forgot!\nI have to go get the medicine!"
+  },
+  {
+   "id": "EVENT019:3E41",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Your work looks... really tough,\nbut hang in there.\n...I'll come by again."
+  },
+  {
+   "id": "EVENT019:3E8A",
+   "indent": [
+    true
+   ],
+   "en": "...Y-yes!"
+  }
+ ]
+}

@@ -1,0 +1,1004 @@
+{
+ "file": "EVENT140.EVD",
+ "rows": [
+  {
+   "id": "EVENT140:004D",
+   "indent": [
+    true
+   ],
+   "en": "Come on out!\nYou villainous Space Pirate Geisters!"
+  },
+  {
+   "id": "EVENT140:00A7",
+   "indent": [
+    true
+   ],
+   "en": "And who the hell are you?"
+  },
+  {
+   "id": "EVENT140:00CB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The sea of space is my sea.\nThe song of space is my song.\nHero of justice and truth! Secret Detective, here!",
+   "note": "Lines 1-2 parody Captain Harlock's motto; rendered literally. Last line reuses the established intro form 'Hero of justice and truth! Secret Detective, here!'."
+  },
+  {
+   "id": "EVENT140:0127",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hero of justice and truth...?\nI feel like I've heard that somewhere..."
+  },
+  {
+   "id": "EVENT140:017D",
+   "indent": [
+    true
+   ],
+   "en": "Aah! Th-this guy is......!"
+  },
+  {
+   "id": "EVENT140:01AE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Aaah~~~!\nIt's that joke of a robot\nthat showed up on the southern island!"
+  },
+  {
+   "id": "EVENT140:01EB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "How dare you wreck our precious\nvacation back then...!"
+  },
+  {
+   "id": "EVENT140:0234",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You...!\nYou knew this was our hideout,\nand you still barged right in?!"
+  },
+  {
+   "id": "EVENT140:0283",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You reckless fool...!\nDon't think you're getting out of here alive!"
+  },
+  {
+   "id": "EVENT140:02BD",
+   "indent": [
+    true
+   ],
+   "en": "Oh, but I am!"
+  },
+  {
+   "id": "EVENT140:02E6",
+   "indent": [
+    true
+   ],
+   "en": "What was that...?!"
+  },
+  {
+   "id": "EVENT140:0308",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Today, I have only come to deliver a challenge.\nThe duel will be held another day!\nThe place will be......{F6}I know, that island from before!"
+  },
+  {
+   "id": "EVENT140:0370",
+   "indent": [
+    true
+   ],
+   "en": "Why you! You're making fools of us...!"
+  },
+  {
+   "id": "EVENT140:03A2",
+   "indent": [
+    true
+   ],
+   "en": "Who cares! Get 'em...!"
+  },
+  {
+   "id": "EVENT140:03CC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Stooop!\nHow many times must I tell you I have no\nintention of fighting you here and now?!"
+  },
+  {
+   "id": "EVENT140:0413",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Fighting evil lackeys who can't even\nkeep the rules of a duel would tarnish my name!\nAnd so, for today, farewell!"
+  },
+  {
+   "id": "EVENT140:0475",
+   "indent": [
+    true
+   ],
+   "en": "Ah! Hey, get back here......!"
+  },
+  {
+   "id": "EVENT140:04CD",
+   "indent": [
+    true
+   ],
+   "en": "Tch! He got away from us...",
+   "note": "Subject restored as 'It' (the robot; gender unknown, robot so 'it' is natural). | review: accuracy: Mysterious Robot/Secret Detective = male (run convention)"
+  },
+  {
+   "id": "EVENT140:04FB",
+   "indent": [
+    true
+   ],
+   "en": "A duel, huh......"
+  },
+  {
+   "id": "EVENT140:0524",
+   "indent": [
+    true
+   ],
+   "en": "......Guess we've got no choice but to go."
+  },
+  {
+   "id": "EVENT140:0598",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......So then,\nthat hero of justice and truth is......"
+  },
+  {
+   "id": "EVENT140:05E2",
+   "indent": [
+    true
+   ],
+   "en": "...someone you guys know, Shunpei...?",
+   "note": "Completes Flash's cut-off sentence in 0598; Magna is asking Shunpei, so 'you guys ... Shunpei'."
+  },
+  {
+   "id": "EVENT140:0617",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Yeah.\nI haven't confirmed it yet,\nso I can't say for sure...{F6}but probably......"
+  },
+  {
+   "id": "EVENT140:0673",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And... what kind of person\nis this individual?"
+  },
+  {
+   "id": "EVENT140:06B0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Even if you ask me what kind of person,\nhmm, how am I supposed to answer that...?"
+  },
+  {
+   "id": "EVENT140:06F5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Let's see... I'd say he's kind of\nan unusual celebrity in our town...",
+   "note": "Hiro/Shunpei talk about the person behind the Secret Detective (gender unknown) -> singular 'they'. | review: accuracy: gender convention, he (was 'they')"
+  },
+  {
+   "id": "EVENT140:073B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Come to think of it,\nI don't know his real name or where he lives.\nI bet... nobody knows.",
+   "note": "review: accuracy: gender convention, his/he (was 'their/they')"
+  },
+  {
+   "id": "EVENT140:07A8",
+   "indent": [
+    true
+   ],
+   "en": "An unusual celebrity\nwith a secret identity, huh..."
+  },
+  {
+   "id": "EVENT140:07EA",
+   "indent": [
+    true
+   ],
+   "en": "......Yes."
+  },
+  {
+   "id": "EVENT140:081A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's a hero of justice and truth for ya!\nSomebody once said a hero's true identity\nis always shrouded in mystery!"
+  },
+  {
+   "id": "EVENT140:0882",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I've heard it too... that some heroes\nare the type who have to hide\ntheir true form...!"
+  },
+  {
+   "id": "EVENT140:08E4",
+   "indent": [
+    true
+   ],
+   "en": "That person must be that type, then!"
+  },
+  {
+   "id": "EVENT140:091C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes, Brother!\nI think so too...\n...We actually agree on something for once!"
+  },
+  {
+   "id": "EVENT140:09A9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......I think I understand what\nBaan has to put up with, just a little..."
+  },
+  {
+   "id": "EVENT140:0A36",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I am in no position to teach or guide others.\nI have my hands full with myself alone...",
+   "note": "New scene starts here (Spherion and Hiro); what prompted Spherion's line is not shown in the rows, read as Spherion contrasting himself with Baan as a mentor."
+  },
+  {
+   "id": "EVENT140:0A88",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That's fine for you, Spherion.\nI think that's more like you, anyway."
+  },
+  {
+   "id": "EVENT140:0AE2",
+   "indent": [
+    true
+   ],
+   "en": "Thank you, Hiro..."
+  },
+  {
+   "id": "EVENT140:0B3D",
+   "indent": [
+    true
+   ],
+   "en": "......You came."
+  },
+  {
+   "id": "EVENT140:0B8E",
+   "indent": [
+    true
+   ],
+   "en": "Well! We came, just like we promised!"
+  },
+  {
+   "id": "EVENT140:0BBF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Geez!\nMaking us go through all this\npain-in-the-neck dueling-rules junk...!"
+  },
+  {
+   "id": "EVENT140:0C1C",
+   "indent": [
+    true
+   ],
+   "en": "Duel! Duel!"
+  },
+  {
+   "id": "EVENT140:0C5B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey, you lot!\nI went to the trouble of coming along with you!\nDon't you dare lose like a bunch of chumps!"
+  },
+  {
+   "id": "EVENT140:0CB5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hmph...!\nYou tagged along on your own,\nso what are you talking about...!"
+  },
+  {
+   "id": "EVENT140:0CFE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Who cares!\nToday we're here to beat\nthat clown to a pulp!"
+  },
+  {
+   "id": "EVENT140:0D57",
+   "indent": [
+    true
+   ],
+   "en": "All of us, beaten to a pulp...!",
+   "note": "Thunder Geist (childlike) misreads 'beat him to a pulp' as all of them getting beaten; Horn's reply 0D88 'That's not what it means!' kept gender-neutral (Armor Geist gender unknown)."
+  },
+  {
+   "id": "EVENT140:0D88",
+   "indent": [
+    true
+   ],
+   "en": "That's not what it means!"
+  },
+  {
+   "id": "EVENT140:0DC1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Never mind the others, I'm strong.\nYour odds of beating me are 1 in 50,000...\nMight be quicker to just say \"zero\"!"
+  },
+  {
+   "id": "EVENT140:0E38",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "1 in 50,000...{F6}that's 0.002 percent.\nWhy, that's plenty to spare!"
+  },
+  {
+   "id": "EVENT140:0E94",
+   "indent": [
+    true
+   ],
+   "en": "...What?!"
+  },
+  {
+   "id": "EVENT140:0EC4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The one who turns a 0.002 percent chance\ninto 100 percent with guts!\nThat is...! The Secret Detective!"
+  },
+  {
+   "id": "EVENT140:0F29",
+   "indent": [
+    true
+   ],
+   "en": "Wh-why you......!",
+   "note": "review: proofread: stutter capitalization"
+  },
+  {
+   "id": "EVENT140:0F53",
+   "indent": [
+    true
+   ],
+   "en": "Get 'em!"
+  },
+  {
+   "id": "EVENT140:0F7A",
+   "indent": [
+    true
+   ],
+   "en": "Yeah...!"
+  },
+  {
+   "id": "EVENT140:101C",
+   "indent": [
+    true
+   ],
+   "en": "What is this energy reading...?!"
+  },
+  {
+   "id": "EVENT140:104E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It's the Geisters!\nThe Space Pirate Geisters are running wild\nat the edge of this island...!"
+  },
+  {
+   "id": "EVENT140:10A5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...The four Geister commanders,\nand this robot over here is......?"
+  },
+  {
+   "id": "EVENT140:10DE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It's you-know-who!\nUgh! Why is my sensor always\nso slow to pick this one up...?"
+  },
+  {
+   "id": "EVENT140:1132",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Maybe the sensor's refusing to detect it?\nLike, \"I don't want anything to do\nwith this robot\"......you know!"
+  },
+  {
+   "id": "EVENT140:1191",
+   "indent": [
+    true
+   ],
+   "en": "Ugh...! That makes me so mad!"
+  },
+  {
+   "id": "EVENT140:11BC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Long-Long!\nThat's enough of your personal feelings."
+  },
+  {
+   "id": "EVENT140:11FF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I know~!\nStarting sortie preparations~!"
+  },
+  {
+   "id": "EVENT140:123B",
+   "indent": [
+    true
+   ],
+   "en": "Good, good, that's the spirit!"
+  },
+  {
+   "id": "EVENT140:12BC",
+   "indent": [
+    true
+   ],
+   "en": "What's wrong, Sis...?"
+  },
+  {
+   "id": "EVENT140:12EA",
+   "indent": [
+    true
+   ],
+   "en": "We're heading out! The Geisters showed up."
+  },
+  {
+   "id": "EVENT140:130C",
+   "indent": [
+    true
+   ],
+   "en": "Whaaat...?!"
+  },
+  {
+   "id": "EVENT140:1392",
+   "indent": [
+    true
+   ],
+   "en": "The Space Pirate Geisters again?"
+  },
+  {
+   "id": "EVENT140:13C3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I can't imagine this island has any\n\"treasure\" they'd be after..."
+  },
+  {
+   "id": "EVENT140:140F",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah."
+  },
+  {
+   "id": "EVENT140:1484",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Seems like the Geisters\nhave taken a liking to that robot!"
+  },
+  {
+   "id": "EVENT140:14B6",
+   "indent": [
+    true
+   ],
+   "en": "That robot...?"
+  },
+  {
+   "id": "EVENT140:14D3",
+   "indent": [
+    true
+   ],
+   "en": "Taken a liking...?"
+  },
+  {
+   "id": "EVENT140:14FE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Magna! Flash!\nThe one you two look up to\nis fighting the Geisters right now...!"
+  },
+  {
+   "id": "EVENT140:1540",
+   "indent": [
+    true
+   ],
+   "en": "What...?!"
+  },
+  {
+   "id": "EVENT140:155A",
+   "indent": [
+    true
+   ],
+   "en": "The hero of justice and truth?!"
+  },
+  {
+   "id": "EVENT140:1582",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "All by himself, he's taking on\nthe four Geister commanders...?"
+  },
+  {
+   "id": "EVENT140:15C8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That's right!\nSo hurry up and get out there\nand give him some backup...!"
+  },
+  {
+   "id": "EVENT140:1661",
+   "indent": [
+    true
+   ],
+   "en": "Roger...!"
+  },
+  {
+   "id": "EVENT140:1693",
+   "indent": [
+    true
+   ],
+   "en": "Let's go, Magna! Flash!"
+  },
+  {
+   "id": "EVENT140:16C8",
+   "indent": [
+    true
+   ],
+   "en": "Right...!"
+  },
+  {
+   "id": "EVENT140:16F4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We can't afford to lose\nthe hero of justice and truth...!"
+  },
+  {
+   "id": "EVENT140:174C",
+   "indent": [
+    true
+   ],
+   "en": "We're going too, Hiro!"
+  },
+  {
+   "id": "EVENT140:1778",
+   "indent": [
+    true
+   ],
+   "en": "Yeah...!"
+  },
+  {
+   "id": "EVENT140:1835",
+   "indent": [
+    true
+   ],
+   "en": "Wh-why, you bastards...!"
+  },
+  {
+   "id": "EVENT140:1867",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Y-you Braves.\nYou came... all for my sake......"
+  },
+  {
+   "id": "EVENT140:18AB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Of course we did!\nWe still need you, man!"
+  },
+  {
+   "id": "EVENT140:18E7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Your justice and truth...!\nWe cannot let them be lost in a place like this!"
+  },
+  {
+   "id": "EVENT140:1926",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Magna! Flash!\nWork with everyone and protect Mr. Detective!"
+  },
+  {
+   "id": "EVENT140:1967",
+   "indent": [
+    true
+   ],
+   "en": "We know, we know!",
+   "note": "[unified with EVENT016:066F]"
+  },
+  {
+   "id": "EVENT140:198A",
+   "indent": [
+    true
+   ],
+   "en": "Here we come, Geisters!"
+  },
+  {
+   "id": "EVENT140:1A4E",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......",
+   "note": "Rows 1A4E-1C38 are defeat/retreat quotes (Baan Gaan, Mysterious Robot, Mach Spherion, Hiro, Magna, Flash, Geister generals)."
+  },
+  {
+   "id": "EVENT140:1A72",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "My justice and truth\nshall live on forevermooooore!"
+  },
+  {
+   "id": "EVENT140:1AAD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......!\nMr. Detective...!"
+  },
+  {
+   "id": "EVENT140:1AD5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Kh......!\nBrought down by a scratch like this...!"
+  },
+  {
+   "id": "EVENT140:1B06",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't push it, Spherion!\nWe'll retreat for now!"
+  },
+  {
+   "id": "EVENT140:1B37",
+   "indent": [
+    true
+   ],
+   "en": "...Understood!"
+  },
+  {
+   "id": "EVENT140:1B59",
+   "indent": [
+    true
+   ],
+   "en": "Dammiiit~~~!",
+   "note": "[unified with EVENT015:225B]"
+  },
+  {
+   "id": "EVENT140:1B79",
+   "indent": [
+    true
+   ],
+   "en": "...I'm sorry!"
+  },
+  {
+   "id": "EVENT140:1B99",
+   "indent": [
+    true
+   ],
+   "en": "Cr-crap...!"
+  },
+  {
+   "id": "EVENT140:1BC5",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Today just ain't my day!",
+   "note": "[unified with EVENT133:0D33]"
+  },
+  {
+   "id": "EVENT140:1BF7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Damn it!\nI'll let you off with this for today!",
+   "note": "[unified with EVENT133:0D6D]"
+  },
+  {
+   "id": "EVENT140:1C38",
+   "indent": [
+    true
+   ],
+   "en": "Retreat...! Retreat...!"
+  },
+  {
+   "id": "EVENT140:1CAA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Young \"apprentice\" Braves,\nyou have truly done me a great service today."
+  },
+  {
+   "id": "EVENT140:1CF3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What're you talking about?!\nIt's payback for all the times you helped us.\nThey call that \"we look out for each other,\" right?"
+  },
+  {
+   "id": "EVENT140:1D47",
+   "indent": [
+    true
+   ],
+   "en": "Will you... be going off on your own again?"
+  },
+  {
+   "id": "EVENT140:1D7A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, please!\nFight together with us!"
+  },
+  {
+   "id": "EVENT140:1DB1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "To defeat \"Dark Lord Bardot,\"\nwe need your justice and truth!\nPlease......!"
+  },
+  {
+   "id": "EVENT140:1E02",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Young \"apprentice\" Braves,\nI shall answer that burning passion of yours.\nWith my power of justice and truth......!"
+  },
+  {
+   "id": "EVENT140:1E62",
+   "indent": [
+    true
+   ],
+   "en": "Seriously...?!"
+  },
+  {
+   "id": "EVENT140:1E86",
+   "indent": [
+    true
+   ],
+   "en": "Thank you so much!"
+  },
+  {
+   "id": "EVENT140:1EAA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But... before that,\nthere is something I must tell you all.\nMy grave secret......"
+  },
+  {
+   "id": "EVENT140:1EFD",
+   "indent": [
+    true
+   ],
+   "en": "A grave...{F6}secret......?"
+  },
+  {
+   "id": "EVENT140:1F78",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So...?\nWhat is it you have to tell us...?"
+  },
+  {
+   "id": "EVENT140:1FA8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Mm.\nThe truth is............",
+   "note": "review: proofread: ellipsis length (8 x … = 12 dots)"
+  },
+  {
+   "id": "EVENT140:1FD6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I have kept it hidden until now,\nbut this hero of justice and truth is..."
+  },
+  {
+   "id": "EVENT140:2010",
+   "indent": [
+    true
+   ],
+   "en": "Hup......!"
+  },
+  {
+   "id": "EVENT140:2173",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "None other than...! The champion\nof justice and truth, Secret Detectiiive~~~!\nThat's who it was all aloooong!"
+  },
+  {
+   "id": "EVENT140:21FD",
+   "indent": [
+    true
+   ],
+   "en": "...We knew."
+  },
+  {
+   "id": "EVENT140:2222",
+   "indent": [
+    true
+   ],
+   "en": "Huh...?!"
+  },
+  {
+   "id": "EVENT140:2248",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And not just us.\nManami and the others...{F6}everyone's known for ages."
+  },
+  {
+   "id": "EVENT140:2296",
+   "indent": [
+    true
+   ],
+   "en": "Gr-grrrrr..."
+  },
+  {
+   "id": "EVENT140:2329",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Ugh,\nwhat a crazy character we've ended up\nwith on the team."
+  },
+  {
+   "id": "EVENT140:2362",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Whyyy...? Fun is good, isn't it?!\nThat robot, too,\nmight get strong if you train it, ya know...?"
+  },
+  {
+   "id": "EVENT140:23BD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You\njust want to get your hands on that robot\nand turn it into your toy!"
+  },
+  {
+   "id": "EVENT140:23FE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "But~!\nI'm sooo curious about it~!"
+  },
+  {
+   "id": "EVENT140:2438",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Honestly!\nAll I ever get is more problem children...\nThis is gonna give me even more of a headache."
+  },
+  {
+   "id": "EVENT140:2483",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Don't overthink it!\n...Who knows, the thing that beats \"Dark Lord Bardot\"\nmight just turn out to be his \"justice and truth\"!"
+  },
+  {
+   "id": "EVENT140:24E7",
+   "indent": [
+    true
+   ],
+   "en": "......Good grief."
+  }
+ ]
+}

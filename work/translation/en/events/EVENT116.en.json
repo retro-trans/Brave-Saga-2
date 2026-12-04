@@ -1,0 +1,708 @@
+{
+ "file": "EVENT116.EVD",
+ "rows": [
+  {
+   "id": "EVENT116:0066",
+   "indent": [
+    true
+   ],
+   "en": "How's he doing, Mikoto?"
+  },
+  {
+   "id": "EVENT116:0097",
+   "indent": [
+    true
+   ],
+   "en": "Doctor!"
+  },
+  {
+   "id": "EVENT116:00B9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "His life-support graph has been\nin the red zone this whole time..."
+  },
+  {
+   "id": "EVENT116:00F2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well, he'll recover soon enough.\nHahahahaha..."
+  },
+  {
+   "id": "EVENT116:0139",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......?!\nMaking him fight in that condition...!\nDoctor, aren't you worried about Guy?!",
+   "note": "…………＄ -> '......?!'; trailing ＃ after a question -> '?!'."
+  },
+  {
+   "id": "EVENT116:0193",
+   "indent": [
+    true
+   ],
+   "en": "What parent wouldn't worry about their child?!"
+  },
+  {
+   "id": "EVENT116:01CB",
+   "indent": [
+    true
+   ],
+   "en": "Ah...!"
+  },
+  {
+   "id": "EVENT116:01FC",
+   "indent": [
+    true
+   ],
+   "en": "By rights, Guy should have died two years ago."
+  },
+  {
+   "id": "EVENT116:0220",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Mikoto,\njust having Guy alive like this... as a cyborg...\nthat alone makes me happy."
+  },
+  {
+   "id": "EVENT116:0263",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That's why\nI want to let him do what he wants to do."
+  },
+  {
+   "id": "EVENT116:0291",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Fighting the enemy is what Guy chose himself.\n...As his parent,\nall I can do is help him and watch over him."
+  },
+  {
+   "id": "EVENT116:02EA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I-I'm sorry...\nI...! I...!"
+  },
+  {
+   "id": "EVENT116:0326",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It's all right.\nBecause you're here, Mikoto,\nGuy can fight with peace of mind."
+  },
+  {
+   "id": "EVENT116:0378",
+   "indent": [
+    true
+   ],
+   "en": "Doctor..."
+  },
+  {
+   "id": "EVENT116:03A6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Doc!\nWe've got a call from that\nManami Serizawa we heard about."
+  },
+  {
+   "id": "EVENT116:03E5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Understood.\nI'll be right there."
+  },
+  {
+   "id": "EVENT116:042E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well then... Mikoto,\nI'm counting on you to look after Guy."
+  },
+  {
+   "id": "EVENT116:046D",
+   "indent": [
+    true
+   ],
+   "en": "Right!"
+  },
+  {
+   "id": "EVENT116:0517",
+   "indent": [
+    true
+   ],
+   "en": "...So that's the situation, Dr. Shishioh."
+  },
+  {
+   "id": "EVENT116:0543",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I see...\nSo the Amano Peace Science Research\nInstitute vanished without a trace..."
+  },
+  {
+   "id": "EVENT116:0587",
+   "indent": [
+    true
+   ],
+   "en": "...No wonder I couldn't get through to them."
+  },
+  {
+   "id": "EVENT116:05BC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So... this Dr. Amano,\nwhat kind of guy is he?\nI've never heard of him. Is he famous?"
+  },
+  {
+   "id": "EVENT116:0613",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Let's see...\nHe's certainly a fine, peace-loving scientist."
+  },
+  {
+   "id": "EVENT116:064F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Whether Dr. Amano's inventions\nare useful or just worthless junk\nis another matter, though..."
+  },
+  {
+   "id": "EVENT116:06A8",
+   "indent": [
+    true
+   ],
+   "en": "Huh, so he's just like our Doc..."
+  },
+  {
+   "id": "EVENT116:06D6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "How rude!\nConcept, design, polish... any way you look at it,\nthe inventions of yours truly are superior!"
+  },
+  {
+   "id": "EVENT116:072E",
+   "indent": [
+    true
+   ],
+   "en": "If you say so..."
+  },
+  {
+   "id": "EVENT116:0768",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oops, looks like an emergency call's come in.\nSorry, but we'll have to continue this..."
+  },
+  {
+   "id": "EVENT116:07A4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If anything comes up, I'll contact you again.\nUntil then..."
+  },
+  {
+   "id": "EVENT116:07DB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Commander! Doctor!\nGaleon has returned!\n...And the boy's with it!",
+   "note": "Galeon referred to as 'it' (no gender in glossary)."
+  },
+  {
+   "id": "EVENT116:084D",
+   "indent": [
+    true
+   ],
+   "en": "What?!"
+  },
+  {
+   "id": "EVENT116:08C3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Pinchernone,\nyou have wasted precious Zonder Metal\nyet again..."
+  },
+  {
+   "id": "EVENT116:090A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...My apologies.\nI never imagined that black robot\ncould be so strong... Gyurururururu."
+  },
+  {
+   "id": "EVENT116:0955",
+   "indent": [
+    true
+   ],
+   "en": "I have a fine idea, Lord Pasder."
+  },
+  {
+   "id": "EVENT116:097D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh?\nSpeak, Polonaise."
+  },
+  {
+   "id": "EVENT116:09A8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Let a Zonder Robo run wild in a crowded area.\nWill that black robot still be able to fight\nif it means dragging in the humans nearby?"
+  },
+  {
+   "id": "EVENT116:0A05",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hahahahaha... Very well.\nI leave it to you, Polonaise."
+  },
+  {
+   "id": "EVENT116:0A4E",
+   "indent": [
+    true
+   ],
+   "en": "As you commaaand!"
+  },
+  {
+   "id": "EVENT116:0AE4",
+   "indent": [
+    true
+   ],
+   "en": "This place is... kind of strange."
+  },
+  {
+   "id": "EVENT116:0B16",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This is the secret base\nof a defense organization\nunder direct government control."
+  },
+  {
+   "id": "EVENT116:0B7A",
+   "indent": [
+    true
+   ],
+   "en": "Secret... base...?"
+  },
+  {
+   "id": "EVENT116:0BA3",
+   "indent": [
+    true
+   ],
+   "en": "Yeees, it's true!"
+  },
+  {
+   "id": "EVENT116:0BBD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We just want to learn\nabout the mysterious power\nthat you have."
+  },
+  {
+   "id": "EVENT116:0BFA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So... Mamoru,\nplease help us out. Pleeease!"
+  },
+  {
+   "id": "EVENT116:0CCB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Swan,\nhow is the boy...?"
+  },
+  {
+   "id": "EVENT116:0CF5",
+   "indent": [
+    true
+   ],
+   "en": "He is definitely human."
+  },
+  {
+   "id": "EVENT116:0D25",
+   "indent": [
+    true
+   ],
+   "en": "...Hmm."
+  },
+  {
+   "id": "EVENT116:0D3B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Mamoru, thank you for your cooperation.\n...I'm sorry, but\ncould I ask you to help a little longer?"
+  },
+  {
+   "id": "EVENT116:0D7E",
+   "indent": [
+    true
+   ],
+   "en": "Um~... What about my parents...?"
+  },
+  {
+   "id": "EVENT116:0DAC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Don't worry...!\nAs far as they know, you're being questioned\nby the police as a witness to the robot."
+  },
+  {
+   "id": "EVENT116:0DF6",
+   "indent": [
+    true
+   ],
+   "en": "I told your mother we'd bring you home later."
+  },
+  {
+   "id": "EVENT116:0E25",
+   "indent": [
+    true
+   ],
+   "en": "Oh, okay..."
+  },
+  {
+   "id": "EVENT116:0E6A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The night-vision system caught a runaway train\nheading north on the Tokaido Line.\nIt has to be EI-04, no doubt about it!",
+   "note": "review: proofread: restored the article ('The night-vision system')."
+  },
+  {
+   "id": "EVENT116:0ECF",
+   "indent": [
+    true
+   ],
+   "en": "Doctor, what about Guy...?!",
+   "note": "Taiga asking whether Guy can sortie -> 'what about Guy...?!'."
+  },
+  {
+   "id": "EVENT116:0EF7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I can't wake him now! Neutralizing the\nimmune and foreign-body reactions to the new\nparts will take 12 hours at the very least.",
+   "note": "Lines rebroken to fit; full content kept (immune + foreign-body reactions, at least 12 hours)."
+  },
+  {
+   "id": "EVENT116:0F47",
+   "indent": [
+    true
+   ],
+   "en": "Sadly, that's the limit of today's bionics."
+  },
+  {
+   "id": "EVENT116:1005",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ah...!\nI-I'm sorry..."
+  },
+  {
+   "id": "EVENT116:105A",
+   "indent": [
+    true
+   ],
+   "en": "Y-you...!"
+  },
+  {
+   "id": "EVENT116:10EB",
+   "indent": [
+    true
+   ],
+   "en": "Ah..."
+  },
+  {
+   "id": "EVENT116:115C",
+   "indent": [
+    true
+   ],
+   "en": "Aah...!"
+  },
+  {
+   "id": "EVENT116:1192",
+   "indent": [
+    true
+   ],
+   "en": "Guy...!"
+  },
+  {
+   "id": "EVENT116:11AD",
+   "indent": [
+    true
+   ],
+   "en": "It's you......",
+   "note": "Guy recognizes Mamoru (the boy from the earlier scene). | review: proofread: …………(4) = 6 dots per symbol convention (was 10)."
+  },
+  {
+   "id": "EVENT116:11D7",
+   "indent": [
+    true
+   ],
+   "en": "Woo-hoo!"
+  },
+  {
+   "id": "EVENT116:1283",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's a miracle!\nGuy's functions are back to normal!"
+  },
+  {
+   "id": "EVENT116:12BB",
+   "indent": [
+    true
+   ],
+   "en": "What?!"
+  },
+  {
+   "id": "EVENT116:12D6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa~~~?!\nThat's technology beyond the limits\nof human computational power!"
+  },
+  {
+   "id": "EVENT116:135B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Are you okay sitting up?\nMister..."
+  },
+  {
+   "id": "EVENT116:139D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't call me \"mister.\"\nBelieve it or not, I'm only 20."
+  },
+  {
+   "id": "EVENT116:144A",
+   "indent": [
+    true
+   ],
+   "en": "There it is...!"
+  },
+  {
+   "id": "EVENT116:1464",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Guy, I'm counting on you!\nDon't let that thing get into the city!"
+  },
+  {
+   "id": "EVENT116:149E",
+   "indent": [
+    true
+   ],
+   "en": "Roger...!"
+  },
+  {
+   "id": "EVENT116:159E",
+   "indent": [
+    true
+   ],
+   "en": "I have a favor to ask!"
+  },
+  {
+   "id": "EVENT116:1644",
+   "indent": [
+    true
+   ],
+   "en": "Only authorized personnel are allowed in here."
+  },
+  {
+   "id": "EVENT116:1681",
+   "indent": [
+    true
+   ],
+   "en": "Please take me to where the fighting is!"
+  },
+  {
+   "id": "EVENT116:16B6",
+   "indent": [
+    true
+   ],
+   "en": "Now, don't say such foolish things."
+  },
+  {
+   "id": "EVENT116:1723",
+   "indent": [
+    true
+   ],
+   "en": "Here I come! Triple-header...!"
+  },
+  {
+   "id": "EVENT116:1776",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Ngh!\nAt this rate...!",
+   "note": "[unified with EVENT001:1F10]"
+  },
+  {
+   "id": "EVENT116:17AC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "GaiGar is sending out\na signal\nrequesting Final Fusion!",
+   "note": "[unified with EVENT001:1F6B]"
+  },
+  {
+   "id": "EVENT116:1800",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry... Mikoto!"
+  },
+  {
+   "id": "EVENT116:18D1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No!\nDon't crush that...!"
+  },
+  {
+   "id": "EVENT116:1900",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's all right,\nI've told him to bring that core back."
+  },
+  {
+   "id": "EVENT116:1941",
+   "indent": [
+    true
+   ],
+   "en": "That's not it!"
+  },
+  {
+   "id": "EVENT116:1966",
+   "indent": [
+    true
+   ],
+   "en": "Huh?"
+  },
+  {
+   "id": "EVENT116:198C",
+   "indent": [
+    true
+   ],
+   "en": "If it stays like that... it's no good."
+  },
+  {
+   "id": "EVENT116:1CA8",
+   "indent": [
+    true
+   ],
+   "en": "What?!"
+  },
+  {
+   "id": "EVENT116:1CC6",
+   "indent": [
+    true
+   ],
+   "en": "Zonder!"
+  },
+  {
+   "id": "EVENT116:2052",
+   "indent": [
+    true
+   ],
+   "en": "It got away......",
+   "note": "review: proofread: …………(4) = 6 dots per symbol convention (was 10)."
+  },
+  {
+   "id": "EVENT116:2104",
+   "indent": [
+    true
+   ],
+   "en": "The satellite can't track it!"
+  },
+  {
+   "id": "EVENT116:212E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "At that size, its electromagnetic\nwaveform blends in with its surroundings,\nso it's impossible to identify!"
+  },
+  {
+   "id": "EVENT116:2174",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Looks like\nwe're right back to square one."
+  }
+ ]
+}

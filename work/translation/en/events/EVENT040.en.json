@@ -1,0 +1,1497 @@
+{
+ "file": "EVENT040.EVD",
+ "rows": [
+  {
+   "id": "EVENT040:006E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Azrael...!\nWhere are you, Azrael?!\nStop hiding and come on out, won't you...!"
+  },
+  {
+   "id": "EVENT040:00E8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There's no need to raise your voice so.\nI can hear you perfectly well..."
+  },
+  {
+   "id": "EVENT040:0121",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Ah, yes.\nForgive me, I got carried away......"
+  },
+  {
+   "id": "EVENT040:0155",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And so...?\nWhat brings you here today...?"
+  },
+  {
+   "id": "EVENT040:01E4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well, er......\n\"That thing\"... has come here, hasn't it?"
+  },
+  {
+   "id": "EVENT040:0223",
+   "indent": [
+    true
+   ],
+   "en": "\"That thing\"...?"
+  },
+  {
+   "id": "EVENT040:0246",
+   "indent": [
+    true
+   ],
+   "en": "......Oh, forget it!"
+  },
+  {
+   "id": "EVENT040:0287",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Lord Godeath, I can hardly approve\nof you overstepping your bounds.\nEvery life has its own proper role..."
+  },
+  {
+   "id": "EVENT040:02D8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\"The nail that sticks out gets hammered.\"\nDo take care never to forget that..."
+  },
+  {
+   "id": "EVENT040:031B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Hmph!\nI know that without being told!"
+  },
+  {
+   "id": "EVENT040:0377",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...So that is what it looks like\nwhen a coward forgets their place\nand harbors overblown ambitions......",
+   "note": "Azrael's aside about Godeath after the latter leaves; Godeath gender unknown, so singular \"their\"."
+  },
+  {
+   "id": "EVENT040:03C0",
+   "indent": [
+    true
+   ],
+   "en": "How very ugly..."
+  },
+  {
+   "id": "EVENT040:041B",
+   "indent": [
+    true
+   ],
+   "en": "That thing's body belongs to Shizuma...?"
+  },
+  {
+   "id": "EVENT040:0451",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Correct.\nAt the same moment Shizuma lost the Afeta,\nhis body was stolen by the demons as well...",
+   "note": "Shizuma is male (glossary) -> \"his body\"."
+  },
+  {
+   "id": "EVENT040:2200",
+   "indent": [
+    true
+   ],
+   "en": "...No way!"
+  },
+  {
+   "id": "EVENT040:2224",
+   "indent": [
+    true
+   ],
+   "en": "Then that guy is......!"
+  },
+  {
+   "id": "EVENT040:2256",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The polar opposite of Shizuma,\nthe warrior of the \"Final Blade\"...\nIn other words......{F6}the \"Dark Sword\" warrior!"
+  },
+  {
+   "id": "EVENT040:22B2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The \"Final Blade\" and the \"Dark Sword\"......\n...A fateful showdown, then."
+  },
+  {
+   "id": "EVENT040:22FD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "To complete the \"Final Blade,\"\nwe must recover every \"Afeta,\" as well as\nthe \"body of Shizuma\" that he holds."
+  },
+  {
+   "id": "EVENT040:2363",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Recovering a \"body,\" huh...\nThat's a bit trickier than the \"Afeta.\"\nCareless attacks would only backfire."
+  },
+  {
+   "id": "EVENT040:23C8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If we were to... destroy it,\nall of it would be for nothing..."
+  },
+  {
+   "id": "EVENT040:247E",
+   "indent": [
+    true
+   ],
+   "en": "That guy's shown up!"
+  },
+  {
+   "id": "EVENT040:24A9",
+   "indent": [
+    true
+   ],
+   "en": "What did you say...?!",
+   "note": "[unified with EVENT037:306E]"
+  },
+  {
+   "id": "EVENT040:24C1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shizuma's look-alike!\nHe's even as impatient as the real one!",
+   "note": "Long-Long uses \"He\" for Gouma: Gouma inhabits Shizuma's (male) body and is his double. Same for Manami 25BF. Flag if Gouma should stay pronoun-free."
+  },
+  {
+   "id": "EVENT040:2543",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "C'mon, come play with me!\nAll you Braves out there...!"
+  },
+  {
+   "id": "EVENT040:25BF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Geez!\nHe didn't have to be just as hotheaded too!"
+  },
+  {
+   "id": "EVENT040:2606",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...What are you saying?\nShizuma is not a brute like that."
+  },
+  {
+   "id": "EVENT040:2641",
+   "indent": [
+    true
+   ],
+   "en": "Huh...? Yeah, yeah..."
+  },
+  {
+   "id": "EVENT040:26C8",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma...!"
+  },
+  {
+   "id": "EVENT040:26FD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There the bastard is!\nLet's go, Varion...!"
+  },
+  {
+   "id": "EVENT040:273E",
+   "indent": [
+    true
+   ],
+   "en": "Y-yes...!"
+  },
+  {
+   "id": "EVENT040:2786",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shunpei!\nLet us go too...!"
+  },
+  {
+   "id": "EVENT040:27B5",
+   "indent": [
+    true
+   ],
+   "en": "Okay...!"
+  },
+  {
+   "id": "EVENT040:2825",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You...!\nGive me back my body, damn it!"
+  },
+  {
+   "id": "EVENT040:285A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Hmph!\nIf you want it back that bad,\nbeat me and take it from me, why don't ya...!"
+  },
+  {
+   "id": "EVENT040:292F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......I can't!\nI just can't bring myself to attack\nShizuma's body...!"
+  },
+  {
+   "id": "EVENT040:2973",
+   "indent": [
+    true
+   ],
+   "en": "Shunpei...!"
+  },
+  {
+   "id": "EVENT040:2991",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Lucky you, having such kind friends!\n...Ain't that right?!\nLi'l Shi-zu-ma...!"
+  },
+  {
+   "id": "EVENT040:29D5",
+   "indent": [
+    true
+   ],
+   "en": "Ngh......!"
+  },
+  {
+   "id": "EVENT040:29FA",
+   "indent": [
+    true
+   ],
+   "en": "Ugh......!"
+  },
+  {
+   "id": "EVENT040:2A1A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Damn it!\nWhat power...!"
+  },
+  {
+   "id": "EVENT040:2A44",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Are you all right,\nVictorion?!",
+   "note": "review: proofread: question mark for the question"
+  },
+  {
+   "id": "EVENT040:2A73",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......It's no good!\nI just can't bring myself to attack\nShizuma's body...!"
+  },
+  {
+   "id": "EVENT040:2AB7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Lucky you, having such kind friends!\n...Ain't that right?!\nLi'l Shi-zu-ma...!"
+  },
+  {
+   "id": "EVENT040:2AFB",
+   "indent": [
+    true
+   ],
+   "en": "Ngh......!"
+  },
+  {
+   "id": "EVENT040:2B72",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Are you okay,\nShizuma......?",
+   "note": "review: proofread: question mark for the question"
+  },
+  {
+   "id": "EVENT040:2BA5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't worry, this is nothing.\nMore importantly... are YOU all right?"
+  },
+  {
+   "id": "EVENT040:2BF3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yes...!\nI'm all right."
+  },
+  {
+   "id": "EVENT040:2C39",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The weaklings licking each other's wounds!\nNow ain't that a beautiful sight!\nSuits you lot perfectly...!"
+  },
+  {
+   "id": "EVENT040:2CA4",
+   "indent": [
+    true
+   ],
+   "en": "......You're the one guy I will never lose to!"
+  },
+  {
+   "id": "EVENT040:2CD8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You're still saying that?!\nWhat an idiot you are...!"
+  },
+  {
+   "id": "EVENT040:2D27",
+   "indent": [
+    true
+   ],
+   "en": "Shut up!"
+  },
+  {
+   "id": "EVENT040:2D3E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Gouma,\nhow long do you intend to keep playing...?"
+  },
+  {
+   "id": "EVENT040:2DBD",
+   "indent": [
+    true
+   ],
+   "en": "You're......",
+   "note": "review: editorial: branch echo of 39EC, unified"
+  },
+  {
+   "id": "EVENT040:2DE3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I am Azrael.\nKeeper of this sanctuary, and the one who\nbrings the judgment of light upon all sinners...",
+   "note": "review: editorial: branch echo of 3A12, unified wording"
+  },
+  {
+   "id": "EVENT040:2E4D",
+   "indent": [
+    true
+   ],
+   "en": "You're Azrael...?"
+  },
+  {
+   "id": "EVENT040:2E87",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Gouma,\nas one who judges all sinners equally,\nI have a duty to hear these people's confessions."
+  },
+  {
+   "id": "EVENT040:2ED8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I cannot leave them in your hands just yet.\nFor today,\nquietly take your leave of this place..."
+  },
+  {
+   "id": "EVENT040:2F46",
+   "indent": [
+    true
+   ],
+   "en": "What was that...?!"
+  },
+  {
+   "id": "EVENT040:2F7B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Or perhaps,\nhere and now,\nI should bring the judgment of light upon you too...?",
+   "note": "review: editorial: echo pair 2F7B/3C01 unified; matches Azrael intro wording"
+  },
+  {
+   "id": "EVENT040:2FC7",
+   "indent": [
+    true
+   ],
+   "en": "......Tch! Fine, I get it!"
+  },
+  {
+   "id": "EVENT040:2FF8",
+   "indent": [
+    true
+   ],
+   "en": "You lot got lucky!"
+  },
+  {
+   "id": "EVENT040:3032",
+   "indent": [
+    true
+   ],
+   "en": "Wait......!"
+  },
+  {
+   "id": "EVENT040:3171",
+   "indent": [
+    true
+   ],
+   "en": "......He got away, huh.",
+   "note": "review: accuracy: restored subject (Gouma); echo pair with 3DFC"
+  },
+  {
+   "id": "EVENT040:31FC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Now then... from here on,\nI shall take Gouma's place\nand deal with you all myself."
+  },
+  {
+   "id": "EVENT040:323E",
+   "indent": [
+    true
+   ],
+   "en": "Is that acceptable......?"
+  },
+  {
+   "id": "EVENT040:3269",
+   "indent": [
+    true
+   ],
+   "en": "...Do whatever you want!"
+  },
+  {
+   "id": "EVENT040:3291",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You have all committed a great\nmany sins up to now, have you not?"
+  },
+  {
+   "id": "EVENT040:32E4",
+   "indent": [
+    true
+   ],
+   "en": "Sins......?"
+  },
+  {
+   "id": "EVENT040:330A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Have you never killed and eaten animals or fish?\nNever picked flowers, or killed insects...?\n...All of those are your sins.",
+   "note": "review: editorial: echo pair 330A/3F95 unified"
+  },
+  {
+   "id": "EVENT040:337B",
+   "indent": [
+    true
+   ],
+   "en": ".........So what?"
+  },
+  {
+   "id": "EVENT040:33A2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "And... above all else,\nyour gravest sin of all\nis having hurt countless others.",
+   "note": "review: editorial: \"sin is the others you hurt\" ungrammatical; unified with 402D"
+  },
+  {
+   "id": "EVENT040:33F1",
+   "indent": [
+    true
+   ],
+   "en": "That's...!"
+  },
+  {
+   "id": "EVENT040:3415",
+   "indent": [
+    true
+   ],
+   "en": "All for the sake of \"justice\"...{F6}isn't that so?"
+  },
+  {
+   "id": "EVENT040:3456",
+   "indent": [
+    true
+   ],
+   "en": ".........Yes."
+  },
+  {
+   "id": "EVENT040:347C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Then are you yourself justice?\nWho decided that, and when...?",
+   "note": "review: editorial: echo pair 347C/4107 unified"
+  },
+  {
+   "id": "EVENT040:34BD",
+   "indent": [
+    true
+   ],
+   "en": "W-well, that's......"
+  },
+  {
+   "id": "EVENT040:34E4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Those who stood against you\nmust have had a \"justice\" of their own.\nIn their eyes, it is you who are \"evil.\"",
+   "note": "review: editorial: Azrael register; unified with 416F"
+  },
+  {
+   "id": "EVENT040:353E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Do not be so arrogant.\nNo one who is not a god\nhas any right to punish others."
+  },
+  {
+   "id": "EVENT040:3589",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What you have all been doing\nis nothing but \"violence\" in the name of \"justice.\""
+  },
+  {
+   "id": "EVENT040:35D7",
+   "indent": [
+    true
+   ],
+   "en": "In the name of \"justice\"...{F6} \"violence\"......",
+   "note": "Rows 80-86 duplicate rows 122-128 (other branch); translated identically. Japanese word order kept so the pause lands on \"violence\"."
+  },
+  {
+   "id": "EVENT040:360E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Your sins are exceedingly grave.\n...Therefore, you shall atone for them\nwith your deaths!"
+  },
+  {
+   "id": "EVENT040:3655",
+   "indent": [
+    true
+   ],
+   "en": "Don't screw with me!"
+  },
+  {
+   "id": "EVENT040:366C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You're no god, so don't you dare\njudge whether we're \"justice\" or \"evil\"...!"
+  },
+  {
+   "id": "EVENT040:36B5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "\"Justice,\" \"evil\" - I don't give a damn!\nI'm nothing as grand as a \"Brave\"!\n...But there's one thing I know for sure!"
+  },
+  {
+   "id": "EVENT040:370E",
+   "indent": [
+    true
+   ],
+   "en": "There's no way in hell you're \"justice\"!"
+  },
+  {
+   "id": "EVENT040:3746",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Then as for which is \"justice\"\nand which is \"evil\"...\nsubmit to the judgment of light and see!"
+  },
+  {
+   "id": "EVENT040:37C4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Tch...!\nI got careless!"
+  },
+  {
+   "id": "EVENT040:3837",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What's the matter...?\nWhy don't you finish me off?\nOr do you think this means you've beaten me?!"
+  },
+  {
+   "id": "EVENT040:3880",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...'Cause I just can't attack\nsomebody who looks exactly like Shizuma......"
+  },
+  {
+   "id": "EVENT040:38CE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Hmph!\nWhat a soft little brat you are...!"
+  },
+  {
+   "id": "EVENT040:3912",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Shut up!\nYou lost.\nNow quit fighting and give me back my body!"
+  },
+  {
+   "id": "EVENT040:3955",
+   "indent": [
+    true
+   ],
+   "en": "......Tch!"
+  },
+  {
+   "id": "EVENT040:396D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Gouma,\nhow long do you intend to keep playing...?"
+  },
+  {
+   "id": "EVENT040:39EC",
+   "indent": [
+    true
+   ],
+   "en": "You're......"
+  },
+  {
+   "id": "EVENT040:3A12",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I am Azrael.\nKeeper of this sanctuary, and the one who\nbrings the judgment of light upon all sinners..."
+  },
+  {
+   "id": "EVENT040:3A7C",
+   "indent": [
+    true
+   ],
+   "en": "You're Azrael...?"
+  },
+  {
+   "id": "EVENT040:3AB6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......What a sorry sight, Gouma.\nLord Godeath would weep\nto see you in such a state.",
+   "note": "Godeath's gender unknown; sentence built to avoid a pronoun."
+  },
+  {
+   "id": "EVENT040:3AFD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "For today,\nquietly take your leave of this place...\nI shall deal with these people myself.",
+   "note": "review: editorial: echo of 2ED8 lines 2-3 unified; \"these ones\" awkward"
+  },
+  {
+   "id": "EVENT040:3B6F",
+   "indent": [
+    true
+   ],
+   "en": "What was that...?!",
+   "note": "review: editorial: branch echo of 2F46, unified"
+  },
+  {
+   "id": "EVENT040:3BA1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "As one who judges all sinners equally,\nI have a duty to hear these people's confessions.\nI cannot leave them in your hands just yet.",
+   "note": "review: editorial: branch echo of 2E87/2ED8, unified"
+  },
+  {
+   "id": "EVENT040:3C01",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Or perhaps,\nhere and now,\nI should bring the judgment of light upon you too...?",
+   "note": "review: editorial: branch echo of 2F7B, unified"
+  },
+  {
+   "id": "EVENT040:3C50",
+   "indent": [
+    true
+   ],
+   "en": "......Tch! Fine, I get it!",
+   "note": "review: editorial: branch echo of 2FC7, unified"
+  },
+  {
+   "id": "EVENT040:3C81",
+   "indent": [
+    true
+   ],
+   "en": "You lot got lucky!"
+  },
+  {
+   "id": "EVENT040:3CBB",
+   "indent": [
+    true
+   ],
+   "en": "Wait......!"
+  },
+  {
+   "id": "EVENT040:3DFC",
+   "indent": [
+    true
+   ],
+   "en": "......He got away, huh."
+  },
+  {
+   "id": "EVENT040:3E87",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Now then... from here on,\nI shall take Gouma's place\nand deal with you all myself.",
+   "note": "review: editorial: branch echo of 31FC, unified"
+  },
+  {
+   "id": "EVENT040:3EC9",
+   "indent": [
+    true
+   ],
+   "en": "Is that acceptable......?"
+  },
+  {
+   "id": "EVENT040:3EF4",
+   "indent": [
+    true
+   ],
+   "en": "...Do whatever you want!"
+  },
+  {
+   "id": "EVENT040:3F1C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You have all committed a great\nmany sins up to now, have you not?"
+  },
+  {
+   "id": "EVENT040:3F6F",
+   "indent": [
+    true
+   ],
+   "en": "Sins......?"
+  },
+  {
+   "id": "EVENT040:3F95",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Have you never killed and eaten animals or fish?\nNever picked flowers, or killed insects...?\n...All of those are your sins.",
+   "note": "review: editorial: echo pair 330A/3F95 unified"
+  },
+  {
+   "id": "EVENT040:4006",
+   "indent": [
+    true
+   ],
+   "en": ".........So what?",
+   "note": "review: proofread: ellipsis length (6 = 9 dots); matches 337B"
+  },
+  {
+   "id": "EVENT040:402D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "And... above all else,\nyour gravest sin of all\nis having hurt countless others.",
+   "note": "review: editorial: echo of 33A2, unified"
+  },
+  {
+   "id": "EVENT040:407C",
+   "indent": [
+    true
+   ],
+   "en": "That's...!"
+  },
+  {
+   "id": "EVENT040:40A0",
+   "indent": [
+    true
+   ],
+   "en": "All for the sake of \"justice\"...{F6}isn't that so?",
+   "note": "review: editorial: branch echo of 3415, unified"
+  },
+  {
+   "id": "EVENT040:40E1",
+   "indent": [
+    true
+   ],
+   "en": ".........Yes.",
+   "note": "review: proofread: ellipsis length; matches 3456"
+  },
+  {
+   "id": "EVENT040:4107",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Then are you yourself justice?\nWho decided that, and when...?"
+  },
+  {
+   "id": "EVENT040:4148",
+   "indent": [
+    true
+   ],
+   "en": "W-well, that's......",
+   "note": "review: editorial: branch echo of 34BD, unified"
+  },
+  {
+   "id": "EVENT040:416F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Those who stood against you\nmust have had a \"justice\" of their own.\nIn their eyes, it is you who are \"evil.\""
+  },
+  {
+   "id": "EVENT040:41C9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Do not be so arrogant.\nNo one who is not a god\nhas any right to punish others.",
+   "note": "review: editorial: branch echo of 353E, unified"
+  },
+  {
+   "id": "EVENT040:4214",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What you have all been doing\nis nothing but \"violence\" in the name of \"justice.\"",
+   "note": "review: editorial: branch echo of 3589, unified"
+  },
+  {
+   "id": "EVENT040:4262",
+   "indent": [
+    true
+   ],
+   "en": "In the name of \"justice\"...{F6} \"violence\"......"
+  },
+  {
+   "id": "EVENT040:4299",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Your sins are exceedingly grave.\n...Therefore, you shall atone for them\nwith your deaths!"
+  },
+  {
+   "id": "EVENT040:42E0",
+   "indent": [
+    true
+   ],
+   "en": "Don't screw with me!"
+  },
+  {
+   "id": "EVENT040:42F7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You're no god, so don't you dare\njudge whether we're \"justice\" or \"evil\"...!"
+  },
+  {
+   "id": "EVENT040:4340",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "\"Justice,\" \"evil\" - I don't give a damn!\nI'm nothing as grand as a \"Brave\"!\n...But there's one thing I know for sure!"
+  },
+  {
+   "id": "EVENT040:4399",
+   "indent": [
+    true
+   ],
+   "en": "There's no way in hell you're \"justice\"!"
+  },
+  {
+   "id": "EVENT040:43D1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Then as for which is \"justice\"\nand which is \"evil\"...\nsubmit to the judgment of light and see!"
+  },
+  {
+   "id": "EVENT040:4476",
+   "indent": [
+    true
+   ],
+   "en": "So you've finally shown your true colors!"
+  },
+  {
+   "id": "EVENT040:449D",
+   "indent": [
+    true
+   ],
+   "en": "An angel......?"
+  },
+  {
+   "id": "EVENT040:44F2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Listen, Shunpei!\nThat's no angel or god - it's your enemy and mine!\nWhy be afraid to beat the enemy in front of you?!"
+  },
+  {
+   "id": "EVENT040:4543",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If we don't beat that enemy right now,\nthe very next moment, it'll be taking\nso many innocent lives!"
+  },
+  {
+   "id": "EVENT040:4596",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "And when that happens, you're the one\nwho'll be hurt the most! ...That's the one\nthing... I'll never let happen!"
+  },
+  {
+   "id": "EVENT040:45FC",
+   "indent": [
+    true
+   ],
+   "en": "......Shizuma!"
+  },
+  {
+   "id": "EVENT040:466D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So you have appeared after all,\nyou insolent one who fears not\neven the gods..."
+  },
+  {
+   "id": "EVENT040:46B2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If beating the enemy is a sin,\nthen once I've taken down Bardot,\nI'll take your judgment or whatever...!"
+  },
+  {
+   "id": "EVENT040:46F6",
+   "indent": [
+    true
+   ],
+   "en": "Till then, I'll just keep on fighting!"
+  },
+  {
+   "id": "EVENT040:473E",
+   "indent": [
+    true
+   ],
+   "en": "Ugh......!",
+   "note": "review: editorial: same line as 29FA, unified"
+  },
+  {
+   "id": "EVENT040:475E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...What is the matter?\nIs that all you have......?\nIt seems your \"justice\" was only for show."
+  },
+  {
+   "id": "EVENT040:47AC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Not yet!\nI haven't given up yet!"
+  },
+  {
+   "id": "EVENT040:47E6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Are you truly so unwilling\nto admit your own sins...?"
+  },
+  {
+   "id": "EVENT040:4865",
+   "indent": [
+    true
+   ],
+   "en": "My attacks...{F6} aren't working......?"
+  },
+  {
+   "id": "EVENT040:4898",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......I possess the protection of light,\nbestowed upon me by Lord Bardot.\nThe light that rules \"justice\" in Beltarne..."
+  },
+  {
+   "id": "EVENT040:48F3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Don't screw with me...!\nI'll never accept power that selfish\nas \"justice\"!"
+  },
+  {
+   "id": "EVENT040:4952",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Then let me hear about\nthis \"justice\" of yours.\nCome now, speak..."
+  },
+  {
+   "id": "EVENT040:49AE",
+   "indent": [
+    true
+   ],
+   "en": "...My \"justice\" is......"
+  },
+  {
+   "id": "EVENT040:49CE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I don't want Shunpei or Manami...\nto go through the same sorrow I did.\n...That's all."
+  },
+  {
+   "id": "EVENT040:4A0F",
+   "indent": [
+    true
+   ],
+   "en": "For that, I'll do whatever it takes!"
+  },
+  {
+   "id": "EVENT040:4A32",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......That's right!\nI'd even take back Earth...!\nRight, Varion...!",
+   "note": "Shizuma addresses Varion, but Victorion (the combined form) answers in 4A7C; kept as in the source. | review: editorial: restored subject/verb in fragment"
+  },
+  {
+   "id": "EVENT040:4A7C",
+   "indent": [
+    true
+   ],
+   "en": "That's right, Shizuma!"
+  },
+  {
+   "id": "EVENT040:4AA0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Azrael!\nTake this - the \"justice\" of our Earth!"
+  },
+  {
+   "id": "EVENT040:4AFA",
+   "indent": [
+    true
+   ],
+   "en": "......Victorion... transformed?"
+  },
+  {
+   "id": "EVENT040:4B39",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "He unleashed the Afeta?\nWell, that's a surprise..."
+  },
+  {
+   "id": "EVENT040:4B88",
+   "indent": [
+    true
+   ],
+   "en": "Sis..."
+  },
+  {
+   "id": "EVENT040:4BAE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Not for his own sake, but for someone\nelse's...? Well, that's a first for him.\nBet he's more surprised than anyone, huh?"
+  },
+  {
+   "id": "EVENT040:4C0D",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma..."
+  },
+  {
+   "id": "EVENT040:4C5F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Im-impossible!\nYou unleashed all four of\nthe Afeta you took back...?!"
+  },
+  {
+   "id": "EVENT040:4CA7",
+   "indent": [
+    true
+   ],
+   "en": "Now we're back on even ground."
+  },
+  {
+   "id": "EVENT040:4CD6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You truly are a troublesome sinner.\n...It cannot be helped.\nI shall summon the executioners..."
+  },
+  {
+   "id": "EVENT040:4D2C",
+   "indent": [
+    true
+   ],
+   "en": "Come forth! O messengers of light...!"
+  },
+  {
+   "id": "EVENT040:4E3C",
+   "indent": [
+    true
+   ],
+   "en": "I'll go too......"
+  },
+  {
+   "id": "EVENT040:4E61",
+   "indent": [
+    true
+   ],
+   "en": "...You'd better not go."
+  },
+  {
+   "id": "EVENT040:4E8A",
+   "indent": [
+    true
+   ],
+   "en": "But...!"
+  },
+  {
+   "id": "EVENT040:4EA7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Right now, you're full of doubt.\nIf you fight in a state like that,\nyou'll regret it later, I guarantee it..."
+  },
+  {
+   "id": "EVENT040:4EF5",
+   "indent": [
+    true
+   ],
+   "en": "......Doubt..."
+  },
+  {
+   "id": "EVENT040:4F21",
+   "indent": [
+    true
+   ],
+   "en": "Got it...?",
+   "note": "Rows 4F21/4F44 and 501F/5042 are identical source pairs (likely alternate branches); translated identically."
+  },
+  {
+   "id": "EVENT040:4F44",
+   "indent": [
+    true
+   ],
+   "en": "......Okay."
+  },
+  {
+   "id": "EVENT040:501F",
+   "indent": [
+    true
+   ],
+   "en": "Got it...?"
+  },
+  {
+   "id": "EVENT040:5042",
+   "indent": [
+    true
+   ],
+   "en": "......Okay."
+  },
+  {
+   "id": "EVENT040:50C1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now...!\nLet death be the sentence for these sinners...!"
+  },
+  {
+   "id": "EVENT040:516E",
+   "indent": [
+    true
+   ],
+   "en": "......Ngh!"
+  },
+  {
+   "id": "EVENT040:518A",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma?!"
+  },
+  {
+   "id": "EVENT040:51A7",
+   "indent": [
+    true
+   ],
+   "en": "Sorry, Shunpei.........",
+   "note": "Shizuma apologizes as he goes down; kept trailing ellipsis. | review: proofread: ellipsis length (6 = 9 dots)"
+  },
+  {
+   "id": "EVENT040:51CE",
+   "indent": [
+    true
+   ],
+   "en": "...No! Shizumaaa!"
+  },
+  {
+   "id": "EVENT040:51F6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......So this is how you people\nkeep adding to the weight of your sins."
+  },
+  {
+   "id": "EVENT040:5261",
+   "indent": [
+    true
+   ],
+   "en": "...Shizumaaa!"
+  },
+  {
+   "id": "EVENT040:5319",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma?!"
+  },
+  {
+   "id": "EVENT040:534B",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma?!"
+  },
+  {
+   "id": "EVENT040:5399",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...He's badly weakened.\nIt looks like releasing the Afeta\nwas powered by Shizuma's own life force."
+  },
+  {
+   "id": "EVENT040:53E6",
+   "indent": [
+    true
+   ],
+   "en": "It's because I wasn't strong enough......"
+  },
+  {
+   "id": "EVENT040:5413",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Save the moping for later.\nRight now, Shizuma's recovery and\nVictorion's repairs come first!"
+  },
+  {
+   "id": "EVENT040:545E",
+   "indent": [
+    true
+   ],
+   "en": "......O-okay!",
+   "note": "review: proofread: capitalization after stutter"
+  },
+  {
+   "id": "EVENT040:5498",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Satoru...!\nRecover Victorion's frame, and hurry!"
+  },
+  {
+   "id": "EVENT040:54C7",
+   "indent": [
+    true
+   ],
+   "en": "Roger...!"
+  },
+  {
+   "id": "EVENT040:54E5",
+   "indent": [
+    false
+   ],
+   "en": "(Shizuma...)"
+  }
+ ]
+}

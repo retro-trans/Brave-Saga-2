@@ -1,0 +1,672 @@
+{
+ "file": "EVENT128.EVD",
+ "rows": [
+  {
+   "id": "EVENT128:0046",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So you have come, Prince Jordy.\nAnd you as well, Yanchar....\nWhat business do you have with me...?"
+  },
+  {
+   "id": "EVENT128:00A0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Yeah.\nSomeone told me\nthat my mother is in danger...."
+  },
+  {
+   "id": "EVENT128:00EA",
+   "indent": [
+    true
+   ],
+   "en": "Feria...{F6}is in danger......?"
+  },
+  {
+   "id": "EVENT128:011D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Yeah.\nI don't know why,\nbut I felt like you were calling me."
+  },
+  {
+   "id": "EVENT128:0160",
+   "indent": [
+    true
+   ],
+   "en": "I...{F6}was calling you......?"
+  },
+  {
+   "id": "EVENT128:018C",
+   "indent": [
+    true
+   ],
+   "en": "...That's right."
+  },
+  {
+   "id": "EVENT128:01A9",
+   "indent": [
+    true
+   ],
+   "en": "Hmm........."
+  },
+  {
+   "id": "EVENT128:01D9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Come to think of it,\nI ain't seen Hai Shartat around.\nSome royal guard! Where'd they wander off to?"
+  },
+  {
+   "id": "EVENT128:0235",
+   "indent": [
+    true
+   ],
+   "en": "Is all of this the guidance of Heaven......?"
+  },
+  {
+   "id": "EVENT128:0264",
+   "indent": [
+    true
+   ],
+   "en": "Marder...?"
+  },
+  {
+   "id": "EVENT128:0282",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Prince Jordy, and...Yanchar.\nYou two were led here by fate.\nAll of this is Heaven's design...."
+  },
+  {
+   "id": "EVENT128:02D4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...And the will of all life in this universe\nhas sensed the stirrings of a mighty evil,\nand now it is calling on you for help......"
+  },
+  {
+   "id": "EVENT128:033B",
+   "indent": [
+    true
+   ],
+   "en": "A mighty evil...?"
+  },
+  {
+   "id": "EVENT128:0365",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You mean...\nthat monster called Bardot or whatever?"
+  },
+  {
+   "id": "EVENT128:039C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Bardot is a mighty being as well.\n...But the waves of evil I sense\ndo not come from Bardot...."
+  },
+  {
+   "id": "EVENT128:03F6",
+   "indent": [
+    true
+   ],
+   "en": "Waves of evil......"
+  },
+  {
+   "id": "EVENT128:0419",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......And they are also closely tied\nto Hai Shartat,\nwho has vanished from sight...."
+  },
+  {
+   "id": "EVENT128:046B",
+   "indent": [
+    true
+   ],
+   "en": "Tied to Hai Shartat...?"
+  },
+  {
+   "id": "EVENT128:0497",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Tell me, Marder!\nWhat on earth is going on...?!"
+  },
+  {
+   "id": "EVENT128:04D2",
+   "indent": [
+    true
+   ],
+   "en": "......All things are fleeting;\nnothing stays the same."
+  },
+  {
+   "id": "EVENT128:0507",
+   "indent": [
+    true
+   ],
+   "en": "Huh......?"
+  },
+  {
+   "id": "EVENT128:05A1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "An attack...?\nWho could it be......?!"
+  },
+  {
+   "id": "EVENT128:05DE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey!\nLet's go check it out...!"
+  },
+  {
+   "id": "EVENT128:060E",
+   "indent": [
+    true
+   ],
+   "en": "Right!"
+  },
+  {
+   "id": "EVENT128:067A",
+   "indent": [
+    true
+   ],
+   "en": "Know that the human heart, too, is fleeting...."
+  },
+  {
+   "id": "EVENT128:0729",
+   "indent": [
+    true
+   ],
+   "en": "What is that armored soldier...?!"
+  },
+  {
+   "id": "EVENT128:074B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......That is\na legendary armored soldier that has slept\nin this land since ancient times...."
+  },
+  {
+   "id": "EVENT128:07B0",
+   "indent": [
+    true
+   ],
+   "en": "Its name is the Evil God Soldier...."
+  },
+  {
+   "id": "EVENT128:0825",
+   "indent": [
+    true
+   ],
+   "en": "The Evil God Soldier...?"
+  },
+  {
+   "id": "EVENT128:0845",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Tch! What a tasteless design!\nThe name sure fits it!"
+  },
+  {
+   "id": "EVENT128:08B9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...It can't be!\nThe one piloting it is...!"
+  },
+  {
+   "id": "EVENT128:08F2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Exactly....\nThe one moving the Evil God Soldier\nis none other than Hai Shartat...."
+  },
+  {
+   "id": "EVENT128:0958",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whaaat?!\nWhy would Hai Shartat...?!"
+  },
+  {
+   "id": "EVENT128:098A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I do not know exactly....\nBut...{F6}the Evil God Soldier is said\nto tempt people through the cracks in their hearts...."
+  },
+  {
+   "id": "EVENT128:09D3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Hai Shartat, too,\nmust have been enthralled\nby the Evil God Soldier's immense magic...."
+  },
+  {
+   "id": "EVENT128:0A37",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You're kidding me!\nHai Shartat...{F6}was never that rotten, right?!"
+  },
+  {
+   "id": "EVENT128:0A79",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "All things are fleeting;\nnothing stays the same.\nThe human heart, too, is fleeting...."
+  },
+  {
+   "id": "EVENT128:0AD6",
+   "indent": [
+    true
+   ],
+   "en": "...In that case.",
+   "note": "review: editorial: 'Then in that case' was redundant and clashed with the 'If' opening the next row."
+  },
+  {
+   "id": "EVENT128:0AEE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If the human heart never stays the same,\nthen even Hai Shartat's heart, seduced by evil,\ncan surely be changed...!"
+  },
+  {
+   "id": "EVENT128:0B43",
+   "indent": [
+    true
+   ],
+   "en": "I'll break the Evil God Soldier's magic myself!"
+  },
+  {
+   "id": "EVENT128:0BAF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey! Wait up, Jordy!\nI'm coming too......!"
+  },
+  {
+   "id": "EVENT128:0BF2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......No,\nI'm going to fight this one alone."
+  },
+  {
+   "id": "EVENT128:0C2C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I get it.\nHai Shartat's...a knight, after all.\nA knight's duel's gotta be one-on-one...."
+  },
+  {
+   "id": "EVENT128:0C70",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...All right.\nGo get 'em, Jordy!"
+  },
+  {
+   "id": "EVENT128:0CA6",
+   "indent": [
+    true
+   ],
+   "en": "Yeah...!"
+  },
+  {
+   "id": "EVENT128:0D6D",
+   "indent": [
+    true
+   ],
+   "en": "...So you've come, Jordy."
+  },
+  {
+   "id": "EVENT128:0DA9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wake up, Hai Shartat!\nYou're only being controlled\nby the Evil God Soldier's magic!"
+  },
+  {
+   "id": "EVENT128:0E06",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Silence!\nDo not presume to give me orders...!"
+  },
+  {
+   "id": "EVENT128:0E3E",
+   "indent": [
+    true
+   ],
+   "en": "I'll bring you back to your senses!"
+  },
+  {
+   "id": "EVENT128:0E97",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This duel is mine!\nPrince Jordy...!"
+  },
+  {
+   "id": "EVENT128:0ED0",
+   "indent": [
+    true
+   ],
+   "en": "Oh no...!"
+  },
+  {
+   "id": "EVENT128:0EF9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Ugh!\nW-What...{F6}the Evil God Soldier's power is......!"
+  },
+  {
+   "id": "EVENT128:0F45",
+   "indent": [
+    true
+   ],
+   "en": "What...{F6}just happened?"
+  },
+  {
+   "id": "EVENT128:0F9D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "To hold a great deal of water,\none needs a vessel to match."
+  },
+  {
+   "id": "EVENT128:0FE0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The Evil God Soldier's power was too great,\nso Hai Shartat\ncouldn't fully control it, huh...."
+  },
+  {
+   "id": "EVENT128:105C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The Evil God Soldier has returned\nto its long slumber.\n...You have my thanks, Prince Jordy."
+  },
+  {
+   "id": "EVENT128:10A7",
+   "indent": [
+    true
+   ],
+   "en": "...So what about Hai Shartat?"
+  },
+  {
+   "id": "EVENT128:10CF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hai Shartat barely survived.\nFor now...{F6}the knight still sleeps, but do not worry.\nThe awakening will come soon enough...."
+  },
+  {
+   "id": "EVENT128:1131",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's a relief to hear.\nRight, Jordy...!"
+  },
+  {
+   "id": "EVENT128:1169",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT128:118D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Now, go forth on your journey once more!\nWhen the true Arst is restored...\nthen shall we settle our battle at last.",
+   "note": "review: proofread: stray comma after the ellipsis ('restored...,')."
+  },
+  {
+   "id": "EVENT128:11ED",
+   "indent": [
+    true
+   ],
+   "en": "Right! I know!"
+  },
+  {
+   "id": "EVENT128:121A",
+   "indent": [
+    true
+   ],
+   "en": "...To think that I would be defeated......"
+  },
+  {
+   "id": "EVENT128:1284",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Not yet...!\nI cannot fall yet!\nPrince Jordy! Prepare yourself...!"
+  },
+  {
+   "id": "EVENT128:12D2",
+   "indent": [
+    true
+   ],
+   "en": "Oh no...!"
+  },
+  {
+   "id": "EVENT128:132D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Ugh!\nW-What...{F6}is this armored soldier...?!"
+  },
+  {
+   "id": "EVENT128:136C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Another Galient...?\n......No, that's not it!\nThis isn't Galient...!"
+  },
+  {
+   "id": "EVENT128:13BD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ugghh...!\nThe Evil God Soldier's power......!"
+  },
+  {
+   "id": "EVENT128:140A",
+   "indent": [
+    true
+   ],
+   "en": "What...{F6}just happened?"
+  },
+  {
+   "id": "EVENT128:1460",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "To hold a great deal of water,\none needs a vessel to match."
+  },
+  {
+   "id": "EVENT128:14A3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The Evil God Soldier's power was too great,\nso Hai Shartat\ncouldn't fully control it, huh...."
+  },
+  {
+   "id": "EVENT128:14F3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey......\nWhat was that robot\nthat showed up in front of Galient...?"
+  },
+  {
+   "id": "EVENT128:1549",
+   "indent": [
+    true
+   ],
+   "en": "Most likely, that was the legendary......{F6}Iron Giant."
+  },
+  {
+   "id": "EVENT128:1585",
+   "indent": [
+    true
+   ],
+   "en": "The Iron Giant...?"
+  },
+  {
+   "id": "EVENT128:15D4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The Evil God Soldier has returned\nto its long slumber.\n...You have my thanks, Prince Jordy."
+  },
+  {
+   "id": "EVENT128:161F",
+   "indent": [
+    true
+   ],
+   "en": "...So what about Hai Shartat?"
+  },
+  {
+   "id": "EVENT128:1647",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hai Shartat barely survived.\nFor now...the knight still sleeps, but do not worry.\nThe awakening will come soon enough....",
+   "note": "review: editorial: same fix as 10CF (branch twin; this one has no {F6})."
+  },
+  {
+   "id": "EVENT128:16A5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's a relief to hear.\nRight, Jordy...!"
+  },
+  {
+   "id": "EVENT128:16E2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Yeah.\nBy the way, about that Iron Giant...."
+  },
+  {
+   "id": "EVENT128:171A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It awoke in response to the Evil God Soldier's evil,\nresonated with your life force, Prince,\nand was reborn: the legendary Iron Giant...."
+  },
+  {
+   "id": "EVENT128:1781",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Take it with you, Prince!\nIt will surely serve you well in the days ahead.\nJust as Galient has...{F6}has it not?"
+  },
+  {
+   "id": "EVENT128:17D9",
+   "indent": [
+    true
+   ],
+   "en": "......All right."
+  },
+  {
+   "id": "EVENT128:17F9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Now, go forth on your journey once more!\nWhen the true Arst is restored...\nthen shall we settle our battle at last.",
+   "note": "review: proofread: same as 118D (repeated line)."
+  },
+  {
+   "id": "EVENT128:1859",
+   "indent": [
+    true
+   ],
+   "en": "Right! I know!"
+  }
+ ]
+}

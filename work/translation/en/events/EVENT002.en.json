@@ -1,0 +1,1096 @@
+{
+ "file": "EVENT002.EVD",
+ "rows": [
+  {
+   "id": "EVENT002:006F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Wha~t's this!\nSo that's the castle the humans built...\nHeh, how pathetic! I'll smash it to bits!"
+  },
+  {
+   "id": "EVENT002:00B8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa there!\nNot so fast!"
+  },
+  {
+   "id": "EVENT002:010F",
+   "indent": [
+    true
+   ],
+   "en": "Who the hell are you...?"
+  },
+  {
+   "id": "EVENT002:0137",
+   "indent": [
+    true
+   ],
+   "en": "I'm..."
+  },
+  {
+   "id": "EVENT002:0155",
+   "indent": [
+    true
+   ],
+   "en": "Hoh~! So that's how it is!"
+  },
+  {
+   "id": "EVENT002:016E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So you're the one the old geezer called\n\"some other being we know nothing of\"\n...huh?"
+  },
+  {
+   "id": "EVENT002:01C0",
+   "indent": [
+    true
+   ],
+   "en": "...What are you talking about?!"
+  },
+  {
+   "id": "EVENT002:01E0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Interesting!\nLet's see what you've got!"
+  },
+  {
+   "id": "EVENT002:0254",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Ngh!\nAt this rate...!"
+  },
+  {
+   "id": "EVENT002:028A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "GaiGar is sending out\na signal\nrequesting Final Fusion!",
+   "note": "[unified with EVENT001:1F6B]"
+  },
+  {
+   "id": "EVENT002:02D7",
+   "indent": [
+    true
+   ],
+   "en": "All right, here I come!"
+  },
+  {
+   "id": "EVENT002:0300",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Heh!\nYou put up a decent fight,\nbut this is where it ends!"
+  },
+  {
+   "id": "EVENT002:0333",
+   "indent": [
+    true
+   ],
+   "en": "Ngh......!"
+  },
+  {
+   "id": "EVENT002:0403",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "GaoGaiGar's output is at 16 percent.\n...And it's still dropping!"
+  },
+  {
+   "id": "EVENT002:044D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Doctor,\nhave you gotten through to her yet...?"
+  },
+  {
+   "id": "EVENT002:0484",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Not yet, I'm afraid.\nShe's a rather busy person, after all."
+  },
+  {
+   "id": "EVENT002:04FC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Well, the likes of you\nweren't even worth the great me\ngetting serious over."
+  },
+  {
+   "id": "EVENT002:05CE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "All right, you lot!\nI'll leave the rest to you, so go wild!\nHeh-heh-heeey~~~!"
+  },
+  {
+   "id": "EVENT002:0607",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That puny human castle -\nsmash it to bits, along with\nthat black robot!"
+  },
+  {
+   "id": "EVENT002:066E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Ngh!\nW-wait...!"
+  },
+  {
+   "id": "EVENT002:0694",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "Don't bother!"
+  },
+  {
+   "id": "EVENT002:06BA",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "You're no match for that one the way you are now."
+  },
+  {
+   "id": "EVENT002:06E6",
+   "indent": [
+    true
+   ],
+   "en": "And you are......?!"
+  },
+  {
+   "id": "EVENT002:0704",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Picking a fight you can't win\nisn't what you call \"courage.\""
+  },
+  {
+   "id": "EVENT002:07BB",
+   "indent": [
+    true
+   ],
+   "en": "What, a robot...?!"
+  },
+  {
+   "id": "EVENT002:07DC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Unit data analysis: unknown.\nMaterials, energy system,\nand all the rest - not enough data!"
+  },
+  {
+   "id": "EVENT002:0839",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Er, affiliation code unknown.\nA truly unidentified robot, it seems."
+  },
+  {
+   "id": "EVENT002:0889",
+   "indent": [
+    true
+   ],
+   "en": "Doctor!"
+  },
+  {
+   "id": "EVENT002:08AD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...No, it's not hers.\nIf that were her handiwork,\nit would give off a distinctive signature."
+  },
+  {
+   "id": "EVENT002:0904",
+   "indent": [
+    true
+   ],
+   "en": "Which means..."
+  },
+  {
+   "id": "EVENT002:0925",
+   "indent": [
+    true
+   ],
+   "en": "It truly is a mysterious robot, then."
+  },
+  {
+   "id": "EVENT002:094C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "GaoGaiGar has lost\ntwo-thirds of its internal G-Liquid!"
+  },
+  {
+   "id": "EVENT002:099D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Energy supply rate entering the red zone!\n...It can't take any more!"
+  },
+  {
+   "id": "EVENT002:0A54",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, you big lug!\nIf you value your life, back off!"
+  },
+  {
+   "id": "EVENT002:0A91",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Nonsense!\nI could never... do a thing like that!"
+  },
+  {
+   "id": "EVENT002:0AC6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Then I'll spell it out for you.\nRight now, you're nothing but dead weight.\nYou're in the way, so back off!"
+  },
+  {
+   "id": "EVENT002:0B1F",
+   "indent": [
+    true
+   ],
+   "en": "What did you say...!"
+  },
+  {
+   "id": "EVENT002:0B3C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No, Guy!\nGaoGaiGar's below its operating limit.\nPlease, don't do anything reckless!"
+  },
+  {
+   "id": "EVENT002:0B90",
+   "indent": [
+    true
+   ],
+   "en": "But......!"
+  },
+  {
+   "id": "EVENT002:0BAE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Mikoto is right.\nDon't do anything reckless, Guy."
+  },
+  {
+   "id": "EVENT002:0BEA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Understood.\nGaoGaiGar, returning to base."
+  },
+  {
+   "id": "EVENT002:0C2D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Good grief...\nNow I can fight without holding back!"
+  },
+  {
+   "id": "EVENT002:0CC8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Tch! You're pretty good!\nI got a real good look\nat what you can do!"
+  },
+  {
+   "id": "EVENT002:0D5F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So,\ndid you think that was enough to beat me?\nHeh... too bad!"
+  },
+  {
+   "id": "EVENT002:0D99",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I haven't\neven shown you half\nof my real power yet!"
+  },
+  {
+   "id": "EVENT002:0DD5",
+   "indent": [
+    true
+   ],
+   "en": "What...!"
+  },
+  {
+   "id": "EVENT002:0DFB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Well, the likes of you\nweren't even worth the great me\ngetting serious over."
+  },
+  {
+   "id": "EVENT002:0ECD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "All right, you lot!\nI'll leave the rest to you, so go wild!\nHeh-heh-heeey~~~!"
+  },
+  {
+   "id": "EVENT002:0F06",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That puny human castle -\nsmash it to bits, along with\nthat robot!"
+  },
+  {
+   "id": "EVENT002:0F6A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Ngh!\nW-wait...!"
+  },
+  {
+   "id": "EVENT002:0F8E",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "Don't bother!"
+  },
+  {
+   "id": "EVENT002:0FB4",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "You're no match for that one the way you are now."
+  },
+  {
+   "id": "EVENT002:0FE0",
+   "indent": [
+    true
+   ],
+   "en": "And you are......?!"
+  },
+  {
+   "id": "EVENT002:0FFC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Picking a fight you can't win\nisn't what you call \"courage.\""
+  },
+  {
+   "id": "EVENT002:10CD",
+   "indent": [
+    true
+   ],
+   "en": "What, a robot...?!"
+  },
+  {
+   "id": "EVENT002:10EE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Unit data analysis: unknown.\nMaterials, energy system,\nand all the rest - not enough data!"
+  },
+  {
+   "id": "EVENT002:114B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Er, affiliation code unknown.\nA truly unidentified robot, it seems."
+  },
+  {
+   "id": "EVENT002:1191",
+   "indent": [
+    true
+   ],
+   "en": "Doctor!"
+  },
+  {
+   "id": "EVENT002:11B3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...No, it's not hers.\nIf that were her handiwork,\nit would give off a distinctive signature."
+  },
+  {
+   "id": "EVENT002:1200",
+   "indent": [
+    true
+   ],
+   "en": "Which means..."
+  },
+  {
+   "id": "EVENT002:1221",
+   "indent": [
+    true
+   ],
+   "en": "It truly is a mysterious robot, then.",
+   "note": "review: editorial: repeated branch line, aligned with 0925."
+  },
+  {
+   "id": "EVENT002:12C0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, you there!\nIf you value your life, back off!"
+  },
+  {
+   "id": "EVENT002:12FF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Nonsense!\nI could never... do a thing like that!"
+  },
+  {
+   "id": "EVENT002:1332",
+   "indent": [
+    true
+   ],
+   "en": "...Then suit yourself!"
+  },
+  {
+   "id": "EVENT002:140A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hmph!\nDid you think that was enough to beat me?\nHeh-heh-heh... too bad!"
+  },
+  {
+   "id": "EVENT002:144B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I haven't\neven shown you half\nof my real power yet!"
+  },
+  {
+   "id": "EVENT002:1487",
+   "indent": [
+    true
+   ],
+   "en": "What...!"
+  },
+  {
+   "id": "EVENT002:14AF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Well, the likes of you\nweren't even worth the great me\ngetting serious over."
+  },
+  {
+   "id": "EVENT002:1581",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "All right, you lot!\nI'll leave the rest to you, so go wild!\nHeh-heh-heeey~~~!"
+  },
+  {
+   "id": "EVENT002:15BA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That puny human castle -\nsmash it to bits, along with\nthat black robot!"
+  },
+  {
+   "id": "EVENT002:1621",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Ngh!\nW-wait...!"
+  },
+  {
+   "id": "EVENT002:1647",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "Don't bother!"
+  },
+  {
+   "id": "EVENT002:166D",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "You're no match for that one the way you are now."
+  },
+  {
+   "id": "EVENT002:1699",
+   "indent": [
+    true
+   ],
+   "en": "And you are......?!"
+  },
+  {
+   "id": "EVENT002:16B7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Picking a fight you can't win\nisn't what you call \"courage.\""
+  },
+  {
+   "id": "EVENT002:176A",
+   "indent": [
+    true
+   ],
+   "en": "What, a robot...?!"
+  },
+  {
+   "id": "EVENT002:178B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Unit data analysis: unknown.\nMaterials, energy system,\nand all the rest - not enough data!"
+  },
+  {
+   "id": "EVENT002:17E8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Er, affiliation code unknown.\nA truly unidentified robot, it seems."
+  },
+  {
+   "id": "EVENT002:1838",
+   "indent": [
+    true
+   ],
+   "en": "Doctor!"
+  },
+  {
+   "id": "EVENT002:185C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...No, it's not hers.\nIf that were her handiwork,\nit would give off a distinctive signature."
+  },
+  {
+   "id": "EVENT002:18B3",
+   "indent": [
+    true
+   ],
+   "en": "Which means..."
+  },
+  {
+   "id": "EVENT002:18D4",
+   "indent": [
+    true
+   ],
+   "en": "It truly is a mysterious robot, then."
+  },
+  {
+   "id": "EVENT002:1973",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, you big lug!\nIf you value your life, back off!",
+   "note": "review: accuracy: repeated branch line (same Japanese as 0A54) differed ('Hey, big guy!'); aligned to first occurrence."
+  },
+  {
+   "id": "EVENT002:19B0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Nonsense!\nI could never... do a thing like that!",
+   "note": "review: accuracy: repeated branch line (same Japanese as 0A91/12FF) differed; aligned to first occurrence."
+  },
+  {
+   "id": "EVENT002:19E5",
+   "indent": [
+    true
+   ],
+   "en": "...Then suit yourself!"
+  },
+  {
+   "id": "EVENT002:1A71",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Ngh!\nAt this rate...!"
+  },
+  {
+   "id": "EVENT002:1AB5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "GaiGar is sending out\na signal\nrequesting Final Fusion!",
+   "note": "[unified with EVENT001:1F6B]"
+  },
+  {
+   "id": "EVENT002:1B6A",
+   "indent": [
+    true
+   ],
+   "en": "All right, here I come!",
+   "note": "review: accuracy: repeated branch line (same Japanese as 02D7) differed ('let's go'); aligned to first occurrence."
+  },
+  {
+   "id": "EVENT002:1BE4",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!"
+  },
+  {
+   "id": "EVENT002:1C32",
+   "indent": [
+    true
+   ],
+   "en": "...How long are you gonna keep hiding?"
+  },
+  {
+   "id": "EVENT002:1C55",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Hm?\nOho...\nSeems somebody here's got a little fight in 'em.",
+   "note": "Brea's Voice, gender unknown: 'em' used for the person who has fight in them (Shizuma, male, but Brea doesn't know who yet)."
+  },
+  {
+   "id": "EVENT002:1CAB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Huh?\nYou... Have I seen you somewhere...?"
+  },
+  {
+   "id": "EVENT002:1CD7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I've been dying to see you,\nyou demon punk!"
+  },
+  {
+   "id": "EVENT002:1D0D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Right, now I get it!\nYou're the leftover I didn't finish off back then!\nHyaa-hahahahahaha!"
+  },
+  {
+   "id": "EVENT002:1D54",
+   "indent": [
+    true
+   ],
+   "en": "Give me back my body, damn you!"
+  },
+  {
+   "id": "EVENT002:1DC0",
+   "indent": [
+    true
+   ],
+   "en": "Hooold it riiight there!"
+  },
+  {
+   "id": "EVENT002:1E45",
+   "indent": [
+    true
+   ],
+   "en": "Tch, I let them get away!"
+  },
+  {
+   "id": "EVENT002:1E66",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh well...\nIt's no fun unless it goes like this!\nHeh-heh-heh-heh-heh...!",
+   "note": "review: proofread: laugh hyphenated like Brea's other laughs (140A 'Heh-heh-heh...')."
+  },
+  {
+   "id": "EVENT002:1ECF",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT002:1F74",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But that whale...\nRamming in with a body that huge?\nTalk about reckless!"
+  },
+  {
+   "id": "EVENT002:1FCC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That the damage to the surrounding area\nstayed as low as these figures show\ncan only be called a miracle."
+  },
+  {
+   "id": "EVENT002:201E",
+   "indent": [
+    true
+   ],
+   "en": "A real kamikaze run!"
+  },
+  {
+   "id": "EVENT002:2048",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Mm.\nI'd say that was very much like her..."
+  },
+  {
+   "id": "EVENT002:207B",
+   "indent": [
+    true
+   ],
+   "en": "Thank you for the compliment... Dr. Shishioh!"
+  },
+  {
+   "id": "EVENT002:20CA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "M-Manami?!\nSince when was the line open......?"
+  },
+  {
+   "id": "EVENT002:20FD",
+   "indent": [
+    true
+   ],
+   "en": "...Sorry."
+  },
+  {
+   "id": "EVENT002:2117",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The line has been open\nthis whole time,\nbut I never found the right moment to report it..."
+  },
+  {
+   "id": "EVENT002:216B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Manami!\nIt seems that we need\nyour help after all."
+  },
+  {
+   "id": "EVENT002:21A5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes, I know.\nThe same goes for us, Doctor.\nBut... now is not the time."
+  },
+  {
+   "id": "EVENT002:21F7",
+   "indent": [
+    true
+   ],
+   "en": "...Mm, you're right."
+  },
+  {
+   "id": "EVENT002:2220",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Sealed inside the black box of\nthe space mecha-lion we named \"Galeon\"\nwas information on an alien civilization."
+  },
+  {
+   "id": "EVENT002:2276",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...As well as the fact\nthat the Earth is being targeted by invaders..."
+  },
+  {
+   "id": "EVENT002:22AF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But... it says nothing at all\nabout the monster-like enemies\nthat appeared today."
+  },
+  {
+   "id": "EVENT002:22FE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Most likely, they are\nsomething completely different\nfrom the Extra Intelligence."
+  },
+  {
+   "id": "EVENT002:2354",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh, come on!\nWe've got our hands full\nwith the Extra Intelligence alone!"
+  },
+  {
+   "id": "EVENT002:2399",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We'll leave the Extra Intelligence\nto you.\nSo......"
+  },
+  {
+   "id": "EVENT002:23D9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The monsters that appeared today... and\nthat boy and his robot, too...\nleave them entirely to us."
+  },
+  {
+   "id": "EVENT002:242D",
+   "indent": [
+    true
+   ],
+   "en": "So he really is the one you told us about..."
+  },
+  {
+   "id": "EVENT002:2454",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Nope!\nI don't know that guy at aaall."
+  },
+  {
+   "id": "EVENT002:247A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I've never seen him before,\nhe doesn't match any of our data,\nand I can't even tell if he's friend or foe..."
+  },
+  {
+   "id": "EVENT002:24C4",
+   "indent": [
+    true
+   ],
+   "en": "Well, I'll figure something out!"
+  },
+  {
+   "id": "EVENT002:24E9",
+   "indent": [
+    true
+   ],
+   "en": "You got some kind of plan?"
+  },
+  {
+   "id": "EVENT002:2508",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No way!\nI'm going on gut feeling, gut feeling!"
+  },
+  {
+   "id": "EVENT002:252A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Don't worry,\nwe're used to situations like this!\nJust leave it to us!"
+  },
+  {
+   "id": "EVENT002:2579",
+   "indent": [
+    true
+   ],
+   "en": "Why, Long-Long, you're there too?!"
+  },
+  {
+   "id": "EVENT002:25DF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yes!\nSo relax, you're in safe hands!"
+  },
+  {
+   "id": "EVENT002:261F",
+   "indent": [
+    true
+   ],
+   "en": "We'll contact you again if anything comes up!"
+  },
+  {
+   "id": "EVENT002:2656",
+   "indent": [
+    true
+   ],
+   "en": "SEE YOU!"
+  },
+  {
+   "id": "EVENT002:26FE",
+   "indent": [
+    true
+   ],
+   "en": "The line... was cut from their end."
+  },
+  {
+   "id": "EVENT002:2732",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey, hey,\nthose two... they know the Doc, right?\nAre they really gonna be okay?"
+  },
+  {
+   "id": "EVENT002:277B",
+   "indent": [
+    true
+   ],
+   "en": "With those two together..."
+  },
+  {
+   "id": "EVENT002:27AD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Should I call that reassuring,\nor a cause for even more worry...?"
+  },
+  {
+   "id": "EVENT002:27EB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well... whatever the case,\nI'm relieved she seems to be doing well."
+  },
+  {
+   "id": "EVENT002:2823",
+   "indent": [
+    true
+   ],
+   "en": "Indeed..."
+  },
+  {
+   "id": "EVENT002:2842",
+   "indent": [
+    true
+   ],
+   "en": "I can't wait for the day we fight side by side."
+  },
+  {
+   "id": "EVENT002:2894",
+   "indent": [
+    false
+   ],
+   "en": "(That boy's body is......)"
+  }
+ ]
+}

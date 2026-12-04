@@ -1,0 +1,3286 @@
+{
+ "units": [
+  {
+   "id": 0,
+   "ja": "キングエクスカイザー",
+   "en": "King Exkaiser",
+   "series": "Brave Exkaiser",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者エクスカイザー ; https://brave.fandom.com/wiki/Brave_Fighter_Exkizer",
+   "note": ""
+  },
+  {
+   "id": 1,
+   "ja": "ドラゴンカイザー",
+   "en": "Dragon Kaiser",
+   "series": "Brave Exkaiser",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者エクスカイザー ; https://brave.fandom.com/wiki/Brave_Fighter_Exkizer",
+   "note": ""
+  },
+  {
+   "id": 2,
+   "ja": "グレートエクスカイザー",
+   "en": "Great Exkaiser",
+   "series": "Brave Exkaiser",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者エクスカイザー ; https://brave.fandom.com/wiki/Brave_Fighter_Exkizer",
+   "note": ""
+  },
+  {
+   "id": 3,
+   "ja": "ゴッドマックス",
+   "en": "God Max",
+   "series": "Brave Exkaiser",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者エクスカイザー ; https://brave.fandom.com/wiki/Brave_Fighter_Exkizer",
+   "note": "Max Team combined (Sky Max, Dash Max, Drill Max)"
+  },
+  {
+   "id": 4,
+   "ja": "ウルトラレイカー",
+   "en": "Ultra Raker",
+   "series": "Brave Exkaiser",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者エクスカイザー ; https://brave.fandom.com/wiki/Brave_Fighter_Exkizer",
+   "note": "Blue Raker + Green Raker"
+  },
+  {
+   "id": 5,
+   "ja": "武装ファイバード",
+   "en": "Armed Fighbird",
+   "series": "Brave Fighter of Sun Fighbird",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_Fighter_of_Sun_Fighbird",
+   "note": "alt: Buso Fighbird"
+  },
+  {
+   "id": 6,
+   "ja": "ジェット合体グランバード",
+   "en": "Jet Granbird",
+   "series": "Brave Fighter of Sun Fighbird",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; script",
+   "note": "ジェット合体グランバード \"Jet-Combined Granbird\". BS2 spells out the prefix that BS1 abbreviated as Ｊ合体 (BS1 en \"J Granbird\"): the J is \"Jet\". Recommend BS1 adopt \"Jet Granbird\" too."
+  },
+  {
+   "id": 7,
+   "ja": "グレートファイバード",
+   "en": "Great Fighbird",
+   "series": "Brave Fighter of Sun Fighbird",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_Fighter_of_Sun_Fighbird",
+   "note": ""
+  },
+  {
+   "id": 8,
+   "ja": "ガーディオン",
+   "en": "Guardion",
+   "series": "Brave Fighter of Sun Fighbird",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_Fighter_of_Sun_Fighbird",
+   "note": ""
+  },
+  {
+   "id": 9,
+   "ja": "スーパーガーディオン",
+   "en": "Super Guardion",
+   "series": "Brave Fighter of Sun Fighbird",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_Fighter_of_Sun_Fighbird",
+   "note": ""
+  },
+  {
+   "id": 10,
+   "ja": "サンダーバロン",
+   "en": "Thunder Baron",
+   "series": "Brave Fighter of Sun Fighbird",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_Fighter_of_Sun_Fighbird",
+   "note": ""
+  },
+  {
+   "id": 11,
+   "ja": "ダ・ガーンＸ",
+   "en": "Da-Garn X",
+   "series": "Brave Fighter of Legend Da-Garn",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_Fighter_of_Legend_Da-Garn ; https://brave.fandom.com/wiki/Category:The_Brave_Fighter_of_Legend_Da-Garn_Characters",
+   "note": ""
+  },
+  {
+   "id": 12,
+   "ja": "ガ・オーン",
+   "en": "Ga-Ohn",
+   "series": "Brave Fighter of Legend Da-Garn",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_Fighter_of_Legend_Da-Garn ; https://brave.fandom.com/wiki/Category:The_Brave_Fighter_of_Legend_Da-Garn_Characters",
+   "note": "alt: Ga-Orn"
+  },
+  {
+   "id": 13,
+   "ja": "グレート・ダ・ガーンＧＸ",
+   "en": "Great Da-Garn GX",
+   "series": "Brave Fighter of Legend Da-Garn",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": "BS2 writes グレート・ダ・ガーンＧＸ (with middle dot); same unit as BS1. Exactly 16 chars."
+  },
+  {
+   "id": 14,
+   "ja": "ペガサスセイバー",
+   "en": "Pegasus Saber",
+   "series": "Brave Fighter of Legend Da-Garn",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_Fighter_of_Legend_Da-Garn ; https://brave.fandom.com/wiki/Category:The_Brave_Fighter_of_Legend_Da-Garn_Characters",
+   "note": ""
+  },
+  {
+   "id": 15,
+   "ja": "ランドバイソン",
+   "en": "Land Bison",
+   "series": "Brave Fighter of Legend Da-Garn",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_Fighter_of_Legend_Da-Garn ; https://brave.fandom.com/wiki/Category:The_Brave_Fighter_of_Legend_Da-Garn_Characters",
+   "note": ""
+  },
+  {
+   "id": 16,
+   "ja": "セブンチェンジャー",
+   "en": "Seven Changer",
+   "series": "Brave Fighter of Legend Da-Garn",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_Fighter_of_Legend_Da-Garn ; https://brave.fandom.com/wiki/Category:The_Brave_Fighter_of_Legend_Da-Garn_Characters",
+   "note": ""
+  },
+  {
+   "id": 17,
+   "ja": "マイトガイン",
+   "en": "Might Gaine",
+   "series": "Brave Express Might Gaine",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_Express_Might_Gaine",
+   "note": ""
+  },
+  {
+   "id": 18,
+   "ja": "マイトカイザー",
+   "en": "Might Kaiser",
+   "series": "Brave Express Might Gaine",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_Express_Might_Gaine",
+   "note": ""
+  },
+  {
+   "id": 19,
+   "ja": "グレートマイトガイン",
+   "en": "G. Might Gaine",
+   "series": "Brave Express Might Gaine",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_Express_Might_Gaine",
+   "note": "full: Great Might Gaine (17 chars)"
+  },
+  {
+   "id": 20,
+   "ja": "バトルボンバー",
+   "en": "Battle Bomber",
+   "series": "Brave Express Might Gaine",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_Express_Might_Gaine",
+   "note": ""
+  },
+  {
+   "id": 21,
+   "ja": "ガードダイバー",
+   "en": "Guard Diver",
+   "series": "Brave Express Might Gaine",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_Express_Might_Gaine",
+   "note": ""
+  },
+  {
+   "id": 22,
+   "ja": "轟龍",
+   "en": "Goryu",
+   "series": "Brave Express Might Gaine",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_Express_Might_Gaine",
+   "note": "alt: Gouryu"
+  },
+  {
+   "id": 23,
+   "ja": "飛龍",
+   "en": "Hiryu",
+   "series": "Brave Express Might Gaine",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_Express_Might_Gaine",
+   "note": "alt: Hiryuu"
+  },
+  {
+   "id": 24,
+   "ja": "ブラックマイトガイン",
+   "en": "Blk. Might Gaine",
+   "series": "Brave Express Might Gaine",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_Express_Might_Gaine",
+   "note": "full: Black Might Gaine (17 chars)"
+  },
+  {
+   "id": 25,
+   "ja": "デッカード",
+   "en": "Deckerd",
+   "series": "Brave Police J-Decker",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/Brave_Police_J-Decker ; https://brave.fandom.com/wiki/Brave_Police_J-Decker",
+   "note": ""
+  },
+  {
+   "id": 26,
+   "ja": "ジェイデッカー",
+   "en": "J-Decker",
+   "series": "Brave Police J-Decker",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/Brave_Police_J-Decker ; https://brave.fandom.com/wiki/Brave_Police_J-Decker",
+   "note": ""
+  },
+  {
+   "id": 27,
+   "ja": "デューク",
+   "en": "Duke",
+   "series": "Brave Police J-Decker",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/Brave_Police_J-Decker ; https://brave.fandom.com/wiki/Brave_Police_J-Decker",
+   "note": ""
+  },
+  {
+   "id": 28,
+   "ja": "デュークファイヤー",
+   "en": "Duke Fire",
+   "series": "Brave Police J-Decker",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/Brave_Police_J-Decker ; https://brave.fandom.com/wiki/Brave_Police_J-Decker",
+   "note": ""
+  },
+  {
+   "id": 29,
+   "ja": "ファイヤージェイデッカー",
+   "en": "Fire J-Decker",
+   "series": "Brave Police J-Decker",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": "BS2 spells ファイヤージェイデッカー in full (BS1 table: Ｆジェイデッカー)."
+  },
+  {
+   "id": 30,
+   "ja": "マクレーン",
+   "en": "McCrane",
+   "series": "Brave Police J-Decker",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/Brave_Police_J-Decker ; https://brave.fandom.com/wiki/Brave_Police_J-Decker",
+   "note": ""
+  },
+  {
+   "id": 31,
+   "ja": "パワージョー",
+   "en": "Power Joe",
+   "series": "Brave Police J-Decker",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/Brave_Police_J-Decker ; https://brave.fandom.com/wiki/Brave_Police_J-Decker",
+   "note": ""
+  },
+  {
+   "id": 32,
+   "ja": "ダンプソン",
+   "en": "Dumpson",
+   "series": "Brave Police J-Decker",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/Brave_Police_J-Decker ; https://brave.fandom.com/wiki/Brave_Police_J-Decker",
+   "note": ""
+  },
+  {
+   "id": 33,
+   "ja": "ドリルボーイ",
+   "en": "Drill Boy",
+   "series": "Brave Police J-Decker",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/Brave_Police_J-Decker ; https://brave.fandom.com/wiki/Brave_Police_J-Decker",
+   "note": "alt: Drillboy"
+  },
+  {
+   "id": 34,
+   "ja": "スーパービルドタイガー",
+   "en": "S. Build Tiger",
+   "series": "Brave Police J-Decker",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": "full: Super Build Tiger (17 chars)"
+  },
+  {
+   "id": 35,
+   "ja": "シャドウ丸",
+   "en": "Shadow-Maru",
+   "series": "Brave Police J-Decker",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/Brave_Police_J-Decker ; https://brave.fandom.com/wiki/Brave_Police_J-Decker",
+   "note": "alt: Shadowmaru"
+  },
+  {
+   "id": 36,
+   "ja": "ガンマックス",
+   "en": "GunMax",
+   "series": "Brave Police J-Decker",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/Brave_Police_J-Decker ; https://brave.fandom.com/wiki/Brave_Police_J-Decker",
+   "note": "alt: Gun-Max"
+  },
+  {
+   "id": 37,
+   "ja": "カゲロウ",
+   "en": "Kagerou",
+   "series": "Brave Police J-Decker",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/Brave_Police_J-Decker ; https://brave.fandom.com/wiki/Brave_Police_J-Decker",
+   "note": "alt: Kagero"
+  },
+  {
+   "id": 38,
+   "ja": "ゴルドラン",
+   "en": "Goldran",
+   "series": "Brave of Gold Goldran",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_of_Gold_Goldran",
+   "note": ""
+  },
+  {
+   "id": 39,
+   "ja": "スカイゴルドラン",
+   "en": "Sky Goldran",
+   "series": "Brave of Gold Goldran",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_of_Gold_Goldran",
+   "note": ""
+  },
+  {
+   "id": 40,
+   "ja": "レオンカイザー",
+   "en": "Leon Kaiser",
+   "series": "Brave of Gold Goldran",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_of_Gold_Goldran",
+   "note": ""
+  },
+  {
+   "id": 41,
+   "ja": "グレートゴルドラン",
+   "en": "Great Goldran",
+   "series": "Brave of Gold Goldran",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_of_Gold_Goldran",
+   "note": ""
+  },
+  {
+   "id": 42,
+   "ja": "ゴッドシルバリオン",
+   "en": "God Silverion",
+   "series": "Brave of Gold Goldran",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_of_Gold_Goldran",
+   "note": "alt: God Silvarion"
+  },
+  {
+   "id": 43,
+   "ja": "アドベンジャー",
+   "en": "Advenger",
+   "series": "Brave of Gold Goldran",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_of_Gold_Goldran",
+   "note": ""
+  },
+  {
+   "id": 44,
+   "ja": "キャプテンシャーク",
+   "en": "Captain Shark",
+   "series": "Brave of Gold Goldran",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_of_Gold_Goldran",
+   "note": ""
+  },
+  {
+   "id": 45,
+   "ja": "ウサリンＭｋⅡ",
+   "en": "Usarin MkII",
+   "series": "Brave of Gold Goldran",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": "Sharanla's robot; BS2 table writes ＭｋⅡ (BS1: ＭＫⅡ). Brave Wiki: Usarin Mk-II"
+  },
+  {
+   "id": 46,
+   "ja": "ダグファイヤー",
+   "en": "Dag Fire",
+   "series": "Brave Command Dagwon",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者指令ダグオン ; https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": ""
+  },
+  {
+   "id": 47,
+   "ja": "ファイヤーダグオン",
+   "en": "Fire Dagwon",
+   "series": "Brave Command Dagwon",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者指令ダグオン ; https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": ""
+  },
+  {
+   "id": 48,
+   "ja": "パワーダグオン",
+   "en": "Power Dagwon",
+   "series": "Brave Command Dagwon",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者指令ダグオン ; https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": ""
+  },
+  {
+   "id": 49,
+   "ja": "Ｓファイヤーダグオン",
+   "en": "S. Fire Dagwon",
+   "series": "Brave Command Dagwon",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者指令ダグオン ; https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": "full: Super Fire Dagwon (original also abbreviates)"
+  },
+  {
+   "id": 50,
+   "ja": "ダグターボ",
+   "en": "Dag Turbo",
+   "series": "Brave Command Dagwon",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者指令ダグオン ; https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": ""
+  },
+  {
+   "id": 51,
+   "ja": "ダグアーマー",
+   "en": "Dag Armor",
+   "series": "Brave Command Dagwon",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者指令ダグオン ; https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": ""
+  },
+  {
+   "id": 52,
+   "ja": "ダグウイング",
+   "en": "Dag Wing",
+   "series": "Brave Command Dagwon",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者指令ダグオン ; https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": ""
+  },
+  {
+   "id": 53,
+   "ja": "ダグドリル",
+   "en": "Dag Drill",
+   "series": "Brave Command Dagwon",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者指令ダグオン ; https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": ""
+  },
+  {
+   "id": 54,
+   "ja": "スーパーライナーダグオン",
+   "en": "S. Liner Dagwon",
+   "series": "Brave Command Dagwon",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": "full: Super Liner Dagwon. BS2 table spells it in full (BS1: Ｓライナーダグオン)."
+  },
+  {
+   "id": 55,
+   "ja": "ダグシャドー",
+   "en": "Dag Shadow",
+   "series": "Brave Command Dagwon",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者指令ダグオン ; https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": ""
+  },
+  {
+   "id": 56,
+   "ja": "シャドーダグオン",
+   "en": "Shadow Dagwon",
+   "series": "Brave Command Dagwon",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者指令ダグオン ; https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": ""
+  },
+  {
+   "id": 57,
+   "ja": "ダグサンダー",
+   "en": "Dag Thunder",
+   "series": "Brave Command Dagwon",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者指令ダグオン ; https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": ""
+  },
+  {
+   "id": 58,
+   "ja": "サンダーダグオン",
+   "en": "Thunder Dagwon",
+   "series": "Brave Command Dagwon",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者指令ダグオン ; https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": ""
+  },
+  {
+   "id": 59,
+   "ja": "宇宙剣士ライアン",
+   "en": "Swordsman Ryan",
+   "series": "Brave Command Dagwon",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者指令ダグオン ; https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": "full: Space Swordsman Ryan (宇宙剣士ライアン)"
+  },
+  {
+   "id": 60,
+   "ja": "ガンキッド",
+   "en": "Gunkid",
+   "series": "Brave Command Dagwon",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者指令ダグオン ; https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": ""
+  },
+  {
+   "id": 61,
+   "ja": "バーン",
+   "en": "Baan",
+   "series": "Brave Saga original",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者聖戦バーンガーン ; https://brave.fandom.com/wiki/New_Generation_Robot_Battle_Record_Brave_Saga",
+   "note": ""
+  },
+  {
+   "id": 62,
+   "ja": "バーンガーン",
+   "en": "Baan Gaan",
+   "series": "Brave Saga original",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者聖戦バーンガーン ; https://brave.fandom.com/wiki/New_Generation_Robot_Battle_Record_Brave_Saga",
+   "note": ""
+  },
+  {
+   "id": 63,
+   "ja": "スペリオン",
+   "en": "Spherion",
+   "series": "Brave Saga original",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者聖戦バーンガーン ; https://brave.fandom.com/wiki/New_Generation_Robot_Battle_Record_Brave_Saga",
+   "note": ""
+  },
+  {
+   "id": 64,
+   "ja": "マッハスペリオン",
+   "en": "Mach Spherion",
+   "series": "Brave Saga original",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者聖戦バーンガーン ; https://brave.fandom.com/wiki/New_Generation_Robot_Battle_Record_Brave_Saga",
+   "note": ""
+  },
+  {
+   "id": 65,
+   "ja": "グレートバーンガーン",
+   "en": "Great Baan Gaan",
+   "series": "Brave Saga original",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者聖戦バーンガーン ; https://brave.fandom.com/wiki/New_Generation_Robot_Battle_Record_Brave_Saga",
+   "note": ""
+  },
+  {
+   "id": 66,
+   "ja": "ダグラム",
+   "en": "Dougram",
+   "series": "Fang of the Sun Dougram",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/Fang_of_the_Sun_Dougram",
+   "note": ""
+  },
+  {
+   "id": 67,
+   "ja": "クラブガンナー",
+   "en": "Crab Gunner",
+   "series": "Fang of the Sun Dougram",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/Fang_of_the_Sun_Dougram",
+   "note": "Federation combat armor (Abitate Crab Gunner)"
+  },
+  {
+   "id": 68,
+   "ja": "スコープドッグ",
+   "en": "Scopedog",
+   "series": "Armored Trooper Votoms",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/Armored_Trooper_Votoms",
+   "note": ""
+  },
+  {
+   "id": 69,
+   "ja": "ブルーティッシュドッグ",
+   "en": "Brutish Dog",
+   "series": "Armored Trooper Votoms",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/Armored_Trooper_Votoms",
+   "note": ""
+  },
+  {
+   "id": 70,
+   "ja": "ガリアン",
+   "en": "Galient",
+   "series": "Panzer World Galient",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/Panzer_World_Galient ; https://ja.wikipedia.org/wiki/機甲界ガリアン",
+   "note": ""
+  },
+  {
+   "id": 71,
+   "ja": "人馬兵プロマキス",
+   "en": "Promakis",
+   "series": "Panzer World Galient",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/Panzer_World_Galient ; https://ja.wikipedia.org/wiki/機甲界ガリアン",
+   "note": "full: 人馬兵プロマキス \"Centaur Soldier Promakis\""
+  },
+  {
+   "id": 72,
+   "ja": "",
+   "en": "",
+   "series": "",
+   "source": "",
+   "note": "empty slot in the EXE table"
+  },
+  {
+   "id": 73,
+   "ja": "ウインガル・ジー",
+   "en": "Wingal G",
+   "series": "Panzer World Galient",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/Panzer_World_Galient ; https://ja.wikipedia.org/wiki/機甲界ガリアン",
+   "note": "Hai Shartat's machine (ウインガル・ジー)"
+  },
+  {
+   "id": 74,
+   "ja": "",
+   "en": "",
+   "series": "",
+   "source": "",
+   "note": "empty slot in the EXE table"
+  },
+  {
+   "id": 75,
+   "ja": "ハイパーバーンガーン",
+   "en": "Hyper Baan Gaan",
+   "series": "Brave Saga original",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者聖戦バーンガーン ; https://brave.fandom.com/wiki/New_Generation_Robot_Battle_Record_Brave_Saga",
+   "note": ""
+  },
+  {
+   "id": 76,
+   "ja": "ガオガイガー",
+   "en": "GaoGaiGar",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror) ; https://gaogaigar.fandom.com/wiki/ChoRyuJin",
+   "note": "GGG robot; Guy + Galeon + Gao Machines (Final Fusion)."
+  },
+  {
+   "id": 77,
+   "ja": "超竜神",
+   "en": "ChoRyuJin",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror) ; https://gaogaigar.fandom.com/wiki/ChoRyuJin",
+   "note": "HyoRyu + EnRyu (Symmetrical Docking). CamelCase as on the GaoGaiGar wiki / en.wikipedia; alt: Choryujin, Chouryuujin."
+  },
+  {
+   "id": 78,
+   "ja": "ビッグボルフォッグ",
+   "en": "Big Volfogg",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror)",
+   "note": "Volfogg + Gun Dober + Gun Glue."
+  },
+  {
+   "id": 79,
+   "ja": "撃龍神",
+   "en": "GekiRyuJin",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror)",
+   "note": "FuuRyu + RaiRyu (Symmetrical Docking). alt: Gekiryujin."
+  },
+  {
+   "id": 80,
+   "ja": "ゴルディーマーグ",
+   "en": "Goldymarg",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror)",
+   "note": ""
+  },
+  {
+   "id": 81,
+   "ja": "マイクサウンダース１３世",
+   "en": "Mic Sounders 13",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror)",
+   "note": "full: Mic Sounders the 13th (マイクサウンダース１３世, 23 chars). He calls himself マイク (Mike/Mic): use \"Mic\"."
+  },
+  {
+   "id": 82,
+   "ja": "スターガオガイガー",
+   "en": "Star GaoGaiGar",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)",
+   "note": "GaoGaiGar with Star Gao Machines (space form)."
+  },
+  {
+   "id": 83,
+   "ja": "ジェイダー",
+   "en": "J-Der",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror)",
+   "note": "Soldat J's mecha."
+  },
+  {
+   "id": 84,
+   "ja": "キングジェイダー",
+   "en": "King J-Der",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror)",
+   "note": "J-Der + J-Ark."
+  },
+  {
+   "id": 85,
+   "ja": "天竜神",
+   "en": "TenRyuJin",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror)",
+   "note": "KouRyu + AnRyu (Symmetrical Docking). alt: Tenryujin."
+  },
+  {
+   "id": 86,
+   "ja": "ガイガー",
+   "en": "GaiGar",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror)",
+   "note": "Guy fused with Galeon (Mechanoid form). en.wikipedia/GaoGaiGar wiki: GaiGar; alt: Gaiger."
+  },
+  {
+   "id": 87,
+   "ja": "氷竜",
+   "en": "HyoRyu",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror)",
+   "note": "alt: Hyoryu."
+  },
+  {
+   "id": 88,
+   "ja": "炎竜",
+   "en": "EnRyu",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror)",
+   "note": "alt: Enryu."
+  },
+  {
+   "id": 89,
+   "ja": "風龍",
+   "en": "FuuRyu",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror)",
+   "note": "alt: FuRyu, Furyu."
+  },
+  {
+   "id": 90,
+   "ja": "雷龍",
+   "en": "RaiRyu",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror)",
+   "note": "alt: Rairyu."
+  },
+  {
+   "id": 91,
+   "ja": "光竜",
+   "en": "KouRyu",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror)",
+   "note": "alt: Koryu."
+  },
+  {
+   "id": 92,
+   "ja": "闇竜",
+   "en": "AnRyu",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror)",
+   "note": "alt: Anryu."
+  },
+  {
+   "id": 93,
+   "ja": "ボルフォッグ",
+   "en": "Volfogg",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror)",
+   "note": "GGG Intelligence Division robot (諜報部)."
+  },
+  {
+   "id": 94,
+   "ja": "",
+   "en": "",
+   "series": "",
+   "source": "",
+   "note": "empty slot in the EXE table"
+  },
+  {
+   "id": 95,
+   "ja": "",
+   "en": "",
+   "series": "",
+   "source": "",
+   "note": "empty slot in the EXE table"
+  },
+  {
+   "id": 96,
+   "ja": "サイボーグ・ガイ",
+   "en": "Cyborg Guy",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror)",
+   "note": "Guy Shishioh as a cyborg (サイボーグ・ガイ)."
+  },
+  {
+   "id": 97,
+   "ja": "火鳥勇太郎",
+   "en": "Yutaro Katori",
+   "series": "Brave Fighter of Sun Fighbird",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": "Fighbird's human form (火鳥勇太郎); BS1 name box \"Katori\", full \"Yutaro Katori\"."
+  },
+  {
+   "id": 98,
+   "ja": "ファイヤーエン",
+   "en": "Fire En",
+   "series": "Brave Command Dagwon",
+   "source": "https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": "En Daidouji transformed (ファイヤーエン)."
+  },
+  {
+   "id": 99,
+   "ja": "ターボカイ",
+   "en": "Turbo Kai",
+   "series": "Brave Command Dagwon",
+   "source": "https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": ""
+  },
+  {
+   "id": 100,
+   "ja": "アーマーシン",
+   "en": "Armor Shin",
+   "series": "Brave Command Dagwon",
+   "source": "https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": ""
+  },
+  {
+   "id": 101,
+   "ja": "ウイングヨク",
+   "en": "Wing Yoku",
+   "series": "Brave Command Dagwon",
+   "source": "https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": ""
+  },
+  {
+   "id": 102,
+   "ja": "シャドーリュウ",
+   "en": "Shadow Ryuu",
+   "series": "Brave Command Dagwon",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": "BS1 spells the character Ryuu (Ryuu Hashiba); alt: Shadow Ryu."
+  },
+  {
+   "id": 103,
+   "ja": "ドリルゲキ",
+   "en": "Drill Geki",
+   "series": "Brave Command Dagwon",
+   "source": "https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": ""
+  },
+  {
+   "id": 104,
+   "ja": "サンダーライ",
+   "en": "Thunder Rai",
+   "series": "Brave Command Dagwon",
+   "source": "https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": ""
+  },
+  {
+   "id": 105,
+   "ja": "内藤ルンナ",
+   "en": "Runna Naito",
+   "series": "unknown",
+   "source": "script EVENT104:10B1",
+   "note": "UNVERIFIED: 内藤ルンナ, Hamada's self-declared future bride (Might Gaine cast context); no source found. alt: Lunna Naito. Do not confuse with Luna (ルナ, Dagwon)."
+  },
+  {
+   "id": 106,
+   "ja": "ルネ・カーディフ",
+   "en": "Renais Cardiff",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror)",
+   "note": "GaoGaiGar side story (獅子の女王). Full: Renais Cardiff Shishioh; alt Renais Kerdif. Chasseur agent, Guy's cousin."
+  },
+  {
+   "id": 107,
+   "ja": "シズマ",
+   "en": "Shizuma",
+   "series": "Brave Saga 2 original",
+   "source": "https://ja.wikipedia.org/wiki/ブレイブサーガ2",
+   "note": "Protagonist; bearer of the Final Blade (最期の剣)."
+  },
+  {
+   "id": 108,
+   "ja": "ドラ太郎",
+   "en": "Dorataro",
+   "series": "Brave of Gold Goldran",
+   "source": "script EVENT025:68D4",
+   "note": "UNVERIFIED: ドラ太郎, one of the three little robots who call Dran \"Papa Dran\" (with ドラ次郎 Dorajiro, ドラ三郎 Dorasaburo). Romanized as one word like a given name; alt: Dora-Taro."
+  },
+  {
+   "id": 109,
+   "ja": "セイバーヴァリオン",
+   "en": "Saber Varion",
+   "series": "Brave Saga 2 original",
+   "source": "https://en.wikipedia.org/wiki/Saint_of_Braves_Baan_Gaan ; https://ja.wikipedia.org/wiki/ブレイブサーガ2",
+   "note": "Varion sword form (Moto Varion + Sky Sonic). Brave Wiki/en.wikipedia spell ヴァリオン \"Varion\" (not Valion)."
+  },
+  {
+   "id": 110,
+   "ja": "エースヴァリオン",
+   "en": "Ace Varion",
+   "series": "Brave Saga 2 original",
+   "source": "https://brave.fandom.com/wiki/Ace_Varion ; https://en.wikipedia.org/wiki/Saint_of_Braves_Baan_Gaan",
+   "note": "Air-combat Varion form."
+  },
+  {
+   "id": 111,
+   "ja": "マックスヴァリオン",
+   "en": "Max Varion",
+   "series": "Brave Saga 2 original",
+   "source": "https://en.wikipedia.org/wiki/Saint_of_Braves_Baan_Gaan ; https://ja.wikipedia.org/wiki/ブレイブサーガ2",
+   "note": "Underwater/melee Varion form."
+  },
+  {
+   "id": 112,
+   "ja": "ヴァリオン",
+   "en": "Varion",
+   "series": "Brave Saga 2 original",
+   "source": "https://en.wikipedia.org/wiki/Saint_of_Braves_Baan_Gaan ; https://ja.wikipedia.org/wiki/ブレイブサーガ2",
+   "note": "True form of Varion (sealed in Moto Varion); also the AI that speaks as ヴァリオン."
+  },
+  {
+   "id": 113,
+   "ja": "ヴィクトリオン",
+   "en": "Victorion",
+   "series": "Brave Saga 2 original",
+   "source": "https://en.wikipedia.org/wiki/Saint_of_Braves_Baan_Gaan ; https://ja.wikipedia.org/wiki/ブレイブサーガ2",
+   "note": "Varion + Cosmic Shuttle. en.wikipedia talk page doubts parts of the English lore, but the name is the katakana ヴィクトリオン."
+  },
+  {
+   "id": 114,
+   "ja": "ギャラクシオン",
+   "en": "Galaxion",
+   "series": "Brave Saga 2 original",
+   "source": "https://en.wikipedia.org/wiki/Saint_of_Braves_Baan_Gaan ; https://ja.wikipedia.org/wiki/ブレイブサーガ2",
+   "note": "Victorion after Shizuma regains all six Afeta."
+  },
+  {
+   "id": 115,
+   "ja": "マグナ",
+   "en": "Magna",
+   "series": "Brave Saga original",
+   "source": "https://en.wikipedia.org/wiki/Saint_of_Braves_Baan_Gaan",
+   "note": "Apprentice Holy Brave, Baan's pupil (Flash's older twin)."
+  },
+  {
+   "id": 116,
+   "ja": "フラッシュ",
+   "en": "Flash",
+   "series": "Brave Saga original",
+   "source": "https://en.wikipedia.org/wiki/Saint_of_Braves_Baan_Gaan",
+   "note": "Apprentice Holy Brave, Baan's pupil."
+  },
+  {
+   "id": 117,
+   "ja": "フローラちゃん",
+   "en": "Flora",
+   "series": "Brave Fighter of Legend Da-Garn",
+   "source": "script EVENT033:2271",
+   "note": "Butcho's Armored Beast in BS2 (フローラちゃん 'Flora-chan'); cf. BS1 Joanna. Also ids 120, 186."
+  },
+  {
+   "id": 118,
+   "ja": "ハイパーモード・ガイ",
+   "en": "Hyper Mode Guy",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror)",
+   "note": "ハイパーモード・ガイ (Guy in Hyper Mode)."
+  },
+  {
+   "id": 119,
+   "ja": "パンダ",
+   "en": "Panda",
+   "series": "unknown",
+   "source": "script EVENT117:0C4B",
+   "note": "UNVERIFIED series: giant panda enlarged in a growth-promoter accident (J-Decker cast event, EVENT117). Also id 171."
+  },
+  {
+   "id": 120,
+   "ja": "フローラちゃん",
+   "en": "Flora",
+   "series": "Brave Fighter of Legend Da-Garn",
+   "source": "script",
+   "note": "duplicate of id 117"
+  },
+  {
+   "id": 121,
+   "ja": "ひみつ探偵ロボ",
+   "en": "Secret Det. Robo",
+   "series": "Brave Saga 2 original",
+   "source": "script EVENT012:1DA8",
+   "note": "full: Secret Detective Robo (ひみつ探偵ロボ). The gag hero who calls himself ひみつタンテー; speaker 謎のロボット \"Mysterious Robot\". UNVERIFIED whether game-original."
+  },
+  {
+   "id": 122,
+   "ja": "エクスカイザー",
+   "en": "Exkaiser",
+   "series": "Brave Exkaiser",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": ""
+  },
+  {
+   "id": 123,
+   "ja": "ファイバード",
+   "en": "Fighbird",
+   "series": "Brave Fighter of Sun Fighbird",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": ""
+  },
+  {
+   "id": 124,
+   "ja": "ダ・ガーン",
+   "en": "Da-Garn",
+   "series": "Brave Fighter of Legend Da-Garn",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": ""
+  },
+  {
+   "id": 125,
+   "ja": "ガイン",
+   "en": "Gaine",
+   "series": "Brave Express Might Gaine",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": "Might Gaine's AI / base robot (BS1 term ガイン)."
+  },
+  {
+   "id": 126,
+   "ja": "ドラン",
+   "en": "Dran",
+   "series": "Brave of Gold Goldran",
+   "source": "https://brave.fandom.com/wiki/Brave_of_Gold_Goldran",
+   "note": ""
+  },
+  {
+   "id": 127,
+   "ja": "空影",
+   "en": "Kuuei",
+   "series": "Brave of Gold Goldran",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": "Golden ninja robot (黄金忍者). BS1 term 空影 = Kuuei."
+  },
+  {
+   "id": 128,
+   "ja": "マイトガンナー",
+   "en": "Might Gunner",
+   "series": "Brave Express Might Gaine",
+   "source": "https://brave.fandom.com/wiki/Brave_Express_Might_Gaine",
+   "note": ""
+  },
+  {
+   "id": 129,
+   "ja": "ソルダートＪ",
+   "en": "Soldat J",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror)",
+   "note": "en.wikipedia uses \"Soldato J\"; \"Soldat J\" is the common fan spelling and the German/French word."
+  },
+  {
+   "id": 130,
+   "ja": "鉄巨人",
+   "en": "Iron Giant",
+   "series": "Panzer World Galient",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": "鉄巨人 = legendary title of Galient (BS1 term). In BS2 the Secret Detective also claims it (EVENT124)."
+  },
+  {
+   "id": 131,
+   "ja": "スラッシュドッグ",
+   "en": "Slash Dog",
+   "series": "Armored Trooper Votoms",
+   "source": "script EVENT037:4074",
+   "note": "UNVERIFIED: announced as a \"newly developed AT\"; not found in Votoms sources, may be game-original."
+  },
+  {
+   "id": 132,
+   "ja": "テスタロッサ",
+   "en": "Testarossa",
+   "series": "Armored Trooper Votoms",
+   "source": "script EVENT042:2867",
+   "note": "UNVERIFIED: announced as a \"newly developed AT\"; not found in Votoms sources, may be game-original."
+  },
+  {
+   "id": 133,
+   "ja": "バーグラリードッグ",
+   "en": "Burglary Dog",
+   "series": "Armored Trooper Votoms",
+   "source": "https://ja.wikipedia.org/wiki/アーマードトルーパー",
+   "note": "ATM-09-DD."
+  },
+  {
+   "id": 134,
+   "ja": "ラビドリードッグ",
+   "en": "Rabidly Dog",
+   "series": "Armored Trooper Votoms",
+   "source": "https://ja.wikipedia.org/wiki/アーマードトルーパー",
+   "note": "XATH-02-DT."
+  },
+  {
+   "id": 135,
+   "ja": "ベルゼルガＤＴ",
+   "en": "Berserga DT",
+   "series": "Armored Trooper Votoms",
+   "source": "https://ja.wikipedia.org/wiki/アーマードトルーパー",
+   "note": "ATH-Q58, Fiana's AT."
+  },
+  {
+   "id": 136,
+   "ja": "ガードウイング",
+   "en": "Guard Wing",
+   "series": "Brave Fighter of Sun Fighbird",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": "Fighbird Guard Team member."
+  },
+  {
+   "id": 137,
+   "ja": "ブレア",
+   "en": "Blair",
+   "series": "Brave Saga 2 original",
+   "source": "https://ja.wikipedia.org/wiki/ブレイブサーガ2",
+   "note": "UNVERIFIED romanization (ブレア). One of the demon generals, \"Blair the Scorching\" (灼熱のブレア)."
+  },
+  {
+   "id": 138,
+   "ja": "シード",
+   "en": "Seed",
+   "series": "Brave Saga 2 original",
+   "source": "https://ja.wikipedia.org/wiki/ブレイブサーガ2",
+   "note": "UNVERIFIED romanization (シード). \"Seed the Torrent\" (激流のシード), ruler of the water demons."
+  },
+  {
+   "id": 139,
+   "ja": "ガープ",
+   "en": "Gaap",
+   "series": "Brave Saga 2 original",
+   "source": "https://ja.wikipedia.org/wiki/ブレイブサーガ2",
+   "note": "UNVERIFIED romanization (ガープ). Gaap is the usual English for the Goetia demon written ガープ; alt: Garp."
+  },
+  {
+   "id": 140,
+   "ja": "ドーザ",
+   "en": "Doza",
+   "series": "Brave Saga 2 original",
+   "source": "https://ja.wikipedia.org/wiki/ブレイブサーガ2",
+   "note": "UNVERIFIED romanization (ドーザ). alt: Dosa."
+  },
+  {
+   "id": 141,
+   "ja": "アズラエル",
+   "en": "Azrael",
+   "series": "Brave Saga 2 original",
+   "source": "https://ja.wikipedia.org/wiki/ブレイブサーガ2",
+   "note": "\"Azrael the Radiant\" (光輝のアズラエル)."
+  },
+  {
+   "id": 142,
+   "ja": "ネクロ",
+   "en": "Necro",
+   "series": "Brave Saga 2 original",
+   "source": "https://ja.wikipedia.org/wiki/ブレイブサーガ2",
+   "note": ""
+  },
+  {
+   "id": 143,
+   "ja": "バルドー",
+   "en": "Baldo",
+   "series": "Brave Saga 2 original",
+   "source": "https://ja.wikipedia.org/wiki/ブレイブサーガ2",
+   "note": "UNVERIFIED romanization (バルドー). Demon King Baldo (魔王バルドー). alt: Baldor, Bardo."
+  },
+  {
+   "id": 144,
+   "ja": "",
+   "en": "",
+   "series": "",
+   "source": "",
+   "note": "empty slot in the EXE table"
+  },
+  {
+   "id": 145,
+   "ja": "ゴーデス",
+   "en": "Godes",
+   "series": "Brave Saga 2 original",
+   "source": "https://ja.wikipedia.org/wiki/ブレイブサーガ2",
+   "note": "UNVERIFIED romanization (ゴーデス), demon strategist (魔族参謀). alt: Gordes."
+  },
+  {
+   "id": 146,
+   "ja": "ＥＩ－２６",
+   "en": "EI-26",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)",
+   "note": "Pizza's Zonderian designation."
+  },
+  {
+   "id": 147,
+   "ja": "ＥＩ－２７",
+   "en": "EI-27",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)",
+   "note": "Penchinon's designation (alt Pinchernone)."
+  },
+  {
+   "id": 148,
+   "ja": "ＥＩ－２８",
+   "en": "EI-28",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)",
+   "note": "Polonaise's designation."
+  },
+  {
+   "id": 149,
+   "ja": "ＥＩ－２９",
+   "en": "EI-29",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)",
+   "note": "Primada's designation (alt Primarda)."
+  },
+  {
+   "id": 150,
+   "ja": "ＥＩ－０２",
+   "en": "EI-02",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)",
+   "note": "Zonder designation EI-02 (Extra Intelligence No. 2)."
+  },
+  {
+   "id": 151,
+   "ja": "ＥＩ－０５",
+   "en": "EI-05",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)",
+   "note": "Zonder designation EI-05 (Extra Intelligence No. 5)."
+  },
+  {
+   "id": 152,
+   "ja": "ＥＩ－０６",
+   "en": "EI-06",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)",
+   "note": "Zonder designation EI-06 (Extra Intelligence No. 6)."
+  },
+  {
+   "id": 153,
+   "ja": "ＥＩ－１０",
+   "en": "EI-10",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)",
+   "note": "Zonder designation EI-10 (Extra Intelligence No. 10)."
+  },
+  {
+   "id": 154,
+   "ja": "ＥＩ－１３",
+   "en": "EI-13",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)",
+   "note": "Zonder designation EI-13 (Extra Intelligence No. 13)."
+  },
+  {
+   "id": 155,
+   "ja": "ＥＩ－２５",
+   "en": "EI-25",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)",
+   "note": "Zonder designation EI-25 (Extra Intelligence No. 25)."
+  },
+  {
+   "id": 156,
+   "ja": "ピッツァ",
+   "en": "Pizza",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)",
+   "note": "Machine King EI-26; later Soldat J."
+  },
+  {
+   "id": 157,
+   "ja": "逃亡ゾンダー",
+   "en": "Fugitive Zonder",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "script",
+   "note": "逃亡ゾンダー \"escaped Zonder\" (EVENT005 search for the escaped Zonder human)."
+  },
+  {
+   "id": 158,
+   "ja": "腕原種",
+   "en": "Arm Primeval",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)",
+   "note": "腕原種."
+  },
+  {
+   "id": 159,
+   "ja": "腸原種",
+   "en": "Bowel Primeval",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)",
+   "note": "腸原種; \"Intestine Primeval\" is 18 chars."
+  },
+  {
+   "id": 160,
+   "ja": "ＺＸ－０７",
+   "en": "ZX-07",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)",
+   "note": "Primeval designation."
+  },
+  {
+   "id": 161,
+   "ja": "ＺＸ－１１",
+   "en": "ZX-11",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)",
+   "note": "Primeval designation."
+  },
+  {
+   "id": 162,
+   "ja": "心臓原種",
+   "en": "Heart Primeval",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "script EVENT047:1306",
+   "note": "心臓原種, controls the Z-Master."
+  },
+  {
+   "id": 163,
+   "ja": "血管",
+   "en": "Blood Vessel",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "script",
+   "note": "血管; part of the Z-Master battle (assumed). UNVERIFIED context."
+  },
+  {
+   "id": 164,
+   "ja": "サタンジェイデッカー",
+   "en": "Satan J-Decker",
+   "series": "Brave Police J-Decker",
+   "source": "script EVENT018:2314",
+   "note": "J-Decker made into a Zonder host (BS2 crossover)."
+  },
+  {
+   "id": 165,
+   "ja": "ブロックヘッド",
+   "en": "Blockhead",
+   "series": "Fang of the Sun Dougram",
+   "source": "https://ja.wikipedia.org/wiki/コンバットアーマー",
+   "note": "Abitate T10B Blockhead."
+  },
+  {
+   "id": 166,
+   "ja": "デューイ",
+   "en": "Dewey",
+   "series": "Fang of the Sun Dougram",
+   "source": "",
+   "note": "UNVERIFIED: デューイ, not in the ja.wikipedia combat armor list; series assumed from neighbours (Dougram CAs)."
+  },
+  {
+   "id": 167,
+   "ja": "ニコラエフ",
+   "en": "Nikolaev",
+   "series": "Fang of the Sun Dougram",
+   "source": "https://ja.wikipedia.org/wiki/コンバットアーマー",
+   "note": "Sabaroff AG9 Nikolaev."
+  },
+  {
+   "id": 168,
+   "ja": "デザートガンナー",
+   "en": "Desert Gunner",
+   "series": "Fang of the Sun Dougram",
+   "source": "https://ja.wikipedia.org/wiki/コンバットアーマー",
+   "note": "Abitate F44D Desert Gunner."
+  },
+  {
+   "id": 169,
+   "ja": "轟爆",
+   "en": "Gobaku",
+   "series": "Brave Saga 2 original",
+   "source": "https://ja.wikipedia.org/wiki/ブレイブサーガ2 ; script EVENT010:0320",
+   "note": "Blair's giant railway gun 轟爆 (ごうばく), later mounted on the Ark. alt: Goubaku."
+  },
+  {
+   "id": 170,
+   "ja": "邪神兵",
+   "en": "Evil God Soldier",
+   "series": "Panzer World Galient",
+   "source": "script EVENT128:07B0",
+   "note": "邪神兵 (jashinhei), the ancient weapon controlled by Hai Shartat. No official English found."
+  },
+  {
+   "id": 171,
+   "ja": "パンダ",
+   "en": "Panda",
+   "series": "unknown",
+   "source": "script",
+   "note": "duplicate of id 119"
+  },
+  {
+   "id": 172,
+   "ja": "ＥＩ－０４",
+   "en": "EI-04",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)",
+   "note": ""
+  },
+  {
+   "id": 173,
+   "ja": "ＥＩ－０１",
+   "en": "EI-01",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)",
+   "note": "Original Zonder (Pasder), designated in EVENT028."
+  },
+  {
+   "id": 174,
+   "ja": "ストライクドッグ",
+   "en": "Strike Dog",
+   "series": "Armored Trooper Votoms",
+   "source": "https://ja.wikipedia.org/wiki/アーマードトルーパー",
+   "note": "XATH-02, Ypsilon's AT."
+  },
+  {
+   "id": 175,
+   "ja": "アノマロス",
+   "en": "Anomalos",
+   "series": "unknown",
+   "source": "",
+   "note": "UNVERIFIED: アノマロス (Anomalocaris-style monster); battle-only, series unknown."
+  },
+  {
+   "id": 176,
+   "ja": "オドンディス",
+   "en": "Odondis",
+   "series": "unknown",
+   "source": "",
+   "note": "UNVERIFIED: オドンディス, Cambrian-style monster; battle-only, series unknown."
+  },
+  {
+   "id": 177,
+   "ja": "オパビニア",
+   "en": "Opabinia",
+   "series": "unknown",
+   "source": "",
+   "note": "UNVERIFIED series: Cambrian animal name; battle-only."
+  },
+  {
+   "id": 178,
+   "ja": "ハルキゲニア",
+   "en": "Hallucigenia",
+   "series": "unknown",
+   "source": "",
+   "note": "UNVERIFIED series: Cambrian animal name; battle-only."
+  },
+  {
+   "id": 179,
+   "ja": "ラプトル",
+   "en": "Raptor",
+   "series": "unknown",
+   "source": "",
+   "note": "UNVERIFIED series: dinosaur-type enemy; battle-only."
+  },
+  {
+   "id": 180,
+   "ja": "エレ",
+   "en": "Ele",
+   "series": "unknown",
+   "source": "",
+   "note": "UNVERIFIED: エレ, battle-only, meaning unknown."
+  },
+  {
+   "id": 181,
+   "ja": "台風男爵",
+   "en": "Baron Typhoon",
+   "series": "unknown",
+   "source": "",
+   "note": "UNVERIFIED: 台風男爵, battle-only, series unknown."
+  },
+  {
+   "id": 182,
+   "ja": "ガリミムス",
+   "en": "Gallimimus",
+   "series": "unknown",
+   "source": "",
+   "note": "UNVERIFIED series: dinosaur-type enemy; battle-only."
+  },
+  {
+   "id": 183,
+   "ja": "ケツァコアトル",
+   "en": "Quetzalcoatl",
+   "series": "unknown",
+   "source": "",
+   "note": "UNVERIFIED series: ケツァコアトル; battle-only."
+  },
+  {
+   "id": 184,
+   "ja": "ショーグン・ミフネ",
+   "en": "Shogun Mifune",
+   "series": "Brave Express Might Gaine",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": ""
+  },
+  {
+   "id": 185,
+   "ja": "シールダー",
+   "en": "Shielder",
+   "series": "unknown",
+   "source": "",
+   "note": "UNVERIFIED: シールダー, battle-only."
+  },
+  {
+   "id": 186,
+   "ja": "フローラちゃん",
+   "en": "Flora",
+   "series": "Brave Fighter of Legend Da-Garn",
+   "source": "script",
+   "note": "duplicate of id 117"
+  },
+  {
+   "id": 187,
+   "ja": "３１原種",
+   "en": "31 Primevals",
+   "series": "The King of Braves GaoGaiGar",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)",
+   "note": "３１原種 (機界31原種, the 31 Machine Primevals)."
+  },
+  {
+   "id": 188,
+   "ja": "闘飛魚",
+   "en": "Battle Flyfish",
+   "series": "unknown",
+   "source": "",
+   "note": "UNVERIFIED: 闘飛魚 (\"fighting flying fish\"), reading unknown; battle-only."
+  },
+  {
+   "id": 189,
+   "ja": "ゴウマ",
+   "en": "Gouma",
+   "series": "Brave Saga 2 original",
+   "source": "https://ja.wikipedia.org/wiki/ブレイブサーガ2",
+   "note": "Dark knight, Baldo's double who resembles Shizuma. Romanized from the kana ゴウマ."
+  },
+  {
+   "id": 190,
+   "ja": "エンジェルビー",
+   "en": "Angel Bee",
+   "series": "unknown",
+   "source": "",
+   "note": "UNVERIFIED: エンジェルビー, battle-only."
+  },
+  {
+   "id": 191,
+   "ja": "下忍",
+   "en": "Genin",
+   "series": "Brave Express Might Gaine",
+   "source": "script EVENT135:39E8",
+   "note": "下忍, Shogun Mifune's low-rank ninja (also a speaker, 35 lines)."
+  },
+  {
+   "id": 192,
+   "ja": "エソスカイザー",
+   "en": "Esokaiser",
+   "series": "Brave of Gold Goldran",
+   "source": "script EVENT145:2326",
+   "note": "Fake Brave made by Queen Sodra (ソドラ女王). All eight fakes swap kana for the lookalike ソ (エクス→エソス, ン→ソ). UNVERIFIED pun rendering: keep a visible \"so\" swap."
+  },
+  {
+   "id": 193,
+   "ja": "ソイバード",
+   "en": "Soibird",
+   "series": "Brave of Gold Goldran",
+   "source": "script EVENT145:2366",
+   "note": "Fake Fighbird (ファイ→ソイ). UNVERIFIED pun rendering."
+  },
+  {
+   "id": 194,
+   "ja": "ソ・ドーン",
+   "en": "So-Doon",
+   "series": "Brave of Gold Goldran",
+   "source": "script",
+   "note": "Fake Da-Garn (ダ・ガーン→ソ・ドーン). UNVERIFIED pun rendering."
+  },
+  {
+   "id": 195,
+   "ja": "マイソガイン",
+   "en": "Maiso Gaine",
+   "series": "Brave of Gold Goldran",
+   "source": "script",
+   "note": "Fake Might Gaine (マイト→マイソ). UNVERIFIED pun rendering."
+  },
+  {
+   "id": 196,
+   "ja": "ソーデッカー",
+   "en": "So-Decker",
+   "series": "Brave of Gold Goldran",
+   "source": "script",
+   "note": "Fake J-Decker (ジェイ→ソー). UNVERIFIED pun rendering."
+  },
+  {
+   "id": 197,
+   "ja": "ゴルソドラン",
+   "en": "Golsodran",
+   "series": "Brave of Gold Goldran",
+   "source": "script",
+   "note": "Fake Goldran (ゴルドラン→ゴルソドラン). UNVERIFIED pun rendering."
+  },
+  {
+   "id": 198,
+   "ja": "ソイヤーダグソン",
+   "en": "Soiya Dagson",
+   "series": "Brave of Gold Goldran",
+   "source": "script",
+   "note": "Fake Fire Dagwon (ファイヤーダグオン→ソイヤーダグソン). UNVERIFIED pun rendering."
+  },
+  {
+   "id": 199,
+   "ja": "バーソガーソ",
+   "en": "Baaso Gaaso",
+   "series": "Brave of Gold Goldran",
+   "source": "script EVENT145:2499",
+   "note": "Fake Baan Gaan (バーンガーン→バーソガーソ, ン→ソ). UNVERIFIED pun rendering."
+  },
+  {
+   "id": 200,
+   "ja": "エネミーポット",
+   "en": "Enemy Pot",
+   "series": "unknown",
+   "source": "",
+   "note": "UNVERIFIED: エネミーポット, battle-only."
+  },
+  {
+   "id": 201,
+   "ja": "炎",
+   "en": "En",
+   "series": "Brave Command Dagwon",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": "En Daidouji (炎), BS1 speaker spelling."
+  },
+  {
+   "id": 202,
+   "ja": "シェール",
+   "en": "Shale",
+   "series": "Brave Saga 2 original",
+   "source": "script EVENT025:0BFC",
+   "note": "UNVERIFIED: シェール, tied to Doza (\"シェールの術\" = the Shale spell). alt: Cher, Schale."
+  },
+  {
+   "id": 203,
+   "ja": "ダイノガイスト",
+   "en": "Dino Geist",
+   "series": "Brave Exkaiser",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者エクスカイザー ; https://brave.fandom.com/wiki/Brave_Fighter_Exkizer",
+   "note": "alt: Dinogeist"
+  },
+  {
+   "id": 204,
+   "ja": "ホーンガイスト",
+   "en": "Horn Geist",
+   "series": "Brave Exkaiser",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者エクスカイザー ; https://brave.fandom.com/wiki/Brave_Fighter_Exkizer",
+   "note": ""
+  },
+  {
+   "id": 205,
+   "ja": "サンダーガイスト",
+   "en": "Thunder Geist",
+   "series": "Brave Exkaiser",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者エクスカイザー ; https://brave.fandom.com/wiki/Brave_Fighter_Exkizer",
+   "note": ""
+  },
+  {
+   "id": 206,
+   "ja": "プテラガイスト",
+   "en": "Ptera Geist",
+   "series": "Brave Exkaiser",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者エクスカイザー ; https://brave.fandom.com/wiki/Brave_Fighter_Exkizer",
+   "note": ""
+  },
+  {
+   "id": 207,
+   "ja": "アーマーガイスト",
+   "en": "Armor Geist",
+   "series": "Brave Exkaiser",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者エクスカイザー ; https://brave.fandom.com/wiki/Brave_Fighter_Exkizer",
+   "note": ""
+  },
+  {
+   "id": 208,
+   "ja": "ドライアス",
+   "en": "Draias",
+   "series": "Brave Fighter of Sun Fighbird",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_Fighter_of_Sun_Fighbird",
+   "note": "alt: Drias"
+  },
+  {
+   "id": 209,
+   "ja": "ソドム",
+   "en": "Sodom",
+   "series": "unknown",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": "UNVERIFIED (as in BS1): series unknown."
+  },
+  {
+   "id": 210,
+   "ja": "ゴモラ",
+   "en": "Gomorrah",
+   "series": "unknown",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": "UNVERIFIED (as in BS1): series unknown."
+  },
+  {
+   "id": 211,
+   "ja": "シアン",
+   "en": "Cyan",
+   "series": "Brave Fighter of Legend Da-Garn",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_Fighter_of_Legend_Da-Garn ; https://brave.fandom.com/wiki/Category:The_Brave_Fighter_of_Legend_Da-Garn_Characters",
+   "note": "Ohboss's second-strongest lieutenant"
+  },
+  {
+   "id": 212,
+   "ja": "レッドガイスト",
+   "en": "Red Geist",
+   "series": "Brave Fighter of Legend Da-Garn",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_Fighter_of_Legend_Da-Garn ; https://brave.fandom.com/wiki/Category:The_Brave_Fighter_of_Legend_Da-Garn_Characters",
+   "note": "Redlone's machine"
+  },
+  {
+   "id": 213,
+   "ja": "ブッチョ",
+   "en": "Butcho",
+   "series": "Brave Fighter of Legend Da-Garn",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_Fighter_of_Legend_Da-Garn ; https://brave.fandom.com/wiki/Category:The_Brave_Fighter_of_Legend_Da-Garn_Characters",
+   "note": "De Butcho"
+  },
+  {
+   "id": 214,
+   "ja": "アトラスＭｋⅡ",
+   "en": "Atlas MkII",
+   "series": "Brave Express Might Gaine",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": "BS2 table writes ＭｋⅡ."
+  },
+  {
+   "id": 215,
+   "ja": "ショーグンロボ",
+   "en": "Shogun Robo",
+   "series": "Brave Express Might Gaine",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_Express_Might_Gaine",
+   "note": "Shogun Mifune's robot"
+  },
+  {
+   "id": 216,
+   "ja": "インペリアル",
+   "en": "Imperial",
+   "series": "unknown",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": "UNVERIFIED (as in BS1): series unknown."
+  },
+  {
+   "id": 217,
+   "ja": "チーフテン",
+   "en": "Chieftain",
+   "series": "Brave Police J-Decker",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/Brave_Police_J-Decker ; https://brave.fandom.com/wiki/Brave_Police_J-Decker",
+   "note": ""
+  },
+  {
+   "id": 218,
+   "ja": "アビスガード",
+   "en": "Abyss Guard",
+   "series": "unknown",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": "UNVERIFIED (as in BS1): series unknown."
+  },
+  {
+   "id": 219,
+   "ja": "ワルキオン",
+   "en": "Walkion",
+   "series": "Brave of Gold Goldran",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_of_Gold_Goldran",
+   "note": "Walter's robot"
+  },
+  {
+   "id": 220,
+   "ja": "エンブリオ",
+   "en": "Embryo",
+   "series": "Brave of Gold Goldran",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_of_Gold_Goldran",
+   "note": "Serious's machine"
+  },
+  {
+   "id": 221,
+   "ja": "カスタムギア",
+   "en": "Custom Gear",
+   "series": "Brave of Gold Goldran",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_of_Gold_Goldran",
+   "note": "Walzac mass-produced mecha"
+  },
+  {
+   "id": 222,
+   "ja": "ワルガイア・ヒドー",
+   "en": "Walgaia Hido",
+   "series": "Brave Command Dagwon",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者指令ダグオン ; https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": "Walgaia brothers' machine"
+  },
+  {
+   "id": 223,
+   "ja": "ワルガイア・ゲドー",
+   "en": "Walgaia Gedo",
+   "series": "Brave Command Dagwon",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者指令ダグオン ; https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": ""
+  },
+  {
+   "id": 224,
+   "ja": "ワルガイア・マドー",
+   "en": "Walgaia Mado",
+   "series": "Brave Command Dagwon",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者指令ダグオン ; https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": ""
+  },
+  {
+   "id": 225,
+   "ja": "モグネール",
+   "en": "Mogneil",
+   "series": "Brave Command Dagwon",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": "UNVERIFIED romanization (as in BS1)."
+  },
+  {
+   "id": 226,
+   "ja": "ザゴス星人",
+   "en": "Zagos Alien",
+   "series": "Brave Command Dagwon",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者指令ダグオン ; https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": ""
+  },
+  {
+   "id": 227,
+   "ja": "ザムザ",
+   "en": "Zamza",
+   "series": "Brave Command Dagwon",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者指令ダグオン ; https://brave.fandom.com/wiki/Brave_Command_Dagwon",
+   "note": "caterpillar creature released by the Galabard alien"
+  },
+  {
+   "id": 228,
+   "ja": "ガスト",
+   "en": "Gust",
+   "series": "Brave Saga original",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者聖戦バーンガーン ; https://brave.fandom.com/wiki/New_Generation_Robot_Battle_Record_Brave_Saga",
+   "note": ""
+  },
+  {
+   "id": 229,
+   "ja": "デスマレフィック",
+   "en": "Death Malefic",
+   "series": "Brave Saga original",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者聖戦バーンガーン ; https://brave.fandom.com/wiki/New_Generation_Robot_Battle_Record_Brave_Saga",
+   "note": "Seltz's machine"
+  },
+  {
+   "id": 230,
+   "ja": "ガニメデ",
+   "en": "Ganymede",
+   "series": "Brave Saga original",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者聖戦バーンガーン ; https://brave.fandom.com/wiki/New_Generation_Robot_Battle_Record_Brave_Saga",
+   "note": "Nightmare mass-produced robot"
+  },
+  {
+   "id": 231,
+   "ja": "ガニメデ",
+   "en": "Ganymede",
+   "series": "Brave Saga original",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者聖戦バーンガーン ; https://brave.fandom.com/wiki/New_Generation_Robot_Battle_Record_Brave_Saga",
+   "note": "Nightmare mass-produced robot"
+  },
+  {
+   "id": 232,
+   "ja": "オベロン",
+   "en": "Oberon",
+   "series": "Brave Saga original",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者聖戦バーンガーン ; https://brave.fandom.com/wiki/New_Generation_Robot_Battle_Record_Brave_Saga",
+   "note": ""
+  },
+  {
+   "id": 233,
+   "ja": "ネレイド",
+   "en": "Nereid",
+   "series": "Brave Saga original",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者聖戦バーンガーン ; https://brave.fandom.com/wiki/New_Generation_Robot_Battle_Record_Brave_Saga",
+   "note": ""
+  },
+  {
+   "id": 234,
+   "ja": "ティタン",
+   "en": "Titan",
+   "series": "Brave Saga original",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者聖戦バーンガーン ; https://brave.fandom.com/wiki/New_Generation_Robot_Battle_Record_Brave_Saga",
+   "note": ""
+  },
+  {
+   "id": 235,
+   "ja": "ガニメデ",
+   "en": "Ganymede",
+   "series": "Brave Saga original",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者聖戦バーンガーン ; https://brave.fandom.com/wiki/New_Generation_Robot_Battle_Record_Brave_Saga",
+   "note": "Nightmare mass-produced robot"
+  },
+  {
+   "id": 236,
+   "ja": "ガニメデ",
+   "en": "Ganymede",
+   "series": "Brave Saga original",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者聖戦バーンガーン ; https://brave.fandom.com/wiki/New_Generation_Robot_Battle_Record_Brave_Saga",
+   "note": "Nightmare mass-produced robot"
+  },
+  {
+   "id": 237,
+   "ja": "オベロン",
+   "en": "Oberon",
+   "series": "Brave Saga original",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者聖戦バーンガーン ; https://brave.fandom.com/wiki/New_Generation_Robot_Battle_Record_Brave_Saga",
+   "note": ""
+  },
+  {
+   "id": 238,
+   "ja": "ネレイド",
+   "en": "Nereid",
+   "series": "Brave Saga original",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者聖戦バーンガーン ; https://brave.fandom.com/wiki/New_Generation_Robot_Battle_Record_Brave_Saga",
+   "note": ""
+  },
+  {
+   "id": 239,
+   "ja": "ティタン",
+   "en": "Titan",
+   "series": "Brave Saga original",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://ja.wikipedia.org/wiki/勇者聖戦バーンガーン ; https://brave.fandom.com/wiki/New_Generation_Robot_Battle_Record_Brave_Saga",
+   "note": ""
+  },
+  {
+   "id": 240,
+   "ja": "ギルティオン",
+   "en": "Guildion",
+   "series": "Brave Saga original",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": "BS2 table spells ギルティオン (Guilt-ion), BS1 used ギルディオン. Kept BS1 \"Guildion\" for consistency; alt: Guiltion."
+  },
+  {
+   "id": 241,
+   "ja": "ダークギルティオン",
+   "en": "Dark Guildion",
+   "series": "Brave Saga original",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": "BS2 table spells ダークギルティオン; see id 240."
+  },
+  {
+   "id": 242,
+   "ja": "ラウンドフェイサー",
+   "en": "Round Facer",
+   "series": "Fang of the Sun Dougram",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/Fang_of_the_Sun_Dougram",
+   "note": "alt: Roundfacer"
+  },
+  {
+   "id": 243,
+   "ja": "飛甲兵ウインガル",
+   "en": "Wingal",
+   "series": "Panzer World Galient",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/Panzer_World_Galient ; https://ja.wikipedia.org/wiki/機甲界ガリアン",
+   "note": "full: 飛甲兵ウインガル \"Flying Armor Soldier Wingal\""
+  },
+  {
+   "id": 244,
+   "ja": "重射兵モノコット",
+   "en": "Monocot",
+   "series": "Panzer World Galient",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/Panzer_World_Galient ; https://ja.wikipedia.org/wiki/機甲界ガリアン",
+   "note": "full: 重射兵モノコット \"Heavy Gunner Monocot\"; UNVERIFIED romanization"
+  },
+  {
+   "id": 245,
+   "ja": "クラブガンナー",
+   "en": "Crab Gunner",
+   "series": "Fang of the Sun Dougram",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/Fang_of_the_Sun_Dougram",
+   "note": "Federation combat armor (Abitate Crab Gunner)"
+  },
+  {
+   "id": 246,
+   "ja": "人馬兵プロマキス",
+   "en": "Promakis",
+   "series": "Panzer World Galient",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/Panzer_World_Galient ; https://ja.wikipedia.org/wiki/機甲界ガリアン",
+   "note": "full: 人馬兵プロマキス \"Centaur Soldier Promakis\""
+  },
+  {
+   "id": 247,
+   "ja": "ＶＢ－１サイリック",
+   "en": "VB-1 Cylic",
+   "series": "Brave Saga original",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": "UNVERIFIED romanization (as in BS1)."
+  },
+  {
+   "id": 248,
+   "ja": "ＶＢ－２ジャクシム",
+   "en": "VB-2 Jaxim",
+   "series": "Brave Saga original",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": "UNVERIFIED romanization (as in BS1)."
+  },
+  {
+   "id": 249,
+   "ja": "ＶＢ－３トリオーゲス",
+   "en": "VB-3 Triogess",
+   "series": "Brave Saga original",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)",
+   "note": "UNVERIFIED romanization (as in BS1)."
+  },
+  {
+   "id": 250,
+   "ja": "轟龍",
+   "en": "Goryu",
+   "series": "Brave Express Might Gaine",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json) ; https://en.wikipedia.org/wiki/The_Brave_Express_Might_Gaine",
+   "note": "alt: Gouryu"
+  }
+ ],
+ "terms": [
+  {
+   "ja": "最期の剣",
+   "en": "Final Blade",
+   "note": "Official reading ファイナルブレード (ja.wikipedia). The sword clan that sealed Baldo, and Shizuma's title as its bearer. Literal \"the Last Sword\"; the narration plays on 最期 (end/last) vs 最強 (strongest) (EVENT003:1085) - \"Final\" carries it. Keep capitalised, no article when used as a title. [37 uses in event script, incl. compounds]",
+   "source": "https://ja.wikipedia.org/wiki/ブレイブサーガ2"
+  },
+  {
+   "ja": "暗黒剣",
+   "en": "Dark Sword",
+   "note": "Life-draining sword tied to Baldo; the script gives its other name as ソウルイーター \"Soul Eater\" (EVENT004:0986), so keep the two distinct. [40 uses in event script, incl. compounds]",
+   "source": "https://ja.wikipedia.org/wiki/ブレイブサーガ2 ; script EVENT004:0986"
+  },
+  {
+   "ja": "ソウルイーター",
+   "en": "Soul Eater",
+   "note": "Alias of the Dark Sword. Also an attack name in the weapon table. [2 uses in event script, incl. compounds]",
+   "source": "https://ja.wikipedia.org/wiki/ブレイブサーガ2"
+  },
+  {
+   "ja": "アフェタ",
+   "en": "Afeta",
+   "note": "The six power sources split from Shizuma (fire, water, wind, earth, light, darkness). Plural \"Afeta\" (no -s). UNVERIFIED romanization; no English source found. [64 uses in event script, incl. compounds]",
+   "source": "https://ja.wikipedia.org/wiki/ブレイブサーガ2 ; script EVENT004:0B74"
+  },
+  {
+   "ja": "炎のアフェタ",
+   "en": "Afeta of Fire",
+   "note": "Pattern for the six: 水 Water, 風 Wind, 土 Earth, 光 Light, 闇 Darkness (闇のアフェタ = Afeta of Darkness). [5 uses in event script, incl. compounds]",
+   "source": "script EVENT004:0EE5"
+  },
+  {
+   "ja": "真の身体",
+   "en": "true body",
+   "note": "Shizuma's real body, taken with his Afeta; he lives in a provisional body. [2 uses in event script, incl. compounds]",
+   "source": "script EVENT004:0B74"
+  },
+  {
+   "ja": "ベルターヌ",
+   "en": "Beltarne",
+   "note": "UNVERIFIED romanization. Primordial split Earth ruled by the demons, their \"homeland\" (我らが故郷). alt: Bertarne, Beltane. [47 uses in event script, incl. compounds]",
+   "source": "https://ja.wikipedia.org/wiki/ブレイブサーガ2 ; script EVENT001:2E69"
+  },
+  {
+   "ja": "バルドー",
+   "en": "Baldo",
+   "note": "UNVERIFIED romanization (alt Baldor, Bardo). Demon King and his clan. [106 uses in event script, incl. compounds]",
+   "source": "https://ja.wikipedia.org/wiki/ブレイブサーガ2"
+  },
+  {
+   "ja": "魔王バルドー",
+   "en": "Demon King Baldo",
+   "note": "魔王 alone = the Demon King. [45 uses in event script, incl. compounds]",
+   "source": "https://ja.wikipedia.org/wiki/ブレイブサーガ2"
+  },
+  {
+   "ja": "バルドーの一族",
+   "en": "Baldo's clan",
+   "note": "Also 'the Baldo clan'. 一族 alone (19) usually refers to it. [6 uses in event script, incl. compounds]",
+   "source": "script EVENT003:07A1"
+  },
+  {
+   "ja": "バルドー軍",
+   "en": "Baldo's army",
+   "note": "[5 uses in event script, incl. compounds]",
+   "source": "script"
+  },
+  {
+   "ja": "魔王",
+   "en": "Demon King",
+   "note": "[46 uses in event script, incl. compounds]",
+   "source": "script"
+  },
+  {
+   "ja": "魔族",
+   "en": "demons",
+   "note": "The demon race (魔族 = demonkind). \"demon\" as adjective (魔族参謀 = demon strategist). [9 uses in event script, incl. compounds]",
+   "source": "https://ja.wikipedia.org/wiki/ブレイブサーガ2"
+  },
+  {
+   "ja": "魔物",
+   "en": "demon",
+   "note": "82 uses; also a generic speaker. \"monster\" acceptable where the speaker does not know what it is (e.g. GGG staff in EVENT002). [82 uses in event script, incl. compounds]",
+   "source": "script"
+  },
+  {
+   "ja": "灼熱のブレア",
+   "en": "Blair the Scorching",
+   "note": "Epithet pattern \"<epithet> + name\". Name UNVERIFIED. [1 uses in event script, incl. compounds]",
+   "source": "https://ja.wikipedia.org/wiki/ブレイブサーガ2 ; script EVENT001:5918"
+  },
+  {
+   "ja": "激流のシード",
+   "en": "Seed the Torrent",
+   "note": "Name UNVERIFIED. [1 uses in event script, incl. compounds]",
+   "source": "https://ja.wikipedia.org/wiki/ブレイブサーガ2 ; script EVENT037:11C4"
+  },
+  {
+   "ja": "光輝のアズラエル",
+   "en": "Azrael the Radiant",
+   "note": "[1 uses in event script, incl. compounds]",
+   "source": "https://ja.wikipedia.org/wiki/ブレイブサーガ2 ; script EVENT039:09A3"
+  },
+  {
+   "ja": "支配する者",
+   "en": "the Rulers",
+   "note": "Baldo's clan, vs 支配される者 \"the Ruled\" (humans) in the EVENT003 legend. [3 uses in event script, incl. compounds]",
+   "source": "script EVENT003:0DD9"
+  },
+  {
+   "ja": "支配される者",
+   "en": "the Ruled",
+   "note": "See 支配する者. [7 uses in event script, incl. compounds]",
+   "source": "script EVENT003:0E98"
+  },
+  {
+   "ja": "方舟",
+   "en": "the Ark",
+   "note": "VARS mobile base (はこぶね, ~800 m) built by Manami, later carries the Gobaku. Do not confuse with アーク星人 \"Ark aliens\" (BS1 term, Dagwon); if both meet in one line, say \"the Ark (VARS ship)\". [41 uses in event script, incl. compounds]",
+   "source": "https://ja.wikipedia.org/wiki/ブレイブサーガ2 ; script EVENT010:3496"
+  },
+  {
+   "ja": "ノア",
+   "en": "Noah",
+   "note": "The Ark's memory/computer system (pun on Noah's Ark). Quoted 「ノア」 in script. [10 uses in event script, incl. compounds]",
+   "source": "script EVENT003:0AE6"
+  },
+  {
+   "ja": "轟爆",
+   "en": "Gobaku",
+   "note": "Blair's giant railway gun (ごうばく); also unit 169. alt: Goubaku. Meaning 'roaring blast'. [16 uses in event script, incl. compounds]",
+   "source": "https://ja.wikipedia.org/wiki/ブレイブサーガ2 ; script EVENT010:0320"
+  },
+  {
+   "ja": "列車砲",
+   "en": "railway gun",
+   "note": "Generic term for the Gobaku. Manami explains it in EVENT008. [16 uses in event script, incl. compounds]",
+   "source": "script EVENT008:0C44"
+  },
+  {
+   "ja": "楽園",
+   "en": "paradise",
+   "note": "What Blair, Doza and Butcho call their domains (\"my paradise\"). [42 uses in event script, incl. compounds]",
+   "source": "script"
+  },
+  {
+   "ja": "魔窟",
+   "en": "Demon Lair",
+   "note": "Where Necro sends Gouma back through the Gate (門). alt: the Den. [12 uses in event script, incl. compounds]",
+   "source": "script EVENT044:081A"
+  },
+  {
+   "ja": "聖域",
+   "en": "sanctuary",
+   "note": "Seed's domain (我が聖域). [7 uses in event script, incl. compounds]",
+   "source": "script EVENT035:1B12"
+  },
+  {
+   "ja": "無限地獄",
+   "en": "endless hell",
+   "note": "Seed's threat. [2 uses in event script, incl. compounds]",
+   "source": "script EVENT035:1B12"
+  },
+  {
+   "ja": "完全なる覚醒",
+   "en": "Complete Awakening",
+   "note": "Goal of the Dark Sword / Final Blade (Necro). [4 uses in event script, incl. compounds]",
+   "source": "script EVENT045:2383"
+  },
+  {
+   "ja": "魔術師の獅子",
+   "en": "the Magician's Lion",
+   "note": "One of two lions guarding Azrael's homeland; named after tarot cards (EVENT039:1F25). [9 uses in event script, incl. compounds]",
+   "source": "script EVENT039:14FD"
+  },
+  {
+   "ja": "力の獅子",
+   "en": "the Lion of Strength",
+   "note": "Pair of the Magician's Lion (tarot \"Strength\"). [9 uses in event script, incl. compounds]",
+   "source": "script EVENT039:14FD"
+  },
+  {
+   "ja": "超空間バリア",
+   "en": "hyperspace barrier",
+   "note": "[8 uses in event script, incl. compounds]",
+   "source": "script EVENT035:064C"
+  },
+  {
+   "ja": "海上都市",
+   "en": "the sea city",
+   "note": "The other-dimensional city on the sea (EVENT035) and a base name in the debug menu (EVENT000). Not BS1 海浜都市 \"the seaside city\". [6 uses in event script, incl. compounds]",
+   "source": "script EVENT035:01CE"
+  },
+  {
+   "ja": "死神の館",
+   "en": "the Reaper's Mansion",
+   "note": "Legendary place at the border of this world and the next (EVENT020). [9 uses in event script, incl. compounds]",
+   "source": "script EVENT020:0076"
+  },
+  {
+   "ja": "ヴァリオン",
+   "en": "Varion",
+   "note": "Brave Wiki/en.wikipedia spelling (not Valion). Unit and AI. [68 uses in event script, incl. compounds]",
+   "source": "https://brave.fandom.com/wiki/Ace_Varion ; https://en.wikipedia.org/wiki/Saint_of_Braves_Baan_Gaan"
+  },
+  {
+   "ja": "無限情報サーキット",
+   "en": "infinite information circuit",
+   "note": "Varion's memory tech, compared to GGG's. [1 uses in event script, incl. compounds]",
+   "source": "script EVENT003:0A6C"
+  },
+  {
+   "ja": "メインメモリ",
+   "en": "main memory",
+   "note": "ヴァリオン・メインメモリ = Varion's main memory. [4 uses in event script, incl. compounds]",
+   "source": "script EVENT003:07FE"
+  },
+  {
+   "ja": "見習い",
+   "en": "apprentice",
+   "note": "Magna and Flash: 見習い聖勇者 / 聖勇者見習い = Apprentice Holy Brave(s). [15 uses in event script, incl. compounds]",
+   "source": "script EVENT014:446E"
+  },
+  {
+   "ja": "見習い聖勇者",
+   "en": "Apprentice Holy Brave",
+   "note": "Plural Apprentice Holy Braves. [1 uses in event script, incl. compounds]",
+   "source": "script EVENT018:3B6F"
+  },
+  {
+   "ja": "師匠",
+   "en": "Master",
+   "note": "Magna's word for Baan (バーン師匠 = Master Baan). [18 uses in event script, incl. compounds]",
+   "source": "script EVENT014:446E"
+  },
+  {
+   "ja": "先生",
+   "en": "Teacher",
+   "note": "Flash's word for Baan (バーン先生 = Teacher Baan / Master Baan); keep different from Magna's 'Master' to preserve the twins' voices. Elsewhere 先生 = teacher/doctor by context. [26 uses in event script, incl. compounds]",
+   "source": "script EVENT014:4549"
+  },
+  {
+   "ja": "イタコ・アンテナ",
+   "en": "Itako Antenna",
+   "note": "RonRon's anti-Baldo sensor; itako = Tohoku spirit medium. Could gloss as 'Medium Antenna' if the joke is lost. [4 uses in event script, incl. compounds]",
+   "source": "script EVENT022:0386"
+  },
+  {
+   "ja": "ひみつタンテー",
+   "en": "Secret Detective",
+   "note": "Gag hero's self-name (ひみつ探偵, \"himitsu tantei\"); speaker 謎のロボット = Mysterious Robot. His intros parody other titles: 正義の勇者 (Brave of Justice), 伝説の鉄巨人 (Legendary Iron Giant), 光の戦士 (Warrior of Light). [17 uses in event script, incl. compounds]",
+   "source": "script EVENT012:1DA8"
+  },
+  {
+   "ja": "ひみつ探偵",
+   "en": "Secret Detective",
+   "note": "Kanji form, used when he reveals himself (EVENT140). [1 uses in event script, incl. compounds]",
+   "source": "script EVENT140:2173"
+  },
+  {
+   "ja": "謎のロボット",
+   "en": "Mysterious Robot",
+   "note": "Speaker name (86 lines) and line text. [5 uses in event script, incl. compounds]",
+   "source": "script"
+  },
+  {
+   "ja": "ソドラ",
+   "en": "Sodra",
+   "note": "Queen Sodra (ソドラ女王) and her fake Braves; ソドラ合体 = Sodra Combination (巨大/武装/龍神ソドラ合体 parody the real calls). UNVERIFIED romanization. [25 uses in event script, incl. compounds]",
+   "source": "script EVENT145:1633"
+  },
+  {
+   "ja": "ソドラ女王",
+   "en": "Queen Sodra",
+   "note": "[8 uses in event script, incl. compounds]",
+   "source": "script EVENT145:1633"
+  },
+  {
+   "ja": "ニセモノの勇者",
+   "en": "fake Brave",
+   "note": "ニセモノ = fake (10 uses); 本物の勇者 = the real Brave. [1 uses in event script, incl. compounds]",
+   "source": "script EVENT146:0543"
+  },
+  {
+   "ja": "勇者",
+   "en": "Brave",
+   "note": "Same as BS1 (\"the Braves\"; \"hero\" in loose dialogue where Brave reads oddly). [256 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "聖勇者",
+   "en": "Holy Brave",
+   "note": "Same as BS1. Plural Holy Braves. [20 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "勇気の源",
+   "en": "Source of Courage",
+   "note": "Same as BS1. [2 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "聖なる心",
+   "en": "Holy Heart",
+   "note": "Same as BS1. [3 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "勇気の輝き",
+   "en": "radiance of courage",
+   "note": "Astral/Magna about Shunpei; pairs with BS1 Holy Heart. [3 uses in event script, incl. compounds]",
+   "source": "script EVENT014:476C"
+  },
+  {
+   "ja": "ＶＡＲＳ",
+   "en": "VARS",
+   "note": "Same as BS1 (VARIABLE ROBOT SYSTEM; Manami's organization). [28 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "ＶＡＲＳ　ＵＳＡ",
+   "en": "VARS USA",
+   "note": "RonRon's branch. [4 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "モビィ・ディック",
+   "en": "Moby Dick",
+   "note": "Same as BS1. [10 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "グランダーク",
+   "en": "Grandark",
+   "note": "BS1 villain, referred to in the BS2 prologue. [5 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "アスタル",
+   "en": "Astral",
+   "note": "BS1 term/character. [15 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "超ＡＩ",
+   "en": "Super AI",
+   "note": "Same as BS1. [18 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "次元",
+   "en": "dimension",
+   "note": "異次元 = another dimension; ２次元/３次元 = 2nd/3rd dimension; 次元のバランス = dimensional balance. [26 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "同化",
+   "en": "merge",
+   "note": "Worlds merging (ヌーベルトキオが…同化). \"merged with our world\". [4 uses in event script, incl. compounds]",
+   "source": "script EVENT014:00E0"
+  },
+  {
+   "ja": "ディメンションジャンプ装置",
+   "en": "Dimension Jump Device",
+   "note": "Same as BS1. [1 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "地球人",
+   "en": "Earthling",
+   "note": "Same as BS1. [12 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "宇宙警察",
+   "en": "Space Police",
+   "note": "Same as BS1 (Exkaiser). 宇宙警察カイザーズ = Space Police Kaisers. [29 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "カイザーズ",
+   "en": "Kaisers",
+   "note": "Same as BS1. [9 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "宇宙警察法",
+   "en": "Space Police Law",
+   "note": "\"Under Space Police Law, you are under arrest!\" (EVENT149). [4 uses in event script, incl. compounds]",
+   "source": "script EVENT149:1161"
+  },
+  {
+   "ja": "宇宙海賊",
+   "en": "space pirate",
+   "note": "Same as BS1. 宇宙海賊ガイスター = Space Pirate Geisters. [15 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "ガイスター",
+   "en": "Geisters",
+   "note": "Same as BS1. Singular Geister. [32 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "ドラゴンジェット",
+   "en": "Dragon Jet",
+   "note": "Same as BS1. [2 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "宇宙警備隊",
+   "en": "Space Guard",
+   "note": "Same as BS1 (Fighbird). [17 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "天野レスキュー隊",
+   "en": "Amano Rescue Team",
+   "note": "Same as BS1. [7 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "アマノ平和科学研究所",
+   "en": "Amano Peace Science Research Institute",
+   "note": "BS1 term 天野平和科学研究所; BS2 writes アマノ in katakana. Short \"Amano Institute\" where tight. [6 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "ファイヤージェット",
+   "en": "Fire Jet",
+   "note": "Fighbird's vehicle. [8 uses in event script, incl. compounds]",
+   "source": "https://brave.fandom.com/wiki/Brave_Fighter_of_Sun_Fighbird"
+  },
+  {
+   "ja": "ファイヤーシャトル",
+   "en": "Fire Shuttle",
+   "note": "Same as BS1. [2 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "マイナスエネルギー",
+   "en": "Minus Energy",
+   "note": "Same as BS1. [6 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "装甲獣",
+   "en": "Armored Beast",
+   "note": "Da-Garn monsters; Butcho's pets. BS1 uses 'Armored Beast' in unit notes. [9 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "ブッチョ大王",
+   "en": "Great King Butcho",
+   "note": "Butcho as self-made king of his paradise (51 speaker lines); 大王様 = Great King (Walter addressing him). UNVERIFIED wording; alt King Butcho. [4 uses in event script, incl. compounds]",
+   "source": "script EVENT029:00A3"
+  },
+  {
+   "ja": "大王様",
+   "en": "Great King",
+   "note": "Form of address for Butcho. [9 uses in event script, incl. compounds]",
+   "source": "script EVENT029:0231"
+  },
+  {
+   "ja": "ジュラルディン",
+   "en": "Geraldine",
+   "note": "Same as BS1 (Butcho's name for Hotaru). ジュラルディン・桜小路 = Geraldine Sakurakoji. [12 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "酋長",
+   "en": "Chief",
+   "note": "Ga-Ohn's old chief (Da-Garn). [3 uses in event script, incl. compounds]",
+   "source": "script EVENT037:3ADE"
+  },
+  {
+   "ja": "勇者特急隊",
+   "en": "Brave Express team",
+   "note": "Same as BS1. [17 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "ヌーベルトキオ",
+   "en": "Nouvelle Tokio",
+   "note": "Same as BS1 (ヌーベルトキオシティ = Nouvelle Tokio City). [8 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "旋風寺",
+   "en": "Senpuuji",
+   "note": "Same as BS1. 旋風寺重工 = Senpuuji Heavy Industries. [11 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "青戸工場",
+   "en": "Aoto Factory",
+   "note": "Senpuuji Heavy Industries plant, secret base of the Brave Express team; 青戸の工場長 = the Aoto factory chief (Osaka). [5 uses in event script, incl. compounds]",
+   "source": "script EVENT014:0059"
+  },
+  {
+   "ja": "エースのジョー",
+   "en": "Joe the Ace",
+   "note": "Same as BS1. [3 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "嵐を呼ぶナイスガイ",
+   "en": "the Nice Guy Who Calls the Storm",
+   "note": "Same as BS1 (Maito). [1 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "大江戸ランド",
+   "en": "Oedo Land",
+   "note": "Shogun Mifune's theme park (Might Gaine). [25 uses in event script, incl. compounds]",
+   "source": "script EVENT136:010B"
+  },
+  {
+   "ja": "埋蔵金",
+   "en": "buried treasure",
+   "note": "Shogun Mifune's hunt for the Edo shogunate's hidden gold. [9 uses in event script, incl. compounds]",
+   "source": "script EVENT147:1E16"
+  },
+  {
+   "ja": "くノ一",
+   "en": "kunoichi",
+   "note": "Female ninja (Kocho). [3 uses in event script, incl. compounds]",
+   "source": "script EVENT135:2C43"
+  },
+  {
+   "ja": "下忍",
+   "en": "Genin",
+   "note": "Mifune's low-rank ninja; speaker name and unit 191. [0 uses in event script, incl. compounds]",
+   "source": "script"
+  },
+  {
+   "ja": "ブレイブポリス",
+   "en": "Brave Police",
+   "note": "Same as BS1. [41 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "隠密回路",
+   "en": "stealth circuit",
+   "note": "Shadow-Maru's ninja circuit. [1 uses in event script, incl. compounds]",
+   "source": "script EVENT148:126B"
+  },
+  {
+   "ja": "ＢＰ５００Ｘ",
+   "en": "BP-500X",
+   "note": "Kagerou's model number (BS1 rule: BPnnn -> BP-nnn). [1 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "陸上防衛軍",
+   "en": "Ground Defense Force",
+   "note": "Seia's former service (陸上防衛軍東北方面大隊第九師団 = Ground Defense Force, Tohoku Regional Battalion, 9th Division). [3 uses in event script, incl. compounds]",
+   "source": "script EVENT008:05B7"
+  },
+  {
+   "ja": "一等陸佐",
+   "en": "Colonel",
+   "note": "Seia's rank (1st-class ground officer = colonel). [2 uses in event script, incl. compounds]",
+   "source": "script EVENT008:05B7"
+  },
+  {
+   "ja": "総監",
+   "en": "Superintendent General",
+   "note": "Same as BS1 (Saejima). [6 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "室長",
+   "en": "Section Chief",
+   "note": "Osaka's title (大阪室長). [15 uses in event script, incl. compounds]",
+   "source": "script"
+  },
+  {
+   "ja": "レジェンドラ",
+   "en": "Legendra",
+   "note": "Same as BS1. [36 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "パワーストーン",
+   "en": "Power Stone",
+   "note": "Same as BS1. [9 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "黄金郷",
+   "en": "golden land",
+   "note": "Same as BS1. [3 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "黄金忍者",
+   "en": "Golden Ninja",
+   "note": "Kuuei's title. [3 uses in event script, incl. compounds]",
+   "source": "script EVENT029:1775"
+  },
+  {
+   "ja": "ワルザック",
+   "en": "Walzac",
+   "note": "Same as BS1 (ワルザック家 = the Walzac family). [19 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "メケメケ団",
+   "en": "Mekemeke Gang",
+   "note": "Same as BS1 (UNVERIFIED there). Walter brands the heroes with it. [24 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "若君",
+   "en": "young lord",
+   "note": "Colonel's word for Walter; BS1 若 = Young master. [3 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "パパドラン",
+   "en": "Papa Dran",
+   "note": "Dran as father of Dorataro/Dorajiro/Dorasaburo (EVENT025). [6 uses in event script, incl. compounds]",
+   "source": "script EVENT025:83AE"
+  },
+  {
+   "ja": "スウィートホーム",
+   "en": "Sweet Home",
+   "note": "Dran's 'sweet home' (EVENT109). [2 uses in event script, incl. compounds]",
+   "source": "script EVENT109:01EA"
+  },
+  {
+   "ja": "ダグオン",
+   "en": "Dagwon",
+   "note": "Same as BS1. 勇者ダグオン = Brave Dagwon. [36 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "宇宙警察機構",
+   "en": "Space Police Organization",
+   "note": "Same as BS1 (Dagwon). 宇宙警察機構本部 = Space Police Organization HQ (destroyed by Gaap per ja.wikipedia). [18 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "サルガッソ",
+   "en": "Sargasso",
+   "note": "Same as BS1. [1 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "ファイヤージャンボ",
+   "en": "Fire Jumbo",
+   "note": "En's support jumbo jet (Dagwon). [3 uses in event script, incl. compounds]",
+   "source": "https://brave.fandom.com/wiki/Brave_Command_Dagwon"
+  },
+  {
+   "ja": "剣星人",
+   "en": "the Ken race",
+   "note": "Same as BS1 (Ryan's people). 剣星 = planet Ken. [12 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "アーク星人",
+   "en": "Ark aliens",
+   "note": "Same as BS1. Watch the clash with 方舟 \"the Ark\". [4 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "デロイア",
+   "en": "Deloyer",
+   "note": "Same as BS1. [18 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "太陽の牙",
+   "en": "Fang of the Sun",
+   "note": "Same as BS1. [11 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "連邦軍",
+   "en": "Federation forces",
+   "note": "BS1 連邦 = Federation; 地球連邦軍 = Earth Federation forces. [28 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "コンバットアーマー",
+   "en": "Combat Armor",
+   "note": "Same as BS1. [4 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "ゲリラ",
+   "en": "guerrillas",
+   "note": "Deloyer guerrillas. [20 uses in event script, incl. compounds]",
+   "source": "script"
+  },
+  {
+   "ja": "野戦病院",
+   "en": "field hospital",
+   "note": "Neutral field hospital in the Dougram arc. [14 uses in event script, incl. compounds]",
+   "source": "script EVENT015:11FA"
+  },
+  {
+   "ja": "植民星",
+   "en": "colony planet",
+   "note": "Dougram prologue keyword list (EVENT015:1092). [1 uses in event script, incl. compounds]",
+   "source": "script"
+  },
+  {
+   "ja": "地球第８州",
+   "en": "Earth's 8th State",
+   "note": "Deloyer's status; prologue keyword list. [1 uses in event script, incl. compounds]",
+   "source": "script EVENT015:1092"
+  },
+  {
+   "ja": "メルキア",
+   "en": "Melkia",
+   "note": "Same as BS1. [8 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "アストラギウス銀河",
+   "en": "Astragius Galaxy",
+   "note": "Same as BS1. [1 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "ウド",
+   "en": "Uoodo",
+   "note": "Same as BS1. [7 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "ＡＴ",
+   "en": "AT",
+   "note": "Armored Trooper (BS1 アーマード・トルーパー). [20 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "パーフェクト・ソルジャー",
+   "en": "Perfect Soldier",
+   "note": "Same as BS1; abbreviation ＰＳ = PS. [14 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "ＰＳ",
+   "en": "PS",
+   "note": "Perfect Soldier. [25 uses in event script, incl. compounds]",
+   "source": "script EVENT122:05A7"
+  },
+  {
+   "ja": "プロトワン",
+   "en": "Proto One",
+   "note": "Fiana's designation as the prototype PS (Votoms: Proto One). [17 uses in event script, incl. compounds]",
+   "source": "script EVENT122:0342"
+  },
+  {
+   "ja": "ヂヂリウム",
+   "en": "Jijirium",
+   "note": "Substance a PS cannot do without (Votoms). [3 uses in event script, incl. compounds]",
+   "source": "script EVENT125:0B24"
+  },
+  {
+   "ja": "バトリング",
+   "en": "Battling",
+   "note": "Same as BS1. [2 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "アースト",
+   "en": "Arst",
+   "note": "Same as BS1. [18 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "鉄巨人",
+   "en": "Iron Giant",
+   "note": "Same as BS1 (Galient). 伝説の鉄巨人 = the Legendary Iron Giant. [8 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "ランプレート",
+   "en": "Lamprate",
+   "note": "Same as BS1. [5 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "クレセント銀河",
+   "en": "Crescent Galaxy",
+   "note": "Same as BS1. [3 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "中央星域",
+   "en": "Central Star Zone",
+   "note": "Same as BS1. [1 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "ボーダー",
+   "en": "Volder",
+   "note": "Same as BS1 (ボーダー王国/王家 = Volder Kingdom/royal family). [2 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "邪神兵",
+   "en": "Evil God Soldier",
+   "note": "Galient ancient weapon; unit 170. No official English found. [14 uses in event script, incl. compounds]",
+   "source": "script EVENT128:07B0"
+  },
+  {
+   "ja": "機甲兵",
+   "en": "armored soldier",
+   "note": "Galient mecha class (Hai Shartat). [5 uses in event script, incl. compounds]",
+   "source": "script EVENT107:0D4E"
+  },
+  {
+   "ja": "人馬兵",
+   "en": "centaur soldier",
+   "note": "Same as BS1. [0 uses in event script, incl. compounds]",
+   "source": "Brave Saga 1 glossary (../Brave Saga/work/glossary/names.json)"
+  },
+  {
+   "ja": "ＧＧＧ",
+   "en": "GGG",
+   "note": "Gutsy Geoid Guard, later Gutsy Galaxy Guard (both expansions appear in katakana). [88 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "ガッツィ・ジオイド・ガード",
+   "en": "Gutsy Geoid Guard",
+   "note": "[2 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "ガッツィ・ギャラクシー・ガード",
+   "en": "Gutsy Galaxy Guard",
+   "note": "New name after the move to Orbit Base. [4 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "機動部隊",
+   "en": "Mobile Unit",
+   "note": "ＧＧＧ機動部隊 = GGG Mobile Unit (the robot team). No official English found; alt: Mobile Corps, Task Force. [25 uses in event script, incl. compounds]",
+   "source": "script EVENT007:15EE"
+  },
+  {
+   "ja": "諜報部",
+   "en": "Intelligence Division",
+   "note": "GGG's (Volfogg). 特殊諜報部隊 = Special Intelligence Unit (Seia). [6 uses in event script, incl. compounds]",
+   "source": "script EVENT005:01BA"
+  },
+  {
+   "ja": "ビークルロボ",
+   "en": "Vehicle Robo",
+   "note": "Also ビークルロボット = Vehicle Robot. [2 uses in event script, incl. compounds]",
+   "source": "script EVENT007:15EE"
+  },
+  {
+   "ja": "勇者ロボ",
+   "en": "Brave Robo",
+   "note": "ＧＧＧ勇者ロボ軍団 = GGG Brave Robo Corps. [3 uses in event script, incl. compounds]",
+   "source": "script EVENT132:022F"
+  },
+  {
+   "ja": "勇者王",
+   "en": "King of Braves",
+   "note": "勇者王ガオガイガー = the King of Braves, GaoGaiGar. [1 uses in event script, incl. compounds]",
+   "source": "https://gaogaigar.fandom.com/wiki/File:GaoGaiGar_upperbody.png"
+  },
+  {
+   "ja": "ゾンダー",
+   "en": "Zonder",
+   "note": "Plural Zonders. [113 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "ゾンダリアン",
+   "en": "Zonderian",
+   "note": "[19 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "ゾンダーメタル",
+   "en": "Zonder Metal",
+   "note": "[17 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "ゾンダーメタルプラント",
+   "en": "Zonder Metal Plant",
+   "note": "[6 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "ゾンダープラント",
+   "en": "Zonder Plant",
+   "note": "[2 uses in event script, incl. compounds]",
+   "source": "script EVENT027:0E44"
+  },
+  {
+   "ja": "ゾンダーロボ",
+   "en": "Zonder Robo",
+   "note": "[8 uses in event script, incl. compounds]",
+   "source": "script"
+  },
+  {
+   "ja": "ゾンダー化",
+   "en": "Zonderize",
+   "note": "Noun \"Zonderization\"; ゾンダー化した = Zonderized. [12 uses in event script, incl. compounds]",
+   "source": "script EVENT006:0CD7"
+  },
+  {
+   "ja": "ゾンダー人間",
+   "en": "Zonder human",
+   "note": "Also a speaker (6 lines). [4 uses in event script, incl. compounds]",
+   "source": "script EVENT005:0A97"
+  },
+  {
+   "ja": "ゾンダー核",
+   "en": "Zonder core",
+   "note": "核 alone = core (the human at its centre). [3 uses in event script, incl. compounds]",
+   "source": "script EVENT005:09F5"
+  },
+  {
+   "ja": "ゾンダークリスタル",
+   "en": "Zonder Crystal",
+   "note": "Purified Primeval core. [2 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "素体",
+   "en": "host",
+   "note": "The person used as a Zonder's base. [7 uses in event script, incl. compounds]",
+   "source": "script EVENT009:0ED9"
+  },
+  {
+   "ja": "浄解",
+   "en": "Purification",
+   "note": "Mamoru's power; verb 'purify'. [14 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "機界四天王",
+   "en": "Four Machine Kings",
+   "note": "Pizza, Penchinon, Polonaise, Primada. No official English found; literal \"Four Heavenly Kings of the Machine World\". [7 uses in event script, incl. compounds]",
+   "source": "script EVENT006:03D7"
+  },
+  {
+   "ja": "原種",
+   "en": "Primeval",
+   "note": "機界31原種 / ３１原種 = the 31 Primevals (Machine Primevals). [47 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "原種核",
+   "en": "Primeval core",
+   "note": "[3 uses in event script, incl. compounds]",
+   "source": "script EVENT033:0392"
+  },
+  {
+   "ja": "合体原種",
+   "en": "Combined Primeval",
+   "note": "Also a speaker. [2 uses in event script, incl. compounds]",
+   "source": "script EVENT144:0A4B"
+  },
+  {
+   "ja": "機界",
+   "en": "Machine World",
+   "note": "Prefix in 機界四天王 / 機界31原種 / 機界昇華. [28 uses in event script, incl. compounds]",
+   "source": "script"
+  },
+  {
+   "ja": "機界昇華",
+   "en": "Machine World Sublimation",
+   "note": "UNVERIFIED English: the Zonder conversion of whole worlds. alt: mechanical ascension. [8 uses in event script, incl. compounds]",
+   "source": "script EVENT047:0343"
+  },
+  {
+   "ja": "Ｚマスター",
+   "en": "Z-Master",
+   "note": "[17 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "Ｚ０",
+   "en": "Z0",
+   "note": "Element/particle Z0 (素粒子Ｚ０ = particle Z0). [14 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "素粒子",
+   "en": "particle",
+   "note": "Elementary particle (Z0). [14 uses in event script, incl. compounds]",
+   "source": "script EVENT012:01CD"
+  },
+  {
+   "ja": "ＥＩ",
+   "en": "EI",
+   "note": "Extra Intelligence: designations ＥＩ－ｎｎ = EI-nn. エクストラ・インテリジェンス = Extra Intelligence; 地球外知生体 = extraterrestrial intelligence; 認定呼称 = officially designate. [22 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "エクストラ・インテリジェンス",
+   "en": "Extra Intelligence",
+   "note": "[3 uses in event script, incl. compounds]",
+   "source": "script EVENT002:22FE"
+  },
+  {
+   "ja": "地球外知生体",
+   "en": "extraterrestrial intelligence",
+   "note": "認定ナンバー１号 = designation No. 1. [3 uses in event script, incl. compounds]",
+   "source": "script EVENT028:1811"
+  },
+  {
+   "ja": "Ｇストーン",
+   "en": "G-Stone",
+   "note": "[7 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "Ｊジュエル",
+   "en": "J-Jewel",
+   "note": "[3 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "ＧＳライド",
+   "en": "GS-Ride",
+   "note": "[4 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "ジェイアーク",
+   "en": "J-Ark",
+   "note": "[7 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "赤の星",
+   "en": "the Red Planet",
+   "note": "Soldat J's homeworld. [4 uses in event script, incl. compounds]",
+   "source": "script EVENT045:0743"
+  },
+  {
+   "ja": "三重連太陽系",
+   "en": "Triple Solar System",
+   "note": "UNVERIFIED English (sanjuuren). 三重連 alone appears as a battle cry (EVENT116). [2 uses in event script, incl. compounds]",
+   "source": "script EVENT031:3CB0"
+  },
+  {
+   "ja": "カインの遺産",
+   "en": "Cain's Legacy",
+   "note": "Galeon/Mamoru. Pairs with アベルの残せし災い \"the calamity Abel left behind\" (J-Ark side). [6 uses in event script, incl. compounds]",
+   "source": "script EVENT120:1775"
+  },
+  {
+   "ja": "アベル",
+   "en": "Abel",
+   "note": "[7 uses in event script, incl. compounds]",
+   "source": "script"
+  },
+  {
+   "ja": "ギャレオン",
+   "en": "Galeon",
+   "note": "[7 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror)"
+  },
+  {
+   "ja": "メカノイド",
+   "en": "Mechanoid",
+   "note": "GaiGar's class. [1 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror)"
+  },
+  {
+   "ja": "フュージョン",
+   "en": "Fusion",
+   "note": "Guy + Galeon. [19 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror)"
+  },
+  {
+   "ja": "ファイナルフュージョン",
+   "en": "Final Fusion",
+   "note": "ファイナルフュージョン要請 = Requesting Final Fusion; 承認 = approved. [11 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror)"
+  },
+  {
+   "ja": "シンメトリカルドッキング",
+   "en": "Symmetrical Docking",
+   "note": "[4 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095734 (en.wikipedia \"List of The King of Braves GaoGaiGar protagonists\" mirror)"
+  },
+  {
+   "ja": "ディバイディングドライバー",
+   "en": "Dividing Driver",
+   "note": "[5 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "ディバイディングフィールド",
+   "en": "Dividing Field",
+   "note": "[3 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "アレスティングフィールド",
+   "en": "Arresting Field",
+   "note": "[2 uses in event script, incl. compounds]",
+   "source": "script EVENT006:1ECB"
+  },
+  {
+   "ja": "レプリションフィールド",
+   "en": "Repulsion Field",
+   "note": "[2 uses in event script, incl. compounds]",
+   "source": "script EVENT006:1EF4"
+  },
+  {
+   "ja": "ゴルディオンハンマー",
+   "en": "Goldion Hammer",
+   "note": "[3 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "ＥＳウィンドウ",
+   "en": "ES Window",
+   "note": "Also spelled ＥＳウインドウ. [3 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "オービットベース",
+   "en": "Orbit Base",
+   "note": "[10 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "ベイタワー基地",
+   "en": "Bay Tower Base",
+   "note": "[2 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "メインオーダールーム",
+   "en": "Main Order Room",
+   "note": "[6 uses in event script, incl. compounds]",
+   "source": "script EVENT009:04DB"
+  },
+  {
+   "ja": "ビッグオーダールーム",
+   "en": "Big Order Room",
+   "note": "[2 uses in event script, incl. compounds]",
+   "source": "script EVENT009:0DFE"
+  },
+  {
+   "ja": "宇宙開発公団",
+   "en": "Space Development Corporation",
+   "note": "GGG's cover; 宇宙開発公団タワー = Space Development Corporation Tower. [7 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "Ｇアイランドシティ",
+   "en": "G Island City",
+   "note": "[2 uses in event script, incl. compounds]",
+   "source": "script EVENT006:2112"
+  },
+  {
+   "ja": "サテライトビュー",
+   "en": "Satellite View",
+   "note": "[6 uses in event script, incl. compounds]",
+   "source": "script EVENT001:0AEA"
+  },
+  {
+   "ja": "コントラフォール",
+   "en": "Contrafort",
+   "note": "UNVERIFIED: Swan's name for the Zonder space phenomenon (EVENT027). [9 uses in event script, incl. compounds]",
+   "source": "script EVENT027:0C42"
+  },
+  {
+   "ja": "優先順位",
+   "en": "priority",
+   "note": "FuuRyu/RaiRyu's directive priorities (自己の防衛 = self-defense). [8 uses in event script, incl. compounds]",
+   "source": "script EVENT033:2E8A"
+  },
+  {
+   "ja": "シャッセール",
+   "en": "Chasseur",
+   "note": "French anti-special-crime agency (Renais). [2 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "ＣＲ",
+   "en": "CR",
+   "note": "UNVERIFIED expansion; the new CR built by Leo's brother Raiga (EVENT025). [9 uses in event script, incl. compounds]",
+   "source": "https://en-academic.com/dic.nsf/enwiki/2095497 (en.wikipedia \"The King of Braves GaoGaiGar glossary\" mirror)"
+  },
+  {
+   "ja": "ガンクラップ",
+   "en": "Gunclap",
+   "note": "UNVERIFIED: robot pro-wrestling league (EVENT025). [2 uses in event script, incl. compounds]",
+   "source": "script EVENT025:6FA6"
+  },
+  {
+   "ja": "仮面勇者カミカゼ",
+   "en": "Masked Brave Kamikaze",
+   "note": "Masked wrestler who looks like Dumpson (EVENT025). [2 uses in event script, incl. compounds]",
+   "source": "script EVENT025:6EBE"
+  },
+  {
+   "ja": "バリバリーン",
+   "en": "Baribarin",
+   "note": "UNVERIFIED: Mic Sounders' support vehicle. [3 uses in event script, incl. compounds]",
+   "source": "script EVENT025:4BBC"
+  },
+  {
+   "ja": "プリティホイラー",
+   "en": "Pretty Wheeler",
+   "note": "Primada's Zonder. [2 uses in event script, incl. compounds]",
+   "source": "script EVENT007:03FF"
+  },
+  {
+   "ja": "ポケベル",
+   "en": "pager",
+   "note": "ＧＧＧポケベル = GGG pager (talk-event title). [2 uses in event script, incl. compounds]",
+   "source": "script EVENT101:0125"
+  },
+  {
+   "ja": "長官",
+   "en": "Commander",
+   "note": "大河長官 = Commander Taiga. [16 uses in event script, incl. compounds]",
+   "source": "script"
+  },
+  {
+   "ja": "隊員",
+   "en": "member",
+   "note": "マモル隊員 = GGG member Mamoru. [23 uses in event script, incl. compounds]",
+   "source": "script"
+  },
+  {
+   "ja": "所属",
+   "en": "of",
+   "note": "Roll-call lines \"<group>所属、<name>\" -> \"<name>, of <group>\" (EVENT010:4502). [73 uses in event script, incl. compounds]",
+   "source": "script"
+  },
+  {
+   "ja": "所属コード",
+   "en": "affiliation code",
+   "note": "所属コード不明 / コード不明 = code unknown. [9 uses in event script, incl. compounds]",
+   "source": "script EVENT002:0839"
+  },
+  {
+   "ja": "所属不明",
+   "en": "affiliation unknown",
+   "note": "Also a speaker variant 所属不明、シズマ。 [6 uses in event script, incl. compounds]",
+   "source": "script"
+  },
+  {
+   "ja": "認定呼称",
+   "en": "designate",
+   "note": "\"現時刻より奴を、ＥＩ－０２と認定呼称する\" = \"As of now, we designate it EI-02.\" [3 uses in event script, incl. compounds]",
+   "source": "script EVENT001:087E"
+  },
+  {
+   "ja": "会話イベント",
+   "en": "Talk Event",
+   "note": "Menu label in EVENT101+ (会話イベント１ = Talk Event 1). [23 uses in event script, incl. compounds]",
+   "source": "script EVENT101:0125"
+  },
+  {
+   "ja": "地球防衛機構軍",
+   "en": "Earth Defense Force",
+   "note": "Rigid military organisation, HQ on a southern island (EVENT033). alt: Earth Defense Organization Forces. [4 uses in event script, incl. compounds]",
+   "source": "script EVENT032:1BA1"
+  }
+ ]
+}

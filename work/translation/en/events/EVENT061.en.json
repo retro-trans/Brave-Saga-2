@@ -1,0 +1,30 @@
+{
+ "file": "EVENT061.EVD",
+ "rows": [
+  {
+   "id": "EVENT061:003C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You shouldn't be here.\nThis is a bug.\nPlease report it properly."
+  },
+  {
+   "id": "EVENT061:0092",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "  Other\n  Sub Ep. 47"
+  },
+  {
+   "id": "EVENT061:00B7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "  Other\n  Sub Ep. 48"
+  }
+ ]
+}

@@ -1,0 +1,1396 @@
+{
+ "file": "EVENT108.EVD",
+ "rows": [
+  {
+   "id": "EVENT108:0047",
+   "speaker": "",
+   "indent": [],
+   "en": "You shouldn't be able to get in here!",
+   "head": true,
+   "note": "Head row with no context (likely a guard/debug message for an unreachable map spot); translated literally."
+  },
+  {
+   "id": "EVENT108:00DB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Love, money, career fortunes!\nLucky days and lucky colors!\nMissing persons, lost items, you name it!",
+   "note": "[unified with EVENT023:008C]"
+  },
+  {
+   "id": "EVENT108:012B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Step into the mystical world of the hottest\nfortune-teller around, \"Geraldine Sakurakoji\"!\nCustomers, please wait in a single line~!",
+   "note": "[unified with EVENT023:00E7]"
+  },
+  {
+   "id": "EVENT108:0195",
+   "indent": [
+    true
+   ],
+   "en": "Maria......!"
+  },
+  {
+   "id": "EVENT108:01D4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, if it isn't Geki!\nLong time no see. Have you been well...?"
+  },
+  {
+   "id": "EVENT108:021A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I've been searchin' all over for you!\nTo think you were in a place like this......!"
+  },
+  {
+   "id": "EVENT108:0257",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So...?\nWhat brings you here today?\nLooking for something? Or is it the paranormal?"
+  },
+  {
+   "id": "EVENT108:02AE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Eh...?\nWell... {F6}that's, uh......"
+  },
+  {
+   "id": "EVENT108:02DE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You're being so vague...\nWhat did you come here for?"
+  },
+  {
+   "id": "EVENT108:031D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...W-well, I...\ncame to see... {F6}you, Maria......",
+   "note": "{F6} moved to the pause before 'you, Maria' since English word order differs."
+  },
+  {
+   "id": "EVENT108:035D",
+   "indent": [
+    true
+   ],
+   "en": "Oh, so you're not a customer after all."
+  },
+  {
+   "id": "EVENT108:038E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Customer...?\nWhat're you talkin' about...?"
+  },
+  {
+   "id": "EVENT108:03B7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Fortunes, Geki! F-O-R-T-U-N-E-S!\nThe great \"Geraldine Sakurakoji\" is famous\nfor fortunes that are 100 percent accurate!"
+  },
+  {
+   "id": "EVENT108:041D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Fortunes? I'll hang on to mine, thanks!\n{F6}............Heh, just kiddin'."
+  },
+  {
+   "id": "EVENT108:0453",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Sorry, but if you're not a customer,\ncould you leave?\nYou'll be a bother to the other customers."
+  },
+  {
+   "id": "EVENT108:04C0",
+   "indent": [
+    true
+   ],
+   "en": "Aw, c'mon, Mariaaaaa~!"
+  },
+  {
+   "id": "EVENT108:04E7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Come on, come on...!\nYou're... {F6}in the way there, Geki!"
+  },
+  {
+   "id": "EVENT108:052E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "W-wait a sec!\nI'll be a customer too, then!\nAs it happens, I'm lookin' for some people!"
+  },
+  {
+   "id": "EVENT108:0578",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......I see.\nThen get in line at the very back, please.\nWhen your turn comes, go inside the tent."
+  },
+  {
+   "id": "EVENT108:05D8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Boo-hoo-hoo...\nSharp-tongued as ever, ain't she."
+  },
+  {
+   "id": "EVENT108:0629",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh, if it isn't Geki!\nAre you still hanging around here...?\nShouldn't you hurry and go find Kai and the rest?"
+  },
+  {
+   "id": "EVENT108:068C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...About that, see...\nThat \"children\" business, I reckon......",
+   "note": "Geki is mulling over Hotaru's 'children' clue (row 0909-095A); repeat-visit branch, so rows 0629-071A follow the reading scene."
+  },
+  {
+   "id": "EVENT108:06C5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If my hunch is right,\nthat's an important keyword, no doubt about it!\n...Good luck, Geki!"
+  },
+  {
+   "id": "EVENT108:071A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "R-right...!\nLeave Kai and the others to me!"
+  },
+  {
+   "id": "EVENT108:07A3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......So?\nWho is it you're looking for, Geki...?"
+  },
+  {
+   "id": "EVENT108:07E1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Kai Hirose, 2nd year, Sankai High!\nLikewise, Shin Sawamura! And Yoku Kazamatsuri!\n..................That's all three of 'em."
+  },
+  {
+   "id": "EVENT108:0836",
+   "indent": [
+    true
+   ],
+   "en": "Oh, so you meant those guys..."
+  },
+  {
+   "id": "EVENT108:086A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right!\nAt a time like this, they still ain't shown their faces!\nAs a fellow Dagwon member, I'm ashamed of 'em!"
+  },
+  {
+   "id": "EVENT108:08D6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Well?\n{F6}Can you see anything...?"
+  },
+  {
+   "id": "EVENT108:0909",
+   "indent": [
+    true
+   ],
+   "en": "Children......"
+  },
+  {
+   "id": "EVENT108:092E",
+   "indent": [
+    true
+   ],
+   "en": "Children...? What about children?"
+  },
+  {
+   "id": "EVENT108:095A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...A land of children.\nInside a warped... {F6}clock, there are children......"
+  },
+  {
+   "id": "EVENT108:09A0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The ones I'm lookin' for\nain't children, they're Dagwon..."
+  },
+  {
+   "id": "EVENT108:09DB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Geki... you're not about\nto tell me you don't trust\nher fortune-telling, are you......?"
+  },
+  {
+   "id": "EVENT108:0A2D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "N-no, ma'am!\nI'd never... perish the thought!"
+  },
+  {
+   "id": "EVENT108:0A60",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "G-good...!\nThen that's fine.\nGood luck finding Kai and the others!"
+  },
+  {
+   "id": "EVENT108:0AA5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...It'll be all right.\nYou'll meet your friends again very soon......"
+  },
+  {
+   "id": "EVENT108:0AE4",
+   "indent": [
+    true
+   ],
+   "en": "R-right...!"
+  },
+  {
+   "id": "EVENT108:0B7A",
+   "indent": [
+    true
+   ],
+   "en": "Yo! Occult girl...!"
+  },
+  {
+   "id": "EVENT108:0BE3",
+   "indent": [
+    true
+   ],
+   "en": "En...?"
+  },
+  {
+   "id": "EVENT108:0C10",
+   "indent": [
+    true
+   ],
+   "en": "Yeah! You're lookin' well...!"
+  },
+  {
+   "id": "EVENT108:0C39",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "\"Yeah! You're lookin' well!\"\n...Don't give me that, jeez!\nWhere have you been, you big dummy~~~!",
+   "note": "Quotes row 0C10 word for word."
+  },
+  {
+   "id": "EVENT108:0C90",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Where...? Hey,\nyou're the one who vanished first!"
+  },
+  {
+   "id": "EVENT108:0CC5",
+   "indent": [
+    true
+   ],
+   "en": "Oh, did I...?"
+  },
+  {
+   "id": "EVENT108:0CEF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Geez!\nAnything that's inconvenient for you,\nyou wipe it clean outta your head..."
+  },
+  {
+   "id": "EVENT108:0D36",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Perfect timing! There are so many customers,\nit's been hard by myself.\nEn, help me out...!",
+   "note": "review: editorial: 'rough alone' -> 'hard by myself'; identical JP at 1433 kept identical"
+  },
+  {
+   "id": "EVENT108:0D8A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No way...!\nWhy the heck should I have to help\nhandle the customers at your place...!"
+  },
+  {
+   "id": "EVENT108:0DEA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's awful...!\nIs that how you talk to a classmate after so long?\nAfter all I went through waiting for you......"
+  },
+  {
+   "id": "EVENT108:0E51",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Hey!\nA girl this cute is crying here!\nAt least act a little flustered...!"
+  },
+  {
+   "id": "EVENT108:0EA7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Your fake crying doesn't work on me.\nToo bad...!"
+  },
+  {
+   "id": "EVENT108:0EF4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What's with this hand...?\nI can't read palms, y'know."
+  },
+  {
+   "id": "EVENT108:0F34",
+   "indent": [
+    true
+   ],
+   "en": "Give it back..."
+  },
+  {
+   "id": "EVENT108:0F5B",
+   "indent": [
+    true
+   ],
+   "en": "Huh......?!"
+  },
+  {
+   "id": "EVENT108:0F79",
+   "indent": [
+    true
+   ],
+   "en": "Give back that 10,000 yen I lent you before!"
+  },
+  {
+   "id": "EVENT108:0FBE",
+   "indent": [
+    true
+   ],
+   "en": "Yikes! Did you...?!"
+  },
+  {
+   "id": "EVENT108:0FE7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If you can't pay me back,\nI guess you'll just have to work it off..."
+  },
+  {
+   "id": "EVENT108:103B",
+   "indent": [
+    true
+   ],
+   "en": "Ugegh...!"
+  },
+  {
+   "id": "EVENT108:1078",
+   "indent": [
+    true
+   ],
+   "en": "Ahhhhh!"
+  },
+  {
+   "id": "EVENT108:109F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What, yelling all of a sudden?!\nIf you think you can startle me, it won't......"
+  },
+  {
+   "id": "EVENT108:10F5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You dope...!\nI paid back that 10,000 yen I borrowed, in full!"
+  },
+  {
+   "id": "EVENT108:1132",
+   "indent": [
+    true
+   ],
+   "en": "Huh...? {F6}Did you...?"
+  },
+  {
+   "id": "EVENT108:1162",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Don't forget that!\nA hundred 100-yen coins!\nYou counted 'em one at a time, remember?!"
+  },
+  {
+   "id": "EVENT108:11AB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ohh~, now that you mention it, you did.\nSorry, sorry... {F6}I totally forgot."
+  },
+  {
+   "id": "EVENT108:11F4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Good grief.\nIf I hang around a place like this any longer,\nit's gonna wear me down..."
+  },
+  {
+   "id": "EVENT108:1240",
+   "indent": [
+    true
+   ],
+   "en": "See ya, occult girl!"
+  },
+  {
+   "id": "EVENT108:1296",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ah...!\nWait a sec, En!"
+  },
+  {
+   "id": "EVENT108:12D5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Come by and hang out again, okay?\nYou don't have to be a customer...\nand I won't make you \"help out\" or anything..."
+  },
+  {
+   "id": "EVENT108:132F",
+   "indent": [
+    true
+   ],
+   "en": "Maria..."
+  },
+  {
+   "id": "EVENT108:1361",
+   "indent": [
+    true
+   ],
+   "en": "...I'll be waiting, okay?!"
+  },
+  {
+   "id": "EVENT108:138E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Yeah.\nWell then, I'll be back!\n......Occult girl!",
+   "note": "review: editorial: identical JP at 17DD; unified; 'See ya, I'll come again' was stiff"
+  },
+  {
+   "id": "EVENT108:13CA",
+   "indent": [
+    true
+   ],
+   "en": "Yo! Occult girl...!",
+   "note": "Rows 13CA and 1433 repeat 0B7A and 0D36 word for word (second-visit branch)."
+  },
+  {
+   "id": "EVENT108:1433",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Perfect timing! There are so many customers,\nit's been hard by myself.\nEn, help me out...!",
+   "note": "review: editorial: repeat of 0D36, matched word for word"
+  },
+  {
+   "id": "EVENT108:1487",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No way...!\nDid you already forget what I told you last time?"
+  },
+  {
+   "id": "EVENT108:14C0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "How rude...!\nI remember just fine."
+  },
+  {
+   "id": "EVENT108:14F7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm sorry.\nI... {F6}just wanted to be with you, En,\neven if it was only for a little while..."
+  },
+  {
+   "id": "EVENT108:1559",
+   "indent": [
+    true
+   ],
+   "en": "I've been waiting for you all this time, En......"
+  },
+  {
+   "id": "EVENT108:158B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Hey!\nA girl this cute tells you all that,\nand you're not even happy?!"
+  },
+  {
+   "id": "EVENT108:15DF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Listen, Maria.\nYour feminine wiles don't work on me either.\nToo bad...!",
+   "note": "'Too bad...!' kept identical to 0EA7 to echo the earlier exchange."
+  },
+  {
+   "id": "EVENT108:162F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Ugh! En, you idiot!\nYou and me are through...!"
+  },
+  {
+   "id": "EVENT108:166E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yeah, yeah, I get it.\nSo we're through. Fine.\nSee ya, occult girl!"
+  },
+  {
+   "id": "EVENT108:16E6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ah...!\nWait a sec, En!"
+  },
+  {
+   "id": "EVENT108:1725",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Come by and hang out again, okay?\nYou don't have to be a customer...\nand I won't make you \"help out\" or anything...",
+   "note": "review: proofread: repeat of 12D5, matched word for word (removed '...,')"
+  },
+  {
+   "id": "EVENT108:177F",
+   "indent": [
+    true
+   ],
+   "en": "Maria..."
+  },
+  {
+   "id": "EVENT108:17B1",
+   "indent": [
+    true
+   ],
+   "en": "...I'll be waiting!"
+  },
+  {
+   "id": "EVENT108:17DD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Yeah.\nWell then, I'll be back!\n......Occult girl!"
+  },
+  {
+   "id": "EVENT108:184D",
+   "indent": [
+    true
+   ],
+   "en": "Something bad..."
+  },
+  {
+   "id": "EVENT108:1872",
+   "indent": [
+    true
+   ],
+   "en": "Huh...?"
+  },
+  {
+   "id": "EVENT108:18B0",
+   "indent": [
+    true
+   ],
+   "en": "Soon...{F6}something bad is going to happen."
+  },
+  {
+   "id": "EVENT108:18E0",
+   "indent": [
+    true
+   ],
+   "en": "Something bad...?"
+  },
+  {
+   "id": "EVENT108:1909",
+   "indent": [
+    true
+   ],
+   "en": "It's crying...{F6}this planet is crying."
+  },
+  {
+   "id": "EVENT108:193C",
+   "indent": [
+    true
+   ],
+   "en": "The planet is crying...?"
+  },
+  {
+   "id": "EVENT108:1968",
+   "indent": [
+    true
+   ],
+   "en": "I'm...{F6}scared......"
+  },
+  {
+   "id": "EVENT108:1998",
+   "indent": [
+    true
+   ],
+   "en": "It's crying...{F6}this planet is crying."
+  },
+  {
+   "id": "EVENT108:19E3",
+   "indent": [
+    true
+   ],
+   "en": "The planet is crying...?"
+  },
+  {
+   "id": "EVENT108:1A0F",
+   "indent": [
+    true
+   ],
+   "en": "I'm...{F6}scared......"
+  },
+  {
+   "id": "EVENT108:1ACF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa, what a crowd...\nLooks like I'd better come back later."
+  },
+  {
+   "id": "EVENT108:1B10",
+   "indent": [
+    true
+   ],
+   "en": "Wait...!"
+  },
+  {
+   "id": "EVENT108:1B56",
+   "indent": [
+    true
+   ],
+   "en": "Your...{F6}mother is in danger......"
+  },
+  {
+   "id": "EVENT108:1B99",
+   "indent": [
+    true
+   ],
+   "en": "What?! My mother...?!"
+  },
+  {
+   "id": "EVENT108:1BC6",
+   "indent": [
+    true
+   ],
+   "en": "The Black God...{F6}is awakening......"
+  },
+  {
+   "id": "EVENT108:1BF6",
+   "indent": [
+    true
+   ],
+   "en": "The Black God...?"
+  },
+  {
+   "id": "EVENT108:1C2D",
+   "indent": [
+    true
+   ],
+   "en": "Hurry, or it will be too late......"
+  },
+  {
+   "id": "EVENT108:1C5B",
+   "indent": [
+    true
+   ],
+   "en": "Thank you...!"
+  },
+  {
+   "id": "EVENT108:1CC2",
+   "indent": [
+    true
+   ],
+   "en": "What's wrong...?"
+  },
+  {
+   "id": "EVENT108:1CEA",
+   "indent": [
+    true
+   ],
+   "en": "The Black God...{F6}is awakening......"
+  },
+  {
+   "id": "EVENT108:1D1A",
+   "indent": [
+    true
+   ],
+   "en": "The Black God...?"
+  },
+  {
+   "id": "EVENT108:1D52",
+   "indent": [
+    true
+   ],
+   "en": "Hurry, or it will be too late......"
+  },
+  {
+   "id": "EVENT108:1DE1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey, Hotaru...?\nLand Bison should be sleeping\nsomewhere around this area."
+  },
+  {
+   "id": "EVENT108:1E1E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I figured that if anyone could tell\nwhere that place is, it'd be you."
+  },
+  {
+   "id": "EVENT108:1E61",
+   "indent": [
+    true
+   ],
+   "en": "...So, what do you want me to do?"
+  },
+  {
+   "id": "EVENT108:1E8E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Just a hunch is fine.\nDo you sense anything anywhere...?"
+  },
+  {
+   "id": "EVENT108:1ECC",
+   "indent": [
+    true
+   ],
+   "en": "Beneath the earth......"
+  },
+  {
+   "id": "EVENT108:1EF3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Beneath the earth...?\nYou mean the Brave Stone is buried\nunderground somewhere?"
+  },
+  {
+   "id": "EVENT108:1F3F",
+   "indent": [
+    true
+   ],
+   "en": "...I don't know......"
+  },
+  {
+   "id": "EVENT108:1F67",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......I see.\nLooks like I'll just have to search every inch."
+  },
+  {
+   "id": "EVENT108:1FA3",
+   "indent": [
+    true
+   ],
+   "en": "Takasugi..."
+  },
+  {
+   "id": "EVENT108:1FC8",
+   "indent": [
+    true
+   ],
+   "en": "Thanks, Hotaru!"
+  },
+  {
+   "id": "EVENT108:1FF7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Just you wait, Land Bison!\nI'm gonna find you, no matter what!"
+  },
+  {
+   "id": "EVENT108:203B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...It'll be all right.\nIf it's you, Takasugi, I'm sure......"
+  },
+  {
+   "id": "EVENT108:2074",
+   "indent": [
+    true
+   ],
+   "en": "Thanks, Hotaru!"
+  },
+  {
+   "id": "EVENT108:20A3",
+   "indent": [
+    true
+   ],
+   "en": "So another Brave has awakened......"
+  },
+  {
+   "id": "EVENT108:20D7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah, that's right!\nThe Brave of the Earth, Land Bison!\nA tough, dependable friend...!"
+  },
+  {
+   "id": "EVENT108:2127",
+   "indent": [
+    true
+   ],
+   "en": "...I'm so glad......"
+  },
+  {
+   "id": "EVENT108:2180",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Long, long ago...\nonly a single world...existed\nin the universe..."
+  },
+  {
+   "id": "EVENT108:21BE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That planet was called \"Beltarne\"...\nWhen a revolution took place there,\n\"Beltarne\" evolved into \"Earth.\""
+  },
+  {
+   "id": "EVENT108:220C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......That evolution gave birth\nto countless worlds and lives..."
+  },
+  {
+   "id": "EVENT108:2245",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Arst, Melkia, Deloyer...\nEvery one of those planets once existed\nwithin that one single world."
+  },
+  {
+   "id": "EVENT108:228D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...And then, the world Earthlings created anew.\nThat is Nouvelle Tokio......"
+  },
+  {
+   "id": "EVENT108:22D7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So...{F6}when are you going to get\nto the part about the broken mirror...?"
+  },
+  {
+   "id": "EVENT108:2318",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Every world is a shard of a broken mirror...\nThe mirror called \"Beltarne\" shattered,\nand countless shards called \"worlds\" were born..."
+  },
+  {
+   "id": "EVENT108:2381",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So you're saying we're\nshards of that broken mirror too?"
+  },
+  {
+   "id": "EVENT108:23C2",
+   "indent": [
+    true
+   ],
+   "en": "...Yes, that's right........."
+  },
+  {
+   "id": "EVENT108:23ED",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A broken mirror, huh...\nSomehow that makes it sound like it'd\nhave been better if it never broke."
+  },
+  {
+   "id": "EVENT108:2433",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That isn't so.\nEach and every shard is a mirror\nthat reflects its own \"world\"..."
+  },
+  {
+   "id": "EVENT108:247A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Only the size and shape changed a little......\nThe role of the mirror itself is the same......"
+  },
+  {
+   "id": "EVENT108:24C9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So in the end, it's OK\nfor the mirror to stay broken!"
+  },
+  {
+   "id": "EVENT108:2506",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yes...\nYou must never try to put\na broken mirror back together."
+  },
+  {
+   "id": "EVENT108:2535",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Because a mirror, once broken,\nwill never reflect the world correctly again..."
+  },
+  {
+   "id": "EVENT108:257F",
+   "indent": [
+    true
+   ],
+   "en": "...The world would end up all warped, huh."
+  },
+  {
+   "id": "EVENT108:25B9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Every world is a shard of a broken mirror...\nThe mirror called \"Beltarne\" shattered,\nand countless shards called \"worlds\" were born..."
+  },
+  {
+   "id": "EVENT108:2622",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So you're saying we're\nshards of that broken mirror too?"
+  },
+  {
+   "id": "EVENT108:2663",
+   "indent": [
+    true
+   ],
+   "en": "...Yes, that's right........."
+  },
+  {
+   "id": "EVENT108:268E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A broken mirror, huh...\nSomehow that makes it sound like it'd\nhave been better if it never broke."
+  },
+  {
+   "id": "EVENT108:26D4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That isn't so.\nEach and every shard is a mirror\nthat reflects its own \"world\"..."
+  },
+  {
+   "id": "EVENT108:271B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Only the size and shape changed a little......\nThe role of the mirror itself is the same......"
+  },
+  {
+   "id": "EVENT108:276A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So in the end, it's OK\nfor the mirror to stay broken!"
+  },
+  {
+   "id": "EVENT108:27A7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yes...\nYou must never try to put\na broken mirror back together."
+  },
+  {
+   "id": "EVENT108:27D6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Because a mirror, once broken,\nwill never reflect the world correctly again..."
+  },
+  {
+   "id": "EVENT108:2820",
+   "indent": [
+    true
+   ],
+   "en": "...The world would end up all warped, huh."
+  },
+  {
+   "id": "EVENT108:28AF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "O you who share the star's destiny,\nshare your hearts with the star...\nshare your wishes with the star..."
+  },
+  {
+   "id": "EVENT108:28F3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Then a golden light shall gather\nand illuminate a new path..."
+  },
+  {
+   "id": "EVENT108:2933",
+   "indent": [
+    true
+   ],
+   "en": "Those are the words of the legend...?"
+  },
+  {
+   "id": "EVENT108:2962",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Yes.\nThe legendary words and the legendary power...\nThose two things are all I know......"
+  },
+  {
+   "id": "EVENT108:29B4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Legendary power, huh...\nI hope it works in this battle, too."
+  },
+  {
+   "id": "EVENT108:29F7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't worry!\nPeople's feelings are stronger than anything!"
+  },
+  {
+   "id": "EVENT108:2A33",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If everyone's wishes become one,\nthe legendary power will surely awaken!\nRight, Seiji...!"
+  },
+  {
+   "id": "EVENT108:2A86",
+   "indent": [
+    true
+   ],
+   "en": "Yeah...!"
+  },
+  {
+   "id": "EVENT108:2AA0",
+   "indent": [
+    true
+   ],
+   "en": "Would ya...{F6}let me join that bunch too?",
+   "note": "Butcho Kansai: light folksy ('ya')."
+  },
+  {
+   "id": "EVENT108:2B0F",
+   "indent": [
+    true
+   ],
+   "en": "Ahh~! You're...!"
+  },
+  {
+   "id": "EVENT108:2B38",
+   "indent": [
+    true
+   ],
+   "en": "Finally got to see ya again, Geraldine."
+  },
+  {
+   "id": "EVENT108:2B6D",
+   "indent": [
+    true
+   ],
+   "en": "......Yes."
+  },
+  {
+   "id": "EVENT108:2B90",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This here Butcho's gonna\npray for the Earth too...!"
+  },
+  {
+   "id": "EVENT108:2BD5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well said!\nJust what I'd expect from Hotaru's boyfriend!"
+  },
+  {
+   "id": "EVENT108:2C13",
+   "indent": [
+    true
+   ],
+   "en": "M-me...? Geraldine's...?!",
+   "note": "review: proofread: 'M-Me' -> 'M-me'"
+  },
+  {
+   "id": "EVENT108:2C3F",
+   "indent": [
+    true
+   ],
+   "en": "Oh, you're not...?"
+  },
+  {
+   "id": "EVENT108:2C69",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...He's someone who understands\nhow precious life is.\nA dear friend living in the same universe..."
+  },
+  {
+   "id": "EVENT108:2CBD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\"A dear friend living in the same universe\"...huh.\nNow that's a nice thing to say!",
+   "note": "En quotes Hotaru's line; wording matches 2C69 line 2."
+  },
+  {
+   "id": "EVENT108:2CFB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "All right...!\nLeave the fighting on the front lines to us!"
+  },
+  {
+   "id": "EVENT108:2D38",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...But\nwe're not the only ones fighting.\nEveryone's right there behind us!"
+  },
+  {
+   "id": "EVENT108:2D9D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "O you who share the star's destiny,\nshare your hearts with the star...\nshare your wishes with the star..."
+  },
+  {
+   "id": "EVENT108:2DE1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Then a golden light shall gather\nand illuminate a new path..."
+  },
+  {
+   "id": "EVENT108:2E21",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This here Butcho's gonna\npray for the Earth too...!"
+  },
+  {
+   "id": "EVENT108:2E5D",
+   "indent": [
+    true
+   ],
+   "en": "Me too...!"
+  },
+  {
+   "id": "EVENT108:2E7F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'll pray too!\nWith an extra-super-mega-size lucky charm!"
+  },
+  {
+   "id": "EVENT108:2EC0",
+   "indent": [
+    true
+   ],
+   "en": "Thanks, everyone!"
+  }
+ ]
+}

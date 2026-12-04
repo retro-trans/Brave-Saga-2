@@ -1,0 +1,804 @@
+{
+ "file": "EVENT032.EVD",
+ "rows": [
+  {
+   "id": "EVENT032:005C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whaaat?!\nThen what about that white robot...?!",
+   "note": "Slice starts at row 0 (no earlier context in this event); 'white robot' = the battleship robot Taiga/Leo/Entouji discuss, kept literal."
+  },
+  {
+   "id": "EVENT032:008A",
+   "indent": [
+    true
+   ],
+   "en": "That battleship robot, huh..."
+  },
+  {
+   "id": "EVENT032:00AB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Even we don't know who or what it is.\nIt doesn't seem to be an enemy, though..."
+  },
+  {
+   "id": "EVENT032:00E1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We tried to track it, too,\nbut it slipped past every system we have...\nHonestly, it's shaken my confidence."
+  },
+  {
+   "id": "EVENT032:0138",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Aww, what?!\nSo it wasn't GGG's secret weapon after all..."
+  },
+  {
+   "id": "EVENT032:01E7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Claudia dear, ain't this place nice?\nEvery last critter that lives here\nis one of my cute little pets."
+  },
+  {
+   "id": "EVENT032:0253",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "To them, I'm the one who gave 'em life!\n...In other words, I'm their god!"
+  },
+  {
+   "id": "EVENT032:02A8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "There ain't nobody here\nbut Armored Beasts who do what I say\nand my loyal subordinates."
+  },
+  {
+   "id": "EVENT032:0307",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Makin' a paradise like this has been my dream\nfor years! A paradise all my own, where I live\nsurrounded by Armored Beasts...!"
+  },
+  {
+   "id": "EVENT032:0376",
+   "indent": [
+    true
+   ],
+   "en": "Hey, Your Majesty......"
+  },
+  {
+   "id": "EVENT032:03A2",
+   "indent": [
+    true
+   ],
+   "en": "What is it, Claudia dear?"
+  },
+  {
+   "id": "EVENT032:03D3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Those who make playthings of life\nwill be toyed with by someone in turn...\n...Please remember that much, Your Majesty~",
+   "note": "＠ heart -> '~'."
+  },
+  {
+   "id": "EVENT032:043A",
+   "indent": [
+    true
+   ],
+   "en": "G-Geraldine...?",
+   "note": "Butcho calls Claudia 'Geraldine' (his name for Hotaru, per glossary) - kept as the slip it is."
+  },
+  {
+   "id": "EVENT032:046E",
+   "indent": [
+    true
+   ],
+   "en": "What's wrong, Your Majesty?"
+  },
+  {
+   "id": "EVENT032:04A3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I don't rightly understand it myself.\nIt's just... I feel like somebody told me\nthat very same thing, a long time ago......"
+  },
+  {
+   "id": "EVENT032:0567",
+   "indent": [
+    true
+   ],
+   "en": "What is it, Walter?"
+  },
+  {
+   "id": "EVENT032:058D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Great King,\nan intruder has entered the castle!"
+  },
+  {
+   "id": "EVENT032:05CA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "An intruder, you say...!\nGrr, what are you doin'?!\nHurry up and catch 'em!"
+  },
+  {
+   "id": "EVENT032:060A",
+   "indent": [
+    true
+   ],
+   "en": "Rest assured, Great King..."
+  },
+  {
+   "id": "EVENT032:062D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I, Walter Walzac,\nhave already got hold\nof the intruder's tail!"
+  },
+  {
+   "id": "EVENT032:0679",
+   "indent": [
+    true
+   ],
+   "en": "What...?!"
+  },
+  {
+   "id": "EVENT032:06B9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Assassin of the evil Mekemeke Gang!\nI know exactly who you are.\nShow yourself and come quietly!"
+  },
+  {
+   "id": "EVENT032:0717",
+   "indent": [
+    true
+   ],
+   "en": "There...!"
+  },
+  {
+   "id": "EVENT032:079C",
+   "speaker": "？？？",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Curses!\nSo I've been found out!"
+  },
+  {
+   "id": "EVENT032:07CC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't think you can escape\nfrom Walter Walzac!"
+  },
+  {
+   "id": "EVENT032:087A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Intruder!\nYour luck ran out the moment\nyou were found by Walter Walzac!"
+  },
+  {
+   "id": "EVENT032:08B6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Out of a knight's mercy,\nI'll at least let you tell me your name!\n...Now, don't be shy. Name yourself!"
+  },
+  {
+   "id": "EVENT032:0917",
+   "indent": [
+    true
+   ],
+   "en": "I am one worth naming, but for reasons\nof my own, I shall not give my name!"
+  },
+  {
+   "id": "EVENT032:095E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Huh?\nI feel like I've heard that line before......"
+  },
+  {
+   "id": "EVENT032:09A5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What's wrong?!\nHas hearing my name filled you with fear?!"
+  },
+  {
+   "id": "EVENT032:09EF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Your name......!\nYou never gave your name at all!"
+  },
+  {
+   "id": "EVENT032:0A39",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Fuhahahahahahaha!\nA true Brave does not fuss\nover such trifles!",
+   "note": "Phrased without a pronoun (Mysterious Robot gender unknown)."
+  },
+  {
+   "id": "EVENT032:0A97",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Curse you!\nI don't know why, but you really tick me off!\nI'll beat you to a pulp!"
+  },
+  {
+   "id": "EVENT032:0B38",
+   "indent": [
+    true
+   ],
+   "en": "The clone technique?!"
+  },
+  {
+   "id": "EVENT032:0B6F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Nahahahahahaha!\n...Surprised?!\nNow, here I come...!"
+  },
+  {
+   "id": "EVENT032:0BD7",
+   "indent": [
+    true
+   ],
+   "en": "Why don't you leave it at that..."
+  },
+  {
+   "id": "EVENT032:0BFF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ganging up on just one opponent...\nThat's a disgrace to the name \"knight\", Walter!"
+  },
+  {
+   "id": "EVENT032:0C5B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ngh?!\nY-you're......?!"
+  },
+  {
+   "id": "EVENT032:0C98",
+   "indent": [
+    true
+   ],
+   "en": "...The wings of hope, descending\nupon the battlefield."
+  },
+  {
+   "id": "EVENT032:0CDA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Grrr!\nAlways acting so cool, jeez~~~!"
+  },
+  {
+   "id": "EVENT032:0D1D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If you don't want to fight me,\nyou'd best pull out of this battle."
+  },
+  {
+   "id": "EVENT032:0D6B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You tell me to back off when I've gone\nto the trouble of cornering my enemy?\nWhat a ridiculous thing to say! No waaay!"
+  },
+  {
+   "id": "EVENT032:0DD0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Guess there's no choice.\nLet's go! Spherion...!"
+  },
+  {
+   "id": "EVENT032:0E33",
+   "indent": [
+    true
+   ],
+   "en": "I'll be your opponent..."
+  },
+  {
+   "id": "EVENT032:0E5B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...It's dangerous,\nso please stay back!"
+  },
+  {
+   "id": "EVENT032:0E8F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What are you saying!\nI could never... never do such a thing!"
+  },
+  {
+   "id": "EVENT032:0EC8",
+   "indent": [
+    true
+   ],
+   "en": "...We'll just have to let him do as he likes.",
+   "note": "Mach Spherion about the Mysterious Robot (who refuses to step back): 'it' used since gender unknown. | review: accuracy: Mysterious Robot is male per run conventions ('it' -> 'him')."
+  },
+  {
+   "id": "EVENT032:0F5C",
+   "indent": [
+    true
+   ],
+   "en": "......Don't tell me..."
+  },
+  {
+   "id": "EVENT032:0F7D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "OK! I'll let you off for today.\nBe thankful for your good fortune!\nFuhahahaha, farewell! I mean, farewell!"
+  },
+  {
+   "id": "EVENT032:0FF5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Nyah nyah! Nyah nyah!\nWrong ooone~~~!"
+  },
+  {
+   "id": "EVENT032:1024",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Too bad!\nWrong one agaaain~~~!"
+  },
+  {
+   "id": "EVENT032:1053",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Again!\nTotally wrong ooone~~~!"
+  },
+  {
+   "id": "EVENT032:1080",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Again and again!\nTotally wrong ooone~~~!\n......Whoa, my numbers are getting pretty thin..."
+  },
+  {
+   "id": "EVENT032:10CA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Again and again and again!\nTotally wrong ooone~~~!\n...Jokes aside, this is getting seriously bad..."
+  },
+  {
+   "id": "EVENT032:1114",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Again and again and again!\nTotally wrong ooone~~~!\n...Jokes aside, this is getting seriously bad..."
+  },
+  {
+   "id": "EVENT032:115E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Again and again and again!\nTotally wrong ooone~~~!\n...Jokes aside, this is getting seriously bad..."
+  },
+  {
+   "id": "EVENT032:11A8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Again and again and again!\nTotally wrong ooone~~~!\n...Jokes aside, this is getting seriously bad..."
+  },
+  {
+   "id": "EVENT032:11F2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Again and again and again!\nTotally wrong ooone~~~!\n...Jokes aside, this is getting seriously bad..."
+  },
+  {
+   "id": "EVENT032:123C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Again and again and again!\nTotally wrong ooone~~~!\n...Jokes aside, this is getting seriously bad..."
+  },
+  {
+   "id": "EVENT032:128C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yikeees!\nOnly the real one is left nooow!"
+  },
+  {
+   "id": "EVENT032:12C4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Curse youuu!\nYou'll pay for thiiis~~~!"
+  },
+  {
+   "id": "EVENT032:1326",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "With your help, justice has been upheld!\nYou have my thanks, wings of hope...!\nFrom today on, you are Secret Detective No. 2!"
+  },
+  {
+   "id": "EVENT032:1387",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I appreciate the offer,\nbut I'll decline to take on that name.\nWhat it stands for is too heavy for me now..."
+  },
+  {
+   "id": "EVENT032:13E3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Is that so?\nI thought it was the perfect name for you...\nOh well......"
+  },
+  {
+   "id": "EVENT032:1422",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I, the Secret Detective,\nnever forget a favor as long as I live!\nWhen you're in a pinch, I'll come running!"
+  },
+  {
+   "id": "EVENT032:1471",
+   "indent": [
+    true
+   ],
+   "en": "Now, farewell!"
+  },
+  {
+   "id": "EVENT032:14BB",
+   "indent": [
+    true
+   ],
+   "en": "...Good grief."
+  },
+  {
+   "id": "EVENT032:14DC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We got held up by something we didn't expect.\nLet's hurry to the \"rendezvous\" point with her...!"
+  },
+  {
+   "id": "EVENT032:152C",
+   "indent": [
+    true
+   ],
+   "en": "Right!"
+  },
+  {
+   "id": "EVENT032:158E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...In any case,\nwe can't count something unidentified\nas part of our fighting strength."
+  },
+  {
+   "id": "EVENT032:15DC",
+   "indent": [
+    true
+   ],
+   "en": "......Fighting strength, huh."
+  },
+  {
+   "id": "EVENT032:161A",
+   "indent": [
+    true
+   ],
+   "en": "Ah, finally! There it is!"
+  },
+  {
+   "id": "EVENT032:1649",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Well then,\nsee ya later, Commander Taiga!"
+  },
+  {
+   "id": "EVENT032:1678",
+   "indent": [
+    true
+   ],
+   "en": "Wh-What...?"
+  },
+  {
+   "id": "EVENT032:16AE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This is... Hiro.\nI've arrived at the rendezvous point."
+  },
+  {
+   "id": "EVENT032:16E9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Roger...!\nWe'll be there soon too, so wait for us~"
+  },
+  {
+   "id": "EVENT032:177F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So then,\nthe one who brought you to Japan is...!"
+  },
+  {
+   "id": "EVENT032:17B8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yep!\nNone other than Spherion."
+  },
+  {
+   "id": "EVENT032:1810",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The body was totally wrecked, and part of the\ncircuitry was burned out and useless...\nI was amazed it was even still alive.",
+   "note": "Spherion's gender unknown: 'The body' / 'it' used, no he/she."
+  },
+  {
+   "id": "EVENT032:1891",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wait a minute...!\nThe part of the circuitry that burned out...\n{F6}don't tell me?!"
+  },
+  {
+   "id": "EVENT032:18D2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The \"combining\" system and its data...\njust a teeny little bit of it!"
+  },
+  {
+   "id": "EVENT032:190C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If the \"Phoenix Combination\"\ninto Mach Spherion was possible...\nyou repaired the circuitry?"
+  },
+  {
+   "id": "EVENT032:1961",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Only a quick patch-up.\nI mean... {F6}your circuits, Manami,\nare crazy complicated!"
+  },
+  {
+   "id": "EVENT032:19A5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The structure's so rough-and-ready,\nbut weirdly delicate in odd places~"
+  },
+  {
+   "id": "EVENT032:19E2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...They're no match for the systems you build,\nwhich are crude but really capable.{F6}\n...So, \"only a quick patch-up\" means...?"
+  },
+  {
+   "id": "EVENT032:1A3D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Bingo! \"Friendship Combination\" is a no-go~!\n......Because\nthe combining circuit isn't even in there~!"
+  },
+  {
+   "id": "EVENT032:1AA0",
+   "indent": [
+    true
+   ],
+   "en": "Good grief... What a headache."
+  },
+  {
+   "id": "EVENT032:1AC3",
+   "indent": [
+    true
+   ],
+   "en": "Siiis!"
+  },
+  {
+   "id": "EVENT032:1B10",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You and Long-Long, Sis... {F6}no fair!\nGoing off by yourselves\nto see Hiro and Spherion!"
+  },
+  {
+   "id": "EVENT032:1B67",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Sorry! Sorry!\nWe didn't mean anything by it."
+  },
+  {
+   "id": "EVENT032:1BA1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Unlike GGG or the Brave Police,\nthe Earth Defense Force\nis a suuuper stiff organization..."
+  },
+  {
+   "id": "EVENT032:1BE9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "For a kid to get in,\nyou've gotta go through the proper procedures."
+  },
+  {
+   "id": "EVENT032:1C2E",
+   "indent": [
+    true
+   ],
+   "en": "...I'm surprised they even let you in."
+  },
+  {
+   "id": "EVENT032:1C5A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well...\nSeiji's dad works here."
+  },
+  {
+   "id": "EVENT032:1CD0",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "...Come in.",
+   "note": "??? is presumably Col. Takasugi (next rows), kept as ???."
+  },
+  {
+   "id": "EVENT032:1D06",
+   "indent": [
+    true
+   ],
+   "en": "Excuse me!"
+  },
+  {
+   "id": "EVENT032:1D70",
+   "indent": [
+    true
+   ],
+   "en": "Dad..."
+  },
+  {
+   "id": "EVENT032:1D95",
+   "indent": [
+    true
+   ],
+   "en": "Good of you to come... Seiji."
+  }
+ ]
+}

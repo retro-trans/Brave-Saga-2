@@ -1,0 +1,1473 @@
+{
+ "file": "EVENT003.EVD",
+ "rows": [
+  {
+   "id": "EVENT003:008D",
+   "indent": [
+    true
+   ],
+   "en": "...Hey, kid."
+  },
+  {
+   "id": "EVENT003:00B6",
+   "indent": [
+    true
+   ],
+   "en": "What's your name...?"
+  },
+  {
+   "id": "EVENT003:00D3",
+   "indent": [
+    true
+   ],
+   "en": "......Shizuma."
+  },
+  {
+   "id": "EVENT003:00FC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Shizuma... huh.\nAlright, come with me!\nI've got something good to show you."
+  },
+  {
+   "id": "EVENT003:0140",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT003:0168",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...?\n......I see."
+  },
+  {
+   "id": "EVENT003:0195",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Fine, then.\nI'll see you later."
+  },
+  {
+   "id": "EVENT003:01E9",
+   "indent": [
+    true
+   ],
+   "en": "Oh, right..."
+  },
+  {
+   "id": "EVENT003:0212",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The security system here\nis set up to be downright vicious.\nSo don't even think about escaping."
+  },
+  {
+   "id": "EVENT003:031C",
+   "indent": [
+    true
+   ],
+   "en": "How's it going?"
+  },
+  {
+   "id": "EVENT003:0349",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "All set!\nWe can start anytime."
+  },
+  {
+   "id": "EVENT003:038A",
+   "indent": [
+    true
+   ],
+   "en": "OK, then let the interrogation begin!"
+  },
+  {
+   "id": "EVENT003:0401",
+   "indent": [
+    true
+   ],
+   "en": "Nice to meet you, Varion."
+  },
+  {
+   "id": "EVENT003:0429",
+   "indent": [
+    true
+   ],
+   "en": "How do you know my name...?"
+  },
+  {
+   "id": "EVENT003:0459",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "When I was repairing you,\nI took a little peek inside your head."
+  },
+  {
+   "id": "EVENT003:048D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Only the surface data, though.\nI didn't lay a finger\non your protection."
+  },
+  {
+   "id": "EVENT003:04CF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I promise.\nSo you can relax."
+  },
+  {
+   "id": "EVENT003:04F6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Protection: no anomalies. Confirmed.\n...Understood.\nI will trust your word."
+  },
+  {
+   "id": "EVENT003:0546",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I did feel bad about it...\nbut it was an emergency, after all.",
+   "note": "review: proofread: stray comma after the ellipsis."
+  },
+  {
+   "id": "EVENT003:057D",
+   "indent": [
+    true
+   ],
+   "en": "Emergency...... Confirmed."
+  },
+  {
+   "id": "EVENT003:05B7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You're pretty reasonable, aren't you?\nNow then, you're going to help me out."
+  },
+  {
+   "id": "EVENT003:05EB",
+   "indent": [
+    true
+   ],
+   "en": "Help...?"
+  },
+  {
+   "id": "EVENT003:0614",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yup...!\nYou're going to tell me\neve~rything you know."
+  },
+  {
+   "id": "EVENT003:064C",
+   "indent": [
+    true
+   ],
+   "en": "What I know...?"
+  },
+  {
+   "id": "EVENT003:067E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Right.\nFirst... what exactly are you two?\nCan you start by telling me that?"
+  },
+  {
+   "id": "EVENT003:06B8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I am the memory of warriors...\nThat which records the age-old\nhistory of the war with the demons..."
+  },
+  {
+   "id": "EVENT003:073A",
+   "indent": [
+    true
+   ],
+   "en": "Demons...?"
+  },
+  {
+   "id": "EVENT003:0763",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...These demons-\nthey're connected to those fire ghosts\nyou two were fighting, aren't they?"
+  },
+  {
+   "id": "EVENT003:07A1",
+   "indent": [
+    true
+   ],
+   "en": "Those are... Bardot's clan."
+  },
+  {
+   "id": "EVENT003:07E5",
+   "indent": [
+    true
+   ],
+   "en": "...Bardot?"
+  },
+  {
+   "id": "EVENT003:07FE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I have released my protection.\nThe details are in my main memory.\nAccess it directly."
+  },
+  {
+   "id": "EVENT003:085C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So you've made up your mind.\nThat's the spirit."
+  },
+  {
+   "id": "EVENT003:0894",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Long-Long!\nLink us up to\nVarion's main memory!"
+  },
+  {
+   "id": "EVENT003:08DE",
+   "indent": [
+    true
+   ],
+   "en": "Oka~y!"
+  },
+  {
+   "id": "EVENT003:0919",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Initiating contact.\nConnecting to Varion's main memory."
+  },
+  {
+   "id": "EVENT003:0998",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Whoa!\nWhat is this?!"
+  },
+  {
+   "id": "EVENT003:09CA",
+   "indent": [
+    true
+   ],
+   "en": "What's wrong?"
+  },
+  {
+   "id": "EVENT003:09FA",
+   "indent": [
+    true
+   ],
+   "en": "There's a crazy amount of data!"
+  },
+  {
+   "id": "EVENT003:0A15",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "There's just no way\nthe auxiliary storage here alone\ncan take all the incoming data!"
+  },
+  {
+   "id": "EVENT003:0A6C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "An infinite information circuit, huh...\nI wonder if it's the same type\nas the one Dr. Shishioh mentioned...?"
+  },
+  {
+   "id": "EVENT003:0AE6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Manami!\nWhat about \"Noah\"...?"
+  },
+  {
+   "id": "EVENT003:0B05",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "\"Noah's\" memory banks\ncould handle even this much data\nno problem, right?"
+  },
+  {
+   "id": "EVENT003:0B5B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hold on!\n\"Noah\" is still being calibrated."
+  },
+  {
+   "id": "EVENT003:0BB8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If you don't hurry,\nthe circuits are gonna short out~!"
+  },
+  {
+   "id": "EVENT003:0BF3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh, all right...\nI authorize the connection to \"Noah\".\n...Don't blame me for what happens."
+  },
+  {
+   "id": "EVENT003:0C59",
+   "indent": [
+    true
+   ],
+   "en": "All right!"
+  },
+  {
+   "id": "EVENT003:0C9A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "From Varion's main memory\nto \"Noah\"... connecting!"
+  },
+  {
+   "id": "EVENT003:0CF5",
+   "indent": [
+    true
+   ],
+   "en": "Is that... Earth?!"
+  },
+  {
+   "id": "EVENT003:0D10",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "...No.\nThat planet is called \"Beltarne\".\nIt is what \"Earth\" once was...",
+   "head": true,
+   "note": "Narration head rows 48-67 are the voice from Varion's memory (shown in Noah); kept a solemn, slightly archaic register."
+  },
+  {
+   "id": "EVENT003:0D49",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Whaaaat?!\nSo Earth, the way it is now,\nhas just gone back to how it used to be?!"
+  },
+  {
+   "id": "EVENT003:0D91",
+   "indent": [
+    true
+   ],
+   "en": "...I guess that's what it comes to."
+  },
+  {
+   "id": "EVENT003:0DB5",
+   "indent": [
+    true
+   ],
+   "en": "Then what's this Bardot?"
+  },
+  {
+   "id": "EVENT003:0DD9",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Bardot means \"the Rulers\"\nof \"Beltarne\":\n\"Dark Lord Bardot\" and the clan...",
+   "head": true
+  },
+  {
+   "id": "EVENT003:0E14",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "All who lived on \"Beltarne\" were\nunder the rule of \"Dark Lord Bardot\".",
+   "head": true
+  },
+  {
+   "id": "EVENT003:0E47",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Those that fly through the sky...\nThose that run across the land...\nThose that swim in the sea...",
+   "head": true
+  },
+  {
+   "id": "EVENT003:0E75",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "...Yes,\n\"humans\" too......",
+   "head": true
+  },
+  {
+   "id": "EVENT003:0E98",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So... we were\n\"the Ruled\", is that it?"
+  },
+  {
+   "id": "EVENT003:0ECB",
+   "speaker": "",
+   "indent": [
+    false,
+    false,
+    false
+   ],
+   "en": "...But\n\"the Ruled\" possessed\na single power that \"Dark Lord Bardot\"\nand the clan did not have.",
+   "head": true
+  },
+  {
+   "id": "EVENT003:0F1A",
+   "indent": [
+    true
+   ],
+   "en": "Power...?"
+  },
+  {
+   "id": "EVENT003:0F34",
+   "speaker": "",
+   "indent": [],
+   "en": "It was \"growth\" and \"evolution\".",
+   "head": true
+  },
+  {
+   "id": "EVENT003:0F4E",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "After countless \"rebellions\",\n\"the Ruled\" at last\ndefeated \"the Rulers\".",
+   "head": true
+  },
+  {
+   "id": "EVENT003:0F97",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "By the power of the \"Final Blade\",\n\"Dark Lord Bardot\" and the clan\nwere cast out to the ends of space.",
+   "head": true
+  },
+  {
+   "id": "EVENT003:0FE0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So at long last,\n\"the Ruled\"\nwon their \"freedom\"... is that it?"
+  },
+  {
+   "id": "EVENT003:101B",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "...And from that moment on,\n\"Beltarne\"\n\"evolved\" into \"Earth\".",
+   "head": true
+  },
+  {
+   "id": "EVENT003:1058",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And...?\nWhat's this \"Final Blade\"...?"
+  },
+  {
+   "id": "EVENT003:1085",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "The \"Final Blade\"\nis \"final\" and yet not \"final\".\nHousing a soul, it shall become \"the strongest\".",
+   "head": true
+  },
+  {
+   "id": "EVENT003:10D0",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "It forms a pair with the \"Dark Sword\"...\n...What can stand against it is......",
+   "head": true,
+   "note": "Sentence trails off across rows 66-67 (memory cut off by the overload); kept unfinished. 'it' = the Dark Sword (what can oppose it is the power of ...)."
+  },
+  {
+   "id": "EVENT003:1109",
+   "speaker": "",
+   "indent": [],
+   "en": "...the...power...of......",
+   "head": true
+  },
+  {
+   "id": "EVENT003:11A1",
+   "indent": [
+    true
+   ],
+   "en": "What's going on?!"
+  },
+  {
+   "id": "EVENT003:11CF",
+   "indent": [
+    true
+   ],
+   "en": "Oopsie!"
+  },
+  {
+   "id": "EVENT003:1200",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Sorry~!\n\"Noah's\" input devices\nwent into a forced lockdown."
+  },
+  {
+   "id": "EVENT003:123B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Looks like its data processing\ncouldn't keep up with all that info..."
+  },
+  {
+   "id": "EVENT003:1281",
+   "indent": [
+    true
+   ],
+   "en": "I told you, didn't I? It's still being calibrated!"
+  },
+  {
+   "id": "EVENT003:12D4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ugh, the system data's a total mess.\nThe way things look,\nit's gonna take a while to restore."
+  },
+  {
+   "id": "EVENT003:1353",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Long-Long,\nyou're helping me fix this, got it?"
+  },
+  {
+   "id": "EVENT003:13B7",
+   "indent": [
+    true
+   ],
+   "en": "I kno~w."
+  },
+  {
+   "id": "EVENT003:13E1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Well,\nwe've figured out most of it...\nLet's save the rest for next time!"
+  },
+  {
+   "id": "EVENT003:1427",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shizuma...\nWhere is Shizuma...?"
+  },
+  {
+   "id": "EVENT003:145C",
+   "indent": [
+    true
+   ],
+   "en": "He's in the room right upstairs."
+  },
+  {
+   "id": "EVENT003:1482",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I see.\nThe truth is, Shizuma is......"
+  },
+  {
+   "id": "EVENT003:14BA",
+   "indent": [
+    true
+   ],
+   "en": "Stop!"
+  },
+  {
+   "id": "EVENT003:14CD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'll ask him about himself.\nSo you don't have to say anything right now!"
+  },
+  {
+   "id": "EVENT003:1504",
+   "indent": [
+    true
+   ],
+   "en": "......You are a strange type of human."
+  },
+  {
+   "id": "EVENT003:1539",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "How rude!\nWhy not just come out and call me a weirdo?"
+  },
+  {
+   "id": "EVENT003:1566",
+   "indent": [
+    true
+   ],
+   "en": "That is by no means how I perceive you..."
+  },
+  {
+   "id": "EVENT003:15E5",
+   "indent": [
+    true
+   ],
+   "en": "What now?!"
+  },
+  {
+   "id": "EVENT003:1653",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "M-Manami!\nHe's not in his room!\nAnd... the security system!"
+  },
+  {
+   "id": "EVENT003:170D",
+   "indent": [
+    true
+   ],
+   "en": "So he's broken out..."
+  },
+  {
+   "id": "EVENT003:1737",
+   "indent": [
+    true
+   ],
+   "en": "He got us."
+  },
+  {
+   "id": "EVENT003:1765",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That partner of yours sure seems\nlike the type who can't sit still.\n...You've got a hard road ahead."
+  },
+  {
+   "id": "EVENT003:17AB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Manami, come quick!\nOr else Mr. Whale's gonna get wrecked!"
+  },
+  {
+   "id": "EVENT003:1806",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Got it!\nI'm coming right now, so don't worry.\nNanako, stay right where you are!"
+  },
+  {
+   "id": "EVENT003:184A",
+   "indent": [
+    true
+   ],
+   "en": "...O-okay!"
+  },
+  {
+   "id": "EVENT003:192A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Didn't I tell you?\nThe security system here\nis set up to be downright vicious."
+  },
+  {
+   "id": "EVENT003:197E",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT003:19AB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't go making\nyour partner worry so much."
+  },
+  {
+   "id": "EVENT003:19E1",
+   "indent": [
+    true
+   ],
+   "en": "Varion..."
+  },
+  {
+   "id": "EVENT003:1A07",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shizuma,\nwhy don't you team up with me?"
+  },
+  {
+   "id": "EVENT003:1A39",
+   "indent": [
+    true
+   ],
+   "en": ".........No."
+  },
+  {
+   "id": "EVENT003:1A6A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I don't care who you are,\nand I don't care what you're after.\nWe're fighting the same enemy."
+  },
+  {
+   "id": "EVENT003:1AB5",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT003:1ADA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You know it, don't you?!\nWith the power you've got now,\nyou can't beat \"Bardot\"!"
+  },
+  {
+   "id": "EVENT003:1B14",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...And the same goes for us.\nSo... let us help you."
+  },
+  {
+   "id": "EVENT003:1B52",
+   "indent": [
+    true
+   ],
+   "en": "......Weirdo."
+  },
+  {
+   "id": "EVENT003:1C0A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I detected Moby Dick's energy wave\nsomewhere around here!\nOur allies have to be close by!"
+  },
+  {
+   "id": "EVENT003:1CE9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Kh...!\nThey're still coming after us!"
+  },
+  {
+   "id": "EVENT003:1D21",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...This is the Space Guard,\nFighbird...!"
+  },
+  {
+   "id": "EVENT003:1DBF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "An emergency transmission?!\nThe only ones who know this channel...!",
+   "note": "Trails off as in the Japanese (who knows the channel is left unsaid)."
+  },
+  {
+   "id": "EVENT003:1E2E",
+   "indent": [
+    true
+   ],
+   "en": "Open the channel, hurry...!"
+  },
+  {
+   "id": "EVENT003:1E6C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...This is the Space Guard,\nFighbird!\nMoby Dick, please respond!"
+  },
+  {
+   "id": "EVENT003:1EDE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Fighbird?!\nWhat on earth happened?!"
+  },
+  {
+   "id": "EVENT003:1F1F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The line's been cut...\nThis is an emergency, no doubt about it."
+  },
+  {
+   "id": "EVENT003:1F5B",
+   "indent": [
+    true
+   ],
+   "en": "......I'm going out."
+  },
+  {
+   "id": "EVENT003:1FA7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Ahh!\nSomething's happening on the 2nd Deck!"
+  },
+  {
+   "id": "EVENT003:1FDC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That guy...\nThe hatch wouldn't open for him,\nso he smashed through the wall and left."
+  },
+  {
+   "id": "EVENT003:20B3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Shizuma!\nThose two robots\nare Fighbird and Guardion!"
+  },
+  {
+   "id": "EVENT003:20E7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "They're on our side.\nThey're not your enemies, got it?!"
+  },
+  {
+   "id": "EVENT003:211D",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT003:21A6",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!"
+  },
+  {
+   "id": "EVENT003:234F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This is the Space Guard, Fighbird.\nHQ, please respond!"
+  },
+  {
+   "id": "EVENT003:23AB",
+   "indent": [
+    true
+   ],
+   "en": "HQ! Please respond!"
+  },
+  {
+   "id": "EVENT003:23F4",
+   "indent": [
+    true
+   ],
+   "en": "To think we've lost contact with HQ..."
+  },
+  {
+   "id": "EVENT003:2433",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Just what is going on\nout here in space?"
+  },
+  {
+   "id": "EVENT003:2475",
+   "indent": [
+    true
+   ],
+   "en": "...I don't know."
+  },
+  {
+   "id": "EVENT003:2493",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Either way, let's hurry to Earth!\nThe key to solving every mystery is there."
+  },
+  {
+   "id": "EVENT003:24E4",
+   "indent": [
+    true
+   ],
+   "en": "Roger!"
+  },
+  {
+   "id": "EVENT003:2502",
+   "indent": [
+    true
+   ],
+   "en": "In a hurry, are we, \"Braves\"?"
+  },
+  {
+   "id": "EVENT003:26CC",
+   "indent": [
+    true
+   ],
+   "en": "You bastard?!"
+  },
+  {
+   "id": "EVENT003:26EF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ew, how awful!\n\"Bastard\"... I keep telling you\nnot to call me that so carelessly..."
+  },
+  {
+   "id": "EVENT003:2728",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Honestly!\nEvery last one of you is so full of yourselves!\nThat's why I hate \"Braves\"!"
+  },
+  {
+   "id": "EVENT003:2ED3",
+   "indent": [
+    true
+   ],
+   "en": "Aaaaaagh!"
+  },
+  {
+   "id": "EVENT003:2EF6",
+   "indent": [
+    true
+   ],
+   "en": "Thunder Baron!"
+  },
+  {
+   "id": "EVENT003:2F18",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't worry.\nI'm the kind type, you know."
+  },
+  {
+   "id": "EVENT003:2F48",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'll send you two along\nto join your little friends soon enough."
+  },
+  {
+   "id": "EVENT003:3170",
+   "indent": [
+    true
+   ],
+   "en": "Ngh...!"
+  },
+  {
+   "id": "EVENT003:318F",
+   "indent": [
+    true
+   ],
+   "en": "At this rate...!"
+  },
+  {
+   "id": "EVENT003:31B7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I just can't let you\ngo to Earth, you see."
+  },
+  {
+   "id": "EVENT003:31EB",
+   "indent": [
+    true
+   ],
+   "en": "Bye-bye~!"
+  },
+  {
+   "id": "EVENT003:34DE",
+   "indent": [
+    true
+   ],
+   "en": "Aaaaaagh!"
+  },
+  {
+   "id": "EVENT003:354C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And all that happened\nsomewhere we didn't even know about..."
+  },
+  {
+   "id": "EVENT003:358B",
+   "indent": [
+    true
+   ],
+   "en": "And... what about Baan?"
+  },
+  {
+   "id": "EVENT003:35B7",
+   "indent": [
+    true
+   ],
+   "en": "......!"
+  },
+  {
+   "id": "EVENT003:35DB",
+   "indent": [
+    true
+   ],
+   "en": "Baan is......"
+  },
+  {
+   "id": "EVENT003:3A8D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Right now, I need any information I can get.\nYou understand, don't you?"
+  },
+  {
+   "id": "EVENT003:3AC8",
+   "indent": [
+    true
+   ],
+   "en": "Baan is......"
+  },
+  {
+   "id": "EVENT003:4096",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Fighbird!\nHurry...... to Earth!"
+  },
+  {
+   "id": "EVENT003:4698",
+   "indent": [
+    true
+   ],
+   "en": "Baan is already......"
+  },
+  {
+   "id": "EVENT003:46DD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No way...?!\nNot Baan, that can't be...!",
+   "note": "Baan gender unknown: no pronoun used."
+  },
+  {
+   "id": "EVENT003:4711",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...And it's not only Baan.\nExkaiser too... and the members of\nthe Space Police Organization......",
+   "note": "Trails off as in source (implies they are dead/missing). | review: proofread: stray comma after the ellipsis."
+  },
+  {
+   "id": "EVENT003:4765",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......It'll be fine.\nA Holy Brave doesn't die that easily."
+  },
+  {
+   "id": "EVENT003:47AA",
+   "indent": [
+    true
+   ],
+   "en": "Come to think of it, where's Shunpei...?"
+  },
+  {
+   "id": "EVENT003:47E5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......He's not here.\nIt looks like he got...\nsent off somewhere again."
+  },
+  {
+   "id": "EVENT003:482B",
+   "indent": [
+    true
+   ],
+   "en": "Manami...?"
+  },
+  {
+   "id": "EVENT003:4850",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Anyway,\nnot being able to reach Exkaiser\nand the others really hurts."
+  },
+  {
+   "id": "EVENT003:488C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "With the enemy pushing in this far,\nwe can't afford\nto keep dragging our feet."
+  },
+  {
+   "id": "EVENT003:48DA",
+   "indent": [
+    true
+   ],
+   "en": "Umm~."
+  },
+  {
+   "id": "EVENT003:48EF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm worried about Kenta and Haruka,\nso could I go back to the Amano Peace\nScience Research Institute for a bit?"
+  },
+  {
+   "id": "EVENT003:4952",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Right.\nI'd like to hear Dr. Amano's opinion too..."
+  },
+  {
+   "id": "EVENT003:49D8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh...?!\nThe institute is...",
+   "note": "review: proofread: 'institute' lowercased to match 4B2D in the same scene."
+  },
+  {
+   "id": "EVENT003:4A0C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That's strange.\nI was sure it was right here......"
+  },
+  {
+   "id": "EVENT003:4A36",
+   "indent": [
+    true
+   ],
+   "en": "Big Bro Katoriii!"
+  },
+  {
+   "id": "EVENT003:4AF8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Kenta!\nWhat about Haruka and the Doctor?!"
+  },
+  {
+   "id": "EVENT003:4B2D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's the thing, I don't know!\nAlong with the institute...\neveryone just vanished!"
+  },
+  {
+   "id": "EVENT003:4B75",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Sorry I made you worry.\nIt's... all right now."
+  },
+  {
+   "id": "EVENT003:4BB7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Really?\nWith you and the others here, Big Bro Katori,\nit's gonna be okay, right?!"
+  },
+  {
+   "id": "EVENT003:4C0A",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT003:4C5A",
+   "indent": [
+    true
+   ],
+   "en": "Boy..."
+  },
+  {
+   "id": "EVENT003:4C7C",
+   "indent": [
+    true
+   ],
+   "en": "Boy who possesses the Holy Heart, and courage..."
+  },
+  {
+   "id": "EVENT003:4CBD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That voice!\nYou are......"
+  },
+  {
+   "id": "EVENT003:4CDE",
+   "indent": [
+    true
+   ],
+   "en": "The Great Will... Astral......?"
+  },
+  {
+   "id": "EVENT003:4D04",
+   "indent": [
+    true
+   ],
+   "en": "It has been a long time... boy."
+  },
+  {
+   "id": "EVENT003:4D32",
+   "indent": [
+    true
+   ],
+   "en": "Why are you here?!"
+  },
+  {
+   "id": "EVENT003:4D4F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Once again, the Earth\nis about to face a crisis."
+  },
+  {
+   "id": "EVENT003:4D8D",
+   "indent": [
+    true
+   ],
+   "en": "A crisis for the Earth......?!"
+  },
+  {
+   "id": "EVENT003:4DAE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Boy,\nthe time for battle draws near once more."
+  },
+  {
+   "id": "EVENT003:4DEB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Even if you tell me that...\nI can't fight all by myself!"
+  },
+  {
+   "id": "EVENT003:4E23",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right, Baan...!\nWhere's Baan...?!\nIf I had Baan with me..."
+  },
+  {
+   "id": "EVENT003:4E5C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Baan......\nThe Holy Brave who governs \"Courage\"\ndoes not exist at present..."
+  },
+  {
+   "id": "EVENT003:4EC2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Doesn't exist...?\nYou mean... Baan's dead?!"
+  },
+  {
+   "id": "EVENT003:4EF7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "In the words of your kind,\nthat is what it would mean..."
+  },
+  {
+   "id": "EVENT003:4F33",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No...!\nThat's a lie...!\nBaan... Baan...!"
+  },
+  {
+   "id": "EVENT003:4F6B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Boy,\nI shall grant you time\nto discern the truth..."
+  },
+  {
+   "id": "EVENT003:4FD9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...The truth?\n...Time?"
+  },
+  {
+   "id": "EVENT003:4FFD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Boy,\nreflect for a while\nupon your own \"courage\"..."
+  }
+ ]
+}

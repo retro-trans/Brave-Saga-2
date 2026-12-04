@@ -1,0 +1,1165 @@
+{
+ "file": "EVENT022.EVD",
+ "rows": [
+  {
+   "id": "EVENT022:003F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Feria, you are as beautiful as ever.\nIn this land of another dimension,\nyour beauty alone is what sustains me."
+  },
+  {
+   "id": "EVENT022:008C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Until my desire is fulfilled,\nremain there as you are and comfort me."
+  },
+  {
+   "id": "EVENT022:00DE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Lord Marder, I have brought the boy\nI spoke to you about earlier."
+  },
+  {
+   "id": "EVENT022:0122",
+   "indent": [
+    true
+   ],
+   "en": "...Very well."
+  },
+  {
+   "id": "EVENT022:0147",
+   "indent": [
+    true
+   ],
+   "en": "Now, this way......"
+  },
+  {
+   "id": "EVENT022:0193",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh...\nWhat eyes, so full of the light of will.\nBoy, what is your name...?"
+  },
+  {
+   "id": "EVENT022:01E1",
+   "indent": [
+    true
+   ],
+   "en": "I'm......"
+  },
+  {
+   "id": "EVENT022:0237",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The Iron Castle is close now.\nIf I go there, I might learn something.\nMarder is sure to know something."
+  },
+  {
+   "id": "EVENT022:02D5",
+   "indent": [
+    true
+   ],
+   "en": "I won't let you get in my way...!"
+  },
+  {
+   "id": "EVENT022:033F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Sis,\nthe Bardot monster reading came from\nright here, didn't it...?"
+  },
+  {
+   "id": "EVENT022:0386",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ahh! Shunpei, you don't trust\nmy special anti-Bardot sensor,\nthe \"Itako Antenna\", do you~!"
+  },
+  {
+   "id": "EVENT022:03DF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Huh...?!\nN-no, it's not that, it's just...\nI can't see any monsters anywhere..."
+  },
+  {
+   "id": "EVENT022:0422",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Whaaat?! That can't be right!\nI mean, there are tons of Bardot\nreadings all around Shizuma!"
+  },
+  {
+   "id": "EVENT022:046B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Shizuma!\nThe monster readings are real.\nBe careful...!"
+  },
+  {
+   "id": "EVENT022:04AF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Hey,\nyou lot are getting kind of noisy.",
+   "note": "Shizuma addresses everyone on comms (Long-Long, Shunpei, Nanako); 'you lot'."
+  },
+  {
+   "id": "EVENT022:0575",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa!\nThere's so many of them..."
+  },
+  {
+   "id": "EVENT022:0598",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Told ya!\nMy \"Itako Antenna\"\nwas right after all...!"
+  },
+  {
+   "id": "EVENT022:05D8",
+   "indent": [
+    true
+   ],
+   "en": "Damn! Nothing but small fry...!"
+  },
+  {
+   "id": "EVENT022:05F8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Not quite.\nThere's one energy reading that isn't\na monster... That has me a bit curious."
+  },
+  {
+   "id": "EVENT022:0642",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Special energy reading confirmed.\nIdentification code unknown.\nCurrently approaching..."
+  },
+  {
+   "id": "EVENT022:0716",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's Galient!\n...Which means, Jordy?!"
+  },
+  {
+   "id": "EVENT022:0755",
+   "indent": [
+    true
+   ],
+   "en": "That voice... Shunpei...!"
+  },
+  {
+   "id": "EVENT022:077F",
+   "indent": [
+    true
+   ],
+   "en": "...That red one's got an interesting sword."
+  },
+  {
+   "id": "EVENT022:07AD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Affiliation unknown.\nInsufficient data. Unable to analyze."
+  },
+  {
+   "id": "EVENT022:07EA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Varion,\nset its recognition to \"ally\" for now.\nI'm interested in that sword..."
+  },
+  {
+   "id": "EVENT022:0839",
+   "indent": [
+    true
+   ],
+   "en": "...Roger."
+  },
+  {
+   "id": "EVENT022:0969",
+   "indent": [
+    true
+   ],
+   "en": "I knew it, it's Jordy!"
+  },
+  {
+   "id": "EVENT022:09A5",
+   "indent": [
+    true
+   ],
+   "en": "So he's the boy you met in another\nworld, Shunpei."
+  },
+  {
+   "id": "EVENT022:09DB",
+   "indent": [
+    true
+   ],
+   "en": "Yeah...!"
+  },
+  {
+   "id": "EVENT022:0A60",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Why are you here...?\n...Did you get lost again?"
+  },
+  {
+   "id": "EVENT022:0A93",
+   "indent": [
+    true
+   ],
+   "en": "Huh......?"
+  },
+  {
+   "id": "EVENT022:0AB1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Shunpei!\nSorry to rain on your big reunion, but\nsave the long-winded greetings for later...!"
+  },
+  {
+   "id": "EVENT022:0AFD",
+   "indent": [
+    true
+   ],
+   "en": "Oh, right...!"
+  },
+  {
+   "id": "EVENT022:0B1E",
+   "indent": [
+    true
+   ],
+   "en": "Right now, taking these guys down\ncomes first!"
+  },
+  {
+   "id": "EVENT022:0BC5",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!",
+   "note": "Shizuma's line after the battle; read as a defeat/retreat quote, kept short. [unified with EVENT002:1BE4]"
+  },
+  {
+   "id": "EVENT022:0C28",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Up ahead is Marder's Iron Castle.\nI'm planning to go there."
+  },
+  {
+   "id": "EVENT022:0C6F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "To the Iron Castle...?\nYou're going to rescue your mom, right?"
+  },
+  {
+   "id": "EVENT022:0CA9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That's part of it.\nBut right now, there's something more important."
+  },
+  {
+   "id": "EVENT022:0CEA",
+   "indent": [
+    true
+   ],
+   "en": "Something more important than your mom...?"
+  },
+  {
+   "id": "EVENT022:0D1A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This world as it is now\nis the Arst I know,\nand yet it's an Arst I don't know."
+  },
+  {
+   "id": "EVENT022:0D5E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I feel that if I meet Marder,\nI'll be able to see what it is\nI should do in this world..."
+  },
+  {
+   "id": "EVENT022:0DB4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You're right... Marder might know\nin detail what's going on\nwith this world..."
+  },
+  {
+   "id": "EVENT022:0E1F",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma...?"
+  },
+  {
+   "id": "EVENT022:0E4E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You're headed to this Iron Castle\nor whatever, right? You'd better hurry..."
+  },
+  {
+   "id": "EVENT022:0E8E",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah, you're right."
+  },
+  {
+   "id": "EVENT022:0ECD",
+   "indent": [
+    true
+   ],
+   "en": "What does it all mean...?"
+  },
+  {
+   "id": "EVENT022:0F18",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What's wrong, Shunpei?\nDid something happen...?"
+  },
+  {
+   "id": "EVENT022:0F4A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Yeah.\nSis, you told me before, remember?"
+  },
+  {
+   "id": "EVENT022:0F7C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That the planet we're on now\nisn't \"Earth\",\nit's called \"Beltarne\"..."
+  },
+  {
+   "id": "EVENT022:0FC9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes, I did say that.\n\"Beltarne\" is what \"Earth\"\nlooked like in the past..."
+  },
+  {
+   "id": "EVENT022:101B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And Dark Lord Bardot's clan turned it\nback into the way it used to be, right...?"
+  },
+  {
+   "id": "EVENT022:1062",
+   "indent": [
+    true
+   ],
+   "en": "That's right...!"
+  },
+  {
+   "id": "EVENT022:1083",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...But\nfrom Jordy's point of view,\nthis place is \"Arst\" too..."
+  },
+  {
+   "id": "EVENT022:10BB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Then does that mean \"Arst\"\nwas part of \"Beltarne\"...?"
+  },
+  {
+   "id": "EVENT022:1102",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Going by the data we have so far,\nthat's how it looks."
+  },
+  {
+   "id": "EVENT022:1141",
+   "indent": [
+    true
+   ],
+   "en": "...Wait a minute!"
+  },
+  {
+   "id": "EVENT022:115B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Why didn't I notice until now?\nThe place where we met Crinn and the\nothers... That was definitely \"Deloyer\"!"
+  },
+  {
+   "id": "EVENT022:11AC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Maybe... Chirico, too, didn't drift\nto \"Beltarne\" at all, but...",
+   "note": "Trailing-off sentence kept unfinished; implication is Chirico was already part of Beltarne rather than having drifted there."
+  },
+  {
+   "id": "EVENT022:11F8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Up ahead is Marder's Iron Castle.\nI'm planning to go there."
+  },
+  {
+   "id": "EVENT022:1231",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This world as it is now\nis the Arst I know,\nand yet it's an Arst I don't know."
+  },
+  {
+   "id": "EVENT022:1275",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I feel that if I meet Marder,\nI'll be able to see what it is\nI should do in this world..."
+  },
+  {
+   "id": "EVENT022:12BD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Marder might know\nin detail what's going on\nwith this world."
+  },
+  {
+   "id": "EVENT022:1322",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma...?"
+  },
+  {
+   "id": "EVENT022:1351",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You're headed to this Iron Castle\nor whatever, right? You'd better hurry..."
+  },
+  {
+   "id": "EVENT022:1391",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah, you're right."
+  },
+  {
+   "id": "EVENT022:13D0",
+   "indent": [
+    true
+   ],
+   "en": "What does it all mean...?"
+  },
+  {
+   "id": "EVENT022:1419",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What's wrong, Shunpei?\nDid something happen...?"
+  },
+  {
+   "id": "EVENT022:144B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Yeah.\nSis, you told me before, remember?"
+  },
+  {
+   "id": "EVENT022:147D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That the planet we're on now\nisn't \"Earth\",\nit's called \"Beltarne\"..."
+  },
+  {
+   "id": "EVENT022:14CA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes, I did say that.\n\"Beltarne\" is what \"Earth\"\nlooked like in the past..."
+  },
+  {
+   "id": "EVENT022:151C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And Dark Lord Bardot's clan turned it\nback into the way it used to be, right...?"
+  },
+  {
+   "id": "EVENT022:1563",
+   "indent": [
+    true
+   ],
+   "en": "That's right...!"
+  },
+  {
+   "id": "EVENT022:1584",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...But going by what we just heard,\nthis place is \"Arst\" too..."
+  },
+  {
+   "id": "EVENT022:15B5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Then does that mean \"Arst\"\nwas part of \"Beltarne\"...?"
+  },
+  {
+   "id": "EVENT022:15FC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Going by the data we have so far,\nthat's how it looks."
+  },
+  {
+   "id": "EVENT022:163B",
+   "indent": [
+    true
+   ],
+   "en": "...Wait a minute!"
+  },
+  {
+   "id": "EVENT022:1655",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I never even thought about it until now,\nbut maybe the \"Deloyer\" where Crinn and\nthe others were was part of \"Beltarne\" too."
+  },
+  {
+   "id": "EVENT022:16A4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Maybe Chirico, too, didn't drift\nto \"Beltarne\" at all, but...",
+   "note": "Same as 11AC, different branch."
+  },
+  {
+   "id": "EVENT022:172A",
+   "indent": [
+    true
+   ],
+   "en": "......And?"
+  },
+  {
+   "id": "EVENT022:1748",
+   "indent": [
+    true
+   ],
+   "en": "How 'bout you make a deal with me...?"
+  },
+  {
+   "id": "EVENT022:1777",
+   "indent": [
+    true
+   ],
+   "en": "A deal...?"
+  },
+  {
+   "id": "EVENT022:1796",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "To put it bluntly,\nyou're an eyesore to me.\nOne \"Conqueror King\" in this area is plenty!"
+  },
+  {
+   "id": "EVENT022:17E0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So, y'see,\nI want you to clear on out of here."
+  },
+  {
+   "id": "EVENT022:180D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, and since I'm calling it a deal,\nI won't ask you to do it... for nothing."
+  },
+  {
+   "id": "EVENT022:1841",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You want great evil power, don't you?\nI'll give you whatever you like.\nPoison? Weapons? Or maybe magic power?"
+  },
+  {
+   "id": "EVENT022:1894",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'll even send you all the way back home.\nTo Planet Lam... what was it......"
+  },
+  {
+   "id": "EVENT022:18DD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Planet Lamprate.\nIt lies in the Central Star Zone, the most\nhighly advanced region of the Crescent Galaxy."
+  },
+  {
+   "id": "EVENT022:1936",
+   "indent": [
+    true
+   ],
+   "en": "Right, right... that was the name."
+  },
+  {
+   "id": "EVENT022:1956",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If you like...\nI could even spare you some of my familiars.\nWell? Not a bad offer, is it...?"
+  },
+  {
+   "id": "EVENT022:19AB",
+   "indent": [
+    true
+   ],
+   "en": "......I refuse."
+  },
+  {
+   "id": "EVENT022:19CA",
+   "indent": [
+    true
+   ],
+   "en": "...Wha-a-at did you say?!"
+  },
+  {
+   "id": "EVENT022:19F0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Human progress means nothing\nunless it is achieved by human hands!"
+  },
+  {
+   "id": "EVENT022:1A27",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What I seek is a world of destruction\nand rebirth! Destruction without rebirth\nholds no interest for me...!"
+  },
+  {
+   "id": "EVENT022:1A66",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Indeed, if your armies were\nsent into Lamprate, the Crescent\nGalaxy would be turned into a hell."
+  },
+  {
+   "id": "EVENT022:1AAF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It might even restore its lost \"vitality\".\n...But what I seek is nothing\nso base as that..."
+  },
+  {
+   "id": "EVENT022:1B07",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...For humans possess a power that\nthe demons lack: \"evolution\"."
+  },
+  {
+   "id": "EVENT022:1B40",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Monsters incapable of evolution are\nnothing but abominations in my eyes!"
+  },
+  {
+   "id": "EVENT022:1B80",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hmph...!\nWhat a pigheaded old geezer!"
+  },
+  {
+   "id": "EVENT022:1BA4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Listen up...\nYou turned down my offer...\nDon't come crying to me when you regret it!"
+  },
+  {
+   "id": "EVENT022:1C29",
+   "indent": [
+    true
+   ],
+   "en": "You may come in..."
+  },
+  {
+   "id": "EVENT022:1C71",
+   "indent": [
+    true
+   ],
+   "en": "Are you certain of this...?",
+   "note": "Hai Shartat (gender unknown) asks Marder whether he is sure about refusing Doza's offer; no pronoun for Hai."
+  },
+  {
+   "id": "EVENT022:1C9F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Old man,\nyou wanted to go back to Lamprate, right?"
+  },
+  {
+   "id": "EVENT022:1CDC",
+   "indent": [
+    true
+   ],
+   "en": "There is no falsehood in my words."
+  },
+  {
+   "id": "EVENT022:1D0B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Gotcha. Then that's fine.\n...But you'd better watch yourself.\nOld hags like that never give up~!"
+  },
+  {
+   "id": "EVENT022:1DC0",
+   "indent": [
+    true
+   ],
+   "en": "Whoa...?!"
+  },
+  {
+   "id": "EVENT022:1DF1",
+   "indent": [
+    true
+   ],
+   "en": "So she attacks the moment talks break down...",
+   "note": "Subject \"She\" = Doza (Doza is female per glossary)."
+  },
+  {
+   "id": "EVENT022:1E34",
+   "indent": [
+    true
+   ],
+   "en": "Dirty coward...!"
+  },
+  {
+   "id": "EVENT022:1E83",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You're the royal guard, right?\nThen stay by the old man and guard him!\nI'll go outside...!"
+  },
+  {
+   "id": "EVENT022:1ED7",
+   "indent": [
+    true
+   ],
+   "en": "You......?!"
+  },
+  {
+   "id": "EVENT022:1F02",
+   "indent": [
+    true
+   ],
+   "en": "Just sit back and watch...!"
+  },
+  {
+   "id": "EVENT022:1F3A",
+   "indent": [
+    true
+   ],
+   "en": "Let's go! Seven Changer!"
+  },
+  {
+   "id": "EVENT022:1F5C",
+   "indent": [
+    true
+   ],
+   "en": "Understood, Prince!"
+  },
+  {
+   "id": "EVENT022:200A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Come on, you lot!\nNo need to hold back!\nGo as wild as you like...!",
+   "note": "review: proofread: \"Go wild as much as you like\" -> \"Go as wild as you like\"."
+  },
+  {
+   "id": "EVENT022:2048",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa there!\nNot so fast!"
+  },
+  {
+   "id": "EVENT022:2093",
+   "indent": [
+    true
+   ],
+   "en": "And who are you...?"
+  },
+  {
+   "id": "EVENT022:20B2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Unfortunately,\nI have no name to give to villains."
+  },
+  {
+   "id": "EVENT022:216F",
+   "indent": [
+    true
+   ],
+   "en": "That's...{F6} Seven Changer!"
+  },
+  {
+   "id": "EVENT022:21ED",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yo! If it isn't Shunpei!\nLong time no see!"
+  },
+  {
+   "id": "EVENT022:2220",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yanchar!\nYou're safe...!"
+  },
+  {
+   "id": "EVENT022:224D",
+   "indent": [
+    true
+   ],
+   "en": "Well, duh!"
+  },
+  {
+   "id": "EVENT022:22A6",
+   "indent": [
+    true
+   ],
+   "en": "That green robot... is it someone you know?"
+  },
+  {
+   "id": "EVENT022:22E0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah!\nIt's one of my friends."
+  },
+  {
+   "id": "EVENT022:239A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey, Seiji!\nIf you're here, hurry up and show yourself!\nYou idiot! Moron! Dummy!"
+  },
+  {
+   "id": "EVENT022:23DD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Coming from a crybaby like you,\nnothing you say bothers me one bit."
+  },
+  {
+   "id": "EVENT022:2414",
+   "indent": [
+    true
+   ],
+   "en": "I'll throw that right back at ya!"
+  },
+  {
+   "id": "EVENT022:244A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey, Seiji!\nIf you're here, hurry up and show yourself!\nYou idiot! Moron! Dummy!",
+   "note": "Rows 244A-24C4 duplicate 239A-2414 (branch variant); translated identically."
+  },
+  {
+   "id": "EVENT022:248D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Coming from a crybaby like you,\nnothing you say bothers me one bit."
+  },
+  {
+   "id": "EVENT022:24C4",
+   "indent": [
+    true
+   ],
+   "en": "I'll throw that right back at ya!"
+  },
+  {
+   "id": "EVENT022:24F7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Seven Changer!\nHow were you revived...?!"
+  },
+  {
+   "id": "EVENT022:2530",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I am not one of Earth's Braves...\nWhen I came to, I had already revived.",
+   "note": "Seven Changer, not an Earth Brave, revived on its own (Earth's Braves were sealed/defeated earlier per context)."
+  },
+  {
+   "id": "EVENT022:25B3",
+   "indent": [
+    true
+   ],
+   "en": "I'll let you off easy today!"
+  },
+  {
+   "id": "EVENT022:2613",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Prince Jordy,\nwas there not something you wished to ask me?"
+  },
+  {
+   "id": "EVENT022:2658",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah, there was."
+  },
+  {
+   "id": "EVENT022:267A",
+   "indent": [
+    true
+   ],
+   "en": "About this world...?"
+  },
+  {
+   "id": "EVENT022:26A6",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, that's right."
+  },
+  {
+   "id": "EVENT022:26C7",
+   "indent": [
+    true
+   ],
+   "en": "I shall answer as far as I am able, but......"
+  },
+  {
+   "id": "EVENT022:26FF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Forget it...!\nNo matter how much you explain it, it won't\nclick. So I'll just go see it with my own eyes!"
+  },
+  {
+   "id": "EVENT022:2754",
+   "indent": [
+    true
+   ],
+   "en": "So you mean to set out on a journey..."
+  },
+  {
+   "id": "EVENT022:277D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yeah.\nSo while I'm gone,\nI'm leaving Mom in your care."
+  },
+  {
+   "id": "EVENT022:27BD",
+   "indent": [
+    true
+   ],
+   "en": "In his care...?!"
+  },
+  {
+   "id": "EVENT022:27DF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You would entrust your mother to me,\nthe very man who slew your father...!"
+  },
+  {
+   "id": "EVENT022:2821",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Somehow, I just feel like you're\nthe one who'd protect Mom the best."
+  },
+  {
+   "id": "EVENT022:2860",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I understand, Prince Jordy.\nI shall personally take responsibility\nfor Queen Feria's safekeeping."
+  },
+  {
+   "id": "EVENT022:28AC",
+   "indent": [
+    true
+   ],
+   "en": "Th-thank you...!"
+  },
+  {
+   "id": "EVENT022:28E4",
+   "indent": [
+    true
+   ],
+   "en": "So this is Jordy's mother......"
+  },
+  {
+   "id": "EVENT022:2BBA",
+   "indent": [
+    true
+   ],
+   "en": "Mother, huh......"
+  }
+ ]
+}

@@ -1,0 +1,1167 @@
+{
+ "file": "EVENT103.EVD",
+ "rows": [
+  {
+   "id": "EVENT103:00B7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh...?\nYuta, what are you doing here?"
+  },
+  {
+   "id": "EVENT103:00F9",
+   "indent": [
+    true
+   ],
+   "en": "I'm drawing a picture of Deckerd!"
+  },
+  {
+   "id": "EVENT103:012F",
+   "indent": [
+    true
+   ],
+   "en": "Of Deckerd...?"
+  },
+  {
+   "id": "EVENT103:0156",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah...!\nI figured if we had a picture,\nit'd be easier to look for Deckerd."
+  },
+  {
+   "id": "EVENT103:0195",
+   "indent": [
+    true
+   ],
+   "en": "Good idea, right...!"
+  },
+  {
+   "id": "EVENT103:01C3",
+   "indent": [
+    true
+   ],
+   "en": "Kind of like looking for a lost dog or cat... huh."
+  },
+  {
+   "id": "EVENT103:01FC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Me, I was\npicturing a wanted criminal's sketch."
+  },
+  {
+   "id": "EVENT103:0252",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's mean, both of you...!\nI'm being serious here, you know!"
+  },
+  {
+   "id": "EVENT103:0299",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Sorry, sorry...!\nBut... it's a good idea, isn't it?"
+  },
+  {
+   "id": "EVENT103:02D5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Rather than asking around blindly,\nhaving a photo or a sketch makes\na huge difference in the info you get!"
+  },
+  {
+   "id": "EVENT103:0335",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Geez...!\nI told you, this isn't a wanted poster!"
+  },
+  {
+   "id": "EVENT103:03B4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...You know what?\nWhen I see Deckerd again,\nI'm gonna surprise him with this picture!",
+   "note": "Rows 03B4-0425 are repeated as 04B0-0521 (branch); translated identically. Same for 10CF/14CF."
+  },
+  {
+   "id": "EVENT103:03F3",
+   "indent": [
+    true
+   ],
+   "en": "I bet he'll be really surprised, right?"
+  },
+  {
+   "id": "EVENT103:0425",
+   "indent": [
+    true
+   ],
+   "en": "Yes... I hope you see him soon."
+  },
+  {
+   "id": "EVENT103:04B0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...You know what?\nWhen I see Deckerd again,\nI'm gonna surprise him with this picture!"
+  },
+  {
+   "id": "EVENT103:04EF",
+   "indent": [
+    true
+   ],
+   "en": "I bet he'll be really surprised, right?"
+  },
+  {
+   "id": "EVENT103:0521",
+   "indent": [
+    true
+   ],
+   "en": "Yes... I hope you see him soon."
+  },
+  {
+   "id": "EVENT103:0555",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Still,\nYuta's drawings are the same as ever..."
+  },
+  {
+   "id": "EVENT103:059D",
+   "indent": [
+    true
+   ],
+   "en": "What do you mean, \"same as ever\"...?!"
+  },
+  {
+   "id": "EVENT103:05D6",
+   "indent": [
+    true
+   ],
+   "en": "Innovative, or should I say... original..."
+  },
+  {
+   "id": "EVENT103:0610",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh? Well, I like Yuta's drawings.\nThey feel so warm.\nI'm sure Deckerd will be happy with it..."
+  },
+  {
+   "id": "EVENT103:0674",
+   "indent": [
+    true
+   ],
+   "en": "Really...?"
+  },
+  {
+   "id": "EVENT103:069F",
+   "indent": [
+    true
+   ],
+   "en": "Yes."
+  },
+  {
+   "id": "EVENT103:06CA",
+   "indent": [
+    true
+   ],
+   "en": "All riiight! I'd better draw my best...!"
+  },
+  {
+   "id": "EVENT103:0770",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Todo,\nplease take good care of Deckerd!"
+  },
+  {
+   "id": "EVENT103:07B6",
+   "indent": [
+    true
+   ],
+   "en": "Right!"
+  },
+  {
+   "id": "EVENT103:07C9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "To us too, Deckerd is a precious\ncomrade, the only one there is\nin this whole world...!"
+  },
+  {
+   "id": "EVENT103:0823",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Luckily, Regina's helping out too,\nso you don't need to worry about Deckerd!"
+  },
+  {
+   "id": "EVENT103:0879",
+   "indent": [
+    true
+   ],
+   "en": "Thanks, Todo!"
+  },
+  {
+   "id": "EVENT103:08A4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hang in there, Deckerd.\nI'll be praying every day\nfor you to get better soon!"
+  },
+  {
+   "id": "EVENT103:0963",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh, it's you...\nPerfect timing!\nThere's something I wanted to tell you."
+  },
+  {
+   "id": "EVENT103:09C7",
+   "indent": [
+    true
+   ],
+   "en": "...Me? What is it......"
+  },
+  {
+   "id": "EVENT103:09F4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I heard a rumor that a \"Blue Devil\"\nhas been showing up in Sector D-02,\nup ahead."
+  },
+  {
+   "id": "EVENT103:0A54",
+   "indent": [
+    true
+   ],
+   "en": "The Blue Devil...?"
+  },
+  {
+   "id": "EVENT103:0A7B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah. My hunch is it's\nthat blue AT we know about...!\n...What do you think?"
+  },
+  {
+   "id": "EVENT103:0AE3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...The Blue Devil.\nIt's him, no doubt about it......"
+  },
+  {
+   "id": "EVENT103:0B24",
+   "indent": [
+    true
+   ],
+   "en": "If it's on your mind, go see for yourself.",
+   "note": "Rows 0B24 and 0D0B share the same first sentence; kept identical. 0D0B's three JP lines condensed into 3 EN lines."
+  },
+  {
+   "id": "EVENT103:0B63",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT103:0BE0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh, it's you...\nWell...?\nHave you met the Blue Devil yet?"
+  },
+  {
+   "id": "EVENT103:0C28",
+   "indent": [
+    true
+   ],
+   "en": "......No, not yet."
+  },
+  {
+   "id": "EVENT103:0C57",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I see......\nKnowing you, I figured you'd go\ncharging out right after we talked..."
+  },
+  {
+   "id": "EVENT103:0C9E",
+   "indent": [
+    true
+   ],
+   "en": "You're more careful than I thought."
+  },
+  {
+   "id": "EVENT103:0CCA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...The Blue Devil.\nI'm sure it's him, but......"
+  },
+  {
+   "id": "EVENT103:0D0B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If it's on your mind, go see for yourself.\n...Just don't dawdle too long,\nor it'll get away from you...!"
+  },
+  {
+   "id": "EVENT103:0D6E",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT103:0DEB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, it's you...\n...So, how's the AT running?"
+  },
+  {
+   "id": "EVENT103:0E2E",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, no problems..."
+  },
+  {
+   "id": "EVENT103:0E59",
+   "indent": [
+    true
+   ],
+   "en": "I see. Well, that's good, then."
+  },
+  {
+   "id": "EVENT103:0E76",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Treat it with care!\nTo you folks it might be a \"weapon,\"\nbut to me, it's my precious son!"
+  },
+  {
+   "id": "EVENT103:0ED5",
+   "indent": [
+    true
+   ],
+   "en": ".........Yeah."
+  },
+  {
+   "id": "EVENT103:0EF6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I'm grateful.\nFor the AT, and for Fyana..."
+  },
+  {
+   "id": "EVENT103:0F33",
+   "indent": [
+    true
+   ],
+   "en": "She's a good one, that girl of yours.\nTake good care of her."
+  },
+  {
+   "id": "EVENT103:0F6B",
+   "indent": [
+    true
+   ],
+   "en": ".........Yeah."
+  },
+  {
+   "id": "EVENT103:0FF2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Tomonaga...?!\nDon't you know GGG has issued\nan emergency summons?!"
+  },
+  {
+   "id": "EVENT103:1047",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh? Sure I know.\nI'm just about to head out."
+  },
+  {
+   "id": "EVENT103:10CF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Honestly...!\nThis is why people say you don't act\nlike a real Boss."
+  },
+  {
+   "id": "EVENT103:1111",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Listen...\nDeckerd was only saved\nthanks to GGG's help!"
+  },
+  {
+   "id": "EVENT103:114E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "With that same GGG calling an emergency\nsummons, you shouldn't be wandering around here!\nIs that how you repay a kindness...?!"
+  },
+  {
+   "id": "EVENT103:11F6",
+   "indent": [
+    true
+   ],
+   "en": "I-I'm not thinking that at all...!"
+  },
+  {
+   "id": "EVENT103:1227",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Then you'd better hurry.\nGGG has never issued an emergency\nsummons before..."
+  },
+  {
+   "id": "EVENT103:1272",
+   "indent": [
+    true
+   ],
+   "en": "Something terrible must be happening\nin Tokyo."
+  },
+  {
+   "id": "EVENT103:12B3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Got it!\nI'll head out right away."
+  },
+  {
+   "id": "EVENT103:12D7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Thanks for getting mad at me.\n...Regina!"
+  },
+  {
+   "id": "EVENT103:136B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Tomonaga...?!\nHave you already forgotten\nwhat I just said?!"
+  },
+  {
+   "id": "EVENT103:13BE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I-I-I-I know!\nI-I'm leaving right now...!"
+  },
+  {
+   "id": "EVENT103:1452",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hurry up...!\nGGG has never issued an emergency\nsummons before, you know...!"
+  },
+  {
+   "id": "EVENT103:14CF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Honestly...!\nThis is why people say you don't act\nlike a real Boss."
+  },
+  {
+   "id": "EVENT103:15A1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh...?\nMr. Saejima, you came!"
+  },
+  {
+   "id": "EVENT103:15DE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Mm.\nI finally managed to find the time."
+  },
+  {
+   "id": "EVENT103:161D",
+   "indent": [
+    true
+   ],
+   "en": "How's Deckerd doing?"
+  },
+  {
+   "id": "EVENT103:1651",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Great, he's in perfect shape!\nThat's Todo for you...!"
+  },
+  {
+   "id": "EVENT103:168D",
+   "indent": [
+    true
+   ],
+   "en": "Is that so? Glad to hear it!"
+  },
+  {
+   "id": "EVENT103:16BF",
+   "indent": [
+    true
+   ],
+   "en": "......No, it is not good at all!"
+  },
+  {
+   "id": "EVENT103:170C",
+   "indent": [
+    true
+   ],
+   "en": "Why not...?"
+  },
+  {
+   "id": "EVENT103:173A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "While repairing Deckerd, Mr. Saejima was\nalso planning to give J-Decker's\ndesign a complete overhaul."
+  },
+  {
+   "id": "EVENT103:17B9",
+   "indent": [
+    true
+   ],
+   "en": "J-Decker's design...?"
+  },
+  {
+   "id": "EVENT103:17ED",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "He started insisting that\nJ-Decker's chest have a \"tiger\" too......",
+   "note": "review: editorial: Todo would not call his boss bare 'Saejima' in front of him; restored subject as 'He'"
+  },
+  {
+   "id": "EVENT103:184E",
+   "indent": [
+    true
+   ],
+   "en": "Whaaat?!"
+  },
+  {
+   "id": "EVENT103:186A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But there's already a \"tiger\"\non Super Build Tiger's chest...!",
+   "note": "Unit name written in full (Super Build Tiger) in dialogue; glossary's 'S. Build Tiger' is the name-box form."
+  },
+  {
+   "id": "EVENT103:18BB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "J-Decker's chest, too, simply\nmust have a \"tiger\" on it!"
+  },
+  {
+   "id": "EVENT103:1905",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Mr. Saejima...!\nThat plan was called off.\nWhy don't you just give it up already?"
+  },
+  {
+   "id": "EVENT103:195F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hmmmm.......\nIf Regina hadn't opposed it so stubbornly,\nI'd have been one step from pushing it through......"
+  },
+  {
+   "id": "EVENT103:19B8",
+   "indent": [
+    true
+   ],
+   "en": "Regina...?"
+  },
+  {
+   "id": "EVENT103:19E0",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT103:19F7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "J-Decker aside, she said a \"tiger\" on\nFire J-Decker, which Duke combines into,\nwas \"absolutely NOT happening.\""
+  },
+  {
+   "id": "EVENT103:1A57",
+   "indent": [
+    false
+   ],
+   "en": "(......That sounds just like Regina...)"
+  },
+  {
+   "id": "EVENT103:1A8C",
+   "indent": [
+    true
+   ],
+   "en": "Phew, I'm glad Regina was against it..."
+  },
+  {
+   "id": "EVENT103:1B4E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey, Mr. Saejima!\nIsn't it enough for the \"tiger\" to be\non Super Build Tiger's chest......?"
+  },
+  {
+   "id": "EVENT103:1BA4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "There are plenty of Braves with a \"lion,\"\nbut only ONE Brave with a \"tiger\"!\nBeing the odd one out is just too sad!"
+  },
+  {
+   "id": "EVENT103:1C2C",
+   "indent": [
+    true
+   ],
+   "en": "I-I guess you're right......"
+  },
+  {
+   "id": "EVENT103:1C9D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Come to think of it,\nI haven't heard any rumors about\nthat blue AT lately."
+  },
+  {
+   "id": "EVENT103:1CE3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Maybe he's\nno longer in this world at all..."
+  },
+  {
+   "id": "EVENT103:1D68",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Didn't he just give you the slip\nwhile you were dawdling around?"
+  },
+  {
+   "id": "EVENT103:1DBB",
+   "indent": [
+    true
+   ],
+   "en": ".........Maybe so."
+  },
+  {
+   "id": "EVENT103:1E3B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Chirico's going to fight\nthat Ypsilon guy again, isn't he?"
+  },
+  {
+   "id": "EVENT103:1E80",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah."
+  },
+  {
+   "id": "EVENT103:1EE2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "He'll be fine...!\nThat guy will pull through."
+  },
+  {
+   "id": "EVENT103:1F60",
+   "indent": [
+    true
+   ],
+   "en": "So you came, GunMax!"
+  },
+  {
+   "id": "EVENT103:1F93",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah...!\nGotta show my face once in a while,\n'cause old-timers get real forgetful!"
+  },
+  {
+   "id": "EVENT103:1FE8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A troublesome problem child like you\nis hard to forget, even if I tried...!"
+  },
+  {
+   "id": "EVENT103:203D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't forge~t!\n...And don't you forget those words, either."
+  },
+  {
+   "id": "EVENT103:2086",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Hm?\nWhat were we talking about......?"
+  },
+  {
+   "id": "EVENT103:20C2",
+   "indent": [
+    true
+   ],
+   "en": "Hey...!"
+  },
+  {
+   "id": "EVENT103:20EE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hahahahaha...!\nRelax, I'm only joking!"
+  },
+  {
+   "id": "EVENT103:212D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Why, you sly old badger...!\nI ain't ever gonna forget you as long as I live!"
+  },
+  {
+   "id": "EVENT103:21B3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A troublesome problem child like you\nis hard to forget, even if I tried...!\nThey do say the worst kids are the dearest, eh?"
+  },
+  {
+   "id": "EVENT103:2222",
+   "indent": [
+    true
+   ],
+   "en": "Well, sorry for being such a lousy son!",
+   "note": "GunMax picks up Todo's 'kid' as 'son'; tone sarcastic."
+  },
+  {
+   "id": "EVENT103:225F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oho...!\nLooks like you're finally starting\nto understand yourself!"
+  },
+  {
+   "id": "EVENT103:22A4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Why, you sly old badger...!\nI ain't ever gonna forget you as long as I live!"
+  },
+  {
+   "id": "EVENT103:2347",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Like I keep telling you,\nthis plan is rejected!"
+  },
+  {
+   "id": "EVENT103:23BE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "She's right, Mr. Saejima!\nThis plan's just too much of a stretch.\nPlease give it up."
+  },
+  {
+   "id": "EVENT103:2412",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Hmmmm,\nand I thought it was a good idea, too..."
+  },
+  {
+   "id": "EVENT103:2467",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh?\nMr. Saejima, you're here again?"
+  },
+  {
+   "id": "EVENT103:249C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh, Yuta!\nYou, Yuta, can surely appreciate\nmy splendid idea, can't you?"
+  },
+  {
+   "id": "EVENT103:24FA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A splendid idea......\nDon't tell me it's putting a \"tiger\"\non J-Decker or something......!",
+   "note": "24FA and 255C are alternative branches (whether the earlier tiger scene was seen)."
+  },
+  {
+   "id": "EVENT103:255C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A splendid idea......\nDon't tell me it's that thing\nfrom the other day......?!"
+  },
+  {
+   "id": "EVENT103:259C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Nothing of the sort!\nThis time it's a mightier, cooler plan!"
+  },
+  {
+   "id": "EVENT103:25EB",
+   "indent": [
+    true
+   ],
+   "en": "Whoa~! What kind of plan is it?"
+  },
+  {
+   "id": "EVENT103:2621",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "To put it simply,\nwe change J-Decker's weapon from\na \"gun\" to a \"hammer\"!"
+  },
+  {
+   "id": "EVENT103:2693",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wha?!\nA-a hammer~~~?!"
+  },
+  {
+   "id": "EVENT103:26C9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right...!\nWe tweak GunMax's transformation pattern so\nhe turns into a \"hammer,\" not a \"cannon\"!"
+  },
+  {
+   "id": "EVENT103:2719",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...And then,\nJ-Decker grips that \"hammer\" and...!"
+  },
+  {
+   "id": "EVENT103:278D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Come on...!\nYou're always joking around, Mr. Saejima!"
+  },
+  {
+   "id": "EVENT103:27B9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You hung out at GGG so much\nthat you started wanting\na Goldion Hammer, didn't you......?"
+  },
+  {
+   "id": "EVENT103:27FD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But you can't.\nThe Goldion Hammer is\nGaoGaiGar's precious partner!"
+  },
+  {
+   "id": "EVENT103:2852",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...In any case,\njoke or not, this plan is rejected!"
+  },
+  {
+   "id": "EVENT103:28B3",
+   "indent": [
+    true
+   ],
+   "en": "...It wasn't a joke at all, though......"
+  },
+  {
+   "id": "EVENT103:2950",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I like myself just the way I am.\nDon't go getting any funny ideas,\nChief Saejima...!"
+  },
+  {
+   "id": "EVENT103:29D4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Hmmmm,\nand I thought it was a good idea, too..."
+  },
+  {
+   "id": "EVENT103:2A70",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This is it.\nOnce this fight is over,\nyou'll be able to return to your own world."
+  },
+  {
+   "id": "EVENT103:2AC4",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT103:2AE8",
+   "indent": [
+    true
+   ],
+   "en": "Give it your all!"
+  },
+  {
+   "id": "EVENT103:2B07",
+   "indent": [
+    true
+   ],
+   "en": "...I know."
+  },
+  {
+   "id": "EVENT103:2B2F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The fate of \"Earth\" is in your hands.\nIt's a heavy burden...... but don't lose."
+  },
+  {
+   "id": "EVENT103:2B81",
+   "indent": [
+    true
+   ],
+   "en": "I'm counting on you, Yuta!"
+  },
+  {
+   "id": "EVENT103:2BEC",
+   "indent": [
+    true
+   ],
+   "en": "Roger...!"
+  },
+  {
+   "id": "EVENT103:2C8B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This is it.\nOnce this fight is over,\nyou'll be able to return to your own world.",
+   "note": "review: accuracy: same as 2A70 (repeated line, identical)"
+  },
+  {
+   "id": "EVENT103:2CDF",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT103:2D03",
+   "indent": [
+    true
+   ],
+   "en": "Give it your all!"
+  },
+  {
+   "id": "EVENT103:2D22",
+   "indent": [
+    true
+   ],
+   "en": "...I know."
+  },
+  {
+   "id": "EVENT103:2D4F",
+   "indent": [
+    true
+   ],
+   "en": "Give it your best, Yuta!"
+  },
+  {
+   "id": "EVENT103:2D80",
+   "indent": [
+    true
+   ],
+   "en": "We're all rooting for you."
+  },
+  {
+   "id": "EVENT103:2DB4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I know!\nSo don't worry, Big Sis Azuki,\nBig Sis Kurumi......!"
+  },
+  {
+   "id": "EVENT103:2E02",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The fate of \"Earth\" is in your hands.\nIt's a heavy burden...... but don't lose."
+  },
+  {
+   "id": "EVENT103:2E54",
+   "indent": [
+    true
+   ],
+   "en": "I'm counting on you, Yuta!"
+  },
+  {
+   "id": "EVENT103:2EBF",
+   "indent": [
+    true
+   ],
+   "en": "Roger...!"
+  },
+  {
+   "id": "EVENT103:2EE7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "  You ain't s'posed\n  to come here.",
+   "note": "Debug text; same wording as EVENT063:0047 (leading full-width spaces kept as two ASCII spaces)."
+  }
+ ]
+}

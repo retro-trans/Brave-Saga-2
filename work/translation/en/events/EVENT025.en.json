@@ -1,0 +1,3256 @@
+{
+ "file": "EVENT025.EVD",
+ "rows": [
+  {
+   "id": "EVENT025:00C5",
+   "indent": [
+    true
+   ],
+   "en": "Ngh......!"
+  },
+  {
+   "id": "EVENT025:0111",
+   "indent": [
+    true
+   ],
+   "en": "Too bad for you. No one gets through here~"
+  },
+  {
+   "id": "EVENT025:0140",
+   "indent": [
+    true
+   ],
+   "en": "...Blast!"
+  },
+  {
+   "id": "EVENT025:0160",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Come on, now...!\nYou too, just be good and become mine.\nI'll make you a resident of paradise."
+  },
+  {
+   "id": "EVENT025:01A9",
+   "indent": [
+    true
+   ],
+   "en": "......Para...dise...?"
+  },
+  {
+   "id": "EVENT025:0320",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, Dumpson.\nWhat's gonna happen to us now?"
+  },
+  {
+   "id": "EVENT025:0369",
+   "indent": [
+    true
+   ],
+   "en": "......I don't know."
+  },
+  {
+   "id": "EVENT025:0399",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I really, really don't wanna get scrapped.\n'Cause... there's still sooooo many things\nI wanna do!"
+  },
+  {
+   "id": "EVENT025:03E7",
+   "indent": [
+    true
+   ],
+   "en": "And I wanna see Boss and everybody again......"
+  },
+  {
+   "id": "EVENT025:0423",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Cheer up, Drill Boy!\nThe only things you have going for you\nare your carefree nature and soccer!"
+  },
+  {
+   "id": "EVENT025:0484",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wait...{F6} are you, by any chance,\ntrying to compliment me...?"
+  },
+  {
+   "id": "EVENT025:04C8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Huh?\nAh...{F6} more or less."
+  },
+  {
+   "id": "EVENT025:0523",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Man, what a tacky room this is.\n...Don't you think?"
+  },
+  {
+   "id": "EVENT025:056C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes, absolutely!\nIf we stay in a place like this too long,\nour Super AIs will go haywire!"
+  },
+  {
+   "id": "EVENT025:05AE",
+   "indent": [
+    true
+   ],
+   "en": "Oh my~, what rude little things!"
+  },
+  {
+   "id": "EVENT025:060D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Sneering at someone else's taste just\nproves your early childhood education was poor!"
+  },
+  {
+   "id": "EVENT025:065E",
+   "indent": [
+    true
+   ],
+   "en": "Early childhood education...?"
+  },
+  {
+   "id": "EVENT025:0693",
+   "indent": [
+    true
+   ],
+   "en": "Hey, Dumpson, were you ever a little kid?"
+  },
+  {
+   "id": "EVENT025:06D3",
+   "indent": [
+    true
+   ],
+   "en": "How could I have been...!"
+  },
+  {
+   "id": "EVENT025:0707",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yeah, figures.\nI mean, our Super AIs\nwere built based on Deckerd's, right?"
+  },
+  {
+   "id": "EVENT025:0752",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh~, so that's how it is.\n...Well then,\nI'll turn you two into children myself."
+  },
+  {
+   "id": "EVENT025:0795",
+   "indent": [
+    true
+   ],
+   "en": "Being a child is wonderful..."
+  },
+  {
+   "id": "EVENT025:07B1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Innocent, irresponsible...\nAll you have to think about\nis what's fun and what's amusing."
+  },
+  {
+   "id": "EVENT025:0AC8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa...!\nSome creepy thing just showed up!"
+  },
+  {
+   "id": "EVENT025:0B09",
+   "indent": [
+    true
+   ],
+   "en": "...Wh-wh-what is this thing?!"
+  },
+  {
+   "id": "EVENT025:0B2F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now, stop this useless resistance.\nFor your own good, just give in and be mine.",
+   "note": "review: editorial: 'Becoming mine quietly is for your own good' was stiff."
+  },
+  {
+   "id": "EVENT025:0B6C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Otherwise,\nyou'll end up like that piece of junk there."
+  },
+  {
+   "id": "EVENT025:0BA9",
+   "indent": [
+    true
+   ],
+   "en": "Ah! That's...!"
+  },
+  {
+   "id": "EVENT025:0BCC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Gaine?!\nGaine's Super AI has shut down...!",
+   "note": "Gaine is gender: unknown, so the name is repeated instead of 'his'."
+  },
+  {
+   "id": "EVENT025:0BFC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's what happens if you defy the Shale spell.\nStupid thing.\nIf it had obeyed, it'd be in paradise by now."
+  },
+  {
+   "id": "EVENT025:0C5A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You two wouldn't do\nanything that stupid, would you?"
+  },
+  {
+   "id": "EVENT025:0CB4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa...!\nD-don't come over here!"
+  },
+  {
+   "id": "EVENT025:0CE3",
+   "indent": [
+    true
+   ],
+   "en": "Once you're children, I'll make you\nresidents of paradise~"
+  },
+  {
+   "id": "EVENT025:0D32",
+   "indent": [
+    true
+   ],
+   "en": "Raaaaaaah! Fighting spiriiiit!"
+  },
+  {
+   "id": "EVENT025:0D6D",
+   "indent": [
+    true
+   ],
+   "en": "The new CR vanished from the container?!"
+  },
+  {
+   "id": "EVENT025:0DF2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yep.\nThe new CR my brother developed\nwas supposed to be in there."
+  },
+  {
+   "id": "EVENT025:0E33",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "But the transport container they shipped\nhere was completely empty."
+  },
+  {
+   "id": "EVENT025:0E78",
+   "indent": [
+    true
+   ],
+   "en": "Maybe somebody stole it on the way..."
+  },
+  {
+   "id": "EVENT025:0EA6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That's possible.\nIf it's your brother's...{F6} Dr. Liger Shishioh's,\nplenty of people would want it."
+  },
+  {
+   "id": "EVENT025:0F70",
+   "indent": [
+    true
+   ],
+   "en": "Bah, no need to worry."
+  },
+  {
+   "id": "EVENT025:0FE9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Knowing my big bro, he was probably\nfooling around right up to departure time\nand forgot to pack it......"
+  },
+  {
+   "id": "EVENT025:102D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...How rude!\nDo you honestly think yours truly\nwould make a mistake like that?!"
+  },
+  {
+   "id": "EVENT025:10F1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Dr. Liger...!\nWhen did you get here...?!"
+  },
+  {
+   "id": "EVENT025:1131",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I can't have you filling their heads\nwith baseless rumors\nwhile yours truly isn't around!"
+  },
+  {
+   "id": "EVENT025:1180",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Baseless, my foot!\nThere was no CR in that container,\nand that's a cold, hard fact!"
+  },
+  {
+   "id": "EVENT025:11C1",
+   "indent": [
+    true
+   ],
+   "en": "Honestly, big bro, you've always been......!"
+  },
+  {
+   "id": "EVENT025:1252",
+   "indent": [
+    true
+   ],
+   "en": "What's going on?"
+  },
+  {
+   "id": "EVENT025:1273",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A sibling squabble.\nFor Dr. Liger and Dr. Leo,\nit's a kind of bonding ritual."
+  },
+  {
+   "id": "EVENT025:12C7",
+   "indent": [
+    true
+   ],
+   "en": "Fighting is... bonding...?"
+  },
+  {
+   "id": "EVENT025:12EF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's been going on forever,\nso isn't it practically a \"tradition\" now?"
+  },
+  {
+   "id": "EVENT025:1337",
+   "indent": [
+    true
+   ],
+   "en": "...Look who's talking!"
+  },
+  {
+   "id": "EVENT025:1354",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Nuh-uh!\nYou're the one who's wrong, big bro!"
+  },
+  {
+   "id": "EVENT025:1389",
+   "indent": [
+    true
+   ],
+   "en": "This doesn't look like a good time\nto continue this conversation."
+  },
+  {
+   "id": "EVENT025:13B2",
+   "indent": [
+    true
+   ],
+   "en": "Then I'm cutting them off.",
+   "note": "Long-Long cuts the comm line to the bickering brothers ('them')."
+  },
+  {
+   "id": "EVENT025:13EB",
+   "indent": [
+    true
+   ],
+   "en": "...It's finally quiet."
+  },
+  {
+   "id": "EVENT025:141A",
+   "indent": [
+    true
+   ],
+   "en": "Yeah..."
+  },
+  {
+   "id": "EVENT025:145C",
+   "indent": [
+    true
+   ],
+   "en": "What is it this time?!"
+  },
+  {
+   "id": "EVENT025:1482",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's a text message transmission...!\nI'll put it up on the monitor now!"
+  },
+  {
+   "id": "EVENT025:1548",
+   "indent": [
+    true
+   ],
+   "en": "That's a pretty old-fashioned style."
+  },
+  {
+   "id": "EVENT025:1576",
+   "indent": [
+    true
+   ],
+   "en": "Masked Brave... who could that be?"
+  },
+  {
+   "id": "EVENT025:15A0",
+   "indent": [
+    true
+   ],
+   "en": "Where is this signal coming from...?"
+  },
+  {
+   "id": "EVENT025:15C6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Up ahead!\nWe're already on our way!"
+  },
+  {
+   "id": "EVENT025:15F6",
+   "indent": [
+    true
+   ],
+   "en": "I have a bad feeling about this. Hurry...!"
+  },
+  {
+   "id": "EVENT025:162A",
+   "indent": [
+    true
+   ],
+   "en": "Roger!"
+  },
+  {
+   "id": "EVENT025:165C",
+   "indent": [
+    true
+   ],
+   "en": "This is where the SOS signal came from."
+  },
+  {
+   "id": "EVENT025:1681",
+   "indent": [
+    true
+   ],
+   "en": "What in blazes is this?!"
+  },
+  {
+   "id": "EVENT025:16A0",
+   "indent": [
+    true
+   ],
+   "en": "It's like an amusement park!"
+  },
+  {
+   "id": "EVENT025:16C0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Pretty tasteless for an amusement park...\nAll kinds of imagery jumbled together."
+  },
+  {
+   "id": "EVENT025:1701",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But... an SOS signal means\nthere's definitely someone in this town\nwho's asking to be rescued, right?"
+  },
+  {
+   "id": "EVENT025:1750",
+   "indent": [
+    true
+   ],
+   "en": "We'll have to sneak into the town and gather info."
+  },
+  {
+   "id": "EVENT025:17F5",
+   "indent": [
+    true
+   ],
+   "en": "We'd better split up into a few teams."
+  },
+  {
+   "id": "EVENT025:1823",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "In that case, I'll scout\nthe surrounding area in Might Kaiser."
+  },
+  {
+   "id": "EVENT025:1868",
+   "indent": [
+    true
+   ],
+   "en": "Then the inside of the town is our job!"
+  },
+  {
+   "id": "EVENT025:18AA",
+   "indent": [
+    true
+   ],
+   "en": "...Yuta."
+  },
+  {
+   "id": "EVENT025:18EB",
+   "indent": [
+    true
+   ],
+   "en": "Yes, what is it?"
+  },
+  {
+   "id": "EVENT025:190D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'd like the Brave Police members to take\npart in this operation as much as they can.\nJust the Build Team would be fine, though..."
+  },
+  {
+   "id": "EVENT025:1969",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Understood.\nI'll send out McCrane and Power Joe.\nThat okay with you? McCrane! Power Joe!"
+  },
+  {
+   "id": "EVENT025:19BD",
+   "indent": [
+    true
+   ],
+   "en": "Of course, Boss!"
+  },
+  {
+   "id": "EVENT025:19DA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I was just getting bored.\nYou're a lifesaver...!"
+  },
+  {
+   "id": "EVENT025:1A1D",
+   "indent": [
+    true
+   ],
+   "en": "Will that be enough...?"
+  },
+  {
+   "id": "EVENT025:1A4B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes, that's plenty.\nThank you...\nBut you're staying behind on the Ark, Yuta."
+  },
+  {
+   "id": "EVENT025:1A97",
+   "indent": [
+    true
+   ],
+   "en": "Whaaat~?!"
+  },
+  {
+   "id": "EVENT025:1AB7",
+   "indent": [
+    true
+   ],
+   "en": "Shunpei, you're on standby with him, got it!"
+  },
+  {
+   "id": "EVENT025:1AF6",
+   "indent": [
+    true
+   ],
+   "en": "N-No fair~!"
+  },
+  {
+   "id": "EVENT025:1B18",
+   "indent": [
+    true
+   ],
+   "en": "...That's all. Briefing over!"
+  },
+  {
+   "id": "EVENT025:1C7C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...En!\nThese kids... {F6}don't tell me!"
+  },
+  {
+   "id": "EVENT025:1CB2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Ain't no \"don't tell me\" about it.\nIt's Kai, Shin and Yoku."
+  },
+  {
+   "id": "EVENT025:1CEA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yeah.\nI'm stunned......"
+  },
+  {
+   "id": "EVENT025:1D62",
+   "indent": [
+    true
+   ],
+   "en": "Whooo are you, big brothers?"
+  },
+  {
+   "id": "EVENT025:1D9A",
+   "indent": [
+    true
+   ],
+   "en": "S-senpai...?!"
+  },
+  {
+   "id": "EVENT025:1DDB",
+   "indent": [
+    true
+   ],
+   "en": "So even Kai had a kid phase like this!"
+  },
+  {
+   "id": "EVENT025:1E15",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Even that snide attitude of his\nlooks kinda cute on a brat\nthis size, {F6}huh!"
+  },
+  {
+   "id": "EVENT025:1E6B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't you\nfour-or-five me!"
+  },
+  {
+   "id": "EVENT025:1EAB",
+   "indent": [
+    true
+   ],
+   "en": "......Then again, maybe not that cute..."
+  },
+  {
+   "id": "EVENT025:1EF0",
+   "indent": [
+    true
+   ],
+   "en": "......!?"
+  },
+  {
+   "id": "EVENT025:1F49",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, hey, miss...{F6}\nWanna go have a juice with me?"
+  },
+  {
+   "id": "EVENT025:1F8D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wha...!\nWhat are you saying, Shin?!"
+  },
+  {
+   "id": "EVENT025:1FC3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "How d'you know my name?{F6}\n......Oh!{F6}\nMiss, are you maybe a fan of mine...?"
+  },
+  {
+   "id": "EVENT025:2019",
+   "indent": [
+    true
+   ],
+   "en": "I-I'm......!"
+  },
+  {
+   "id": "EVENT025:207C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Sorry, kid!\nThis lady here is my girlfriend."
+  },
+  {
+   "id": "EVENT025:20BA",
+   "indent": [
+    true
+   ],
+   "en": "En...?!"
+  },
+  {
+   "id": "EVENT025:20DB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Just play along with me!\nWe got the chance, so what's wrong\nwith having a little fun?!"
+  },
+  {
+   "id": "EVENT025:212B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Now that sounds like a hoot...\nOi, En!\nLet me in on it too!"
+  },
+  {
+   "id": "EVENT025:2177",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And the only one who could put\na stop to this is Kai-senpai..."
+  },
+  {
+   "id": "EVENT025:21BA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Sigh.\nLooks like all we can do is wait\nuntil En-senpai gets bored of it."
+  },
+  {
+   "id": "EVENT025:227F",
+   "indent": [
+    true
+   ],
+   "en": "...That's one sturdy wall."
+  },
+  {
+   "id": "EVENT025:22BA",
+   "indent": [
+    true
+   ],
+   "en": "But what's with all this graffiti...?"
+  },
+  {
+   "id": "EVENT025:22E6",
+   "indent": [
+    true
+   ],
+   "en": "It keeps going over there. Let's go see!"
+  },
+  {
+   "id": "EVENT025:233D",
+   "indent": [
+    true
+   ],
+   "en": "You kids...!"
+  },
+  {
+   "id": "EVENT025:2369",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huuuh?\nIt's Maito...!"
+  },
+  {
+   "id": "EVENT025:23DA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Long time no see!\nYou been doing okay...?"
+  },
+  {
+   "id": "EVENT025:240F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah, doing fine, thanks...!\nYou guys look well too."
+  },
+  {
+   "id": "EVENT025:244B",
+   "indent": [
+    true
+   ],
+   "en": "Well, duh!"
+  },
+  {
+   "id": "EVENT025:2472",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Anytime, anywhere,\nwe're always full of pep~!"
+  },
+  {
+   "id": "EVENT025:24AC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Don't tell me,\nyou kids did the graffiti here...?"
+  },
+  {
+   "id": "EVENT025:24E6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yep.\nWe all drew it together.\nPretty great, huh?"
+  },
+  {
+   "id": "EVENT025:2525",
+   "indent": [
+    true
+   ],
+   "en": "Y-yeah...{F6}it sure is."
+  },
+  {
+   "id": "EVENT025:254F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Of course it is!\nOur graffiti isn't some prank,\nit's art!"
+  },
+  {
+   "id": "EVENT025:25A7",
+   "indent": [
+    true
+   ],
+   "en": "C'mon, let's keep drawing!"
+  },
+  {
+   "id": "EVENT025:25D0",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, let's."
+  },
+  {
+   "id": "EVENT025:25FC",
+   "indent": [
+    true
+   ],
+   "en": "Do you wanna draw with us too, Maito?"
+  },
+  {
+   "id": "EVENT025:262C",
+   "indent": [
+    true
+   ],
+   "en": "No, I think I'll pass."
+  },
+  {
+   "id": "EVENT025:269E",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(...At least it doesn't look like these\nkids are the ones who sent the SOS.)"
+  },
+  {
+   "id": "EVENT025:2A18",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...What?\nThe Braves have shown up here?",
+   "note": "Doza is on a call with an unseen subordinate (rows 2A18-2A76); 'Fine, I'll be right there' addresses them."
+  },
+  {
+   "id": "EVENT025:2A44",
+   "indent": [
+    true
+   ],
+   "en": "How did they find this place...?"
+  },
+  {
+   "id": "EVENT025:2A76",
+   "indent": [
+    true
+   ],
+   "en": "......Fine, I'll be right there."
+  },
+  {
+   "id": "EVENT025:2D59",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Just you wait, Braves...!\nI'll suck out your precious \"time\"\nand add it to my collection!"
+  },
+  {
+   "id": "EVENT025:30CE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Phew!\nThey're finally gone."
+  },
+  {
+   "id": "EVENT025:312B",
+   "indent": [
+    true
+   ],
+   "en": "......Ugh!"
+  },
+  {
+   "id": "EVENT025:3162",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Dumpson!\nHey, Dumpson, are you all right?"
+  },
+  {
+   "id": "EVENT025:31A5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ngh...!\nWhere am I...{F6}Aah?!"
+  },
+  {
+   "id": "EVENT025:31D6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What's wrong?!\nDoes something hurt...?"
+  },
+  {
+   "id": "EVENT025:320F",
+   "indent": [
+    true
+   ],
+   "en": "A-a-Ayako...?!"
+  },
+  {
+   "id": "EVENT025:323B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Thank goodness!\nYou recognize me, Dumpson!"
+  },
+  {
+   "id": "EVENT025:3277",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes, I do.\n...No, wait, that's not it!\nWhy are you here, Ayako...?"
+  },
+  {
+   "id": "EVENT025:32BF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Isn't it obvious?\nI came to rescue you, Dumpson."
+  },
+  {
+   "id": "EVENT025:3301",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Rescue me......?\nYou did, Ayako...? Is that so?"
+  },
+  {
+   "id": "EVENT025:333E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's right.\nAnyway, it's dangerous here,\nso let's go somewhere..."
+  },
+  {
+   "id": "EVENT025:33CA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Drill Boy!\nYou're safe too..."
+  },
+  {
+   "id": "EVENT025:340B",
+   "indent": [
+    true
+   ],
+   "en": "Drill Boy?"
+  },
+  {
+   "id": "EVENT025:343B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What's the matter...?!\nIs something wrong with you?"
+  },
+  {
+   "id": "EVENT025:347D",
+   "indent": [
+    true
+   ],
+   "en": "Hey, let's play soccer!"
+  },
+  {
+   "id": "EVENT025:34B5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Let's play soccer!\nHey, hey! C'mon, heyyy!\nPlay soccer with meee!"
+  },
+  {
+   "id": "EVENT025:350B",
+   "indent": [
+    true
+   ],
+   "en": "Drill Boy?"
+  },
+  {
+   "id": "EVENT025:3531",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It's no use, Dumpson.\nRight now Drill Boy is\njust a kid who loves to play."
+  },
+  {
+   "id": "EVENT025:3586",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Geez...!\nAre we playing soccer?! Or not?!"
+  },
+  {
+   "id": "EVENT025:35AE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Oh, I get it!\nIt's too cramped in here to play soccer.\nLet's go outsiiide!"
+  },
+  {
+   "id": "EVENT025:3644",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That kid...!\nHe drilled a hole in the wall...!"
+  },
+  {
+   "id": "EVENT025:367D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "But this is perfect.\nLet's escape through here too."
+  },
+  {
+   "id": "EVENT025:36C2",
+   "indent": [
+    true
+   ],
+   "en": "Affirmative!"
+  },
+  {
+   "id": "EVENT025:3746",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Geez!\n\"Join in as much as you can,\" huh?\nSo she just wanted us to stand guard?!"
+  },
+  {
+   "id": "EVENT025:378D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If this is all we get, we'd have been\nbetter off waiting on the Ark!",
+   "note": "review: editorial: 'If this is it' was unclear."
+  },
+  {
+   "id": "EVENT025:37CB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Don't sulk like that, Power Joe.\nThis is Manami we're talking about.\nShe must have some reason."
+  },
+  {
+   "id": "EVENT025:3821",
+   "indent": [
+    true
+   ],
+   "en": "A reason, huh..."
+  },
+  {
+   "id": "EVENT025:3863",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yay! Yay!\nSoccer! Soccer!"
+  },
+  {
+   "id": "EVENT025:38EC",
+   "indent": [
+    true
+   ],
+   "en": "That was..."
+  },
+  {
+   "id": "EVENT025:3911",
+   "indent": [
+    true
+   ],
+   "en": "......Indeed."
+  },
+  {
+   "id": "EVENT025:3929",
+   "indent": [
+    true
+   ],
+   "en": "Hey there, you two!"
+  },
+  {
+   "id": "EVENT025:3980",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This is my town.\nYou two are trespassers, plain and simple."
+  },
+  {
+   "id": "EVENT025:39CF",
+   "indent": [
+    true
+   ],
+   "en": "...What'd you say?!"
+  },
+  {
+   "id": "EVENT025:39FC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This is McCrane!\nWe've made contact with Bardot's army!\nWe're moving to battle stations now!"
+  },
+  {
+   "id": "EVENT025:3ABD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Roger!\nI'll send backup right away!"
+  },
+  {
+   "id": "EVENT025:3BBF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This is En!\nWe're heading your way right now!"
+  },
+  {
+   "id": "EVENT025:3BF7",
+   "indent": [
+    true
+   ],
+   "en": "So the fighting's started..."
+  },
+  {
+   "id": "EVENT025:3C21",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah...!\nLooks like that \"Snake Hag\" showed up!"
+  },
+  {
+   "id": "EVENT025:3C59",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Alriiight!\nLet's get fired up and go!"
+  },
+  {
+   "id": "EVENT025:3CDE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ah, but...\nWhat should we do about Kai-senpai and the others?\nWe can't just leave them here like this......",
+   "note": "Kai, Shin and Yoku were turned into children earlier in the event."
+  },
+  {
+   "id": "EVENT025:3D2D",
+   "indent": [
+    true
+   ],
+   "en": "These guys'll be fine even if we leave 'em alone!"
+  },
+  {
+   "id": "EVENT025:3D61",
+   "indent": [
+    true
+   ],
+   "en": "But......"
+  },
+  {
+   "id": "EVENT025:3D84",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...If you're that worried,\nthen you can stay here with them!"
+  },
+  {
+   "id": "EVENT025:3DC3",
+   "indent": [
+    true
+   ],
+   "en": "See ya...!"
+  },
+  {
+   "id": "EVENT025:3E7D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "W-wait for me!\nI'm coming too...!"
+  },
+  {
+   "id": "EVENT025:3F97",
+   "indent": [
+    true
+   ],
+   "en": "Sorry! We're late!",
+   "note": "Dag Fire arrives with the team; subject 'we'."
+  },
+  {
+   "id": "EVENT025:3FC6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Huh?\nMaito isn't here yet...?"
+  },
+  {
+   "id": "EVENT025:4000",
+   "indent": [
+    true
+   ],
+   "en": "Not yet."
+  },
+  {
+   "id": "EVENT025:402E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No problem!\nThere's only two of 'em!\nEven I could handle 'em alone...",
+   "note": "Geki/Dag Drill old-man voice (ye/'em/mebbe) as in earlier slices."
+  },
+  {
+   "id": "EVENT025:4171",
+   "indent": [
+    true
+   ],
+   "en": "...Mebbe that's a wee bit much......"
+  },
+  {
+   "id": "EVENT025:41C1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yay~!\nDribble, dribble~!"
+  },
+  {
+   "id": "EVENT025:4227",
+   "indent": [
+    true
+   ],
+   "en": "Hey!"
+  },
+  {
+   "id": "EVENT025:425F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh...?\nWhat in the world was I doing......?"
+  },
+  {
+   "id": "EVENT025:4293",
+   "indent": [
+    true
+   ],
+   "en": "Honestly, you're a real handful."
+  },
+  {
+   "id": "EVENT025:42C3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "McCrane and Power Joe!\nWhat are you two doing in a place like this?"
+  },
+  {
+   "id": "EVENT025:4306",
+   "indent": [
+    true
+   ],
+   "en": "Good grief... is right."
+  },
+  {
+   "id": "EVENT025:432C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "But... if only Dumpson were here,\nwe could......",
+   "note": "Trails off: implies they could combine (Super Build Tiger) if Dumpson were there."
+  },
+  {
+   "id": "EVENT025:435D",
+   "indent": [
+    true
+   ],
+   "en": "Did someone... call for me!"
+  },
+  {
+   "id": "EVENT025:43D1",
+   "indent": [
+    true
+   ],
+   "en": "Well, if it ain't Dumpson!"
+  },
+  {
+   "id": "EVENT025:43FA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Power Joe!\nMcCrane!\nYou're all safe!"
+  },
+  {
+   "id": "EVENT025:4435",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa!\nAwesome, the whole Build Team's together!"
+  },
+  {
+   "id": "EVENT025:4471",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Out of all of us, you're the last one here!\nWhere've you been, and what were you doing?"
+  },
+  {
+   "id": "EVENT025:44BA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "W-well, that is... you see,\nI intended to evacuate Ayako\nto a safe place, and......"
+  },
+  {
+   "id": "EVENT025:4512",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Dumpson! Drill Boy!\nI was really worried about you, you know."
+  },
+  {
+   "id": "EVENT025:4553",
+   "indent": [
+    true
+   ],
+   "en": "I'm terribly sorry, Boss...!"
+  },
+  {
+   "id": "EVENT025:4571",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No, it's okay!\nI'm just so glad you're all safe!"
+  },
+  {
+   "id": "EVENT025:45AA",
+   "indent": [
+    true
+   ],
+   "en": "...Now then, Boss! The order to combine...!"
+  },
+  {
+   "id": "EVENT025:45D2",
+   "indent": [
+    true
+   ],
+   "en": "Got it...!"
+  },
+  {
+   "id": "EVENT025:4617",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Combinin', eh?\nI envy 'em......"
+  },
+  {
+   "id": "EVENT025:4674",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Gaine,\ndid you shut down your own Super AI......?\nEven knowing that it meant \"death\"..."
+  },
+  {
+   "id": "EVENT025:46CA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Just wait.\nI swear that I'll avenge you\nwith my own hands."
+  },
+  {
+   "id": "EVENT025:47C2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Courage on the wings of love! Turn, great\nwheel of justice! Brave Express Might Kaiser!\nArriving now, just as you hoped!",
+   "note": "Might Gaine roll-call catchphrase; kept identical to EVENT018:1544 for consistency."
+  },
+  {
+   "id": "EVENT025:486B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey...\nDoesn't something seem kinda off?"
+  },
+  {
+   "id": "EVENT025:48AB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Now that ya mention it,\nthe air does feel weirdly tense,\nor maybe it doesn't...",
+   "note": "Takuya's wishy-washy 'tense... or not' kept."
+  },
+  {
+   "id": "EVENT025:4911",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This is bad!\nA battle must've started!"
+  },
+  {
+   "id": "EVENT025:4949",
+   "indent": [
+    true
+   ],
+   "en": "No way, that's crazy......"
+  },
+  {
+   "id": "EVENT025:49B2",
+   "indent": [
+    true
+   ],
+   "en": "Looks like a battle really did start."
+  },
+  {
+   "id": "EVENT025:49E6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Takuya!\nWe've gotta get outta here...!"
+  },
+  {
+   "id": "EVENT025:4A21",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......But\nhow're we supposed to get away......?"
+  },
+  {
+   "id": "EVENT025:4A65",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "Heeey~~~!"
+  },
+  {
+   "id": "EVENT025:4A98",
+   "indent": [
+    true
+   ],
+   "en": "Mic...!"
+  },
+  {
+   "id": "EVENT025:4AB3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeees~!\nMy name is\nMic Sounders the 13th!"
+  },
+  {
+   "id": "EVENT025:4AF5",
+   "indent": [
+    true
+   ],
+   "en": "That's right! We've got Mic!"
+  },
+  {
+   "id": "EVENT025:4B1B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Mic's gonna save everybody, y'know.\n'Cause you're all Mic's friends!"
+  },
+  {
+   "id": "EVENT025:4B5E",
+   "indent": [
+    true
+   ],
+   "en": "Thanks, Mic!"
+  },
+  {
+   "id": "EVENT025:4BBC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, everybody!\nHop on Mic's Baribarin and let's escape!"
+  },
+  {
+   "id": "EVENT025:4BF6",
+   "indent": [
+    true
+   ],
+   "en": "Lucky!"
+  },
+  {
+   "id": "EVENT025:4C28",
+   "indent": [
+    true
+   ],
+   "en": "C'mon, let's hurry!"
+  },
+  {
+   "id": "EVENT025:4C51",
+   "indent": [
+    true
+   ],
+   "en": "Yeah!"
+  },
+  {
+   "id": "EVENT025:4D39",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If we smash that monster,\nKai and the others oughta go back to normal, too!"
+  },
+  {
+   "id": "EVENT025:4DCC",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT025:4DF1",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT025:4E16",
+   "indent": [
+    true
+   ],
+   "en": "Damn it...!"
+  },
+  {
+   "id": "EVENT025:4E37",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ngh...!\nI'll leave the rest to you!",
+   "note": "Doza's retreat line, addressed to the Monster."
+  },
+  {
+   "id": "EVENT025:4EA0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Monster...!\nI will never forgive you!\nNow learn the pain that Gaine suffered!"
+  },
+  {
+   "id": "EVENT025:4F0E",
+   "indent": [
+    true
+   ],
+   "en": "Maito...!"
+  },
+  {
+   "id": "EVENT025:4F3C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No, Maito!\nDon't push yourself in a machine like that...!"
+  },
+  {
+   "id": "EVENT025:4F71",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Monster...!\nI will never forgive you!\nNow learn the pain that Gaine suffered!"
+  },
+  {
+   "id": "EVENT025:4FD8",
+   "indent": [
+    true
+   ],
+   "en": "Maito...!"
+  },
+  {
+   "id": "EVENT025:5103",
+   "indent": [
+    true
+   ],
+   "en": "The town...!"
+  },
+  {
+   "id": "EVENT025:5121",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That monster...\nthe energy it took into its body\nis going out of control...!"
+  },
+  {
+   "id": "EVENT025:5165",
+   "indent": [
+    true
+   ],
+   "en": "At this rate... the town's gonna blow up!"
+  },
+  {
+   "id": "EVENT025:51A3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Way to go, Mic!\nMore, more! Speed it up!"
+  },
+  {
+   "id": "EVENT025:51D5",
+   "indent": [
+    true
+   ],
+   "en": "Yeeah~!"
+  },
+  {
+   "id": "EVENT025:528F",
+   "indent": [
+    true
+   ],
+   "en": "Hey, that CR..."
+  },
+  {
+   "id": "EVENT025:52D8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...No doubt about it.\nThat's Dr. Liger's CR, the one that supposedly\nvanished from the transport container."
+  },
+  {
+   "id": "EVENT025:5422",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, Mic!\nIf we don't get away soon,\nisn't it gonna be dangerous...?"
+  },
+  {
+   "id": "EVENT025:5456",
+   "indent": [
+    true
+   ],
+   "en": "WHAT...?!"
+  },
+  {
+   "id": "EVENT025:549A",
+   "indent": [
+    true
+   ],
+   "en": "Help meee~~~!"
+  },
+  {
+   "id": "EVENT025:5515",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Oh, brother.\nDr. Liger's CR is supposed to be one of\nAmerica's most top-secret projects, but..."
+  },
+  {
+   "id": "EVENT025:5569",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So what's that top secret doing\nputting on a comedy act in a place like this?"
+  },
+  {
+   "id": "EVENT025:55A8",
+   "indent": [
+    true
+   ],
+   "en": "Beats me......"
+  },
+  {
+   "id": "EVENT025:563F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So you don't have any memory at all\nfrom when you'd turned into a kid?"
+  },
+  {
+   "id": "EVENT025:5682",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah."
+  },
+  {
+   "id": "EVENT025:56A4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Reeeally...?\nYou actually remember it all,\nand you're just playing dumb, aren't ya?"
+  },
+  {
+   "id": "EVENT025:56F9",
+   "indent": [
+    true
+   ],
+   "en": "En-senpai...!"
+  },
+  {
+   "id": "EVENT025:572E",
+   "indent": [
+    true
+   ],
+   "en": "Drop it already, En!"
+  },
+  {
+   "id": "EVENT025:5753",
+   "indent": [
+    true
+   ],
+   "en": "Tch~~~! What a drag!"
+  },
+  {
+   "id": "EVENT025:577D",
+   "indent": [
+    true
+   ],
+   "en": "Did we... do something?"
+  },
+  {
+   "id": "EVENT025:57B9",
+   "indent": [
+    true
+   ],
+   "en": "Why, Shin, ya went and tried\nto pick up Ryuu!"
+  },
+  {
+   "id": "EVENT025:57F4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Wha?!\nM-me...?\nNo way... c'mon!"
+  },
+  {
+   "id": "EVENT025:583C",
+   "indent": [
+    true
+   ],
+   "en": "Nope, it's true."
+  },
+  {
+   "id": "EVENT025:5873",
+   "indent": [
+    true
+   ],
+   "en": "En! That was because he mistook me...!",
+   "note": "Ryuu's sentence is cut and Yoku finishes it (589D); English cut at the same point: 'he mistook me...' / 'For a woman...'."
+  },
+  {
+   "id": "EVENT025:589D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "For a woman, so he started\ntalking to you. That's what you mean, right?"
+  },
+  {
+   "id": "EVENT025:58E2",
+   "indent": [
+    true
+   ],
+   "en": "...Am I wrong?"
+  },
+  {
+   "id": "EVENT025:5907",
+   "indent": [
+    true
+   ],
+   "en": "No, that's exactly right, but..."
+  },
+  {
+   "id": "EVENT025:5940",
+   "indent": [
+    true
+   ],
+   "en": "Jeez, don't scare me like that..."
+  },
+  {
+   "id": "EVENT025:596A",
+   "indent": [
+    true
+   ],
+   "en": "Wow, you figured that out fast."
+  },
+  {
+   "id": "EVENT025:5992",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Naturally.\nHow many years do you think\nI've been friends with Shin?"
+  },
+  {
+   "id": "EVENT025:59D2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Come to think of it,\nYoku was just like this\neven as a kid, ya know."
+  },
+  {
+   "id": "EVENT025:5A0E",
+   "indent": [
+    true
+   ],
+   "en": "Not a cute bone in that guy's body..."
+  },
+  {
+   "id": "EVENT025:5AB3",
+   "indent": [
+    true
+   ],
+   "en": "They're in terrible shape.",
+   "note": "Subject restored as 'They' = Gaine and Might Kaiser (next rows: repairing both at once)."
+  },
+  {
+   "id": "EVENT025:5AD8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yes.\nRepairing both at once is next to impossible."
+  },
+  {
+   "id": "EVENT025:5B1A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Manami,\nplease give Gaine's repairs priority.\nFeel free to use Might Kaiser's parts!"
+  },
+  {
+   "id": "EVENT025:5B71",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...All right.\nThen let's ask the Aoto Factory\nto handle Might Kaiser's repairs."
+  },
+  {
+   "id": "EVENT025:5BD2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "When it comes to the Brave Express team,\nthey know more than we do.\nAfter all, they're the pros!"
+  },
+  {
+   "id": "EVENT025:5C28",
+   "indent": [
+    true
+   ],
+   "en": "...That's true."
+  },
+  {
+   "id": "EVENT025:5C53",
+   "indent": [
+    true
+   ],
+   "en": "Then I'd better call them right away!"
+  },
+  {
+   "id": "EVENT025:5CD8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ah, hold on!\nPlease wait, Long-Long!\nWe have to tell them which parts we need first...!"
+  },
+  {
+   "id": "EVENT025:5D5C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Don't worry, Maito.\nI promise I'll bring Gaine\nback to life myself!"
+  },
+  {
+   "id": "EVENT025:5DA6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Right...!\nI'm counting on you!"
+  },
+  {
+   "id": "EVENT025:5E0E",
+   "indent": [
+    true
+   ],
+   "en": "Oww, that hurts...!"
+  },
+  {
+   "id": "EVENT025:5E2C",
+   "indent": [
+    true
+   ],
+   "en": "Man, that last big explosion\nreally packed a punch."
+  },
+  {
+   "id": "EVENT025:5E68",
+   "indent": [
+    true
+   ],
+   "en": "Huh? Where's Mic...?"
+  },
+  {
+   "id": "EVENT025:5E8E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Beats me...\nHe was already gone by the time I came to."
+  },
+  {
+   "id": "EVENT025:5ECC",
+   "indent": [
+    true
+   ],
+   "en": "Maybe he got blown off somewhere else."
+  },
+  {
+   "id": "EVENT025:5EF8",
+   "indent": [
+    true
+   ],
+   "en": "I hope Mic's okay..."
+  },
+  {
+   "id": "EVENT025:5F45",
+   "indent": [
+    true
+   ],
+   "en": "Hey, there's a house over there!"
+  },
+  {
+   "id": "EVENT025:5F78",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Lucky~!\nI'm starvin'.\nLet's get 'em to feed us something!"
+  },
+  {
+   "id": "EVENT025:5FC4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Jeez!\nTakuya,\nall you ever think about is food."
+  },
+  {
+   "id": "EVENT025:6000",
+   "indent": [
+    true
+   ],
+   "en": "So what? C'mon, let's go!"
+  },
+  {
+   "id": "EVENT025:6211",
+   "indent": [
+    true
+   ],
+   "en": "Yay! Yay!"
+  },
+  {
+   "id": "EVENT025:6235",
+   "indent": [
+    true
+   ],
+   "en": "Kyahahahaha...!"
+  },
+  {
+   "id": "EVENT025:625A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey!\nWhy won't you listen to your dad?!"
+  },
+  {
+   "id": "EVENT025:64EF",
+   "indent": [
+    true
+   ],
+   "en": "Here I goooo!"
+  },
+  {
+   "id": "EVENT025:6524",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "H-hey!\nStop that, it's dangerous!"
+  },
+  {
+   "id": "EVENT025:6594",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Hic!\n{F6}Waaaaaaah!"
+  },
+  {
+   "id": "EVENT025:66F2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Ah, hey!\nThere's no need to cry over this!\nC'mon, now...!"
+  },
+  {
+   "id": "EVENT025:67E3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hon-{F6}ey-{F6}y~~~!\nYou made the children cry, didn't you~~~!"
+  },
+  {
+   "id": "EVENT025:6835",
+   "indent": [
+    true
+   ],
+   "en": "Ah, {F6}um{F6}..{F6}.{F6}this is...!"
+  },
+  {
+   "id": "EVENT025:6863",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Making excuses is shameful!\nAnd you call yourself a Brave of Legendra?!"
+  },
+  {
+   "id": "EVENT025:68AE",
+   "indent": [
+    true
+   ],
+   "en": ".........Yes, dear."
+  },
+  {
+   "id": "EVENT025:68D4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Dorataro, Dorajiro, Dorasaburo,\nforget about your dad and come inside.\n...You too, Dorayo."
+  },
+  {
+   "id": "EVENT025:6AEC",
+   "indent": [
+    true
+   ],
+   "en": "Okaaay!"
+  },
+  {
+   "id": "EVENT025:6D00",
+   "indent": [
+    true
+   ],
+   "en": "Haaah........."
+  },
+  {
+   "id": "EVENT025:6D60",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Dran,\nwhat the heck are you doin'?"
+  },
+  {
+   "id": "EVENT025:6E4A",
+   "indent": [
+    true
+   ],
+   "en": "M-{F6}Masters........."
+  },
+  {
+   "id": "EVENT025:6EBE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...So then!\nThe \"Masked Brave Kamikaze\"\nfrom that SOS signal was...!"
+  },
+  {
+   "id": "EVENT025:6F09",
+   "indent": [
+    true
+   ],
+   "en": "...you, Ayako?!"
+  },
+  {
+   "id": "EVENT025:6F35",
+   "indent": [
+    true
+   ],
+   "en": "Yep, that's right!"
+  },
+  {
+   "id": "EVENT025:6F72",
+   "indent": [
+    true
+   ],
+   "en": "\"Masked Brave Kamikaze,\" you say?"
+  },
+  {
+   "id": "EVENT025:6FA6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Say, Yuta...\nhave you ever heard of \"Gunclap\"?"
+  },
+  {
+   "id": "EVENT025:6FEA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yeah.\nThat robot pro wrestling that's\nsuper popular overseas, right?"
+  },
+  {
+   "id": "EVENT025:702B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "\"Kamikaze\" is the name of\na masked wrestler who fought\nin that \"Gunclap\" league..."
+  },
+  {
+   "id": "EVENT025:7075",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And that wrestler looks so much\nlike Dumpson, it's hilarious!",
+   "note": "Kamikaze the wrestler: no pronoun (gender not settled); 'that wrestler'."
+  },
+  {
+   "id": "EVENT025:70B2",
+   "indent": [
+    true
+   ],
+   "en": "Like Dumpson...?!"
+  },
+  {
+   "id": "EVENT025:70D9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Maybe\nit's Dumpson's brother or something...!"
+  },
+  {
+   "id": "EVENT025:7114",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Boss!\nIt is true that I am known\nas the \"Wrestler Detective,\" but...",
+   "note": "Dumpson answers Shunpei's joke but addresses 'Boss' (Yuta), as in the Japanese."
+  },
+  {
+   "id": "EVENT025:7153",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I have never seen nor heard\nanything about my having a brother!"
+  },
+  {
+   "id": "EVENT025:7196",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Aw, come on, Dumpson...!\nWe know that, silly!"
+  },
+  {
+   "id": "EVENT025:71D5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......But it wouldn't be so strange\nif Chief Saejima, of all people,\nsecretly built a \"Kamikaze\"..."
+  },
+  {
+   "id": "EVENT025:7229",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Come to think of it...\nthe name \"Kamikaze\" sounds just like\nsomething \"that\" Chief would pick..."
+  },
+  {
+   "id": "EVENT025:72D6",
+   "indent": [
+    true
+   ],
+   "en": "......No way...{F6}right?"
+  },
+  {
+   "id": "EVENT025:7380",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Maintenance Division here.\nCR recovery complete; we're on our way back.\nAt this pace, we'll be back ahead of schedule."
+  },
+  {
+   "id": "EVENT025:73E3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Right!\nGet back here as fast as you can!\nI wanna get this job over with already!"
+  },
+  {
+   "id": "EVENT025:7428",
+   "indent": [
+    true
+   ],
+   "en": "...Roger!"
+  },
+  {
+   "id": "EVENT025:7449",
+   "indent": [
+    true
+   ],
+   "en": "...Jeez, what a pain that guy is!"
+  },
+  {
+   "id": "EVENT025:74EB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey~! Sorry, sorry.\nLooks like yours truly's Mic\ngave you all quite a bit of trouble, eh?"
+  },
+  {
+   "id": "EVENT025:7532",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This isn't about trouble or bother!\nWhy was the CR that was supposed to be\nshipped to Japan found in a place like that?!"
+  },
+  {
+   "id": "EVENT025:758A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...This time, we only got off lightly\nbecause Manami was lucky enough\nto find it..."
+  },
+  {
+   "id": "EVENT025:75CC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I didn't hand over the GS-Ride, big bro,\njust so you could indulge your hobbies!"
+  },
+  {
+   "id": "EVENT025:7628",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I know that...!\nI don't need you to tell me!"
+  },
+  {
+   "id": "EVENT025:765D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Why, when the call came from Manami,\nyours truly was so shocked his heart\nnearly leapt right out of his chest..."
+  },
+  {
+   "id": "EVENT025:76B1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...But I'm so glad the CR\nwas found safe and sound."
+  },
+  {
+   "id": "EVENT025:76EB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well then, yours truly will be\nheading off to the maintenance room!"
+  },
+  {
+   "id": "EVENT025:7725",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Swan, sorry to ask,\nbut could you give my big brother a hand..."
+  },
+  {
+   "id": "EVENT025:7762",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ah, no need! No need!\nYours truly can handle Mic's repairs alone!"
+  },
+  {
+   "id": "EVENT025:77FA",
+   "indent": [
+    true
+   ],
+   "en": "Good grief...{F6} honestly."
+  },
+  {
+   "id": "EVENT025:7839",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hello! Everybody!\nNice to meetcha!"
+  },
+  {
+   "id": "EVENT025:7864",
+   "indent": [
+    true
+   ],
+   "en": "Who are you...?"
+  },
+  {
+   "id": "EVENT025:7878",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey!\nWhat's your name?"
+  },
+  {
+   "id": "EVENT025:789D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "OH! I didn't introduce myself yet, huh!\nCall me Mic!\nPlease call me Mic!",
+   "note": "Line 3 repeats line 2 in katakana English (Please call me Mic); kept as a repeat."
+  },
+  {
+   "id": "EVENT025:78E4",
+   "indent": [
+    true
+   ],
+   "en": "Mic...?"
+  },
+  {
+   "id": "EVENT025:78F9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeees~!\nMy name is\nMic Sounders the 13th!",
+   "note": "[unified with EVENT025:4AB3]"
+  },
+  {
+   "id": "EVENT025:792D",
+   "indent": [
+    true
+   ],
+   "en": "That's a funny name."
+  },
+  {
+   "id": "EVENT025:7946",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If he's \"the 13th,\" then there must be\nothers like him, from the 1st to the 12th..."
+  },
+  {
+   "id": "EVENT025:7980",
+   "indent": [
+    true
+   ],
+   "en": "Beats me~!"
+  },
+  {
+   "id": "EVENT025:7998",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Like, I know Sharanla's Usarin MkII,\nbut I've never seen or heard of\nan Usarin MkI!",
+   "note": "Dai's point: he knows the MkII but never heard of a MkI (so 'the 13th' need not imply 12 predecessors). Restored 'Usarin' before MkI for clarity."
+  },
+  {
+   "id": "EVENT025:79E1",
+   "indent": [
+    true
+   ],
+   "en": "...Good point."
+  },
+  {
+   "id": "EVENT025:79F7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Listen up, Mic!\nThe name's Takuya!"
+  },
+  {
+   "id": "EVENT025:7A1E",
+   "indent": [
+    true
+   ],
+   "en": "And my name's Kazuki!"
+  },
+  {
+   "id": "EVENT025:7A38",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm Dai!\nNice to meet you...!"
+  },
+  {
+   "id": "EVENT025:7A5E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "OK...!\nTakuya! Kazuki! Dai!\nYou guys are my friends, ya know!"
+  },
+  {
+   "id": "EVENT025:7A98",
+   "indent": [
+    true
+   ],
+   "en": "Frieeend...?"
+  },
+  {
+   "id": "EVENT025:7AAF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ye~s!\nWith lotsa friends,\nMic is very very~ happy, ya know!"
+  },
+  {
+   "id": "EVENT025:7AEB",
+   "indent": [
+    true
+   ],
+   "en": "How do I put it... he's an odd one."
+  },
+  {
+   "id": "EVENT025:7B0C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah.\n...But when someone's this happy,\nit makes us feel happy too."
+  },
+  {
+   "id": "EVENT025:7B46",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That's because\nwe're Mic's friends, right?"
+  },
+  {
+   "id": "EVENT025:7B72",
+   "indent": [
+    true
+   ],
+   "en": "Oh, I get it!"
+  },
+  {
+   "id": "EVENT025:7B87",
+   "indent": [
+    true
+   ],
+   "en": "Hey, hey......"
+  },
+  {
+   "id": "EVENT025:7BA3",
+   "indent": [
+    true
+   ],
+   "en": "So what's a \"friend\"...?",
+   "note": "Gag: Takuya doesn't know the English word 'friend'."
+  },
+  {
+   "id": "EVENT025:7BE2",
+   "speaker": "？？？",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Dr. Liger,\nwhat about that protection......"
+  },
+  {
+   "id": "EVENT025:7C14",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Going by the data, it looks like it held.\nWhew...\nThat really gave me a scare."
+  },
+  {
+   "id": "EVENT025:7C5B",
+   "speaker": "？？？",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What should we do with this data?\nIt would be safer to erase it, but..."
+  },
+  {
+   "id": "EVENT025:7C97",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Let's leave it as it is.\nThis is... Mic's memory.",
+   "note": "'Mic's memory' = data of his time with the boys (rows 325-347 seem to be that memory replayed)."
+  },
+  {
+   "id": "EVENT025:7CC9",
+   "speaker": "？？？",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Understood.\nThen I will end the transmission."
+  },
+  {
+   "id": "EVENT025:7CF7",
+   "indent": [
+    true
+   ],
+   "en": "Right, thanks for your trouble."
+  },
+  {
+   "id": "EVENT025:7DA1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Thank you for looking after my husband.\nI am his wife, Maria.",
+   "note": "Maria (Dran's 'wife' in Doza's illusion) greets the boys formally."
+  },
+  {
+   "id": "EVENT025:7DEA",
+   "indent": [
+    true
+   ],
+   "en": "Come now, children, say hello as well."
+  },
+  {
+   "id": "EVENT025:7E29",
+   "indent": [
+    true
+   ],
+   "en": "My name is Dorataro!"
+  },
+  {
+   "id": "EVENT025:7E7A",
+   "indent": [
+    true
+   ],
+   "en": "I'm Dorajiro!"
+  },
+  {
+   "id": "EVENT025:7EC6",
+   "indent": [
+    true
+   ],
+   "en": "And I'm Dorasaburo!"
+  },
+  {
+   "id": "EVENT025:7F07",
+   "indent": [
+    true
+   ],
+   "en": "The world's first Brave with kids, huh."
+  },
+  {
+   "id": "EVENT025:7F32",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...But I've never heard of\na robot having babies."
+  },
+  {
+   "id": "EVENT025:7F6D",
+   "indent": [
+    true
+   ],
+   "en": "Now that ya mention it, me neither."
+  },
+  {
+   "id": "EVENT025:7F9B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A species preservation device...\nWe have a small factory inside our bodies\nthat lets us have offspring."
+  },
+  {
+   "id": "EVENT025:7FF1",
+   "indent": [
+    true
+   ],
+   "en": "Oh, really now?"
+  },
+  {
+   "id": "EVENT025:800F",
+   "indent": [
+    true
+   ],
+   "en": "Ya don't say."
+  },
+  {
+   "id": "EVENT025:8038",
+   "indent": [
+    true
+   ],
+   "en": "Right...{F6} Dran?",
+   "note": "Kazuki needling Dran, who flinches next row."
+  },
+  {
+   "id": "EVENT025:8117",
+   "indent": [
+    true
+   ],
+   "en": "...Urk!"
+  },
+  {
+   "id": "EVENT025:813D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "After we got split up from you guys,\nwe had it real rough, y'know!"
+  },
+  {
+   "id": "EVENT025:8175",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I mean, come on,\nthis place is crawling with monsters."
+  },
+  {
+   "id": "EVENT025:81B1",
+   "indent": [
+    true
+   ],
+   "en": "Though we did...{F6} kinda goof around a bit."
+  },
+  {
+   "id": "EVENT025:81E3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...And meanwhile,\nyou were right here,\nliving a happy family life, huh?"
+  },
+  {
+   "id": "EVENT025:821D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "With a pretty wife\nand cute kids all around you..."
+  },
+  {
+   "id": "EVENT025:825C",
+   "indent": [
+    true
+   ],
+   "en": "Oh my, a pretty wife...{F6} Ufufu~"
+  },
+  {
+   "id": "EVENT025:82A5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Forgive me, master.\nI, Dran, have made the blunder of a lifetime!\nIf it has come to this...!"
+  },
+  {
+   "id": "EVENT025:82FA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Stop! Stoooooop!\nI'm kidding! Just kidding!"
+  },
+  {
+   "id": "EVENT025:8338",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You're a papa now, right?\nIf you're that uptight,\nyour kids are gonna hate you!"
+  },
+  {
+   "id": "EVENT025:838A",
+   "indent": [
+    true
+   ],
+   "en": "P-Papa~?!"
+  },
+  {
+   "id": "EVENT025:83AE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's it...!\nFrom today on, Dran is \"Papa Dran\"!"
+  },
+  {
+   "id": "EVENT025:83E3",
+   "indent": [
+    true
+   ],
+   "en": "Papa Dran!"
+  },
+  {
+   "id": "EVENT025:8405",
+   "indent": [
+    true
+   ],
+   "en": "Papa Dran!"
+  },
+  {
+   "id": "EVENT025:8430",
+   "indent": [
+    true
+   ],
+   "en": "......P-Papa."
+  },
+  {
+   "id": "EVENT025:8459",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But hey!\nWhen everyone hears Dran's a Brave with kids,\nthey're gonna be so shocked!"
+  },
+  {
+   "id": "EVENT025:84A3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah...!\nA Brave of Legendra and a father of four!\n...There's nobody else like that!"
+  },
+  {
+   "id": "EVENT025:84F7",
+   "indent": [
+    true
+   ],
+   "en": "Let's hurry and tell them."
+  },
+  {
+   "id": "EVENT025:8532",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Master...\nWh-who exactly do you mean by \"everyone\"...?"
+  },
+  {
+   "id": "EVENT025:856B",
+   "indent": [
+    true
+   ],
+   "en": "Shunpei and the others, who else?!"
+  },
+  {
+   "id": "EVENT025:85AA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "They were fighting just up ahead a while ago.\n...You didn't know?"
+  },
+  {
+   "id": "EVENT025:85EC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Ah, y-yes.\nI was...{F6} repairing the barn, you see..."
+  },
+  {
+   "id": "EVENT025:862A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Listen, Dran!\nThe Earth's all in pieces!\nCreepy monsters are swarming everywhere!"
+  },
+  {
+   "id": "EVENT025:8667",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Fixing the barn's important too, but\nright now we gotta fix the Earth!"
+  },
+  {
+   "id": "EVENT025:86BE",
+   "indent": [
+    true
+   ],
+   "en": "Master..."
+  },
+  {
+   "id": "EVENT025:86F1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Everyone's fighting again.\nJust like before!\nSo we've gotta go too!"
+  },
+  {
+   "id": "EVENT025:874E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "They've gotta be somewhere close by!\nWhat are you gonna do, Dran...!"
+  },
+  {
+   "id": "EVENT025:879A",
+   "indent": [
+    true
+   ],
+   "en": "I......"
+  },
+  {
+   "id": "EVENT025:87DD",
+   "indent": [
+    true
+   ],
+   "en": "Off you go, dear. Take care."
+  },
+  {
+   "id": "EVENT025:8810",
+   "indent": [
+    true
+   ],
+   "en": "Then you and the children will come too...",
+   "note": "Dran assumes his family comes along: 'Then you and the children will come too...'"
+  },
+  {
+   "id": "EVENT025:8838",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...No.\nWe will stay here."
+  },
+  {
+   "id": "EVENT025:8873",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Why...?\nWhy would you stay in this land?\nWe are a family, are we not...{F6} So then!"
+  },
+  {
+   "id": "EVENT025:88C3",
+   "indent": [
+    true
+   ],
+   "en": "Monsters'll come again!"
+  },
+  {
+   "id": "EVENT025:88EE",
+   "indent": [
+    true
+   ],
+   "en": "They'll come again for sure!"
+  },
+  {
+   "id": "EVENT025:8918",
+   "indent": [
+    true
+   ],
+   "en": "We gotta protect it...!"
+  },
+  {
+   "id": "EVENT025:8941",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Don't worry, dear...\nI'll raise these children...{F6} into fine\nBraves, every bit as good as you."
+  },
+  {
+   "id": "EVENT025:89A0",
+   "indent": [
+    true
+   ],
+   "en": "Maria..."
+  },
+  {
+   "id": "EVENT025:89D8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "C'mon, Dran!\nCome fix the Earth together with us!"
+  },
+  {
+   "id": "EVENT025:8A23",
+   "indent": [
+    true
+   ],
+   "en": "......Very well!"
+  },
+  {
+   "id": "EVENT025:8A8F",
+   "indent": [
+    true
+   ],
+   "en": "Aww, but it's kind of a shame, though."
+  },
+  {
+   "id": "EVENT025:8AC1",
+   "indent": [
+    true
+   ],
+   "en": "What... was a shame, if I may ask?"
+  },
+  {
+   "id": "EVENT025:8AF3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I just wish I could've seen Dumpson\nas a kid, even just once... that's all."
+  },
+  {
+   "id": "EVENT025:8B3C",
+   "indent": [
+    true
+   ],
+   "en": "M-me as a child...{F6} you say?!"
+  },
+  {
+   "id": "EVENT025:8B75",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yep!\nThen I'd be the mom,\nand I'd raise you, Dumpson.",
+   "note": "Ayako imagines being Dumpson's mother (reversal of the illusion where she appeared as his mother)."
+  },
+  {
+   "id": "EVENT025:8BAC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Right?\nDon't you think that's a great idea?"
+  },
+  {
+   "id": "EVENT025:8BE2",
+   "indent": [
+    true
+   ],
+   "en": "A-Ayako... as my own mother...?!"
+  },
+  {
+   "id": "EVENT025:8C18",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I wonder what Dumpson would do\nif he turned into a kid...?"
+  },
+  {
+   "id": "EVENT025:8C58",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Like Drill Boy, wouldn't he go\n\"Yay! Wrestling! Wrestliiing!\"\nand run wild all over?"
+  },
+  {
+   "id": "EVENT025:8CA9",
+   "indent": [
+    true
+   ],
+   "en": "B-Boss...!"
+  },
+  {
+   "id": "EVENT025:8CCF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ahaha... I'm kidding.\nUnlike Drill Boy,\nyou're the serious type, Dumpson!"
+  }
+ ]
+}

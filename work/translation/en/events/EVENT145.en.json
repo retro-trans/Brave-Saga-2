@@ -1,0 +1,1308 @@
+{
+ "file": "EVENT145.EVD",
+ "rows": [
+  {
+   "id": "EVENT145:0054",
+   "indent": [
+    true
+   ],
+   "en": "...Hey, Takuya.",
+   "note": "review: proofread: …… = 3 dots, not 6"
+  },
+  {
+   "id": "EVENT145:007B",
+   "indent": [
+    true
+   ],
+   "en": "Yeah......?"
+  },
+  {
+   "id": "EVENT145:009F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I've been thinking lately...\nLong ago, \"Earth\" had a bunch of\ndifferent planets stuck together, right?"
+  },
+  {
+   "id": "EVENT145:00F0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah, though technically it's \"Beltarne.\"\n......What about it?"
+  },
+  {
+   "id": "EVENT145:0135",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\"Melkia,\" \"Deloyer,\" \"Arst\"...\nThat's three planets just from what we know..."
+  },
+  {
+   "id": "EVENT145:017D",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, that's right."
+  },
+  {
+   "id": "EVENT145:01A2",
+   "indent": [
+    true
+   ],
+   "en": "\"Earth\" must've been an amazing planet..."
+  },
+  {
+   "id": "EVENT145:01D5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The amazing one wasn't \"Earth,\"\nit was \"Beltarne,\" wasn't it...?"
+  },
+  {
+   "id": "EVENT145:0213",
+   "indent": [
+    true
+   ],
+   "en": "Oh, right...!"
+  },
+  {
+   "id": "EVENT145:0237",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Aww, man! If it was gonna happen anyway,\nI wish \"Legendra\" had gone and\nstuck itself onto \"Earth\" too..."
+  },
+  {
+   "id": "EVENT145:0288",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh, come on!\nTakuya, you're always cracking jokes...!\nThere's no way that could happen!"
+  },
+  {
+   "id": "EVENT145:02D6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Huh? You think so too?\nYeah, I guess it's impossible after all..."
+  },
+  {
+   "id": "EVENT145:0312",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......No!\nI can't say it's 100 percent impossible.\nIt's entirely conceivable."
+  },
+  {
+   "id": "EVENT145:0363",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whaaat?!\nNo way, you can't mean that...!"
+  },
+  {
+   "id": "EVENT145:0392",
+   "indent": [
+    true
+   ],
+   "en": "Kazuki's jokes are never funny, y'know."
+  },
+  {
+   "id": "EVENT145:03C5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A joke...?\nWhat are you talking about?\nBelieve it or not, I'm serious."
+  },
+  {
+   "id": "EVENT145:040A",
+   "indent": [
+    true
+   ],
+   "en": "Kazuki...?"
+  },
+  {
+   "id": "EVENT145:042E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Here on \"Beltarne,\" where we are now,\nthree planets that should've been in\nother dimensions exist together."
+  },
+  {
+   "id": "EVENT145:047F",
+   "indent": [
+    true
+   ],
+   "en": "That much is certain, right?"
+  },
+  {
+   "id": "EVENT145:04AC",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT145:04D0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Chirico, Crinn,\nand Jordy too, showed up here because\ntheir planets fused with \"Earth.\""
+  },
+  {
+   "id": "EVENT145:0529",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...But were these three planets really\nthe only ones that fused with Earth...?",
+   "note": "review: proofread: …… = 3 dots, not 6"
+  },
+  {
+   "id": "EVENT145:056F",
+   "indent": [
+    true
+   ],
+   "en": "Huh...?",
+   "note": "review: proofread: …… = 3 dots, not 6"
+  },
+  {
+   "id": "EVENT145:0591",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Just how many planets fused\nwith our \"Earth\"...?\nNobody actually knows that, right?"
+  },
+  {
+   "id": "EVENT145:05EC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I get it!\nOther planets might've fused too,\nand we just don't know about 'em!"
+  },
+  {
+   "id": "EVENT145:0642",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Exactly...!\nAnd if, among those unknown planets,\nthere were the golden land \"Legendra\"..."
+  },
+  {
+   "id": "EVENT145:069B",
+   "indent": [
+    true
+   ],
+   "en": "...that wouldn't be weird at all!"
+  },
+  {
+   "id": "EVENT145:06C2",
+   "indent": [
+    true
+   ],
+   "en": "......Right?"
+  },
+  {
+   "id": "EVENT145:06EF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Alll riiight~~~!\nIn that case,\nlet's go find Legendra! Let's roll!"
+  },
+  {
+   "id": "EVENT145:0727",
+   "indent": [
+    true
+   ],
+   "en": "That will not be necessary, boys..."
+  },
+  {
+   "id": "EVENT145:0768",
+   "indent": [
+    true
+   ],
+   "en": "Wh-who's there?!"
+  },
+  {
+   "id": "EVENT145:09B3",
+   "indent": [
+    true
+   ],
+   "en": "I am the King of the golden land, Legendra..."
+  },
+  {
+   "id": "EVENT145:09EA",
+   "indent": [
+    true
+   ],
+   "en": "The King of Legendra...?"
+  },
+  {
+   "id": "EVENT145:0A0B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Just as you imagined,\nthis is the golden land \"Legendra.\"\n...You have done well to reach this place."
+  },
+  {
+   "id": "EVENT145:0A69",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Awesome!\nIt's just like Kazuki said!"
+  },
+  {
+   "id": "EVENT145:0A9F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Aw jeez, come on...!\nIf it was this close by,\nyou should've told us sooner!"
+  },
+  {
+   "id": "EVENT145:0AE3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The experience you gained on this adventure\nwill become the trunk of your hearts and\ngrow fine branches and leaves in the life ahead."
+  },
+  {
+   "id": "EVENT145:0B39",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now, your companions...\nthe \"Braves\"... bring them before me......"
+  },
+  {
+   "id": "EVENT145:0B80",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Right.\nWe've gotta tell Dran and the others\nthat we found Legendra!"
+  },
+  {
+   "id": "EVENT145:0BCA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Okaaay~!\nHere we gooo~~~!"
+  },
+  {
+   "id": "EVENT145:0C10",
+   "indent": [
+    true
+   ],
+   "en": "Takuya! Hold it a sec!"
+  },
+  {
+   "id": "EVENT145:0C41",
+   "indent": [
+    true
+   ],
+   "en": "Huh......?"
+  },
+  {
+   "id": "EVENT145:0C65",
+   "indent": [
+    true
+   ],
+   "en": "What's wrong, Kazuki?"
+  },
+  {
+   "id": "EVENT145:0C9D",
+   "indent": [
+    true
+   ],
+   "en": "Just come here and lend me your ear!"
+  },
+  {
+   "id": "EVENT145:0D0F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So, like......{F6}we do this with this,\nand since that's like that......"
+  },
+  {
+   "id": "EVENT145:0D52",
+   "indent": [
+    true
+   ],
+   "en": "...Ohhh, I seeeee!"
+  },
+  {
+   "id": "EVENT145:0D79",
+   "indent": [
+    true
+   ],
+   "en": "That's our Kazuki!"
+  },
+  {
+   "id": "EVENT145:0DBF",
+   "indent": [
+    true
+   ],
+   "en": "Your Majesty! I've got a question for ya...!"
+  },
+  {
+   "id": "EVENT145:0DEA",
+   "indent": [
+    true
+   ],
+   "en": "What is it...?"
+  },
+  {
+   "id": "EVENT145:0E14",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We risked our lives to get here, y'know.\nDon't we get any treasure or something...?"
+  },
+  {
+   "id": "EVENT145:0E4D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The \"friendship,\" \"effort\" and \"victory\"\nyou gained on this adventure are\ntreasures greater than anything."
+  },
+  {
+   "id": "EVENT145:0EA7",
+   "indent": [
+    true
+   ],
+   "en": "That's the standard line, huh."
+  },
+  {
+   "id": "EVENT145:0ED1",
+   "indent": [
+    true
+   ],
+   "en": "Even Takuya's hammy acting didn't work..."
+  },
+  {
+   "id": "EVENT145:0EFC",
+   "indent": [
+    true
+   ],
+   "en": "Is that the end of your questions...?",
+   "note": "review: proofread: 'Is that all of your questions' had broken agreement"
+  },
+  {
+   "id": "EVENT145:0F42",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Nope.\nThere's one more thing I want to ask."
+  },
+  {
+   "id": "EVENT145:0F77",
+   "indent": [
+    true
+   ],
+   "en": "Me...? What would that be......"
+  },
+  {
+   "id": "EVENT145:0FAA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Dran told us that the word\n\"Goldran\" in the language of Legendra\nmeans \"Golden Brave\"...?"
+  },
+  {
+   "id": "EVENT145:1006",
+   "indent": [
+    true
+   ],
+   "en": "......Y-yes."
+  },
+  {
+   "id": "EVENT145:1031",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Then let me ask you this:\nare you yourself\na \"Putchin-Patchin-Peropero-Pee\"?"
+  },
+  {
+   "id": "EVENT145:1074",
+   "indent": [
+    true
+   ],
+   "en": "Th-that is......"
+  },
+  {
+   "id": "EVENT145:10A0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No matter how I look at you,\nyou just seem like a\n\"Putchin-Patchin-Peropero-Pee\" to me..."
+  },
+  {
+   "id": "EVENT145:1105",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Don't tell me you've\nforgotten your own planet's language...?"
+  },
+  {
+   "id": "EVENT145:1142",
+   "indent": [
+    true
+   ],
+   "en": "O-of course not! How could I?!"
+  },
+  {
+   "id": "EVENT145:1170",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yes.\nJust as you say,\nI am a \"Putchin-Patchin-Peropero-Pee\"!"
+  },
+  {
+   "id": "EVENT145:11BE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So I was right...\nThen we can't let you get away with it."
+  },
+  {
+   "id": "EVENT145:11F9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now, show your true face!\nYou fake King of Legendra!"
+  },
+  {
+   "id": "EVENT145:12F3",
+   "indent": [
+    true
+   ],
+   "en": "Wh-whaddaya on about all of a sudden?"
+  },
+  {
+   "id": "EVENT145:1325",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "\"Putchin-Patchin-Peropero-Pee\"\nin the language of Legendra\nmeans \"a total, barefaced fake.\""
+  },
+  {
+   "id": "EVENT145:1382",
+   "indent": [
+    true
+   ],
+   "en": "You gave yourself away at the worst time!"
+  },
+  {
+   "id": "EVENT145:13A8",
+   "indent": [
+    true
+   ],
+   "en": "Grr......!"
+  },
+  {
+   "id": "EVENT145:13CE",
+   "indent": [
+    true
+   ],
+   "en": "It seems I took you too lightly,\nthinking you were mere children...",
+   "note": "review: proofread: missing verb ('thinking you mere children')"
+  },
+  {
+   "id": "EVENT145:1633",
+   "indent": [
+    true
+   ],
+   "en": "My name is Queen Sodra!"
+  },
+  {
+   "id": "EVENT145:1662",
+   "indent": [
+    true
+   ],
+   "en": "Queen Sodra...?"
+  },
+  {
+   "id": "EVENT145:1681",
+   "indent": [
+    true
+   ],
+   "en": "Your adventure ends here..."
+  },
+  {
+   "id": "EVENT145:16C7",
+   "indent": [
+    true
+   ],
+   "en": "What did you say?!"
+  },
+  {
+   "id": "EVENT145:16E5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "From here on,\nI, Queen Sodra, will take your place\nand set out on the adventure to Legendra!"
+  },
+  {
+   "id": "EVENT145:174F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Taking our place\nand going to Legendra...!"
+  },
+  {
+   "id": "EVENT145:178C",
+   "indent": [
+    true
+   ],
+   "en": "What an outrageous creep!"
+  },
+  {
+   "id": "EVENT145:17B3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "How dare you hurt the pure hearts\nof boys who love adventure!"
+  },
+  {
+   "id": "EVENT145:17EA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "How dare you get in my way!\nBehold the power of me, Queen Sodra,\nthe great Horafukino Nimaijita!"
+  },
+  {
+   "id": "EVENT145:186B",
+   "indent": [
+    true
+   ],
+   "en": "Wh-what is that...!"
+  },
+  {
+   "id": "EVENT145:1888",
+   "indent": [
+    true
+   ],
+   "en": "Sodra Combination! Golsodran!"
+  },
+  {
+   "id": "EVENT145:18B1",
+   "indent": [
+    true
+   ],
+   "en": "No way! That's Sky Goldran's...?!"
+  },
+  {
+   "id": "EVENT145:18D8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's riiight!\nDay after day, I studied by playing the game,\nand I built this Golsodran!"
+  },
+  {
+   "id": "EVENT145:195E",
+   "indent": [
+    true
+   ],
+   "en": "Takuya...!"
+  },
+  {
+   "id": "EVENT145:198A",
+   "indent": [
+    true
+   ],
+   "en": "Dran! Move out...!",
+   "note": "review: proofread: …… = 3 dots, not 6"
+  },
+  {
+   "id": "EVENT145:19A8",
+   "indent": [
+    true
+   ],
+   "en": "Understood...!"
+  },
+  {
+   "id": "EVENT145:1A0E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ngh...!\nTh-this enemy is......!",
+   "note": "review: proofread: ………… = 6 dots, not 10"
+  },
+  {
+   "id": "EVENT145:1A3D",
+   "indent": [
+    true
+   ],
+   "en": "I'll defeat you and become a real Brave!"
+  },
+  {
+   "id": "EVENT145:1A74",
+   "indent": [
+    true
+   ],
+   "en": "I will not let that happen...!"
+  },
+  {
+   "id": "EVENT145:1A98",
+   "indent": [
+    true
+   ],
+   "en": "Come and get meee!"
+  },
+  {
+   "id": "EVENT145:1AE0",
+   "indent": [
+    true
+   ],
+   "en": "Don't you lose, Sky Goldran!"
+  },
+  {
+   "id": "EVENT145:1B06",
+   "indent": [
+    true
+   ],
+   "en": "Show 'em what the real deal's made of...!"
+  },
+  {
+   "id": "EVENT145:1B2B",
+   "indent": [
+    true
+   ],
+   "en": "Fufufu no fu!"
+  },
+  {
+   "id": "EVENT145:1B45",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......It's useless.\nI built this Golsodran\ntwenty-two percent stronger than you!"
+  },
+  {
+   "id": "EVENT145:1B8C",
+   "indent": [
+    true
+   ],
+   "en": "T-twenty-two percent...?"
+  },
+  {
+   "id": "EVENT145:1BB2",
+   "indent": [
+    true
+   ],
+   "en": "Twenty-two percent!"
+  },
+  {
+   "id": "EVENT145:1BE0",
+   "indent": [
+    true
+   ],
+   "en": "Don't you lose, Great Goldran!"
+  },
+  {
+   "id": "EVENT145:1C07",
+   "indent": [
+    true
+   ],
+   "en": "Show 'em what the real deal's made of...!"
+  },
+  {
+   "id": "EVENT145:1C2C",
+   "indent": [
+    true
+   ],
+   "en": "Fufufu no fu!"
+  },
+  {
+   "id": "EVENT145:1C4C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......It's useless.\nI built this Golsodran\ntwenty-two percent stronger than you!"
+  },
+  {
+   "id": "EVENT145:1C93",
+   "indent": [
+    true
+   ],
+   "en": "T-twenty-two percent...?"
+  },
+  {
+   "id": "EVENT145:1CBA",
+   "indent": [
+    true
+   ],
+   "en": "Twenty-two percent!"
+  },
+  {
+   "id": "EVENT145:1CF0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Attacks like that don't hurt me one bit!\nFufufu no fu!"
+  },
+  {
+   "id": "EVENT145:1D29",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Why?\nI was certain I had defeated it...\nSo why is it unharmed......?"
+  },
+  {
+   "id": "EVENT145:1D71",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......It's useless.\nI built this Golsodran\ntwenty-two percent stronger than you!"
+  },
+  {
+   "id": "EVENT145:1DB8",
+   "indent": [
+    true
+   ],
+   "en": "T-twenty-two percent...?"
+  },
+  {
+   "id": "EVENT145:1DDE",
+   "indent": [
+    true
+   ],
+   "en": "Twenty-two percent!"
+  },
+  {
+   "id": "EVENT145:1E00",
+   "indent": [
+    true
+   ],
+   "en": "Don't you lose, Sky Goldran!"
+  },
+  {
+   "id": "EVENT145:1E2C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Attacks like that don't hurt me one bit!\nFufufu no fu!"
+  },
+  {
+   "id": "EVENT145:1E65",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Why?\nI was certain I had defeated it...\nSo why is it unharmed......?"
+  },
+  {
+   "id": "EVENT145:1EAE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......It's useless.\nI built this Golsodran\ntwenty-two percent stronger than you!"
+  },
+  {
+   "id": "EVENT145:1EF5",
+   "indent": [
+    true
+   ],
+   "en": "T-twenty-two percent...?"
+  },
+  {
+   "id": "EVENT145:1F1C",
+   "indent": [
+    true
+   ],
+   "en": "Twenty-two percent!"
+  },
+  {
+   "id": "EVENT145:1F3E",
+   "indent": [
+    true
+   ],
+   "en": "Don't you lose, Great Goldran!"
+  },
+  {
+   "id": "EVENT145:1F68",
+   "indent": [
+    true
+   ],
+   "en": "Show 'em what the real deal's made of...!"
+  },
+  {
+   "id": "EVENT145:2020",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So a twenty-two percent gap\nis too much to overcome after all..."
+  },
+  {
+   "id": "EVENT145:20FD",
+   "indent": [
+    true
+   ],
+   "en": "We've come to help you, Sky Goldran!"
+  },
+  {
+   "id": "EVENT145:213B",
+   "indent": [
+    true
+   ],
+   "en": "I am in your debt...!"
+  },
+  {
+   "id": "EVENT145:2184",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So a twenty-two percent gap\nis too much to overcome after all..."
+  },
+  {
+   "id": "EVENT145:225D",
+   "indent": [
+    true
+   ],
+   "en": "We've come to help you, Great Goldran!"
+  },
+  {
+   "id": "EVENT145:229C",
+   "indent": [
+    true
+   ],
+   "en": "I am in your debt...!"
+  },
+  {
+   "id": "EVENT145:22CE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So you called in your friends!\nThen I'll do the same......!",
+   "note": "review: proofread: ………… = 6 dots, not 10"
+  },
+  {
+   "id": "EVENT145:2326",
+   "indent": [
+    true
+   ],
+   "en": "Giant Sodra Combination! Esokaiser!"
+  },
+  {
+   "id": "EVENT145:2366",
+   "indent": [
+    true
+   ],
+   "en": "Armed Sodra Combination! Soibird!"
+  },
+  {
+   "id": "EVENT145:23A4",
+   "indent": [
+    true
+   ],
+   "en": "Sodra Earth Combination! So-Doon!"
+  },
+  {
+   "id": "EVENT145:23E1",
+   "indent": [
+    true
+   ],
+   "en": "Maiso Gaine! Activate!"
+  },
+  {
+   "id": "EVENT145:2419",
+   "indent": [
+    true
+   ],
+   "en": "Sodra Police Combination! So-Decker!"
+  },
+  {
+   "id": "EVENT145:2458",
+   "indent": [
+    true
+   ],
+   "en": "Sodra Flame Combination! Soiya Dagson!"
+  },
+  {
+   "id": "EVENT145:2499",
+   "indent": [
+    true
+   ],
+   "en": "Sodra Dragon God Combination! Baaso Gaaso!"
+  },
+  {
+   "id": "EVENT145:24DA",
+   "indent": [
+    true
+   ],
+   "en": "Wh-what is this...?!"
+  },
+  {
+   "id": "EVENT145:2512",
+   "indent": [
+    true
+   ],
+   "en": "Robots exactly like us...!"
+  },
+  {
+   "id": "EVENT145:2548",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Though calling them \"exactly like us\"\nseems a little presumptuous..."
+  },
+  {
+   "id": "EVENT145:25C0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's dirty, you haniwa jerk...!\nQuit copying everybody...!"
+  },
+  {
+   "id": "EVENT145:260E",
+   "indent": [
+    true
+   ],
+   "en": "You've got no originality!"
+  },
+  {
+   "id": "EVENT145:272B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Why...?\n...I can't help feeling they're\ntwenty-two percent stronger than us..."
+  },
+  {
+   "id": "EVENT145:2786",
+   "indent": [
+    true
+   ],
+   "en": "Don't tell me those robots are too...?!"
+  },
+  {
+   "id": "EVENT145:27BC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Fufufu no fu! Exactly...!\nDidn't I say I studied by playing the game\nevery day?",
+   "note": "review: proofread: …… = 3 dots, not 6"
+  },
+  {
+   "id": "EVENT145:27FC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "These guys are all\ntwenty-two percent stronger than you!"
+  },
+  {
+   "id": "EVENT145:2865",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't whine!\nA Brave must never lose heart!"
+  },
+  {
+   "id": "EVENT145:28BF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Even if you've been upgraded\nby twenty-two percent...!"
+  },
+  {
+   "id": "EVENT145:2915",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "As long as you're knockoffs,\nyou'll never beat the original new release!"
+  },
+  {
+   "id": "EVENT145:2966",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I see...!\nI get it now, everyone...!",
+   "note": "review: proofread: …… = 3 dots, not 6"
+  },
+  {
+   "id": "EVENT145:29A4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah...!\nI get it too, Shunpei!\nSure, those bootlegs are strong!"
+  },
+  {
+   "id": "EVENT145:29FD",
+   "indent": [
+    true
+   ],
+   "en": "They've had a twenty-two percent upgrade."
+  },
+  {
+   "id": "EVENT145:2A38",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "But if we join our strength,\nyou're no match for us...!"
+  },
+  {
+   "id": "EVENT145:2A8D",
+   "indent": [
+    true
+   ],
+   "en": "We'll make up the other twenty-two percent\nwith courage!"
+  },
+  {
+   "id": "EVENT145:2AC0",
+   "indent": [
+    true
+   ],
+   "en": "Go! Show 'em the power of the real Braves!"
+  },
+  {
+   "id": "EVENT145:2B09",
+   "indent": [
+    true
+   ],
+   "en": "Understood...!"
+  },
+  {
+   "id": "EVENT145:2B43",
+   "indent": [
+    true
+   ],
+   "en": "Understood...!"
+  },
+  {
+   "id": "EVENT145:2BB7",
+   "indent": [
+    true
+   ],
+   "en": "...Forgive me, master!"
+  },
+  {
+   "id": "EVENT145:2BDD",
+   "indent": [
+    true
+   ],
+   "en": "You've gotta be kidding...!"
+  },
+  {
+   "id": "EVENT145:2BFB",
+   "indent": [
+    true
+   ],
+   "en": "The \"real thing\" lost to the \"fake\"!"
+  },
+  {
+   "id": "EVENT145:2C27",
+   "indent": [
+    true
+   ],
+   "en": "......Awww, man."
+  },
+  {
+   "id": "EVENT145:2C47",
+   "indent": [
+    true
+   ],
+   "en": "...Forgive me, master!"
+  },
+  {
+   "id": "EVENT145:2C6E",
+   "indent": [
+    true
+   ],
+   "en": "You've gotta be kidding...!"
+  },
+  {
+   "id": "EVENT145:2C8C",
+   "indent": [
+    true
+   ],
+   "en": "The \"real thing\" lost to the \"fake\"!"
+  },
+  {
+   "id": "EVENT145:2CB8",
+   "indent": [
+    true
+   ],
+   "en": "......Awww, man."
+  },
+  {
+   "id": "EVENT145:2D1B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You truly are the real Braves after all.\nI pray your journey will be a safe one."
+  },
+  {
+   "id": "EVENT145:2D6C",
+   "indent": [
+    true
+   ],
+   "en": "See ya, Queen Sodra...!",
+   "note": "review: proofread: …… = 3 dots, not 6; repeated line, matches 2FBC"
+  },
+  {
+   "id": "EVENT145:2D91",
+   "indent": [
+    true
+   ],
+   "en": "Take care of yourselves, boys...!"
+  },
+  {
+   "id": "EVENT145:2E30",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Grrrrr!\nI should have cleared the game\nbefore I started building them!"
+  },
+  {
+   "id": "EVENT145:2E74",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Remember this, Braves...!\nI still have a robot I've been saving!\nMy trump card, the black Brave......!"
+  },
+  {
+   "id": "EVENT145:2EC8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Oh, right,\nI have to repair Golsodran and the rest.\nThrowing them away would be such a waste..."
+  },
+  {
+   "id": "EVENT145:2F6B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You truly are the real Braves after all.\nI pray your journey will be a safe one."
+  },
+  {
+   "id": "EVENT145:2FBC",
+   "indent": [
+    true
+   ],
+   "en": "See ya, Queen Sodra...!",
+   "note": "review: proofread: …… = 3 dots, not 6; repeated line, matches 2D6C"
+  },
+  {
+   "id": "EVENT145:2FE1",
+   "indent": [
+    true
+   ],
+   "en": "Take care of yourselves, boys...!"
+  },
+  {
+   "id": "EVENT145:3080",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Grrrrr!\nI should have cleared the game\nbefore I started building them!"
+  },
+  {
+   "id": "EVENT145:30C4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...For now, I suppose\nI'll head back to Planet Sodra.\nI must clear the game, for my research..."
+  }
+ ]
+}

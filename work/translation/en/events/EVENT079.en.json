@@ -1,0 +1,30 @@
+{
+ "file": "EVENT079.EVD",
+ "rows": [
+  {
+   "id": "EVENT079:0035",
+   "speaker": "",
+   "indent": [],
+   "en": "You shouldn't be able to get here.",
+   "head": true
+  },
+  {
+   "id": "EVENT079:004F",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "Episode 26 is cleared,\nyet Episode 25 isn't.",
+   "head": true
+  },
+  {
+   "id": "EVENT079:007B",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "Episode 27 is cleared,\nyet Episode 26 isn't.",
+   "head": true
+  }
+ ]
+}

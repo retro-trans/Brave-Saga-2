@@ -1,0 +1,488 @@
+{
+ "file": "EVENT143.EVD",
+ "rows": [
+  {
+   "id": "EVENT143:0049",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Something's really weird on Earth...\nWhere did everybody go...",
+   "note": "review: proofread: '……' (2 chars) = '...' per TRANSLATING.md symbols (was '......')"
+  },
+  {
+   "id": "EVENT143:00AA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Looks like there was some kind of fight here too..\nOh, what am I supposed to do now...",
+   "note": "review: proofread: '……' (2 chars) = '...' per TRANSLATING.md symbols (was '......')"
+  },
+  {
+   "id": "EVENT143:017C",
+   "indent": [
+    true
+   ],
+   "en": "Hyaaaaah~!"
+  },
+  {
+   "id": "EVENT143:01DF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "R-ryaaan!\nWaaaah! Bwaaaaaah!"
+  },
+  {
+   "id": "EVENT143:0255",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "Waaaah! Bwaaaaaah!"
+  },
+  {
+   "id": "EVENT143:0295",
+   "indent": [
+    true
+   ],
+   "en": "Huh? Did you just hear something?"
+  },
+  {
+   "id": "EVENT143:02C1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Indeed, it sounded like someone crying...\nThough if so, it was awfully loud.",
+   "note": "review: proofread: '……' (2 chars) = '...' per TRANSLATING.md symbols (was '......')"
+  },
+  {
+   "id": "EVENT143:0313",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "!\nGunkid!"
+  },
+  {
+   "id": "EVENT143:0459",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "H-hey! Ryan! Where are you going...\n...He just took off.",
+   "note": "review: proofread: '……' (2 chars) = '...' per TRANSLATING.md symbols (was '......'); dropped stray comma after 'going...'"
+  },
+  {
+   "id": "EVENT143:0499",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We can't just stand here either.\nEn, we're going after Ryan!\nRai, contact Manami!"
+  },
+  {
+   "id": "EVENT143:04E8",
+   "indent": [
+    true
+   ],
+   "en": "Right!"
+  },
+  {
+   "id": "EVENT143:0508",
+   "indent": [
+    true
+   ],
+   "en": "Y-yes, senpai!"
+  },
+  {
+   "id": "EVENT143:05BD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I can't find anybody,\nand I keep getting attacked...",
+   "note": "review: proofread: '……' (2 chars) = '...' per TRANSLATING.md symbols (was '......')"
+  },
+  {
+   "id": "EVENT143:05EC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ryan... Ryan, you big dummyyy!\nWaaaah! Bwaaaaaah!"
+  },
+  {
+   "id": "EVENT143:0680",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "Waaaah! Bwaaaaaah!"
+  },
+  {
+   "id": "EVENT143:06A9",
+   "indent": [
+    true
+   ],
+   "en": "Whoa!"
+  },
+  {
+   "id": "EVENT143:06DF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Damn!\nWhat the heck is going on?!"
+  },
+  {
+   "id": "EVENT143:0711",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I don't know.\nIt looks like a shock wave of audible sound...",
+   "note": "review: proofread: '……' (2 chars) = '...' per TRANSLATING.md symbols (was '......')"
+  },
+  {
+   "id": "EVENT143:0750",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What?!\nDon't tell me it's a new weapon of Bardot's army!"
+  },
+  {
+   "id": "EVENT143:0786",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Wait a moment.\nThat sound was someone crying!\nBut I feel like I've heard it before...",
+   "note": "review: proofread: '……' (2 chars) = '...' per TRANSLATING.md symbols (was '......')"
+  },
+  {
+   "id": "EVENT143:07E9",
+   "indent": [
+    true
+   ],
+   "en": "...I know who that is."
+  },
+  {
+   "id": "EVENT143:083A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This is serious! Ryan said\n\"That voice is Gunkid's,\" and went\nchargin' off all by himself, I tell ya!",
+   "note": "Geki's old-man speech: light folksy touches ('chargin'', 'I tell ya')."
+  },
+  {
+   "id": "EVENT143:08A2",
+   "indent": [
+    true
+   ],
+   "en": "Whaaat?!"
+  },
+  {
+   "id": "EVENT143:08C3",
+   "indent": [
+    true
+   ],
+   "en": "So that's why it sounded familiar!"
+  },
+  {
+   "id": "EVENT143:08FB",
+   "indent": [
+    true
+   ],
+   "en": "We're going after him."
+  },
+  {
+   "id": "EVENT143:0A69",
+   "indent": [
+    true
+   ],
+   "en": "Manami, get everyone ready to sortie!"
+  },
+  {
+   "id": "EVENT143:0AD4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "R-ryaaan!\nWaaaah! Bwaaaaaah!"
+  },
+  {
+   "id": "EVENT143:0B8C",
+   "indent": [
+    true
+   ],
+   "en": "Eek! They're back!"
+  },
+  {
+   "id": "EVENT143:0BA9",
+   "indent": [
+    true
+   ],
+   "en": "Hold it!",
+   "note": "Rows 0BA9-0C27 and 0D81-0E2A look like two branches of Ryan's arrival; repeated lines (Hold it! / Ryan! You're alive!) rendered identically."
+  },
+  {
+   "id": "EVENT143:0BF9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ryan!\nYou're alive!"
+  },
+  {
+   "id": "EVENT143:0C27",
+   "indent": [
+    true
+   ],
+   "en": "As if I'd die and leave you behind!"
+  },
+  {
+   "id": "EVENT143:0C7E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I wondered who it could be,\nbut isn't this Mister Ryan's\ncompanion?"
+  },
+  {
+   "id": "EVENT143:0CC5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That voice...{F6}It's you!\nWh-what did you do to Ryan?!"
+  },
+  {
+   "id": "EVENT143:0CFB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "His affair no longer means anything to me.\nThe real problem, rather, is that someone\nhere is defiling paradise..."
+  },
+  {
+   "id": "EVENT143:0D5F",
+   "indent": [
+    true
+   ],
+   "en": "D-defiling? You mean me?!"
+  },
+  {
+   "id": "EVENT143:0D81",
+   "indent": [
+    true
+   ],
+   "en": "Hold it!"
+  },
+  {
+   "id": "EVENT143:0DB8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ryan!\nYou're alive!"
+  },
+  {
+   "id": "EVENT143:0DE6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well, well, Mister Ryan.\nYou never learn, do you? Appearing\nbefore me yet again...",
+   "note": "review: proofread: '……' (2 chars) = '...' per TRANSLATING.md symbols (was '......')"
+  },
+  {
+   "id": "EVENT143:0E2A",
+   "indent": [
+    true
+   ],
+   "en": "I won't die until I've defeated you!"
+  },
+  {
+   "id": "EVENT143:0E57",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Well, I suppose this too is Heaven's design.\nAllow me to seal you away once more,\nas a cornerstone of my paradise...",
+   "note": "review: proofread: '……' (2 chars) = '...' per TRANSLATING.md symbols (was '......'); line 2 had an added '...' mid-sentence, now a comma"
+  },
+  {
+   "id": "EVENT143:0F42",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You there, show them well the fate\nthat awaits those who reject our will."
+  },
+  {
+   "id": "EVENT143:0F86",
+   "indent": [
+    true
+   ],
+   "en": "Curse you!"
+  },
+  {
+   "id": "EVENT143:1028",
+   "indent": [
+    true
+   ],
+   "en": "R-ryaaan~!"
+  },
+  {
+   "id": "EVENT143:1047",
+   "indent": [
+    true
+   ],
+   "en": "Gunkid!"
+  },
+  {
+   "id": "EVENT143:1067",
+   "indent": [
+    true
+   ],
+   "en": "C-curse you...",
+   "note": "review: proofread: '……' (2 chars) = '...' per TRANSLATING.md symbols (was '......')"
+  },
+  {
+   "id": "EVENT143:1085",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "N-no way...!\nDon't die, Ryaaan!"
+  },
+  {
+   "id": "EVENT143:1155",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's so mean, Ryan!\nGoing back to Earth without me!"
+  },
+  {
+   "id": "EVENT143:1198",
+   "indent": [
+    true
+   ],
+   "en": "S-sorry...",
+   "note": "review: proofread: '……' (2 chars) = '...' per TRANSLATING.md symbols (was '......')"
+  },
+  {
+   "id": "EVENT143:11BE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Now, hold on, Gunkid.\nRyan was being held by Bardot's army\nhere on Earth, after all..."
+  },
+  {
+   "id": "EVENT143:1216",
+   "indent": [
+    true
+   ],
+   "en": "But stiiill...",
+   "note": "review: proofread: '……' (2 chars) = '...' per TRANSLATING.md symbols (was '......')"
+  },
+  {
+   "id": "EVENT143:1246",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No, I was careless.\nI'm sorry, Gunkid..."
+  },
+  {
+   "id": "EVENT143:1281",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Even the mighty Ryan's lost\nall his dignity this time, eh?"
+  },
+  {
+   "id": "EVENT143:12BC",
+   "indent": [
+    true
+   ],
+   "en": "Nobody can win against a crying kid\nor Gunkid, huh?"
+  },
+  {
+   "id": "EVENT143:12EF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But I've thought this for a while now:\nit's kind of heartwarming.\nThey're just like a parent and child...",
+   "note": "review: proofread: '……' (2 chars) = '...' per TRANSLATING.md symbols (was '......'); comma splice fixed with a colon"
+  },
+  {
+   "id": "EVENT143:133F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You said it.\nRyan seems quite keen on Gunkid's upbringing, too."
+  },
+  {
+   "id": "EVENT143:137F",
+   "indent": [
+    true
+   ],
+   "en": "No. \"Doting parent\" is more like it."
+  },
+  {
+   "id": "EVENT143:13B3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I get it!\nSo he's a Brave with a kid, just like Dran!\nPapa Dran, and now Papa Ryan!"
+  },
+  {
+   "id": "EVENT143:1408",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey! En!\nI'm not that old yet!"
+  },
+  {
+   "id": "EVENT143:1447",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ryan!\nYou don't want me as your kid?\nAnd I was sooo worried about you...",
+   "note": "review: proofread: '……' (2 chars) = '...' per TRANSLATING.md symbols (was '......')"
+  },
+  {
+   "id": "EVENT143:149A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "N-no, that's not it, see,\nI mean, uh...",
+   "note": "review: proofread: '……' (2 chars) = '...' per TRANSLATING.md symbols (was '......')"
+  }
+ ]
+}

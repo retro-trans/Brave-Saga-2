@@ -1,0 +1,169 @@
+{
+ "file": "EVENT000.EVD",
+ "rows": [
+  {
+   "id": "EVENT000:001A",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Please select a base.\nNext\nDragon Valley",
+   "head": true
+  },
+  {
+   "id": "EVENT000:003E",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Please select a base.\nNext\nYYYY Land",
+   "head": true
+  },
+  {
+   "id": "EVENT000:0064",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Please select a base.\nNext\nIron Castle",
+   "head": true
+  },
+  {
+   "id": "EVENT000:0088",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Please select a base.\nNext\nKiddie Land",
+   "head": true
+  },
+  {
+   "id": "EVENT000:00AE",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Please select a base.\nNext\nMaria's House",
+   "head": true
+  },
+  {
+   "id": "EVENT000:00D3",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Please select a base.\nNext\nBeach",
+   "head": true
+  },
+  {
+   "id": "EVENT000:00F6",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Please select a base.\nNext\nSea City",
+   "head": true
+  },
+  {
+   "id": "EVENT000:011D",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Please select a base.\nNext\nButcho's Castle",
+   "head": true
+  },
+  {
+   "id": "EVENT000:0143",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Please select a base.\nNext\nEarth Defense Force",
+   "head": true
+  },
+  {
+   "id": "EVENT000:016F",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Please select a base.\nNext\nSky Garden",
+   "head": true
+  },
+  {
+   "id": "EVENT000:0196",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Please select a base.\nBack to Start\nChurch",
+   "head": true
+  },
+  {
+   "id": "EVENT000:01E6",
+   "speaker": "",
+   "indent": [],
+   "en": "Handshake!",
+   "head": true
+  },
+  {
+   "id": "EVENT000:01F3",
+   "speaker": "",
+   "indent": [],
+   "en": "Before.",
+   "head": true
+  },
+  {
+   "id": "EVENT000:020A",
+   "speaker": "",
+   "indent": [],
+   "en": "After",
+   "head": true
+  },
+  {
+   "id": "EVENT000:0213",
+   "speaker": "",
+   "indent": [],
+   "en": "See? Got fat, right?",
+   "head": true,
+   "note": "Developer test text about a sprite made fat; 'He' assumes the sample character; could be 'it'. Low stakes (debug text). | review: accuracy: 'He' assumed a gender for an unidentified sample sprite; kept the source's omitted subject (debug text, nothing settles who)."
+  },
+  {
+   "id": "EVENT000:0220",
+   "speaker": "",
+   "indent": [],
+   "en": "By the way, this is the normal right-facing character.",
+   "head": true
+  },
+  {
+   "id": "EVENT000:0241",
+   "speaker": "",
+   "indent": [],
+   "en": "Fatty~.",
+   "head": true
+  },
+  {
+   "id": "EVENT000:02A0",
+   "speaker": "",
+   "indent": [
+    false,
+    false,
+    false
+   ],
+   "en": "This is a sample screen.\nThis is a sample screen.\nThis is a sample screen.\nThis is a sample screen.",
+   "head": true
+  }
+ ]
+}

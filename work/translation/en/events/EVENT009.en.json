@@ -1,0 +1,1044 @@
+{
+ "file": "EVENT009.EVD",
+ "rows": [
+  {
+   "id": "EVENT009:009F",
+   "indent": [
+    true
+   ],
+   "en": "An ambush?!"
+  },
+  {
+   "id": "EVENT009:00C0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No... it doesn't feel like they were waiting.\nMore like a scouting party..."
+  },
+  {
+   "id": "EVENT009:00FF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Which means their hideout must be close!\nLet's go!"
+  },
+  {
+   "id": "EVENT009:01C8",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!"
+  },
+  {
+   "id": "EVENT009:0238",
+   "indent": [
+    true
+   ],
+   "en": "What's that sound?!"
+  },
+  {
+   "id": "EVENT009:0261",
+   "indent": [
+    true
+   ],
+   "en": "Analyzing signal... This is a homing signal."
+  },
+  {
+   "id": "EVENT009:0292",
+   "indent": [
+    true
+   ],
+   "en": "A homing signal?!"
+  },
+  {
+   "id": "EVENT009:02AF",
+   "indent": [
+    true
+   ],
+   "en": "It's an enemy trap!"
+  },
+  {
+   "id": "EVENT009:02C8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Those monsters you just beat were a kind of\nalarm system that sends out a homing signal\nwhen they're destroyed!"
+  },
+  {
+   "id": "EVENT009:031E",
+   "indent": [
+    true
+   ],
+   "en": "Reinforcements will be here any..."
+  },
+  {
+   "id": "EVENT009:03EF",
+   "indent": [
+    true
+   ],
+   "en": "...Here they come!"
+  },
+  {
+   "id": "EVENT009:042E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Beginning voiceprint verification.\nPlease clearly state your name, age,\naffiliation and ID number."
+  },
+  {
+   "id": "EVENT009:048A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Mamoru Amami, 9 years old.\nAffiliation and number... I don't have any."
+  },
+  {
+   "id": "EVENT009:04BC",
+   "indent": [
+    true
+   ],
+   "en": "Verified."
+  },
+  {
+   "id": "EVENT009:04DB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This unit will now proceed directly to the\nSpace Development Corp. Tower, Minus Level,\nGGG Bay Tower Base, Main Order Room.",
+   "note": "Space Development Corporation abbreviated to 'Corp.' to fit width."
+  },
+  {
+   "id": "EVENT009:053E",
+   "indent": [
+    true
+   ],
+   "en": "Whoa-ho!"
+  },
+  {
+   "id": "EVENT009:0680",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Welcome to GGG!\nSpecial Member Mamoru Amami."
+  },
+  {
+   "id": "EVENT009:06C8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Y-yes...!\nUm... It's nice to meet you!"
+  },
+  {
+   "id": "EVENT009:072E",
+   "indent": [
+    true
+   ],
+   "en": "Lively and polite at the same time. Splendid!"
+  },
+  {
+   "id": "EVENT009:0753",
+   "indent": [
+    true
+   ],
+   "en": "I wish Hyuuma would follow your example."
+  },
+  {
+   "id": "EVENT009:0782",
+   "indent": [
+    true
+   ],
+   "en": "Hmph!"
+  },
+  {
+   "id": "EVENT009:07BF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What's the matter, Mamoru?\nThis isn't your first time here, is it?"
+  },
+  {
+   "id": "EVENT009:0808",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...No.\nBut... the last time I came,\nI was so nervous I don't remember it well."
+  },
+  {
+   "id": "EVENT009:0845",
+   "indent": [
+    true
+   ],
+   "en": "So it all feels kinda new to me......"
+  },
+  {
+   "id": "EVENT009:086D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This Main Order Room is located\nbeneath the Space Development Corporation,\n80 meters below the surface of the water."
+  },
+  {
+   "id": "EVENT009:08B8",
+   "indent": [
+    true
+   ],
+   "en": "It's a quiet world that only\nthe faintest light reaches."
+  },
+  {
+   "id": "EVENT009:08EA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Commander, Mamoru,\nplease step into the lift circle."
+  },
+  {
+   "id": "EVENT009:0928",
+   "indent": [
+    true
+   ],
+   "en": "Very well!"
+  },
+  {
+   "id": "EVENT009:093B",
+   "indent": [
+    true
+   ],
+   "en": "Come along, Mamoru."
+  },
+  {
+   "id": "EVENT009:096F",
+   "indent": [
+    true
+   ],
+   "en": "Oh, o-okay...!"
+  },
+  {
+   "id": "EVENT009:09B2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "OK!\nLift down!"
+  },
+  {
+   "id": "EVENT009:09D9",
+   "indent": [
+    true
+   ],
+   "en": "GO-O-o-O!"
+  },
+  {
+   "id": "EVENT009:0A33",
+   "indent": [
+    true
+   ],
+   "en": "Whoaaaaa?!"
+  },
+  {
+   "id": "EVENT009:0A9D",
+   "indent": [
+    true
+   ],
+   "en": "Ah!"
+  },
+  {
+   "id": "EVENT009:0AB2",
+   "indent": [
+    true
+   ],
+   "en": "Whoa-ho! It's huuuge!"
+  },
+  {
+   "id": "EVENT009:0AD4",
+   "indent": [
+    true
+   ],
+   "en": "Oh, it's HyoRyu and EnRyu!"
+  },
+  {
+   "id": "EVENT009:0AF6",
+   "indent": [
+    true
+   ],
+   "en": "Good day, Master Mamoru."
+  },
+  {
+   "id": "EVENT009:0B1A",
+   "indent": [
+    true
+   ],
+   "en": "Yo, Mamoru!"
+  },
+  {
+   "id": "EVENT009:0B3B",
+   "indent": [
+    true
+   ],
+   "en": "...Y-yo!"
+  },
+  {
+   "id": "EVENT009:0B59",
+   "indent": [
+    true
+   ],
+   "en": "Hey there!"
+  },
+  {
+   "id": "EVENT009:0B73",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Big Bro Guy!"
+  },
+  {
+   "id": "EVENT009:0DFE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This is GGG's command center,\nthe Big Order Room."
+  },
+  {
+   "id": "EVENT009:0E3A",
+   "indent": [
+    true
+   ],
+   "en": "The Big Order Room...!"
+  },
+  {
+   "id": "EVENT009:0E5C",
+   "indent": [
+    true
+   ],
+   "en": "Now, let's begin the strategy meeting!"
+  },
+  {
+   "id": "EVENT009:0E89",
+   "indent": [
+    true
+   ],
+   "en": "First, please take a look at the monitor."
+  },
+  {
+   "id": "EVENT009:0ED9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We made these images from the testimony\nof the people who were used as Zonder hosts."
+  },
+  {
+   "id": "EVENT009:0F22",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "These four are believed to be the\nZonderians who set off the process\nof turning humans into Zonders."
+  },
+  {
+   "id": "EVENT009:0F72",
+   "indent": [
+    true
+   ],
+   "en": "Zonderians?"
+  },
+  {
+   "id": "EVENT009:0F9D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It seems they Zonderize people\nby fusing this Zonder Metal\nwith the human body."
+  },
+  {
+   "id": "EVENT009:1012",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The people Zonderized so far have one thing\nin common. Somewhere in their subconscious,\nthey harbor strong hatred or sorrow."
+  },
+  {
+   "id": "EVENT009:106D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The Zonder Robos' destruction is probably\nalso driven by a behavioral principle\nrooted in these negative emotions."
+  },
+  {
+   "id": "EVENT009:10CC",
+   "indent": [
+    true
+   ],
+   "en": "Hatred and sorrow... negative emotions?"
+  },
+  {
+   "id": "EVENT009:10F4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We've confirmed that Mamoru has\nthe power to save the people who've been\nmade into the cores of Zonder Robos."
+  },
+  {
+   "id": "EVENT009:113E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We don't know how it works, but...\nwe've decided to name this power Purification."
+  },
+  {
+   "id": "EVENT009:1180",
+   "indent": [
+    true
+   ],
+   "en": "Puri... fication...?"
+  },
+  {
+   "id": "EVENT009:119F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "At this stage, the Mobile Unit must silence\nthe Zonder with a direct attack, and then\nMamoru makes contact with the core."
+  },
+  {
+   "id": "EVENT009:11EC",
+   "indent": [
+    true
+   ],
+   "en": "Other than having him perform Purification,\nwe have no way of dealing with them."
+  },
+  {
+   "id": "EVENT009:121F",
+   "indent": [
+    true
+   ],
+   "en": "U-um..."
+  },
+  {
+   "id": "EVENT009:123B",
+   "indent": [
+    true
+   ],
+   "en": "What is it, Mamoru?"
+  },
+  {
+   "id": "EVENT009:125D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I-I... whenever a Zonder shows up,\nI kind of, um......\nI can tell where it is!"
+  },
+  {
+   "id": "EVENT009:129B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So......\nif we catch the Zonder before it turns into\na robot and purify it, then...!"
+  },
+  {
+   "id": "EVENT009:12DE",
+   "indent": [
+    true
+   ],
+   "en": "Mamoru."
+  },
+  {
+   "id": "EVENT009:12F0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You went near a Zonder carelessly before,\nand you ended up in danger, remember?"
+  },
+  {
+   "id": "EVENT009:1427",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But I...\nI can't just stand by and watch\nthe city get wrecked like that...!"
+  },
+  {
+   "id": "EVENT009:14A9",
+   "indent": [
+    true
+   ],
+   "en": "He certainly has a point..."
+  },
+  {
+   "id": "EVENT009:14CD",
+   "indent": [
+    true
+   ],
+   "en": "He's a brave boy."
+  },
+  {
+   "id": "EVENT009:14EE",
+   "indent": [
+    true
+   ],
+   "en": "That's a fine attitude for a GGG member."
+  },
+  {
+   "id": "EVENT009:151B",
+   "indent": [
+    true
+   ],
+   "en": "But Mamoru is still in elementary school."
+  },
+  {
+   "id": "EVENT009:1546",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "There seem to be other grade-schoolers\nfighting alongside Braves, but...\nstill, dragging a kid into a fight...",
+   "note": "Ushiyama alludes to other grade-schoolers fighting with Braves (other series' kid protagonists); gender-neutral."
+  },
+  {
+   "id": "EVENT009:15A4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's right!\nThis is war!"
+  },
+  {
+   "id": "EVENT009:15D0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Well... the Intelligence Division is even\nguarding Mamoru from the shadows,\nafter all..."
+  },
+  {
+   "id": "EVENT009:161C",
+   "indent": [
+    true
+   ],
+   "en": "Huh? Guarding...?"
+  },
+  {
+   "id": "EVENT009:163C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right.\nIf anything happened to you,\nwhat would become of the Zonderized people?"
+  },
+  {
+   "id": "EVENT009:167F",
+   "indent": [
+    true
+   ],
+   "en": "Ah...!"
+  },
+  {
+   "id": "EVENT009:1699",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You're the only one who can purify Zonders\nand save the people made into their cores."
+  },
+  {
+   "id": "EVENT009:16CD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We can't put you in danger.\n...Please understand."
+  },
+  {
+   "id": "EVENT009:16FE",
+   "indent": [
+    true
+   ],
+   "en": "Okay......"
+  },
+  {
+   "id": "EVENT009:1728",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Cheer up, Mamoru!\nYour courage sent a thrill through my AI!"
+  },
+  {
+   "id": "EVENT009:175C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Captain, we can't get anything done\nif we're afraid of danger! Why don't we\ngive Mamoru's proposal a try?"
+  },
+  {
+   "id": "EVENT009:17C5",
+   "indent": [
+    true
+   ],
+   "en": "No... you're wrong there, EnRyu."
+  },
+  {
+   "id": "EVENT009:17FC",
+   "indent": [
+    true
+   ],
+   "en": "What's wrong about it, HyoRyu?!"
+  },
+  {
+   "id": "EVENT009:182D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "By my calculations,\nMaster Mamoru's proposal is certain\nto carry a great deal of risk."
+  },
+  {
+   "id": "EVENT009:1884",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "How can you protect the peace if you fear risk?!\nWe can make up for the odds with sheer guts!"
+  },
+  {
+   "id": "EVENT009:18D6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What an illogical notion, coming from a robot.\nIs your AI defective?"
+  },
+  {
+   "id": "EVENT009:1927",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Our AIs are identical! No way I'm the only dud!\nIf simple math is all you can do, HyoRyu,\nyou're the one who needs a software rewrite!",
+   "note": "EnRyu: 'identical AI' = the twins share the same AI model; Mikoto's row 1A8D picks this up."
+  },
+  {
+   "id": "EVENT009:199C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "How rude!\nIt seems all that extra equipment of yours\nhas you on the verge of thermal runaway."
+  },
+  {
+   "id": "EVENT009:19F9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Look who's talking!\nI bet that Freeze System of yours\nwent and froze your AI solid!"
+  },
+  {
+   "id": "EVENT009:1A39",
+   "indent": [
+    true
+   ],
+   "en": "Robots, and they're squabbling like that..."
+  },
+  {
+   "id": "EVENT009:1A63",
+   "indent": [
+    true
+   ],
+   "en": "Those are some pretty human AIs..."
+  },
+  {
+   "id": "EVENT009:1A8D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...But,\nthe same AI driving the same software,\nand still their opinions clash this much..."
+  },
+  {
+   "id": "EVENT009:1ADD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Big Bro Guy,\nwhat do I do...? This is all my fault..."
+  },
+  {
+   "id": "EVENT009:1B0D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Don't worry about it.\nThese two have been together since they were born.\nThey fight because they're so close."
+  },
+  {
+   "id": "EVENT009:1B61",
+   "indent": [
+    true
+   ],
+   "en": "Is it a Zonder?!",
+   "note": "Something (alarm/quake) happens off-text between 1B0D and 1B61; Guy asks if it's a Zonder."
+  },
+  {
+   "id": "EVENT009:1B7E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No, it's not! I don't sense anything right now!\nBut...!"
+  },
+  {
+   "id": "EVENT009:1BAF",
+   "indent": [
+    true
+   ],
+   "en": "Lift up! Hurry!"
+  },
+  {
+   "id": "EVENT009:1BD2",
+   "indent": [
+    true
+   ],
+   "en": "Roger!"
+  },
+  {
+   "id": "EVENT009:1BEE",
+   "indent": [
+    true
+   ],
+   "en": "Lift up!"
+  },
+  {
+   "id": "EVENT009:1C0C",
+   "indent": [
+    true
+   ],
+   "en": "GO-O-o-O!"
+  },
+  {
+   "id": "EVENT009:1C91",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Argh, come on!\nThese guys are so annoying!"
+  },
+  {
+   "id": "EVENT009:1CD9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Damn it...!\nThere's no end to them!"
+  },
+  {
+   "id": "EVENT009:1D88",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A large-scale battle is underway\nnear the Onioshidashi mountains!"
+  },
+  {
+   "id": "EVENT009:1DD4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Judging from the Satellite View footage,\nthe enemy doesn't appear to be Zonder.\nMost likely..."
+  },
+  {
+   "id": "EVENT009:1E23",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's those monsters Manami told us about.\nBardot's, or whatever the name was."
+  },
+  {
+   "id": "EVENT009:1E55",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Zonder or not,\nthat doesn't matter...!"
+  },
+  {
+   "id": "EVENT009:1E8A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We...!\nWe're just going to protect our city!"
+  },
+  {
+   "id": "EVENT009:1EC2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Alright!\nMove out, Guy!\nAnd... ChoRyuJin!"
+  },
+  {
+   "id": "EVENT009:1EF9",
+   "indent": [
+    true
+   ],
+   "en": "GGG Mobile Unit, launch!"
+  },
+  {
+   "id": "EVENT009:1FDA",
+   "indent": [
+    true
+   ],
+   "en": "You two... You can combine?!"
+  },
+  {
+   "id": "EVENT009:208B",
+   "indent": [
+    true
+   ],
+   "en": "A new Brave is born...!"
+  },
+  {
+   "id": "EVENT009:212D",
+   "indent": [
+    true
+   ],
+   "en": "Backup?! Lucky~!"
+  },
+  {
+   "id": "EVENT009:2155",
+   "indent": [
+    true
+   ],
+   "en": "We'd be fine without these guys..."
+  },
+  {
+   "id": "EVENT009:2176",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What are you talking about?!\nRight now we need all the help we can get,\neven a pussycat's!"
+  },
+  {
+   "id": "EVENT009:21B7",
+   "indent": [
+    true
+   ],
+   "en": "P-pussycat...?!"
+  },
+  {
+   "id": "EVENT009:21D2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Ah, ha ha... Sorry.\nYou're a lion, aren't you..."
+  },
+  {
+   "id": "EVENT009:220A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Pussycat or lion, I don't care!\n...Let's go!"
+  },
+  {
+   "id": "EVENT009:2322",
+   "indent": [
+    true
+   ],
+   "en": "...Huge object approaching. Evasion impossible!"
+  },
+  {
+   "id": "EVENT009:2358",
+   "indent": [
+    true
+   ],
+   "en": "What......?!"
+  },
+  {
+   "id": "EVENT009:23AB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hmph!\nNot too shabby for a test shot...\nbut it's got no punch for 80 percent done."
+  },
+  {
+   "id": "EVENT009:23F4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "More! Crank up the power more!\nThose cities the humans built?\nWe can smash 'em as much as we damn well like!"
+  },
+  {
+   "id": "EVENT009:244B",
+   "indent": [
+    true
+   ],
+   "en": "Hyaaaahahahahahahaha!"
+  },
+  {
+   "id": "EVENT009:24E1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Varion's damage has hit the danger zone!\nAt this rate, shutdown's just a matter of time!"
+  },
+  {
+   "id": "EVENT009:2539",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shizuma!\nAnswer me, Shizuma...!"
+  },
+  {
+   "id": "EVENT009:256B",
+   "indent": [
+    true
+   ],
+   "en": "...Dammit! Varion!"
+  },
+  {
+   "id": "EVENT009:25BC",
+   "indent": [
+    true
+   ],
+   "en": "Are you all right...?!"
+  },
+  {
+   "id": "EVENT009:25E2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah, this ain't nothin'!\nJust get Varion......"
+  },
+  {
+   "id": "EVENT009:2620",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No need to worry!\nI'll fix it, I promise."
+  },
+  {
+   "id": "EVENT009:2661",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That was some insane destructive power.\n...Look at this,\nthe energy meter got totally fried."
+  },
+  {
+   "id": "EVENT009:26D9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Don't tell me...\nThat railway gun is finished?!"
+  },
+  {
+   "id": "EVENT009:2711",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well, we can't dawdle around now.\nLet's hurry...!"
+  },
+  {
+   "id": "EVENT009:274F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hurry with the recovery!\nWe can't let them beat us like this!"
+  },
+  {
+   "id": "EVENT009:2794",
+   "indent": [
+    true
+   ],
+   "en": "Roger!"
+  },
+  {
+   "id": "EVENT009:27DB",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(...That's right,\nI can't afford to stop here.)"
+  },
+  {
+   "id": "EVENT009:2808",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(There are so many things\nI still have to do.\nAnd for that......)"
+  },
+  {
+   "id": "EVENT009:2857",
+   "indent": [
+    false
+   ],
+   "en": "(I need Shizuma, no matter what.)"
+  }
+ ]
+}

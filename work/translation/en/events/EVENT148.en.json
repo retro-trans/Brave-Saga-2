@@ -1,0 +1,1257 @@
+{
+ "file": "EVENT148.EVD",
+ "rows": [
+  {
+   "id": "EVENT148:007F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So, how goes it?\nHow is the dig for the buried treasure coming...?",
+   "note": "review: proofread: ellipsis length matches the Japanese (2 marks = ...)"
+  },
+  {
+   "id": "EVENT148:00CC",
+   "indent": [
+    true
+   ],
+   "en": "Nothing that looks like it yet, my lord..."
+  },
+  {
+   "id": "EVENT148:00FD",
+   "indent": [
+    true
+   ],
+   "en": "......Hmm."
+  },
+  {
+   "id": "EVENT148:0132",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "According to this map,\nwe ought to be reaching the treasure's\nhiding place any time now......"
+  },
+  {
+   "id": "EVENT148:0186",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Lord Shogun Mifune,\nyou don't suppose that treasure map\nis a fake, do you...?",
+   "note": "review: proofread: ellipsis length"
+  },
+  {
+   "id": "EVENT148:01CF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whaaat...!\nThe buried treasure IS here, I tell you!"
+  },
+  {
+   "id": "EVENT148:0209",
+   "indent": [
+    true
+   ],
+   "en": "If you've time to flap your gums, keep wooorking!"
+  },
+  {
+   "id": "EVENT148:0247",
+   "indent": [
+    true
+   ],
+   "en": "F-forgive me...!"
+  },
+  {
+   "id": "EVENT148:0270",
+   "indent": [
+    true
+   ],
+   "en": "......Imbecile!"
+  },
+  {
+   "id": "EVENT148:02C5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Lord Shogun Mifune,\nthere is something I wish to show you..."
+  },
+  {
+   "id": "EVENT148:030C",
+   "indent": [
+    true
+   ],
+   "en": "What is it?"
+  },
+  {
+   "id": "EVENT148:0329",
+   "indent": [
+    true
+   ],
+   "en": "It's further in, my lord."
+  },
+  {
+   "id": "EVENT148:0355",
+   "indent": [
+    true
+   ],
+   "en": "......Very well."
+  },
+  {
+   "id": "EVENT148:0375",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Everyone, we're almost there!\nKeep wooorking~!"
+  },
+  {
+   "id": "EVENT148:0469",
+   "indent": [
+    true
+   ],
+   "en": "Well? Have you found it...?"
+  },
+  {
+   "id": "EVENT148:04B3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Lord Shogun Mifune,\nthe buried treasure is here, without a doubt."
+  },
+  {
+   "id": "EVENT148:04F9",
+   "indent": [
+    true
+   ],
+   "en": "What? Truly...?!"
+  },
+  {
+   "id": "EVENT148:051C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yes, my lord......!\nThis boulder was placed here by human hands."
+  },
+  {
+   "id": "EVENT148:055C",
+   "indent": [
+    true
+   ],
+   "en": "...Which means..."
+  },
+  {
+   "id": "EVENT148:057E",
+   "indent": [
+    true
+   ],
+   "en": "The buried treasure must lie\nbeyond this boulder..."
+  },
+  {
+   "id": "EVENT148:05B5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Nuahhahhahhah!\nSo the map was right after all!"
+  },
+  {
+   "id": "EVENT148:0673",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Fuhahahahahaha...!\nImpudent little pebble!\nI shall blast you away in one go!"
+  },
+  {
+   "id": "EVENT148:06B6",
+   "indent": [
+    true
+   ],
+   "en": "Heeere we gooo~~~!"
+  },
+  {
+   "id": "EVENT148:0709",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Everyone! The buried treasure lies beyond!\nFollow meee~~~!"
+  },
+  {
+   "id": "EVENT148:084D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa...?!\nThere it is! The buried treasure!"
+  },
+  {
+   "id": "EVENT148:09A9",
+   "indent": [
+    true
+   ],
+   "en": "Uwaaahhahhahhah!"
+  },
+  {
+   "id": "EVENT148:09EC",
+   "indent": [
+    true
+   ],
+   "en": "Banzai! Banzai!"
+  },
+  {
+   "id": "EVENT148:0A10",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I won't let anyone have the treasure I finally found!\nWith this, Oedo Land shall rise again!\nFunuhahahahahahaha...!"
+  },
+  {
+   "id": "EVENT148:0B02",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So...?\nWhat exactly is Little Boss planning\nto pull off with this crew?"
+  },
+  {
+   "id": "EVENT148:0B55",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Isn't it obvious!\nWe're gonna arrest Shogun Mifune!"
+  },
+  {
+   "id": "EVENT148:0B9D",
+   "indent": [
+    true
+   ],
+   "en": "Right, everyone?"
+  },
+  {
+   "id": "EVENT148:0BC6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I'm already on board.\nI'll see it through to the end......",
+   "note": "review: editorial: 'I'm already in this boat' was unidiomatic; keeps the boat image that Takuya's ship gag follows"
+  },
+  {
+   "id": "EVENT148:0C06",
+   "indent": [
+    true
+   ],
+   "en": "You bet!"
+  },
+  {
+   "id": "EVENT148:0C2C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "With a fun-sounding operation like this,\nyou'd be a fool not to join in...!"
+  },
+  {
+   "id": "EVENT148:0C74",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Well...!\nJust relax like you're on a sinking ship\nand leave it all to us!"
+  },
+  {
+   "id": "EVENT148:0CBD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "T-Takuya...!\nThe saying goes \"a big, sturdy ship,\"\nnot \"a sinking ship\"!"
+  },
+  {
+   "id": "EVENT148:0D0B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Huh?\nIs that how it goes......?"
+  },
+  {
+   "id": "EVENT148:0D45",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Good grief.\nWhat reliable little squirts we've got..."
+  },
+  {
+   "id": "EVENT148:0D86",
+   "indent": [
+    true
+   ],
+   "en": "This is kinda exciting, isn't it, Mamoru...!"
+  },
+  {
+   "id": "EVENT148:0DB9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Huh?\nOh, yeah......!"
+  },
+  {
+   "id": "EVENT148:0DEF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And you there, little fella...\nlooks like you've got some reason\nof your own for bein' here.",
+   "note": "Shadow-Maru addressing Mamoru (Mamoru answers next row)."
+  },
+  {
+   "id": "EVENT148:0E33",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Actually... the other day at \"Oedo Land,\"\nI heard you all helped my friends out......\nI want to thank you for that!"
+  },
+  {
+   "id": "EVENT148:0E85",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "My powers don't work on enemies\nthat aren't Zonders, but..."
+  },
+  {
+   "id": "EVENT148:0EB7",
+   "indent": [
+    true
+   ],
+   "en": "I will make up for that."
+  },
+  {
+   "id": "EVENT148:10DF",
+   "indent": [
+    true
+   ],
+   "en": "You're... if I remember right..."
+  },
+  {
+   "id": "EVENT148:1101",
+   "indent": [
+    true
+   ],
+   "en": "Volfogg, of the GGG Intelligence Division.",
+   "note": "Matches Volfogg's earlier roll-call form ('Volfogg, of the GGG Intelligence Division.')."
+  },
+  {
+   "id": "EVENT148:113C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I didn't notice you at all.\nHow long have you been there...?"
+  },
+  {
+   "id": "EVENT148:1173",
+   "indent": [
+    true
+   ],
+   "en": "Since the moment you all came in."
+  },
+  {
+   "id": "EVENT148:11AD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So that means\nyou've been with us the whooole time?"
+  },
+  {
+   "id": "EVENT148:11E5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That is correct.\nGuarding Member Mamoru is my mission, after all."
+  },
+  {
+   "id": "EVENT148:1236",
+   "indent": [
+    true
+   ],
+   "en": "Did you know, Shadow-Maru...?"
+  },
+  {
+   "id": "EVENT148:126B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Naturally.\nI've got a \"stealth circuit,\" y'see.\nI noticed riiight from the start."
+  },
+  {
+   "id": "EVENT148:12D8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If you knew, you could've told us!\nShadow-Maru, you... meanie!"
+  },
+  {
+   "id": "EVENT148:1322",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm not the kind of Super AI\nthat goes blabbin' about stuff nobody asked about.",
+   "note": "review: proofread: 'things nobody asked' missing 'about'"
+  },
+  {
+   "id": "EVENT148:136C",
+   "indent": [
+    true
+   ],
+   "en": "Geez......!"
+  },
+  {
+   "id": "EVENT148:13B1",
+   "indent": [
+    true
+   ],
+   "en": "Yes! Yuta here..."
+  },
+  {
+   "id": "EVENT148:13D8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I aaam\nShogun Mifune, who shall lead Japan aright!",
+   "note": "Matches EVENT136:1096 word for word (identical Japanese)."
+  },
+  {
+   "id": "EVENT148:1435",
+   "indent": [
+    true
+   ],
+   "en": "Whaaat...?!"
+  },
+  {
+   "id": "EVENT148:145D",
+   "indent": [
+    true
+   ],
+   "en": "Why is Shogun Mifune calling...?!",
+   "note": "Japanese: 'Why is Shogun Mifune...?!' (he has just cut in on the comm line); 'calling' added for a full verb."
+  },
+  {
+   "id": "EVENT148:1492",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Forcing his way onto\nthe Brave Police comm line...\nHe's got some nerve, I'll say that!"
+  },
+  {
+   "id": "EVENT148:1510",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hah! A little trick like this is\nchild's play with the might of my Shadow Army!\nNwahhahhahhahhahhah...!"
+  },
+  {
+   "id": "EVENT148:15F4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I hereby,\nas of this very day and moment,\ndeclare the independence of \"Oedo Land\" anew!"
+  },
+  {
+   "id": "EVENT148:1647",
+   "indent": [
+    true
+   ],
+   "en": "What did you say...?!"
+  },
+  {
+   "id": "EVENT148:1665",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "From this moment, our nation shall cut off\nall dealings with the outside world\nand seal its borders!"
+  },
+  {
+   "id": "EVENT148:16AA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Furthermore,\nupon the accursed Braves who have hindered us\nat every turn, I hereby declare war!"
+  },
+  {
+   "id": "EVENT148:16FB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Nuaaahhahhahhahhahhah...!\n.........Nuoh?!\nWh-who the devil are you......!",
+   "note": "review: proofread: ellipsis length (6 marks = 9 dots)"
+  },
+  {
+   "id": "EVENT148:1750",
+   "speaker": "？？？",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...You'd do well to stop\nyour pointless drivel right there......"
+  },
+  {
+   "id": "EVENT148:179F",
+   "indent": [
+    false
+   ],
+   "en": "(That voice......!)"
+  },
+  {
+   "id": "EVENT148:17CC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ah! Wait, don't hang up...!\nDon't hang up, I said...!"
+  },
+  {
+   "id": "EVENT148:1809",
+   "indent": [
+    true
+   ],
+   "en": "Geez! I said not to hang up...",
+   "note": "Yuta complains after the transmission is cut; who cut it is not stated, so no object pronoun."
+  },
+  {
+   "id": "EVENT148:1845",
+   "indent": [
+    true
+   ],
+   "en": "We'd better hurry, Yuta...!"
+  },
+  {
+   "id": "EVENT148:187C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I know!\nEveryone, let's rush to the scene!"
+  },
+  {
+   "id": "EVENT148:18BC",
+   "indent": [
+    true
+   ],
+   "en": "Roger!"
+  },
+  {
+   "id": "EVENT148:18EF",
+   "indent": [
+    true
+   ],
+   "en": "Let's go, Volfogg!"
+  },
+  {
+   "id": "EVENT148:1910",
+   "indent": [
+    true
+   ],
+   "en": "Understood, Member Mamoru!"
+  },
+  {
+   "id": "EVENT148:1946",
+   "indent": [
+    true
+   ],
+   "en": "Time for us to shine already!"
+  },
+  {
+   "id": "EVENT148:19CD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Cuuurse youuu~!\nYou dare defy me, Shogun Mifune?!\nJust what clan of ninja are you from~?!"
+  },
+  {
+   "id": "EVENT148:1A21",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Unfortunately,\nI have no name to give a villain..."
+  },
+  {
+   "id": "EVENT148:1A5D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Insolent wretch~!\nYou fooool~!"
+  },
+  {
+   "id": "EVENT148:1ABB",
+   "indent": [
+    true
+   ],
+   "en": "Runnin' your mouth'll be the death of you, Mister!"
+  },
+  {
+   "id": "EVENT148:1AEB",
+   "indent": [
+    true
+   ],
+   "en": "So you came after all, Shadow-Maru."
+  },
+  {
+   "id": "EVENT148:1B1A",
+   "indent": [
+    true
+   ],
+   "en": "I'm glad you're all right, Kagerou...",
+   "note": "review: proofread: ellipsis length"
+  },
+  {
+   "id": "EVENT148:1BC5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That's Kagerou?!\nWhy would Kagerou be in a place like this...?"
+  },
+  {
+   "id": "EVENT148:1C06",
+   "indent": [
+    true
+   ],
+   "en": "Is that a robot you know, Yuta...?"
+  },
+  {
+   "id": "EVENT148:1C40",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah...!\nThat's BP-500X Kagerou.\nHe's Shadow-Maru's big brother."
+  },
+  {
+   "id": "EVENT148:1C92",
+   "indent": [
+    true
+   ],
+   "en": "Shadow-Maru's... big brother?"
+  },
+  {
+   "id": "EVENT148:1CC0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Kagerou was originally\nthe prototype for Shadow-Maru.\nThey both have the same Super AI."
+  },
+  {
+   "id": "EVENT148:1D1F",
+   "indent": [
+    true
+   ],
+   "en": "So that's why they're brothers...",
+   "note": "review: proofread: ellipsis length"
+  },
+  {
+   "id": "EVENT148:1D91",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Boss, you can worry about me later.\nRight now, taking down Shogun Mifune comes first."
+  },
+  {
+   "id": "EVENT148:1E59",
+   "indent": [
+    true
+   ],
+   "en": "Okay...!"
+  },
+  {
+   "id": "EVENT148:1E87",
+   "indent": [
+    true
+   ],
+   "en": "...You know what that means?"
+  },
+  {
+   "id": "EVENT148:1EB6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You want us kids to evacuate\nto somewhere safe, right?"
+  },
+  {
+   "id": "EVENT148:1EFB",
+   "indent": [
+    true
+   ],
+   "en": "That's right..."
+  },
+  {
+   "id": "EVENT148:1F21",
+   "indent": [
+    true
+   ],
+   "en": "Please take care of Kagerou!"
+  },
+  {
+   "id": "EVENT148:1F53",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT148:1F84",
+   "indent": [
+    true
+   ],
+   "en": "Volfogg!"
+  },
+  {
+   "id": "EVENT148:1FA0",
+   "indent": [
+    true
+   ],
+   "en": "I know, Member Mamoru!"
+  },
+  {
+   "id": "EVENT148:2209",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Cuuurse youuu~!\nNow there are even more enemy ninja!"
+  },
+  {
+   "id": "EVENT148:22AA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey, let's call Sorakage out too!\nI mean, all our ninja buddies\nare here together, after all."
+  },
+  {
+   "id": "EVENT148:2304",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah.\nIt'd be a shame if Sorakage\nwere the only one left out."
+  },
+  {
+   "id": "EVENT148:233C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Strictly speaking,\nI am not actually a ninja, but...",
+   "note": "review: proofread: ellipsis length"
+  },
+  {
+   "id": "EVENT148:2384",
+   "indent": [
+    true
+   ],
+   "en": "Don't sweat little stuff like that~!"
+  },
+  {
+   "id": "EVENT148:23AD",
+   "indent": [
+    true
+   ],
+   "en": "......Sigh."
+  },
+  {
+   "id": "EVENT148:23DC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Allll right...!\nSorakage! Move ooout...!"
+  },
+  {
+   "id": "EVENT148:2414",
+   "indent": [
+    true
+   ],
+   "en": "Understood...!"
+  },
+  {
+   "id": "EVENT148:24AE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Nngh?!\nY-yet another enemy ninja...!"
+  },
+  {
+   "id": "EVENT148:24ED",
+   "indent": [
+    true
+   ],
+   "en": "Golden Ninja Sorakage! At your service!"
+  },
+  {
+   "id": "EVENT148:252F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Well now...!\nToday you're comin' along in ropes for sure,\nMister Shogun Mifune...!"
+  },
+  {
+   "id": "EVENT148:25BB",
+   "indent": [
+    true
+   ],
+   "en": "How ridiculous......",
+   "note": "Shadow-Maru's retreat/defeat line; same Japanese as BS1 EVENT104:1874, rendered as there ('How ridiculous......')."
+  },
+  {
+   "id": "EVENT148:25E8",
+   "indent": [
+    true
+   ],
+   "en": "Cuuurse youuuuu~~~!"
+  },
+  {
+   "id": "EVENT148:26A8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Wow, I'm surprised.\nI never knew the Brave Police\nhad another ninja robot......"
+  },
+  {
+   "id": "EVENT148:26F7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Once Shadow-Maru was finished, Kagerou\nwas supposed to have his memory erased\nand get assigned to some other post, but...",
+   "note": "Rows 2783-3027 replay BS1 EVENT104's Kagerou scene (flashback narrated by Yuta); wording kept close to the BS1 English for those rows so the replay matches."
+  },
+  {
+   "id": "EVENT148:2783",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Kagerou...\nNobody is going to kill you."
+  },
+  {
+   "id": "EVENT148:27C5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right.\nYou'll tell me I'd only be sent somewhere else, no?\nBut that is no different from dying.",
+   "note": "BS1 had 'You'll say I'd just be sent to another post, right?'; shortened to '...post?' to fit the line. | review: editorial: 'You'll say I'd just be sent to another post?' was awkward; keeps the tag question of the Japanese"
+  },
+  {
+   "id": "EVENT148:284D",
+   "indent": [
+    true
+   ],
+   "en": "His memories...?"
+  },
+  {
+   "id": "EVENT148:2877",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The Super AI is a top-secret system.\nSo when one is transferred to another post,\nits memories have to be erased."
+  },
+  {
+   "id": "EVENT148:28C5",
+   "indent": [
+    true
+   ],
+   "en": "Kagerou couldn't bear that..."
+  },
+  {
+   "id": "EVENT148:28EF",
+   "indent": [
+    true
+   ],
+   "en": "He's just like me, Yuta..."
+  },
+  {
+   "id": "EVENT148:2925",
+   "indent": [
+    true
+   ],
+   "en": "......Huh?"
+  },
+  {
+   "id": "EVENT148:297A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The training and testing since I was built,\nthe days I spent with you...\nAll of those memories would be erased!"
+  },
+  {
+   "id": "EVENT148:29D2",
+   "indent": [
+    true
+   ],
+   "en": "You'd get new memories in their place."
+  },
+  {
+   "id": "EVENT148:2A0D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "True.\nI am nothing more than your shadow.\nMemories are just a collection of data."
+  },
+  {
+   "id": "EVENT148:2A4A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......But listen, Shadow-Maru.\nThey're the only proof that I am here,\nalive, like this."
+  },
+  {
+   "id": "EVENT148:2A8E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If I lose my memories of you,\nI won't be me anymore!"
+  },
+  {
+   "id": "EVENT148:2AC4",
+   "indent": [
+    true
+   ],
+   "en": "Ngh...!"
+  },
+  {
+   "id": "EVENT148:2AE3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "All right, Kagerou...\nThen go ahead and live.\nFor as long as you see fit..."
+  },
+  {
+   "id": "EVENT148:2B34",
+   "indent": [
+    true
+   ],
+   "en": "Thank you, Shadow-Maru..."
+  },
+  {
+   "id": "EVENT148:2C23",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...And so, as of today,\nKagerou and Shadow-Maru have been\nassigned to the Brave Police."
+  },
+  {
+   "id": "EVENT148:2C69",
+   "indent": [
+    true
+   ],
+   "en": "I trust you'll all get along."
+  },
+  {
+   "id": "EVENT148:2CB4",
+   "indent": [
+    true
+   ],
+   "en": "Okay!"
+  },
+  {
+   "id": "EVENT148:2CD9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Like Shadow-Maru, Kagerou will serve\nin the Brave Police detached unit,\nspecializing in covert investigations."
+  },
+  {
+   "id": "EVENT148:2D3C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm glad for you, Kagerou!\n...And you, Shadow-Maru!"
+  },
+  {
+   "id": "EVENT148:2D6C",
+   "indent": [
+    true
+   ],
+   "en": "We're counting on you."
+  },
+  {
+   "id": "EVENT148:2D8E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Then we'd better build a birdhouse\nand a doghouse in the Decker Room!"
+  },
+  {
+   "id": "EVENT148:2DED",
+   "indent": [
+    true
+   ],
+   "en": "D-doghouse...?!"
+  },
+  {
+   "id": "EVENT148:2E12",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Not to worry!\nI shall build you a splendid doghouse!"
+  },
+  {
+   "id": "EVENT148:2E65",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You idiot!\nI'm not some dog!"
+  },
+  {
+   "id": "EVENT148:2EB4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whaaaaat?!\nYou're not a dog?!"
+  },
+  {
+   "id": "EVENT148:2EE1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Sure, I was built as a police dog robot,\nbut as far as I'm concerned, I'm a wolf!"
+  },
+  {
+   "id": "EVENT148:2F2E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Forget it!\nThere's no way I can be one of you guys!"
+  },
+  {
+   "id": "EVENT148:2F84",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wait, Shadow-Maru!\nThen how about this!"
+  },
+  {
+   "id": "EVENT148:2FB6",
+   "indent": [
+    true
+   ],
+   "en": "Hm...?"
+  },
+  {
+   "id": "EVENT148:2FDE",
+   "indent": [
+    true
+   ],
+   "en": "Instead of a doghouse, let's build a wolf house!"
+  },
+  {
+   "id": "EVENT148:3027",
+   "indent": [
+    true
+   ],
+   "en": "That's not the point!"
+  },
+  {
+   "id": "EVENT148:30ED",
+   "indent": [
+    true
+   ],
+   "en": "...So that's what happened."
+  },
+  {
+   "id": "EVENT148:311A",
+   "indent": [
+    true
+   ],
+   "en": "Yup!"
+  },
+  {
+   "id": "EVENT148:313F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......But still,\nI'm really glad you're safe, Kagerou!"
+  },
+  {
+   "id": "EVENT148:3183",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I never knew being able to fight\nalongside everyone again\ncould make me this happy..."
+  },
+  {
+   "id": "EVENT148:31CD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm glad too, y'know.\n......Kagerou!"
+  },
+  {
+   "id": "EVENT148:320C",
+   "indent": [
+    true
+   ],
+   "en": "Come to think of it, I don't see\nold man Saejima anywhere."
+  },
+  {
+   "id": "EVENT148:3247",
+   "indent": [
+    true
+   ],
+   "en": "He always shows up\nat moments like this, though...",
+   "note": "review: proofread: ellipsis length"
+  },
+  {
+   "id": "EVENT148:3288",
+   "indent": [
+    true
+   ],
+   "en": "You're right... Where'd he go?"
+  },
+  {
+   "id": "EVENT148:3366",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Nnngh...!\nI won't let anyone have the treasure I finally found!\nWith this, I can come back as many times as I like!",
+   "note": "First line matches EVENT148:0A10's wording (same Japanese)."
+  },
+  {
+   "id": "EVENT148:3400",
+   "indent": [
+    true
+   ],
+   "en": "Nuoh...?!"
+  },
+  {
+   "id": "EVENT148:342C",
+   "indent": [
+    true
+   ],
+   "en": "You're Shogun Mifune, I take it!"
+  },
+  {
+   "id": "EVENT148:34A5",
+   "indent": [
+    true
+   ],
+   "en": "Wh-why, this is........."
+  },
+  {
+   "id": "EVENT148:34D8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I, Juzo Saejima, Chief of the Metropolitan\nPolice, have come all the way here in person.\nYou'd best turn yourself in quietly!"
+  },
+  {
+   "id": "EVENT148:3538",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey!\nThat belongs to me...!"
+  },
+  {
+   "id": "EVENT148:3574",
+   "indent": [
+    true
+   ],
+   "en": "I'm confiscating it as evidence!"
+  },
+  {
+   "id": "EVENT148:35B0",
+   "indent": [
+    true
+   ],
+   "en": "My dream of rebuilding Great Edo......"
+  }
+ ]
+}

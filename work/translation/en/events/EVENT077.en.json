@@ -1,0 +1,15 @@
+{
+ "file": "EVENT077.EVD",
+ "rows": [
+  {
+   "id": "EVENT077:0029",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "You shouldn't be able to get here.\nAlso, the period for the\nSpecial Battle Mode has ended.",
+   "head": true
+  }
+ ]
+}

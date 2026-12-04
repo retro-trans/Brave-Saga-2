@@ -1,0 +1,1542 @@
+{
+ "file": "EVENT018.EVD",
+ "rows": [
+  {
+   "id": "EVENT018:0182",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Manami,\nDeckerd... he'll be okay, right?"
+  },
+  {
+   "id": "EVENT018:01C3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes.\n...For now, let's keep him aboard the Ark\nuntil Chief Designer Todo gets here."
+  },
+  {
+   "id": "EVENT018:0219",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah!\nIt'd be too sad to just leave him behind."
+  },
+  {
+   "id": "EVENT018:02CA",
+   "indent": [
+    true
+   ],
+   "en": "......!"
+  },
+  {
+   "id": "EVENT018:02F2",
+   "indent": [
+    true
+   ],
+   "en": "Get away from that thing!"
+  },
+  {
+   "id": "EVENT018:031A",
+   "indent": [
+    true
+   ],
+   "en": "Huh...?!"
+  },
+  {
+   "id": "EVENT018:061D",
+   "indent": [
+    true
+   ],
+   "en": "What is that sound...?!"
+  },
+  {
+   "id": "EVENT018:0648",
+   "indent": [
+    true
+   ],
+   "en": "This is... a particle Z0 reaction!"
+  },
+  {
+   "id": "EVENT018:0682",
+   "indent": [
+    true
+   ],
+   "en": "Is it that... Zonder thing or whatever?!",
+   "note": "Maito half-remembers the name: 'that... Zonder thing or whatever'."
+  },
+  {
+   "id": "EVENT018:0747",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, it's me! It's Yuta!\n...Don't you recognize me?!"
+  },
+  {
+   "id": "EVENT018:0DBB",
+   "indent": [
+    true
+   ],
+   "en": "Look out!"
+  },
+  {
+   "id": "EVENT018:0E02",
+   "indent": [
+    true
+   ],
+   "en": "Did it vanish...?"
+  },
+  {
+   "id": "EVENT018:0E2A",
+   "indent": [
+    true
+   ],
+   "en": "No...... it's over there."
+  },
+  {
+   "id": "EVENT018:0E97",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "J-Decker!\n...Why?!"
+  },
+  {
+   "id": "EVENT018:0EC3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It's Zonder Metal!\nThe only explanation is that it's\ncontrolling J-Decker!"
+  },
+  {
+   "id": "EVENT018:0F07",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now, go forth!\nAnd raise the curtain on a beautiful tragedy...!"
+  },
+  {
+   "id": "EVENT018:0FAF",
+   "indent": [
+    true
+   ],
+   "en": "GGG, please respond!"
+  },
+  {
+   "id": "EVENT018:105A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Zonder Robo confirmed!\nPutting it up on the main monitor...!"
+  },
+  {
+   "id": "EVENT018:114E",
+   "indent": [
+    true
+   ],
+   "en": "NOOOOOO~~!"
+  },
+  {
+   "id": "EVENT018:116E",
+   "indent": [
+    true
+   ],
+   "en": "No way...!"
+  },
+  {
+   "id": "EVENT018:1192",
+   "indent": [
+    true
+   ],
+   "en": "This is...!"
+  },
+  {
+   "id": "EVENT018:11B9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Are you telling me the Brave Police's J-Decker\nhas become a Zonder host...?!"
+  },
+  {
+   "id": "EVENT018:11FB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Mobile Unit is ready to sortie!\nWe can go anytime...!"
+  },
+  {
+   "id": "EVENT018:1246",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "All right!\nGGG Mobile Unit, launch at once!"
+  },
+  {
+   "id": "EVENT018:12D6",
+   "indent": [
+    true
+   ],
+   "en": "Tomonaga...?"
+  },
+  {
+   "id": "EVENT018:12FD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I just don't know anymore.\nDeckerd...\nhe's ended up like that..."
+  },
+  {
+   "id": "EVENT018:1350",
+   "indent": [
+    true
+   ],
+   "en": "Yuta..."
+  },
+  {
+   "id": "EVENT018:1370",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Stand up, Tomonaga!\n...At a time like this, you're the Boss!\nYou have to pull yourself together!"
+  },
+  {
+   "id": "EVENT018:13C3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But...! But...!\nWhat am I supposed to do?!\nI don't know what to dooo~!"
+  },
+  {
+   "id": "EVENT018:1420",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Until GGG gets here,\nwe'll buy some time!"
+  },
+  {
+   "id": "EVENT018:1462",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Right.\nI'm counting on you, Maito."
+  },
+  {
+   "id": "EVENT018:1493",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Come on, let's go!\nShizuma...!"
+  },
+  {
+   "id": "EVENT018:14D0",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT018:1544",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Courage on the wings of love! Turn, great\nwheel of justice! Brave Express Might Kaiser!\nArriving now, just as you hoped!",
+   "note": "Might Gaine arrival catchphrase; no existing English found in corpus (also appears EVENT025:1935 - reuse for consistency)."
+  },
+  {
+   "id": "EVENT018:15B2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...So what now?\nIf we attack that thing,\nwe'll end up hurting Deckerd!"
+  },
+  {
+   "id": "EVENT018:1604",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yeah.\nBut... we can't\nafford to give up!"
+  },
+  {
+   "id": "EVENT018:1692",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Duke!\nYou help them too!"
+  },
+  {
+   "id": "EVENT018:16BA",
+   "indent": [
+    true
+   ],
+   "en": "Roger! My Lady...!"
+  },
+  {
+   "id": "EVENT018:1748",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...My, my, how lively it's gotten.\nLet's see...\nYou could use some friends too, couldn't you...",
+   "note": "Primarda addresses Satan J-Decker before summoning more enemies (next row)."
+  },
+  {
+   "id": "EVENT018:1865",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "How's that...?\nNow you won't be lonely either.\nWell then, play nicely with your friends~"
+  },
+  {
+   "id": "EVENT018:18C5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Tch...!\nMore of 'em crawling out!"
+  },
+  {
+   "id": "EVENT018:1907",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's all right!\nIf you believe in the courage inside you...!",
+   "note": "Duke Fire's 'you' is general encouragement (target not named in source; likely Yuta given rows 61-64)."
+  },
+  {
+   "id": "EVENT018:197F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm going in!\nCan't leave it all to those guys!"
+  },
+  {
+   "id": "EVENT018:19C3",
+   "indent": [
+    true
+   ],
+   "en": "We have courage too, you know!"
+  },
+  {
+   "id": "EVENT018:19FC",
+   "indent": [
+    true
+   ],
+   "en": "Courage...?"
+  },
+  {
+   "id": "EVENT018:1A73",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A boy?! Can a boy this young truly\npossess a Holy Heart...?"
+  },
+  {
+   "id": "EVENT018:1AD1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa!\nN-now it's talking...!"
+  },
+  {
+   "id": "EVENT018:1B1F",
+   "indent": [
+    true
+   ],
+   "en": "My name is Baan..."
+  },
+  {
+   "id": "EVENT018:1B42",
+   "indent": [
+    true
+   ],
+   "en": "...I-I'm Shunpei Serizawa!"
+  },
+  {
+   "id": "EVENT018:1B82",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Listen to me, Shunpei...\nA terrible enemy is closing in on this world."
+  },
+  {
+   "id": "EVENT018:1BDB",
+   "indent": [
+    true
+   ],
+   "en": "A ter-ri-ble... en-e-my...?"
+  },
+  {
+   "id": "EVENT018:1BFD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes. I came to this Earth to protect\nthe peace of the universe.\nShunpei, please, fight alongside me!"
+  },
+  {
+   "id": "EVENT018:1C76",
+   "indent": [
+    true
+   ],
+   "en": "M-me?! No, I can't do that!"
+  },
+  {
+   "id": "EVENT018:1CA7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You cannot... meaning it is impossible?\nWhy is that?"
+  },
+  {
+   "id": "EVENT018:1CDC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Well... you can't just spring that on me!\nBesides, I'm a scaredy-cat, and I'm not strong.\n...I can't fight."
+  },
+  {
+   "id": "EVENT018:1D58",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "In order for me to fight on this planet,\nI need your courage."
+  },
+  {
+   "id": "EVENT018:1D9C",
+   "indent": [
+    true
+   ],
+   "en": "No way. I could never do it!"
+  },
+  {
+   "id": "EVENT018:1DD6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There is no time to explain it all now.\nGive me your courage...!"
+  },
+  {
+   "id": "EVENT018:1E17",
+   "indent": [
+    true
+   ],
+   "en": "I said I can't...!"
+  },
+  {
+   "id": "EVENT018:1E38",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Come, say the words.\n\"Brave Charge!\" ...Like that!"
+  },
+  {
+   "id": "EVENT018:1E8E",
+   "indent": [
+    true
+   ],
+   "en": "N-no! I'm scared...!"
+  },
+  {
+   "id": "EVENT018:1F19",
+   "indent": [
+    true
+   ],
+   "en": "Courage...?"
+  },
+  {
+   "id": "EVENT018:1FAE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That's right.\nDuke has courage."
+  },
+  {
+   "id": "EVENT018:1FE5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I heard you gave Deckerd his courage.\nAnd... Duke's Super AI\nwas copied from that very Deckerd..."
+  },
+  {
+   "id": "EVENT018:203A",
+   "indent": [
+    true
+   ],
+   "en": "That courage... is yours!"
+  },
+  {
+   "id": "EVENT018:213E",
+   "indent": [
+    true
+   ],
+   "en": "We'll help out too!"
+  },
+  {
+   "id": "EVENT018:2179",
+   "indent": [
+    true
+   ],
+   "en": "...You punks again?"
+  },
+  {
+   "id": "EVENT018:21B2",
+   "indent": [
+    true
+   ],
+   "en": "You remembered us!"
+  },
+  {
+   "id": "EVENT018:21F0",
+   "indent": [
+    true
+   ],
+   "en": "...Don't look so happy about it!"
+  },
+  {
+   "id": "EVENT018:22A6",
+   "indent": [
+    true
+   ],
+   "en": "Mobile Unit, two minutes until arrival on site!"
+  },
+  {
+   "id": "EVENT018:22DF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...It can't be helped.\nAs of now, that Zonder Robo..."
+  },
+  {
+   "id": "EVENT018:2314",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "...is hereby designated Satan J-Decker!",
+   "note": "??? is Saejima cutting into Taiga's designation (Taiga then names him, and Saejima objects to GGG naming J-Decker). Rendered to continue Taiga's broken sentence."
+  },
+  {
+   "id": "EVENT018:237F",
+   "indent": [
+    true
+   ],
+   "en": "Chief Saejima...?!"
+  },
+  {
+   "id": "EVENT018:23A3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "All authority concerning J-Decker\nbelongs to us, the Brave Police!\nI'll thank you not to name it as you please!"
+  },
+  {
+   "id": "EVENT018:23F6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Pardon me.\nWell then, I'll take my leave...!"
+  },
+  {
+   "id": "EVENT018:2504",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "GGG Mobile Unit has arrived on site!\nThey're already battle-ready!"
+  },
+  {
+   "id": "EVENT018:2567",
+   "indent": [
+    true
+   ],
+   "en": "R-right..."
+  },
+  {
+   "id": "EVENT018:258C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "GaiGar is sending out\na signal\nrequesting Final Fusion!",
+   "note": "[unified with EVENT001:1F6B]"
+  },
+  {
+   "id": "EVENT018:25C3",
+   "indent": [
+    true
+   ],
+   "en": "Commander...!"
+  },
+  {
+   "id": "EVENT018:25ED",
+   "indent": [
+    true
+   ],
+   "en": "Mm..."
+  },
+  {
+   "id": "EVENT018:26EA",
+   "indent": [
+    true
+   ],
+   "en": "...You came for us, Guy!"
+  },
+  {
+   "id": "EVENT018:2719",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Of course we did!\nWe're Braves too, after all!"
+  },
+  {
+   "id": "EVENT018:274D",
+   "speaker": "？？？",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Naturally, that includes me too, right?\nCaptain Guy, sir...!"
+  },
+  {
+   "id": "EVENT018:280B",
+   "indent": [
+    true
+   ],
+   "en": "...I'm a little worried."
+  },
+  {
+   "id": "EVENT018:282F",
+   "indent": [
+    true
+   ],
+   "en": "Yeah..."
+  },
+  {
+   "id": "EVENT018:2852",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hm? What's that?\nWhat are you two so worried about?",
+   "note": "Leo asks Swan and Ushiyama (both said they were worried), hence 'you two'."
+  },
+  {
+   "id": "EVENT018:2884",
+   "indent": [
+    true
+   ],
+   "en": "Goldymarg, of course."
+  },
+  {
+   "id": "EVENT018:28AC",
+   "indent": [
+    true
+   ],
+   "en": "Today's... his very first battle, after all."
+  },
+  {
+   "id": "EVENT018:28DB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "He'll be fine!\nAfter all, that guy's AI was built\nwith my personality as the model!"
+  },
+  {
+   "id": "EVENT018:2A0B",
+   "indent": [
+    true
+   ],
+   "en": "Who the hell are you...?"
+  },
+  {
+   "id": "EVENT018:2A43",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm the GGG Mobile Unit's ultimate trump card!\nGoldyyy-maaa-aaarg...!"
+  },
+  {
+   "id": "EVENT018:2AA4",
+   "indent": [
+    true
+   ],
+   "en": "......What a flashy bastard."
+  },
+  {
+   "id": "EVENT018:2B3B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You sure got yourself all dolled up,\nMister Deckerd!"
+  },
+  {
+   "id": "EVENT018:2B7A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm gonna snap you back to your senses!\nWith my bullets, baby...!"
+  },
+  {
+   "id": "EVENT018:2BBF",
+   "indent": [
+    true
+   ],
+   "en": "Boss! Your orders...!"
+  },
+  {
+   "id": "EVENT018:2BE3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Everyone, arrest J-Decker!\n...No matter what happens, don't destroy him!"
+  },
+  {
+   "id": "EVENT018:2C28",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I understand!\nThis is... an operation to rescue J-Decker,\nafter all!"
+  },
+  {
+   "id": "EVENT018:2CD1",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!",
+   "note": "2CD1/2CF9/2D1D look like battle defeat quotes (Shizuma, Guy, Yuta for J-Decker); kept short. [unified with EVENT002:1BE4]"
+  },
+  {
+   "id": "EVENT018:2CF9",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry... Mikoto!"
+  },
+  {
+   "id": "EVENT018:2D1D",
+   "indent": [
+    true
+   ],
+   "en": "Deckerd...!"
+  },
+  {
+   "id": "EVENT018:2D6E",
+   "indent": [
+    true
+   ],
+   "en": "Ready when you are, Commander...!"
+  },
+  {
+   "id": "EVENT018:2E13",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Alriiight! Get your guts fired up!\nWe only get one shot at this!"
+  },
+  {
+   "id": "EVENT018:2E52",
+   "indent": [
+    true
+   ],
+   "en": "Diamond Formation! Approved!"
+  },
+  {
+   "id": "EVENT018:2F12",
+   "indent": [
+    true
+   ],
+   "en": "Deckerd...!"
+  },
+  {
+   "id": "EVENT018:2FAC",
+   "indent": [
+    true
+   ],
+   "en": "All right, operation complete!"
+  },
+  {
+   "id": "EVENT018:305F",
+   "indent": [
+    true
+   ],
+   "en": "Deckerd!"
+  },
+  {
+   "id": "EVENT018:3075",
+   "indent": [
+    true
+   ],
+   "en": "Deckerd! Deckerd!"
+  },
+  {
+   "id": "EVENT018:30A5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...It's all right.\nWith damage at this level, his Super AI\nis safe. Only barely, but it's safe."
+  },
+  {
+   "id": "EVENT018:30FE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Then Deckerd's going to come back to life!\nThank goodness!"
+  },
+  {
+   "id": "EVENT018:313A",
+   "indent": [
+    true
+   ],
+   "en": "Isn't that great, Deckerd!"
+  },
+  {
+   "id": "EVENT018:3166",
+   "indent": [
+    true
+   ],
+   "en": "Boss...!"
+  },
+  {
+   "id": "EVENT018:318B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Duke,\nI think... thanks to you,\nDeckerd won't have to scold me.",
+   "note": "Read as: thanks to Duke's courage, Yuta avoided being scolded by Deckerd (for giving up). Kept 'I think'."
+  },
+  {
+   "id": "EVENT018:31CC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And I... I was proud to know\nthat my courage is yours."
+  },
+  {
+   "id": "EVENT018:320F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Thank you, Duke!\nAnd... thank you, Regina!"
+  },
+  {
+   "id": "EVENT018:32B8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Just now,\nI felt like I could sense Baan."
+  },
+  {
+   "id": "EVENT018:32F8",
+   "indent": [
+    true
+   ],
+   "en": "Master Baan...?!"
+  },
+  {
+   "id": "EVENT018:3327",
+   "indent": [
+    true
+   ],
+   "en": "And right now...?!",
+   "note": "Flash's fragment 'And now...?!' asks where/how Baan is now; kept as fragment."
+  },
+  {
+   "id": "EVENT018:3351",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I... don't really know.\nMaybe I only imagined it,\nwhat I thought I sensed back there...",
+   "note": "Shunpei refers to Baan without pronoun (gender unknown); 'it' = the feeling."
+  },
+  {
+   "id": "EVENT018:3396",
+   "indent": [
+    true
+   ],
+   "en": "...Geez, you're still saying wimpy stuff like that?"
+  },
+  {
+   "id": "EVENT018:33E9",
+   "indent": [
+    true
+   ],
+   "en": "......!"
+  },
+  {
+   "id": "EVENT018:340E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And here I thought you'd grown up a little.\nHonestly, you......"
+  },
+  {
+   "id": "EVENT018:346F",
+   "indent": [
+    true
+   ],
+   "en": "S... Sis...?"
+  },
+  {
+   "id": "EVENT018:3492",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's right.\n...Did you forget me already?"
+  },
+  {
+   "id": "EVENT018:34E0",
+   "indent": [
+    true
+   ],
+   "en": "Sis...!"
+  },
+  {
+   "id": "EVENT018:3508",
+   "indent": [
+    true
+   ],
+   "en": "...Come on, let's go home, Shunpei."
+  },
+  {
+   "id": "EVENT018:35A0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Well, would you look at that.\nHe sure took a real beating...",
+   "note": "Todo (gender unknown) refers to Deckerd as 'he'; no pronoun for Todo."
+  },
+  {
+   "id": "EVENT018:35DC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Todo!\nDeckerd will be good as new, right?!\n...He's going to be okay, right?!"
+  },
+  {
+   "id": "EVENT018:362C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah, he'll be just fine!\nI'll make him good as new, you'll see!"
+  },
+  {
+   "id": "EVENT018:367D",
+   "indent": [
+    true
+   ],
+   "en": "Phew, thank goodness~!"
+  },
+  {
+   "id": "EVENT018:36C4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I can restore him, but...\nit's gonna take a little time.\nThe J-Roader has to be completely rebuilt."
+  },
+  {
+   "id": "EVENT018:3733",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Okay.\nBut if Deckerd's going to come back,\nthen I'll wait... I will!"
+  },
+  {
+   "id": "EVENT018:377A",
+   "indent": [
+    true
+   ],
+   "en": "...I don't get it."
+  },
+  {
+   "id": "EVENT018:3792",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Instead of fixing a busted-up wreck like that,\nbuilding a new one would be way more......",
+   "note": "Sentence cut across rows: Shizuma trails off, Regina's Voice (37D4) completes it; English cut at the same point. | review: proofread: ………… = 6 dots, not 9"
+  },
+  {
+   "id": "EVENT018:37D4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...way more rational, and would mean\na major boost in fighting power.\n...That's what you're thinking, isn't it?"
+  },
+  {
+   "id": "EVENT018:3841",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT018:3865",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...The old me would probably\nhave thought the same thing you do."
+  },
+  {
+   "id": "EVENT018:389F",
+   "indent": [
+    true
+   ],
+   "en": "......So you're saying it's different now?"
+  },
+  {
+   "id": "EVENT018:3906",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Because now I know too...\nthat the Super AI they have\nholds a \"heart\", the same as a human."
+  },
+  {
+   "id": "EVENT018:3953",
+   "indent": [
+    true
+   ],
+   "en": "A heart...?"
+  },
+  {
+   "id": "EVENT018:3976",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You don't understand...?\nIt means a \"heart\" isn't something\nyou can coldly calculate so easily."
+  },
+  {
+   "id": "EVENT018:39B5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "For Tomonaga,\nno matter how wonderful a robot might be,\nit could never take Deckerd's place."
+  },
+  {
+   "id": "EVENT018:39F6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...It's the same for me.\nNo matter how high-performance a robot is,\nit could never take Duke's place."
+  },
+  {
+   "id": "EVENT018:3A59",
+   "indent": [
+    true
+   ],
+   "en": ".........Why?",
+   "note": "review: proofread: ……………… = 9 dots, not 12"
+  },
+  {
+   "id": "EVENT018:3A86",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Because just like Yuta\nloves Deckerd,\nI love Duke too."
+  },
+  {
+   "id": "EVENT018:3ACC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And you...\ndon't you love your own partner...?",
+   "note": "Partner = Varion (not named in the line)."
+  },
+  {
+   "id": "EVENT018:3B0C",
+   "indent": [
+    true
+   ],
+   "en": "......Never thought about it."
+  },
+  {
+   "id": "EVENT018:3B6F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So you two are the ones.\nBaan's disciples, the \"Apprentice Holy Braves\"!"
+  },
+  {
+   "id": "EVENT018:3BBA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yep!\nThe name's Magna!\nGood to meet ya!"
+  },
+  {
+   "id": "EVENT018:3BFD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm his younger brother, Flash.\nIt's a pleasure to meet you."
+  },
+  {
+   "id": "EVENT018:3C40",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Nice to meet you!\nI'm......"
+  },
+  {
+   "id": "EVENT018:3C72",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Teacher Baan has told us about you.\nYou're Dr. Manami Serizawa, who created\nVARS, Teacher's body, aren't you?"
+  },
+  {
+   "id": "EVENT018:3D01",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Sure,\nI'm the one who developed VARS...\nBut one thing needs correcting... Flash!"
+  },
+  {
+   "id": "EVENT018:3D5C",
+   "indent": [
+    true
+   ],
+   "en": "Did I... make some kind of mistake?"
+  },
+  {
+   "id": "EVENT018:3D90",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Quit calling me \"Doctor\".\n...It's just not my style.\nPlain \"Manami\" is fine!"
+  },
+  {
+   "id": "EVENT018:3DDE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Gotcha, Manami!\n...That how you want it?"
+  },
+  {
+   "id": "EVENT018:3E1A",
+   "indent": [
+    true
+   ],
+   "en": "OK! Nicely done!"
+  },
+  {
+   "id": "EVENT018:3E48",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Come to think of it,\nI don't see Shunpei anywhere...?"
+  },
+  {
+   "id": "EVENT018:3E8C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Did you forget, Flash?\nRight about now, Shunpei should be in the middle\nof a tearful reunion with his friends!"
+  },
+  {
+   "id": "EVENT018:3F1B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A tearful reunion, huh...\nI bet Shunpei's crying for a different reason."
+  },
+  {
+   "id": "EVENT018:3F66",
+   "indent": [
+    true
+   ],
+   "en": "A different... reason?"
+  },
+  {
+   "id": "EVENT018:3F92",
+   "indent": [
+    true
+   ],
+   "en": "......Yep!"
+  },
+  {
+   "id": "EVENT018:3FB7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You!\nTakin' off all of a sudden like that--\nya had me worried sick!"
+  },
+  {
+   "id": "EVENT018:3FE3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That's the kind of thing\nI bet Seiji's yelling at him right now.",
+   "note": "'yelling at him' = at Shunpei (male); Seiji gets no pronoun (gender unknown in glossary)."
+  },
+  {
+   "id": "EVENT018:4030",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...W-well, we bear\nsome of the responsibility for that too......"
+  },
+  {
+   "id": "EVENT018:4065",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You guys don't need to worry about it!\n...That's his \"punishment\"\nfor always making everyone worry!"
+  },
+  {
+   "id": "EVENT018:4115",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You!\nTaking off all of a sudden like that--\nyou had me worried sick!"
+  },
+  {
+   "id": "EVENT018:4174",
+   "indent": [
+    true
+   ],
+   "en": "I-I'm sorry!"
+  },
+  {
+   "id": "EVENT018:41D3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You're a Brave captain too, aren't you?!\nThen start acting like one a bit more!"
+  },
+  {
+   "id": "EVENT018:423B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...S-Seiji.\nYou don't have to get that angry......"
+  },
+  {
+   "id": "EVENT018:429F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "There's no need to worry, Rai!\nSeiji might look mad,\nbut that's not real anger!"
+  },
+  {
+   "id": "EVENT018:4305",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yep, yep...!\nSeiji was just worried sick, worried sick\nabout Shunpei, and couldn't stand it!"
+  },
+  {
+   "id": "EVENT018:4367",
+   "indent": [
+    true
+   ],
+   "en": "...Th-that's not true!"
+  },
+  {
+   "id": "EVENT018:43B1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...But\nI'm glad Shunpei's safe."
+  },
+  {
+   "id": "EVENT018:43EE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah!\nWhen Shunpei's not around,\nit's miracle-level boring!"
+  },
+  {
+   "id": "EVENT018:4442",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm sorry...!\nI keep making everyone worry about me...",
+   "note": "review: proofread: …… = 3 dots, not 6"
+  },
+  {
+   "id": "EVENT018:4487",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I believed you'd come back for sure.\nWe'd fight together... that's what\nwe promised each other back then!"
+  },
+  {
+   "id": "EVENT018:44ED",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...But\nmaking a girl cry is nothing to be proud of."
+  },
+  {
+   "id": "EVENT018:452A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...A g-girl?!\nYou don't mean......"
+  },
+  {
+   "id": "EVENT018:4567",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What's this!\nYou still haven't gone to see her?!"
+  },
+  {
+   "id": "EVENT018:45A3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "She's been waiting for you all this time.\n...Hurry up and go see her."
+  },
+  {
+   "id": "EVENT018:45F5",
+   "indent": [
+    true
+   ],
+   "en": "...O-okay!"
+  },
+  {
+   "id": "EVENT018:4659",
+   "indent": [
+    true
+   ],
+   "en": "Nanako..."
+  },
+  {
+   "id": "EVENT018:46A0",
+   "indent": [
+    true
+   ],
+   "en": "Shunpei!"
+  },
+  {
+   "id": "EVENT018:46C8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Uh, umm...\nwell... the thing is...\nsorry for making you worry so much!",
+   "note": "review: proofread: dropped the '...,' comma artefacts"
+  },
+  {
+   "id": "EVENT018:4716",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Why are you\nsaying that now?"
+  },
+  {
+   "id": "EVENT018:474A",
+   "indent": [
+    true
+   ],
+   "en": "...Huh?"
+  },
+  {
+   "id": "EVENT018:4793",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ever since we were little, Shunpei,\nyou've been making me worry nonstop.\n...I'm used to it by now."
+  },
+  {
+   "id": "EVENT018:47F4",
+   "indent": [
+    true
+   ],
+   "en": "...Ahaha... I see..."
+  },
+  {
+   "id": "EVENT018:4835",
+   "indent": [
+    true
+   ],
+   "en": "Here..."
+  },
+  {
+   "id": "EVENT018:488D",
+   "indent": [
+    true
+   ],
+   "en": "This is my......!"
+  },
+  {
+   "id": "EVENT018:48B1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...It was lying at our meeting spot.\nIt's your VARS, isn't it, Shunpei..."
+  },
+  {
+   "id": "EVENT018:5CE8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's important to you, isn't it?\nYou can't go dropping it like that!"
+  },
+  {
+   "id": "EVENT018:5DD5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You held on to it all this time.\n...Thanks, Nanako."
+  },
+  {
+   "id": "EVENT018:5E11",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If you drop it again, you're on your own!\nIf you're that much of a klutz, I won't\ngive it back even if I pick it up!"
+  },
+  {
+   "id": "EVENT018:5E62",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, I won't drop it ever again!"
+  }
+ ]
+}

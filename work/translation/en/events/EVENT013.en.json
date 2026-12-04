@@ -1,0 +1,1063 @@
+{
+ "file": "EVENT013.EVD",
+ "rows": [
+  {
+   "id": "EVENT013:03C2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Four Machine Kings.\nWhat is our next plan of action...?"
+  },
+  {
+   "id": "EVENT013:0421",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yes...\nThe groundwork is already laid, Lord Pasder."
+  },
+  {
+   "id": "EVENT013:058A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Thanks to those so-called \"Braves,\"\npart of the barrier that has been\nhindering our plans has vanished."
+  },
+  {
+   "id": "EVENT013:05FA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Which means we can now attack\nover a far wider area..."
+  },
+  {
+   "id": "EVENT013:0657",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Let us set Zonder Humans rampaging\nall over the world.\nGyurururururu..."
+  },
+  {
+   "id": "EVENT013:06A0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Very well.\nI leave everything to you..."
+  },
+  {
+   "id": "EVENT013:072A",
+   "indent": [
+    true
+   ],
+   "en": "What the heck is that thing?!"
+  },
+  {
+   "id": "EVENT013:0772",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I don't know.\n...But we can't let it get\nany closer to the factory!"
+  },
+  {
+   "id": "EVENT013:07BE",
+   "indent": [
+    true
+   ],
+   "en": "Let's go!"
+  },
+  {
+   "id": "EVENT013:07E1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Awright!\nDon't be shocked when you see what\nDrill Geki's really made of!"
+  },
+  {
+   "id": "EVENT013:08B0",
+   "indent": [
+    true
+   ],
+   "en": "...Oh no!"
+  },
+  {
+   "id": "EVENT013:08D5",
+   "indent": [
+    true
+   ],
+   "en": "What is it?!"
+  },
+  {
+   "id": "EVENT013:0905",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I just picked up a particle Z0\nreading in the R-03 district!"
+  },
+  {
+   "id": "EVENT013:0968",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A Z0 sensor?!\nWhen did you build something like this...!"
+  },
+  {
+   "id": "EVENT013:09A8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Heh-heh~!\nI whipped it up just now."
+  },
+  {
+   "id": "EVENT013:09DD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Honestly!\nWhen it comes to this kind of thing,\nyou sure work fast..."
+  },
+  {
+   "id": "EVENT013:0A25",
+   "indent": [
+    true
+   ],
+   "en": "\"This kind of thing\"...?\nWhat's that supposed to mean?!"
+  },
+  {
+   "id": "EVENT013:0AE8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Um... Manami,\nif one of those Zonder things showed up,\nshouldn't we let someone know, quick...?"
+  },
+  {
+   "id": "EVENT013:0B70",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Whoops!\nYou're right.\nAnyway, we've got to contact GGG!"
+  },
+  {
+   "id": "EVENT013:0C4C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Emergency transmission from VARS!\nZonder reaction confirmed in\nArea 2, R-03 district!"
+  },
+  {
+   "id": "EVENT013:0C9D",
+   "indent": [
+    true
+   ],
+   "en": "What?!"
+  },
+  {
+   "id": "EVENT013:0CC9",
+   "indent": [
+    true
+   ],
+   "en": "No...!"
+  },
+  {
+   "id": "EVENT013:0CF0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Because our range of operations grew,\nthe area where Zonders can appear\nhas grown just as wide, is that it?"
+  },
+  {
+   "id": "EVENT013:0D5A",
+   "indent": [
+    true
+   ],
+   "en": "...That was careless of us."
+  },
+  {
+   "id": "EVENT013:0D88",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What should we do?\nWe can sortie to where the Zonder\nappeared, but Mamoru, the one we need most..."
+  },
+  {
+   "id": "EVENT013:0DDE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's right~!\nWithout Mamoru, Purification is impossible!"
+  },
+  {
+   "id": "EVENT013:0E1D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "As for Mamoru,\nwe'll take care of that.\nAs it happens, we have someone guarding him."
+  },
+  {
+   "id": "EVENT013:0E85",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Good.\nI'm counting on you, Entouji!"
+  },
+  {
+   "id": "EVENT013:0EBF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "All riiight!\nGGG Mobile Unit, sortie at once!"
+  },
+  {
+   "id": "EVENT013:0F32",
+   "indent": [
+    true
+   ],
+   "en": "...What is this thing's body made of?!"
+  },
+  {
+   "id": "EVENT013:0F6E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Our attacks don't seem to be\ndoin' a lick of damage!"
+  },
+  {
+   "id": "EVENT013:0FC7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A transmission...?\nWho could it be from...?"
+  },
+  {
+   "id": "EVENT013:0FF8",
+   "indent": [
+    true
+   ],
+   "en": "Ah, I finally got through!"
+  },
+  {
+   "id": "EVENT013:1022",
+   "indent": [
+    true
+   ],
+   "en": "That voice... Manami!"
+  },
+  {
+   "id": "EVENT013:10FA",
+   "indent": [
+    true
+   ],
+   "en": "Long time no see, Maito!"
+  },
+  {
+   "id": "EVENT013:1116",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Straight to business... Almost nothing\nworks on that enemy but attacks from Braves\nwith special power systems! Be careful!"
+  },
+  {
+   "id": "EVENT013:11B6",
+   "indent": [
+    true
+   ],
+   "en": "Special power systems, ya say...?!"
+  },
+  {
+   "id": "EVENT013:11E0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right!\nI just called for backup,\nso hang in there a little longer!"
+  },
+  {
+   "id": "EVENT013:1232",
+   "indent": [
+    true
+   ],
+   "en": "Backup...?"
+  },
+  {
+   "id": "EVENT013:12C3",
+   "indent": [
+    true
+   ],
+   "en": "Mobile Unit, 30 seconds until\narrival on site!"
+  },
+  {
+   "id": "EVENT013:12ED",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Distance 200... 150... 50...\nThe GGG Mobile Unit\nhas arrived on site safely!"
+  },
+  {
+   "id": "EVENT013:134A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Guy has completed Fusion into GaiGar.\nHe's already in sortie position!"
+  },
+  {
+   "id": "EVENT013:13A5",
+   "indent": [
+    true
+   ],
+   "en": "...Good."
+  },
+  {
+   "id": "EVENT013:141C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So this black robot is the\n\"backup\" Manami was talking about...?"
+  },
+  {
+   "id": "EVENT013:145C",
+   "indent": [
+    true
+   ],
+   "en": "Looks that way to me."
+  },
+  {
+   "id": "EVENT013:14BA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well if it ain't Shadow Ryuu!\nGlad to see ya lookin' well.",
+   "note": "Drill Geki greeting rows repeat per Shadow form variant (Shadow Ryuu/Dag Shadow/Shadow Dagwon); translated identically. Same for Rai variants (senpai per BS1 convention)."
+  },
+  {
+   "id": "EVENT013:14F4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Y-yeah.\nYou look as lively as ever, too..."
+  },
+  {
+   "id": "EVENT013:152E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You bet!\nThe great Drill Geki is always\nfull of pep! Full of pep!"
+  },
+  {
+   "id": "EVENT013:1577",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well if it ain't Dag Shadow!\nGlad to see ya lookin' well."
+  },
+  {
+   "id": "EVENT013:15B0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Y-yeah.\nYou look as lively as ever, too..."
+  },
+  {
+   "id": "EVENT013:15E9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You bet!\nThe great Drill Geki is always\nfull of pep! Full of pep!"
+  },
+  {
+   "id": "EVENT013:1632",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well if it ain't Shadow Dagwon!\nGlad to see ya lookin' well."
+  },
+  {
+   "id": "EVENT013:166D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Y-yeah.\nYou look as lively as ever, too..."
+  },
+  {
+   "id": "EVENT013:16A8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You bet!\nThe great Drill Geki is always\nfull of pep! Full of pep!"
+  },
+  {
+   "id": "EVENT013:16F1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Senpai!\nI made sure to bring\nyour vehicle along too!"
+  },
+  {
+   "id": "EVENT013:1733",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What was that?!\nTell me that kinda thing before we sortie!"
+  },
+  {
+   "id": "EVENT013:1769",
+   "indent": [
+    true
+   ],
+   "en": "S-sorry!"
+  },
+  {
+   "id": "EVENT013:1797",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Senpai!\nI made sure to bring\nyour vehicle along too!"
+  },
+  {
+   "id": "EVENT013:17D9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What was that?!\nTell me that kinda thing before we sortie!"
+  },
+  {
+   "id": "EVENT013:180F",
+   "indent": [
+    true
+   ],
+   "en": "S-sorry!"
+  },
+  {
+   "id": "EVENT013:184B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Senpai!\nI made sure to bring\nyour vehicle along too!"
+  },
+  {
+   "id": "EVENT013:188F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What was that?!\nTell me that kinda thing before we sortie!"
+  },
+  {
+   "id": "EVENT013:18C5",
+   "indent": [
+    true
+   ],
+   "en": "S-sorry!"
+  },
+  {
+   "id": "EVENT013:1912",
+   "indent": [
+    true
+   ],
+   "en": "All right, here I come, Zonder!"
+  },
+  {
+   "id": "EVENT013:1952",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!"
+  },
+  {
+   "id": "EVENT013:197A",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry... Mikoto!"
+  },
+  {
+   "id": "EVENT013:19A9",
+   "indent": [
+    true
+   ],
+   "en": "Did that do it...!"
+  },
+  {
+   "id": "EVENT013:1B4A",
+   "indent": [
+    true
+   ],
+   "en": "It seems we made it in time,\nMember Mamoru."
+  },
+  {
+   "id": "EVENT013:1BBB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah.\nThanks for bringing me all this way,\nVolfogg."
+  },
+  {
+   "id": "EVENT013:1C23",
+   "indent": [
+    true
+   ],
+   "en": "But......",
+   "note": "review: proofread: ………… = 4 marks -> 6 dots."
+  },
+  {
+   "id": "EVENT013:1C37",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(...What is it?\nI feel like something's not right......)"
+  },
+  {
+   "id": "EVENT013:1CE6",
+   "indent": [
+    true
+   ],
+   "en": "What...?!"
+  },
+  {
+   "id": "EVENT013:1CFD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The core...!\nThere's no Zonder core in it?!"
+  },
+  {
+   "id": "EVENT013:1D48",
+   "indent": [
+    true
+   ],
+   "en": "...No way, that's impossible!"
+  },
+  {
+   "id": "EVENT013:1E43",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Tch...!\nMore of 'em showed up!"
+  },
+  {
+   "id": "EVENT013:1ED3",
+   "indent": [
+    true
+   ],
+   "en": "So many Zonders...!"
+  },
+  {
+   "id": "EVENT013:1F02",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's dangerous here.\nPlease stay back, Member Mamoru."
+  },
+  {
+   "id": "EVENT013:1F44",
+   "indent": [
+    true
+   ],
+   "en": "What about you, Volfogg?"
+  },
+  {
+   "id": "EVENT013:1F6E",
+   "indent": [
+    true
+   ],
+   "en": "I will go support Captain Guy."
+  },
+  {
+   "id": "EVENT013:1FC0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Okay!\nTake care of Big Bro Guy for me!"
+  },
+  {
+   "id": "EVENT013:20E9",
+   "indent": [
+    true
+   ],
+   "en": "You came, Volfogg!"
+  },
+  {
+   "id": "EVENT013:2118",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Captain Guy!\nThe enemy plans to use its speed to the full\nand shut down our attacks."
+  },
+  {
+   "id": "EVENT013:216E",
+   "indent": [
+    true
+   ],
+   "en": "What...!"
+  },
+  {
+   "id": "EVENT013:2194",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...What's more,\nthis battle won't end unless we defeat\nthe main body that holds the Zonder core."
+  },
+  {
+   "id": "EVENT013:220C",
+   "indent": [
+    true
+   ],
+   "en": "So it's a contest of mobility, not power!"
+  },
+  {
+   "id": "EVENT013:2245",
+   "indent": [
+    true
+   ],
+   "en": "...You sure you're gonna be okay?",
+   "note": "Shizuma asks GaoGaiGar (the slow power type) whether he'll manage against a speed-based enemy; GaoGaiGar's reply confirms direction."
+  },
+  {
+   "id": "EVENT013:2275",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No need to worry about me!\nWhatever I lack in speed,\nI'll make up for with courage and stamina!"
+  },
+  {
+   "id": "EVENT013:22C8",
+   "indent": [
+    true
+   ],
+   "en": "Don't you forget those words!"
+  },
+  {
+   "id": "EVENT013:238C",
+   "indent": [
+    true
+   ],
+   "en": "Particle Z0 not detected..."
+  },
+  {
+   "id": "EVENT013:23BC",
+   "indent": [
+    true
+   ],
+   "en": "...Tch, wrong one!"
+  },
+  {
+   "id": "EVENT013:23E1",
+   "indent": [
+    true
+   ],
+   "en": "Particle Z0 not detected..."
+  },
+  {
+   "id": "EVENT013:2410",
+   "indent": [
+    true
+   ],
+   "en": "...Tch, wrong one!"
+  },
+  {
+   "id": "EVENT013:2435",
+   "indent": [
+    true
+   ],
+   "en": "Particle Z0 not detected..."
+  },
+  {
+   "id": "EVENT013:2465",
+   "indent": [
+    true
+   ],
+   "en": "...Tch, wrong one!"
+  },
+  {
+   "id": "EVENT013:248A",
+   "indent": [
+    true
+   ],
+   "en": "No Zonder reaction!"
+  },
+  {
+   "id": "EVENT013:24B0",
+   "indent": [
+    true
+   ],
+   "en": "...Looks like that one was a dud!"
+  },
+  {
+   "id": "EVENT013:24D9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No Zonder reaction.\n...The main body appears to be elsewhere."
+  },
+  {
+   "id": "EVENT013:253B",
+   "indent": [
+    true
+   ],
+   "en": "Particle Z0 confirmed."
+  },
+  {
+   "id": "EVENT013:2565",
+   "indent": [
+    true
+   ],
+   "en": "...So this one's the main body!"
+  },
+  {
+   "id": "EVENT013:258F",
+   "indent": [
+    true
+   ],
+   "en": "Particle Z0 confirmed."
+  },
+  {
+   "id": "EVENT013:25B8",
+   "indent": [
+    true
+   ],
+   "en": "...So this one's the main body!"
+  },
+  {
+   "id": "EVENT013:25E2",
+   "indent": [
+    true
+   ],
+   "en": "Particle Z0 confirmed."
+  },
+  {
+   "id": "EVENT013:260C",
+   "indent": [
+    true
+   ],
+   "en": "...So this one's the main body!"
+  },
+  {
+   "id": "EVENT013:2636",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Particle Z0...!\nFound it! This one's the main body!"
+  },
+  {
+   "id": "EVENT013:2675",
+   "indent": [
+    true
+   ],
+   "en": "Zonder reaction confirmed!"
+  },
+  {
+   "id": "EVENT013:269D",
+   "indent": [
+    true
+   ],
+   "en": "...So that one's the main body!"
+  },
+  {
+   "id": "EVENT013:274B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Geki, Maito,\nlet me introduce our new friends."
+  },
+  {
+   "id": "EVENT013:27B2",
+   "indent": [
+    true
+   ],
+   "en": "This kid is Mamoru Amami,\na GGG special member."
+  },
+  {
+   "id": "EVENT013:27F4",
+   "indent": [
+    true
+   ],
+   "en": "And this one here is..."
+  },
+  {
+   "id": "EVENT013:28B7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm Guy Shishioh.\nI'm with the GGG Mobile Unit.\nGood to meet you!"
+  },
+  {
+   "id": "EVENT013:2974",
+   "indent": [
+    true
+   ],
+   "en": "I'm Maito Senpuuji."
+  },
+  {
+   "id": "EVENT013:2A79",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The name's Geki Kuroiwa!\nMay not look it, but I'm a member\nof Dagwon, I'll have ye know!"
+  },
+  {
+   "id": "EVENT013:2AF0",
+   "indent": [
+    true
+   ],
+   "en": "Good to meet you!"
+  },
+  {
+   "id": "EVENT013:2BDF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, Volfogg!\nStop hiding and say hello too!"
+  },
+  {
+   "id": "EVENT013:2D65",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Volfogg, of the GGG Intelligence Division.\nA pleasure to meet you."
+  },
+  {
+   "id": "EVENT013:2EE5",
+   "indent": [
+    true
+   ],
+   "en": "And there's one more..."
+  },
+  {
+   "id": "EVENT013:2F36",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shizuma!\nStop hiding and say hello, why don't you?"
+  },
+  {
+   "id": "EVENT013:2F87",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This is Shizuma.\nHe's a bit twisted, personality-wise,\nbut he's a good guy."
+  },
+  {
+   "id": "EVENT013:339E",
+   "indent": [
+    true
+   ],
+   "en": "Nice to meet you, Shizuma!"
+  },
+  {
+   "id": "EVENT013:359F",
+   "indent": [
+    true
+   ],
+   "en": "...Likewise."
+  },
+  {
+   "id": "EVENT013:35CE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Not a friendly one, are ye?\nJust how old are ye, anyhow?"
+  },
+  {
+   "id": "EVENT013:3606",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Sixteen.\nWhat about it?"
+  },
+  {
+   "id": "EVENT013:366C",
+   "indent": [
+    true
+   ],
+   "en": "What?!"
+  },
+  {
+   "id": "EVENT013:36C3",
+   "indent": [
+    true
+   ],
+   "en": "Sixteen, ye say?!"
+  },
+  {
+   "id": "EVENT013:36F9",
+   "indent": [
+    true
+   ],
+   "en": "The same as me...",
+   "note": "Maito says 'same as me' although the glossary lists him as 15; translated as written."
+  },
+  {
+   "id": "EVENT013:3727",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That'd put ye in the same year\nas En and Rai, then.\nThough I'd never have guessed it......"
+  },
+  {
+   "id": "EVENT013:3782",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Shut up!\nEven younger kids are out there fighting!\nOr is there some age limit on being a Brave?!"
+  },
+  {
+   "id": "EVENT013:37E2",
+   "indent": [
+    true
+   ],
+   "en": "Not that... I'm any kind of Brave, anyway."
+  },
+  {
+   "id": "EVENT013:3961",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Who caaares about that stuff?\nYou're our precious friend."
+  },
+  {
+   "id": "EVENT013:3994",
+   "indent": [
+    true
+   ],
+   "en": "...That's the one thing you must never forget."
+  },
+  {
+   "id": "EVENT013:39D6",
+   "indent": [
+    true
+   ],
+   "en": ".........",
+   "note": "review: proofread: …………………… = 6 marks -> 9 dots."
+  },
+  {
+   "id": "EVENT013:39FC",
+   "indent": [
+    true
+   ],
+   "en": "I'm counting on you, Shizuma!"
+  },
+  {
+   "id": "EVENT013:3A2C",
+   "indent": [
+    true
+   ],
+   "en": "......Hmph. Suit yourself!"
+  },
+  {
+   "id": "EVENT013:3AD2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You understand, do you not, Redlone?\n...Why I rescued you, adrift in space,\nand bestowed new power upon you..."
+  },
+  {
+   "id": "EVENT013:3B42",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT013:3B6D",
+   "indent": [
+    true
+   ],
+   "en": "...Destroy them!"
+  },
+  {
+   "id": "EVENT013:3B95",
+   "indent": [
+    true
+   ],
+   "en": ".........As you command!"
+  }
+ ]
+}

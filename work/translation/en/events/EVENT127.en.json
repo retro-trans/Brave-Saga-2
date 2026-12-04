@@ -1,0 +1,510 @@
+{
+ "file": "EVENT127.EVD",
+ "rows": [
+  {
+   "id": "EVENT127:0040",
+   "indent": [
+    false
+   ],
+   "en": "(No doubt about it, it's around here...)"
+  },
+  {
+   "id": "EVENT127:006C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......But\nwhere on earth could it be?\nLand Bison's Brave Stone......"
+  },
+  {
+   "id": "EVENT127:00CB",
+   "indent": [
+    true
+   ],
+   "en": "What's wrong, Da-Garn?!"
+  },
+  {
+   "id": "EVENT127:00EA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Enemies...!\nBardot's monsters are headed your way!"
+  },
+  {
+   "id": "EVENT127:0123",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Got it!\nMove out, Da-Garn!"
+  },
+  {
+   "id": "EVENT127:0148",
+   "indent": [
+    true
+   ],
+   "en": "Roger!"
+  },
+  {
+   "id": "EVENT127:01B5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You monsters of Bardot!\nI shall be your opponent!"
+  },
+  {
+   "id": "EVENT127:021B",
+   "speaker": "",
+   "indent": [],
+   "en": "Bug",
+   "head": true
+  },
+  {
+   "id": "EVENT127:022E",
+   "indent": [
+    true
+   ],
+   "en": "...Blast!"
+  },
+  {
+   "id": "EVENT127:02A1",
+   "indent": [
+    true
+   ],
+   "en": "......Ngh!"
+  },
+  {
+   "id": "EVENT127:02FB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......They've called reinforcements.\nAt this rate...!"
+  },
+  {
+   "id": "EVENT127:0337",
+   "indent": [
+    true
+   ],
+   "en": "...Blast!"
+  },
+  {
+   "id": "EVENT127:03AB",
+   "indent": [
+    true
+   ],
+   "en": "......Ngh!"
+  },
+  {
+   "id": "EVENT127:0406",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......They've called reinforcements.\nAt this rate...!"
+  },
+  {
+   "id": "EVENT127:0443",
+   "indent": [
+    true
+   ],
+   "en": "...Blast!"
+  },
+  {
+   "id": "EVENT127:04B6",
+   "indent": [
+    true
+   ],
+   "en": "......Ngh!"
+  },
+  {
+   "id": "EVENT127:0516",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......They've called reinforcements.\nAt this rate...!"
+  },
+  {
+   "id": "EVENT127:0627",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......They've called reinforcements.\nAt this rate...!"
+  },
+  {
+   "id": "EVENT127:06F9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......They've called reinforcements.\nAt this rate...!"
+  },
+  {
+   "id": "EVENT127:07C6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......They've called reinforcements.\nAt this rate...!"
+  },
+  {
+   "id": "EVENT127:0839",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Dammit...!\nAt this rate, Da-Garn's in danger!"
+  },
+  {
+   "id": "EVENT127:0882",
+   "indent": [
+    true
+   ],
+   "en": "......?!"
+  },
+  {
+   "id": "EVENT127:08B5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Is it under here?\nBeneath this ground...\nLand Bison...{F6}you're down there, aren't you?"
+  },
+  {
+   "id": "EVENT127:08FD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "All riiight! Hang on a sec!\nI'm gonna wake you up right now...!"
+  },
+  {
+   "id": "EVENT127:0944",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Awaken, O Brave asleep beneath the earth!\nRise from your long slumber and fight!\nProtect the Earth with your comrades!"
+  },
+  {
+   "id": "EVENT127:0B67",
+   "indent": [
+    true
+   ],
+   "en": "Revived! Land Bison!"
+  },
+  {
+   "id": "EVENT127:0B96",
+   "indent": [
+    true
+   ],
+   "en": "Land Bison...!"
+  },
+  {
+   "id": "EVENT127:0BC6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ohh...!\nLong time no see, Boss!"
+  },
+  {
+   "id": "EVENT127:0BFD",
+   "indent": [
+    true
+   ],
+   "en": "You haven't changed a bit, Land Bison!"
+  },
+  {
+   "id": "EVENT127:0C34",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "C'mon, c'mon...!\nQuit dawdlin' and gimme my orders already!"
+  },
+  {
+   "id": "EVENT127:0C78",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "All right! Land Bison...!\nBack up Da-Garn and\ntake down Bardot's monsters!"
+  },
+  {
+   "id": "EVENT127:0CCE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You got it!\nThat's a piece o' cake!"
+  },
+  {
+   "id": "EVENT127:0D86",
+   "indent": [
+    true
+   ],
+   "en": "Da-Garn!",
+   "note": "Rows 0D86-1466 are three branch variants (per Da-Garn form) of the same exchange; kept word for word identical. The GX branch omits Ga-Ohn's line (Ga-Ohn is part of the combination)."
+  },
+  {
+   "id": "EVENT127:0DAB",
+   "indent": [
+    true
+   ],
+   "en": "So you've finally revived, Land Bison!"
+  },
+  {
+   "id": "EVENT127:0DDD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah!\nMonsters like these\nain't no match for Land Bison here!"
+  },
+  {
+   "id": "EVENT127:0E36",
+   "indent": [
+    true
+   ],
+   "en": "That's some mighty confident talk."
+  },
+  {
+   "id": "EVENT127:0E65",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Pegasus Saber?!\nGood to see ya! So you made it through too!"
+  },
+  {
+   "id": "EVENT127:0EA6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yes!\nLet's join forces and fight once again."
+  },
+  {
+   "id": "EVENT127:0F00",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Friend, revived...\nGa-Ohn, happy."
+  },
+  {
+   "id": "EVENT127:0F40",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Come on, everyone...!\nGo clobber those monsters of Bardot's!"
+  },
+  {
+   "id": "EVENT127:0F81",
+   "indent": [
+    true
+   ],
+   "en": "Roger...!"
+  },
+  {
+   "id": "EVENT127:1043",
+   "indent": [
+    true
+   ],
+   "en": "Da-Garn!"
+  },
+  {
+   "id": "EVENT127:1068",
+   "indent": [
+    true
+   ],
+   "en": "So you've finally revived, Land Bison!"
+  },
+  {
+   "id": "EVENT127:109B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah!\nMonsters like these\nain't no match for Land Bison here!"
+  },
+  {
+   "id": "EVENT127:10F4",
+   "indent": [
+    true
+   ],
+   "en": "That's some mighty confident talk."
+  },
+  {
+   "id": "EVENT127:1123",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Pegasus Saber?!\nGood to see ya! So you made it through too!"
+  },
+  {
+   "id": "EVENT127:1164",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yes!\nLet's join forces and fight once again."
+  },
+  {
+   "id": "EVENT127:11BE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Friend, revived...\nGa-Ohn, happy."
+  },
+  {
+   "id": "EVENT127:11FE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Come on, everyone...!\nGo clobber those monsters of Bardot's!"
+  },
+  {
+   "id": "EVENT127:123F",
+   "indent": [
+    true
+   ],
+   "en": "Roger...!"
+  },
+  {
+   "id": "EVENT127:1302",
+   "indent": [
+    true
+   ],
+   "en": "Da-Garn!"
+  },
+  {
+   "id": "EVENT127:1327",
+   "indent": [
+    true
+   ],
+   "en": "So you've finally revived, Land Bison!"
+  },
+  {
+   "id": "EVENT127:135F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah!\nMonsters like these\nain't no match for Land Bison here!"
+  },
+  {
+   "id": "EVENT127:13B8",
+   "indent": [
+    true
+   ],
+   "en": "That's some mighty confident talk."
+  },
+  {
+   "id": "EVENT127:13E7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Pegasus Saber?!\nGood to see ya! So you made it through too!"
+  },
+  {
+   "id": "EVENT127:1428",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yes!\nLet's join forces and fight once again."
+  },
+  {
+   "id": "EVENT127:1466",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Come on, everyone...!\nGo clobber those monsters of Bardot's!"
+  },
+  {
+   "id": "EVENT127:14A6",
+   "indent": [
+    true
+   ],
+   "en": "Roger...!"
+  },
+  {
+   "id": "EVENT127:1504",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Seiji......!"
+  },
+  {
+   "id": "EVENT127:152D",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Seiji......!"
+  },
+  {
+   "id": "EVENT127:1557",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Seiji......!"
+  },
+  {
+   "id": "EVENT127:15DD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You'll fight alongside us again, right?\nLand Bison...!"
+  },
+  {
+   "id": "EVENT127:1622",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Well, duh!\nYou're my Boss, ain'tcha?!\nHave a little more confidence...!"
+  },
+  {
+   "id": "EVENT127:1673",
+   "indent": [
+    true
+   ],
+   "en": "Thanks, Land Bison!"
+  },
+  {
+   "id": "EVENT127:16A7",
+   "indent": [
+    true
+   ],
+   "en": "I'm counting on you!"
+  },
+  {
+   "id": "EVENT127:16D8",
+   "indent": [
+    true
+   ],
+   "en": "Yeah! Leave it to me...!"
+  }
+ ]
+}

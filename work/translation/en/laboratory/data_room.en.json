@@ -1,0 +1,18 @@
+{
+  "stats": {
+    "defense": "Def",
+    "evade": "Evade",
+    "move": "Move",
+    "move_mode": "Mode",
+    "affinity": "Attr",
+    "terrain": "Terr"
+  },
+  "controls": {
+    "view": "Change View",
+    "weapons": "Weapons",
+    "guts": "Guts Skill"
+  },
+  "messages": {
+    "guts_help": "Help for the Guts command."
+  }
+}

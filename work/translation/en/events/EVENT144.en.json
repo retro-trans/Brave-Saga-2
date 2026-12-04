@@ -1,0 +1,467 @@
+{
+ "file": "EVENT144.EVD",
+ "rows": [
+  {
+   "id": "EVENT144:0051",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Directive.\nActivate the Zonder Metal Plant."
+  },
+  {
+   "id": "EVENT144:076C",
+   "indent": [
+    true
+   ],
+   "en": "Leave it to me, Pagliaccio."
+  },
+  {
+   "id": "EVENT144:0795",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Now that the seven strongest Primevals have\nfallen, we cannot afford to fail.\nThis operation is absolute...!"
+  },
+  {
+   "id": "EVENT144:07E9",
+   "indent": [
+    true
+   ],
+   "en": "Are you ready, Stomach?!"
+  },
+  {
+   "id": "EVENT144:085A",
+   "indent": [
+    true
+   ],
+   "en": "Fuhahahaha...!"
+  },
+  {
+   "id": "EVENT144:08FC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Those damn Primevals...\nPyramids, of all things! They've gone and\nfused with something seriously huge!"
+  },
+  {
+   "id": "EVENT144:094D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What's more...{F6}several Primevals have\ncombined with each of those pyramids.\nThey won't go down easy, I reckon..."
+  },
+  {
+   "id": "EVENT144:09A3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "NO~~~!\nThey're making gravity lenses with those\narms and absorbing solar energy!"
+  },
+  {
+   "id": "EVENT144:09EF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Don't tell me they mean to use the solar\nenergy they've absorbed to turn themselves\ninto Zonder Metal Plants......"
+  },
+  {
+   "id": "EVENT144:0A4B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Those Fusion Primevals are,\nin effect, fighting Zonder Plants!\nTheir attack and defense are off the charts...!"
+  },
+  {
+   "id": "EVENT144:0A9F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...But at this rate, it's only a matter of time\nbefore the Zonder Metal is complete!"
+  },
+  {
+   "id": "EVENT144:0AE0",
+   "indent": [
+    true
+   ],
+   "en": "Commander...!"
+  },
+  {
+   "id": "EVENT144:0B03",
+   "indent": [
+    true
+   ],
+   "en": "......Right!"
+  },
+  {
+   "id": "EVENT144:0B34",
+   "indent": [
+    true
+   ],
+   "en": "GGG Brave Squad! Move out!"
+  },
+  {
+   "id": "EVENT144:0BF5",
+   "indent": [
+    true
+   ],
+   "en": "We've been waiting for you, G-Stone robots!",
+   "note": "Fusion Primeval speaks for several merged Primevals -> 'we' (also row 0DEA)."
+  },
+  {
+   "id": "EVENT144:0C38",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The enemy's abilities are unknown!\nDon't let your guard down!"
+  },
+  {
+   "id": "EVENT144:0C78",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Dawdling around ain't my style!\nLet's go!"
+  },
+  {
+   "id": "EVENT144:0CA7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Fools...!\nWith attacks like those, you'll never\nbeat this Fusion Primeval, however long you try!",
+   "note": "Speaker is Soldat J (off-screen voice); 'Fools' aimed at the Braves whose attacks fail."
+  },
+  {
+   "id": "EVENT144:0CFC",
+   "indent": [
+    true
+   ],
+   "en": "That voice...!"
+  },
+  {
+   "id": "EVENT144:0D3E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's...!\nKing J-Der?!"
+  },
+  {
+   "id": "EVENT144:0D69",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's you, Pizza!\n......No, Soldat J!"
+  },
+  {
+   "id": "EVENT144:0DA2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'll show you myself\nhow to fight the Primevals...!"
+  },
+  {
+   "id": "EVENT144:0DEA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A warrior of the J-Jewel, eh...\nInteresting. Before we Zonderize the humans,\nwe'll dispose of all of you!"
+  },
+  {
+   "id": "EVENT144:0E8F",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Mikoto......!"
+  },
+  {
+   "id": "EVENT144:0EAF",
+   "indent": [
+    true
+   ],
+   "en": "J-Jewel output dropping..."
+  },
+  {
+   "id": "EVENT144:0ED3",
+   "indent": [
+    true
+   ],
+   "en": "Hang in there, J!"
+  },
+  {
+   "id": "EVENT144:0EEF",
+   "indent": [
+    true
+   ],
+   "en": "......If I can die as a warrior, I have no regrets."
+  },
+  {
+   "id": "EVENT144:0F60",
+   "indent": [
+    true
+   ],
+   "en": "...Operation failed......"
+  },
+  {
+   "id": "EVENT144:1342",
+   "indent": [
+    true
+   ],
+   "en": "...Arma, I leave the Purification to you."
+  },
+  {
+   "id": "EVENT144:136B",
+   "indent": [
+    true
+   ],
+   "en": "I know..."
+  },
+  {
+   "id": "EVENT144:1430",
+   "indent": [
+    true
+   ],
+   "en": "Mm...{F6}mmm......"
+  },
+  {
+   "id": "EVENT144:1473",
+   "indent": [
+    true
+   ],
+   "en": "Thank goodness...{F6}Mom......"
+  },
+  {
+   "id": "EVENT144:1DDD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Mamoru...!\nPurify this one for me!"
+  },
+  {
+   "id": "EVENT144:1E15",
+   "indent": [
+    true
+   ],
+   "en": "Okay...!"
+  },
+  {
+   "id": "EVENT144:1E96",
+   "indent": [
+    true
+   ],
+   "en": "......?!"
+  },
+  {
+   "id": "EVENT144:1FC7",
+   "indent": [
+    true
+   ],
+   "en": "A Primeval......!"
+  },
+  {
+   "id": "EVENT144:221E",
+   "indent": [
+    true
+   ],
+   "en": "What about the Primeval...?!"
+  },
+  {
+   "id": "EVENT144:2238",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...No good!\nIt got away...!"
+  },
+  {
+   "id": "EVENT144:2280",
+   "indent": [
+    true
+   ],
+   "en": "No way...!"
+  },
+  {
+   "id": "EVENT144:22DA",
+   "indent": [
+    true
+   ],
+   "en": "Mamoru...?"
+  },
+  {
+   "id": "EVENT144:22FE",
+   "indent": [
+    true
+   ],
+   "en": "Hana..."
+  },
+  {
+   "id": "EVENT144:2321",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Um.\nThere's something I wanted to ask you, Mamoru..."
+  },
+  {
+   "id": "EVENT144:235C",
+   "indent": [
+    true
+   ],
+   "en": "Something...{F6}you want to ask me......?"
+  },
+  {
+   "id": "EVENT144:2389",
+   "indent": [
+    true
+   ],
+   "en": "Y-yeah......",
+   "note": "review: proofread: stutter capitalisation 'Y-Yeah' -> 'Y-yeah'"
+  },
+  {
+   "id": "EVENT144:23CB",
+   "indent": [
+    true
+   ],
+   "en": "Are you an alien...?"
+  },
+  {
+   "id": "EVENT144:23F7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whaa...?!\nW-well, that's...{F6}um......",
+   "note": "review: proofread: stutter capitalisation 'W-Well' -> 'W-well'"
+  },
+  {
+   "id": "EVENT144:242C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Um,\nI'm sorry, Mamoru.\nThat was a weird thing to ask......"
+  },
+  {
+   "id": "EVENT144:2467",
+   "indent": [
+    true
+   ],
+   "en": "Well then, I'll see you at school..."
+  },
+  {
+   "id": "EVENT144:24D5",
+   "indent": [
+    true
+   ],
+   "en": "Wait, Hana...!"
+  },
+  {
+   "id": "EVENT144:24F8",
+   "indent": [
+    true
+   ],
+   "en": "...You're right, Hana."
+  },
+  {
+   "id": "EVENT144:2526",
+   "indent": [
+    true
+   ],
+   "en": "Huh......?"
+  },
+  {
+   "id": "EVENT144:255B",
+   "indent": [
+    true
+   ],
+   "en": "I'm...{F6}an alien."
+  },
+  {
+   "id": "EVENT144:25FA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I knew it...!\nHey, Mr. Alien...\nWhere's the real Mamoru?"
+  },
+  {
+   "id": "EVENT144:2645",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Huh...?!\nNo, that's not it......\nI'm the real Mamoru."
+  },
+  {
+   "id": "EVENT144:2678",
+   "indent": [
+    true
+   ],
+   "en": "It's been me all along, ever since\nthe day I first met you, Hana..."
+  },
+  {
+   "id": "EVENT144:26C1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh?!{F6}\nOh~, is that all? What a relief!"
+  },
+  {
+   "id": "EVENT144:26E1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I... I thought an alien\nhad taken the real Mamoru away\nsomewhere...!"
+  },
+  {
+   "id": "EVENT144:273C",
+   "indent": [
+    true
+   ],
+   "en": "Huh? Then..."
+  },
+  {
+   "id": "EVENT144:2771",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Mamoruuu, thank you!\nThe one who's been protecting us all along...\nit was you, Mamoru!"
+  },
+  {
+   "id": "EVENT144:27C1",
+   "indent": [
+    true
+   ],
+   "en": "Hana..."
+  }
+ ]
+}

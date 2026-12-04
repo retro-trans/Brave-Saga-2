@@ -1,0 +1,1574 @@
+{
+ "file": "EVENT031.EVD",
+ "rows": [
+  {
+   "id": "EVENT031:0946",
+   "indent": [
+    true
+   ],
+   "en": "Information gathering complete."
+  },
+  {
+   "id": "EVENT031:0A11",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Guy, you avenged my father\nand mother for me, didn't you?"
+  },
+  {
+   "id": "EVENT031:0A61",
+   "indent": [
+    true
+   ],
+   "en": "Thank you, Guy..."
+  },
+  {
+   "id": "EVENT031:0A8E",
+   "indent": [
+    true
+   ],
+   "en": "I'm the one who should be thanking you..."
+  },
+  {
+   "id": "EVENT031:0ABF",
+   "indent": [
+    true
+   ],
+   "en": "Huh...?"
+  },
+  {
+   "id": "EVENT031:0AE4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Because you were there, I was always...\nI was always able to keep on fighting."
+  },
+  {
+   "id": "EVENT031:0B2A",
+   "indent": [
+    true
+   ],
+   "en": "Thanks, Mikoto..."
+  },
+  {
+   "id": "EVENT031:0B56",
+   "indent": [
+    true
+   ],
+   "en": "Guy..."
+  },
+  {
+   "id": "EVENT031:0B9B",
+   "indent": [
+    true
+   ],
+   "en": "Hey, Guy...?"
+  },
+  {
+   "id": "EVENT031:0BC3",
+   "indent": [
+    true
+   ],
+   "en": "Hm...?"
+  },
+  {
+   "id": "EVENT031:0BF1",
+   "indent": [
+    true
+   ],
+   "en": "I hope this peace lasts forever."
+  },
+  {
+   "id": "EVENT031:0C24",
+   "indent": [
+    true
+   ],
+   "en": "Yeah..."
+  },
+  {
+   "id": "EVENT031:0C90",
+   "indent": [
+    true
+   ],
+   "en": "Guy...!"
+  },
+  {
+   "id": "EVENT031:0CAB",
+   "indent": [
+    true
+   ],
+   "en": "What is that...?!"
+  },
+  {
+   "id": "EVENT031:0D5D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No radar contact!\nIt didn't show up on\nthe satellite search either!"
+  },
+  {
+   "id": "EVENT031:0DA1",
+   "indent": [
+    true
+   ],
+   "en": "Deuteron density is increasing!"
+  },
+  {
+   "id": "EVENT031:0DEA",
+   "indent": [
+    true
+   ],
+   "en": "Magnetic field tube confirmed!"
+  },
+  {
+   "id": "EVENT031:0E14",
+   "indent": [
+    true
+   ],
+   "en": "It's going to attack!"
+  },
+  {
+   "id": "EVENT031:0E3E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That object is after...!\nOur Bay Tower Base!",
+   "note": "review: editorial: 'This Bay Tower Base' unnatural; Taiga means GGG's own base"
+  },
+  {
+   "id": "EVENT031:0ECF",
+   "indent": [
+    true
+   ],
+   "en": "Sorry I'm late!"
+  },
+  {
+   "id": "EVENT031:0EF5",
+   "indent": [
+    true
+   ],
+   "en": "What about Guy...?!"
+  },
+  {
+   "id": "EVENT031:0F1D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "He's begun Fusion with Galeon inside\nthe Triple-Deck Aircraft Carrier!"
+  },
+  {
+   "id": "EVENT031:0FC2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Gao Machines, emergency launch!\nGet them ready, fast...!"
+  },
+  {
+   "id": "EVENT031:138E",
+   "indent": [
+    true
+   ],
+   "en": "NO~!"
+  },
+  {
+   "id": "EVENT031:14B6",
+   "indent": [
+    true
+   ],
+   "en": "Ah...!"
+  },
+  {
+   "id": "EVENT031:15E9",
+   "indent": [
+    true
+   ],
+   "en": "Here it comes!"
+  },
+  {
+   "id": "EVENT031:2626",
+   "indent": [
+    true
+   ],
+   "en": "The Space Development Corporation...!"
+  },
+  {
+   "id": "EVENT031:2656",
+   "indent": [
+    true
+   ],
+   "en": "Honey..."
+  },
+  {
+   "id": "EVENT031:2670",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(Zonderians... they're still alive?!\nGGG is...!\nEveryone's in danger...!)"
+  },
+  {
+   "id": "EVENT031:26B8",
+   "indent": [
+    true
+   ],
+   "en": "...!"
+  },
+  {
+   "id": "EVENT031:2701",
+   "indent": [
+    true
+   ],
+   "en": "Mamoru...!"
+  },
+  {
+   "id": "EVENT031:279E",
+   "indent": [
+    true
+   ],
+   "en": "Amphibious Maintenance Armored\nVehicle, heavily damaged!"
+  },
+  {
+   "id": "EVENT031:27CE",
+   "indent": [
+    true
+   ],
+   "en": "The power reactor can't hold out!"
+  },
+  {
+   "id": "EVENT031:27F2",
+   "indent": [
+    true
+   ],
+   "en": "Advising all members to evacuate!"
+  },
+  {
+   "id": "EVENT031:2822",
+   "indent": [
+    true
+   ],
+   "en": "The Type-3 Aerial Laboratory is sinking!"
+  },
+  {
+   "id": "EVENT031:284D",
+   "indent": [
+    true
+   ],
+   "en": "Hurry!"
+  },
+  {
+   "id": "EVENT031:287B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "All right!\nFinal Fusion, approved!"
+  },
+  {
+   "id": "EVENT031:28AB",
+   "indent": [
+    true
+   ],
+   "en": "Roger!"
+  },
+  {
+   "id": "EVENT031:28C9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Final Fusion!\nProgram! Driiiiive!"
+  },
+  {
+   "id": "EVENT031:2989",
+   "indent": [
+    true
+   ],
+   "en": "Everyone......!"
+  },
+  {
+   "id": "EVENT031:2A37",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Brave GaoGaiGar,\nyou are... mankind's last remaining hope!"
+  },
+  {
+   "id": "EVENT031:2A77",
+   "indent": [
+    true
+   ],
+   "en": "Don't you dare lose, Guy!"
+  },
+  {
+   "id": "EVENT031:2A9D",
+   "indent": [
+    true
+   ],
+   "en": "Guy, we're counting on you..."
+  },
+  {
+   "id": "EVENT031:2AC6",
+   "indent": [
+    true
+   ],
+   "en": "I believe in you... GaoGaiGar."
+  },
+  {
+   "id": "EVENT031:2AED",
+   "indent": [
+    true
+   ],
+   "en": "Don't give up, hero."
+  },
+  {
+   "id": "EVENT031:2B1B",
+   "indent": [
+    true
+   ],
+   "en": "My son... hang in there!"
+  },
+  {
+   "id": "EVENT031:2B4A",
+   "indent": [
+    true
+   ],
+   "en": "Guy... make a miracle happen...!"
+  },
+  {
+   "id": "EVENT031:2CA6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey, come on!\nFor a while now, emergency messages\nhave been piling up...! What's going on?!",
+   "note": "review: proofread: restore the ellipsis of the JA (……！)"
+  },
+  {
+   "id": "EVENT031:2D42",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This is bad!\nGGG is in serious trouble!"
+  },
+  {
+   "id": "EVENT031:2D80",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Whaaat?!\nThat's bad!\nWe've gotta get back to Japan, now...!"
+  },
+  {
+   "id": "EVENT031:2E0D",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(No... that can't be true!\nGGG... GGG is...!)"
+  },
+  {
+   "id": "EVENT031:2EC6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You bastards...!\nI'll never forgive you!"
+  },
+  {
+   "id": "EVENT031:2F23",
+   "indent": [
+    true
+   ],
+   "en": "GaoGaiGar!"
+  },
+  {
+   "id": "EVENT031:2F3F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I... won't lose!\nI can't afford to lose!"
+  },
+  {
+   "id": "EVENT031:2F69",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......For my comrades who have\nsupported me all this time...!\nFor the people I have to protect...!"
+  },
+  {
+   "id": "EVENT031:2FAD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'll show you the last and greatest\nweapon I have left!\n......And that is!"
+  },
+  {
+   "id": "EVENT031:2FF0",
+   "indent": [
+    true
+   ],
+   "en": "Couraaaaage!"
+  },
+  {
+   "id": "EVENT031:303B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'll finish you off!\nWithout my ultimate tool, the Goldion\nHammer, all I can do right now is......!"
+  },
+  {
+   "id": "EVENT031:3086",
+   "indent": [
+    true
+   ],
+   "en": "There's only... this!"
+  },
+  {
+   "id": "EVENT031:3109",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(No way...?!\nHell and Heaven doesn't work on it...!)"
+  },
+  {
+   "id": "EVENT031:3185",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ngh...!\nI'm not done yet......"
+  },
+  {
+   "id": "EVENT031:31CD",
+   "indent": [
+    true
+   ],
+   "en": "Gwaaaaah!"
+  },
+  {
+   "id": "EVENT031:31F2",
+   "indent": [
+    true
+   ],
+   "en": "Big Bro Guy...!"
+  },
+  {
+   "id": "EVENT031:3231",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......My...\nmy courage... will never die!"
+  },
+  {
+   "id": "EVENT031:328E",
+   "indent": [
+    true
+   ],
+   "en": "31 Machine Primevals, confirmed."
+  },
+  {
+   "id": "EVENT031:32D8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The time to set sail has come...!\nLaunch! J-Ark!"
+  },
+  {
+   "id": "EVENT031:3392",
+   "indent": [
+    true
+   ],
+   "en": "What's that white robot...?"
+  },
+  {
+   "id": "EVENT031:33CC",
+   "indent": [
+    true
+   ],
+   "en": "The calamity Abel left behind.\nAbsolute danger level: 100."
+  },
+  {
+   "id": "EVENT031:34AB",
+   "indent": [
+    true
+   ],
+   "en": "If I can die as a warrior......"
+  },
+  {
+   "id": "EVENT031:34E2",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(Amazing...!\nIt's super strong...! And super huge...!\nIt's an amazing robot...!)"
+  },
+  {
+   "id": "EVENT031:353D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Three Primevals destroyed.\nKing... J-Der......"
+  },
+  {
+   "id": "EVENT031:35A3",
+   "indent": [
+    true
+   ],
+   "en": "...Arma, I leave the Purification to you."
+  },
+  {
+   "id": "EVENT031:35CE",
+   "indent": [
+    true
+   ],
+   "en": "I know..."
+  },
+  {
+   "id": "EVENT031:3615",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......?!\nDon't tell me... that's...!"
+  },
+  {
+   "id": "EVENT031:3652",
+   "indent": [
+    true
+   ],
+   "en": "Kaidou...?!"
+  },
+  {
+   "id": "EVENT031:36C0",
+   "indent": [
+    true
+   ],
+   "en": "That power...!"
+  },
+  {
+   "id": "EVENT031:3880",
+   "indent": [
+    true
+   ],
+   "en": "Kaidouuuu!"
+  },
+  {
+   "id": "EVENT031:3CB0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Soldat J... the Triple Solar System's\ngreatest warrior, awakened. Presumed\naim... guarding the calamity Abel left."
+  },
+  {
+   "id": "EVENT031:40C9",
+   "indent": [
+    true
+   ],
+   "en": "Mamoruuuu!"
+  },
+  {
+   "id": "EVENT031:40E1",
+   "indent": [
+    true
+   ],
+   "en": "Mamoru!"
+  },
+  {
+   "id": "EVENT031:4143",
+   "indent": [
+    true
+   ],
+   "en": "Dad! Mom!"
+  },
+  {
+   "id": "EVENT031:416F",
+   "indent": [
+    true
+   ],
+   "en": "Mamoru!"
+  },
+  {
+   "id": "EVENT031:4195",
+   "indent": [
+    true
+   ],
+   "en": "Mamoru, are you hurt?!"
+  },
+  {
+   "id": "EVENT031:41C1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No, I'm fine!\nBut......"
+  },
+  {
+   "id": "EVENT031:41F7",
+   "indent": [
+    true
+   ],
+   "en": "Huh...?",
+   "note": "Rows 84-86: parents react to something off-screen (presumably the damaged GaoGaiGar, cf. row 87); kept as bare reactions. | review: proofread: ellipsis '..' -> '...' (…… = ...)"
+  },
+  {
+   "id": "EVENT031:421C",
+   "indent": [
+    true
+   ],
+   "en": "Oh my...",
+   "note": "review: proofread: ellipsis '..' -> '...'"
+  },
+  {
+   "id": "EVENT031:4240",
+   "indent": [
+    true
+   ],
+   "en": "Good heavens...",
+   "note": "review: proofread: ellipsis '..' -> '...'"
+  },
+  {
+   "id": "EVENT031:428C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, Dad!\nPlease help GaoGaiGar!"
+  },
+  {
+   "id": "EVENT031:42C7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Uh, s-sure...\nBy GaoGaiGar, you mean that robot...?",
+   "note": "review: proofread: ellipsis '..' -> '...'"
+  },
+  {
+   "id": "EVENT031:4319",
+   "indent": [
+    true
+   ],
+   "en": "Is that the white battleship from before...?",
+   "note": "Speaker tag is Mamoru; read as Mamoru first mistaking the arriving ship for the J-Ark ('white battleship from before'), then correcting himself in 4358. If the tag is a source error it would be Isamu's line. | review: proofread: ellipsis '..' -> '...'"
+  },
+  {
+   "id": "EVENT031:4358",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No, it isn't!\n......That's...!"
+  },
+  {
+   "id": "EVENT031:439A",
+   "indent": [
+    true
+   ],
+   "en": "It's the VARS... Ark!",
+   "note": "review: editorial: 'VARS's... Ark' awkward; the Ark is VARS's mobile base"
+  },
+  {
+   "id": "EVENT031:43BD",
+   "indent": [
+    true
+   ],
+   "en": "Something that huge... How on earth does it fly?"
+  },
+  {
+   "id": "EVENT031:445D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I've come to pick you up,\nMamoru Amami...!",
+   "note": "Trailing ＃ (decorative) after Mamoru's name rendered as '!'."
+  },
+  {
+   "id": "EVENT031:4496",
+   "indent": [
+    true
+   ],
+   "en": "Wha...?!",
+   "note": "review: proofread: ellipsis '..' -> '...'"
+  },
+  {
+   "id": "EVENT031:44BB",
+   "indent": [
+    true
+   ],
+   "en": "Ah! I knew it was you, Manami!"
+  },
+  {
+   "id": "EVENT031:44EA",
+   "indent": [
+    true
+   ],
+   "en": "Mamoru, do you know this lady?"
+  },
+  {
+   "id": "EVENT031:4524",
+   "indent": [
+    true
+   ],
+   "en": "...Y-yeah."
+  },
+  {
+   "id": "EVENT031:454A",
+   "indent": [
+    true
+   ],
+   "en": "Oh my...",
+   "note": "review: proofread: ellipsis '..' -> '...'"
+  },
+  {
+   "id": "EVENT031:4578",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "How do you do? You must be Mamoru's parents.\nI'm Manami Serizawa, from a defense organization.\n...A private one, I should say."
+  },
+  {
+   "id": "EVENT031:45DB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Umm,\nwhy would someone like you want Mamoru...?",
+   "note": "review: proofread: ellipsis '..' -> '...'"
+  },
+  {
+   "id": "EVENT031:4616",
+   "indent": [
+    true
+   ],
+   "en": "I'm terribly sorry..."
+  },
+  {
+   "id": "EVENT031:4631",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It isn't my place to tell you about it.\nYou see... I'm only standing in for a member\nof the UN defense organization meant to come here...",
+   "note": "Line split re-cut to fit width; meaning kept: Manami is a proxy for a UN defense-organization member who was originally supposed to come."
+  },
+  {
+   "id": "EVENT031:46A6",
+   "indent": [
+    true
+   ],
+   "en": "A UN defense organization wants our Mamoru...?",
+   "note": "review: proofread: ellipsis '..' -> '...'"
+  },
+  {
+   "id": "EVENT031:46E1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Yes.\nThey......\nThey need Mamoru, no matter what."
+  },
+  {
+   "id": "EVENT031:471C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I promise he'll be safe!\nAs soon as this is all over,\nI'll bring him back to you, without fail!"
+  },
+  {
+   "id": "EVENT031:4776",
+   "indent": [
+    true
+   ],
+   "en": "...I understand."
+  },
+  {
+   "id": "EVENT031:479F",
+   "indent": [
+    true
+   ],
+   "en": "Honey?!"
+  },
+  {
+   "id": "EVENT031:47CB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Dear, there's something\nthat Mamoru has to do.\nWe're his parents... we mustn't stand in his way."
+  },
+  {
+   "id": "EVENT031:482E",
+   "indent": [
+    true
+   ],
+   "en": "Dad..."
+  },
+  {
+   "id": "EVENT031:485F",
+   "indent": [
+    true
+   ],
+   "en": "Be careful out there, okay?"
+  },
+  {
+   "id": "EVENT031:488F",
+   "indent": [
+    true
+   ],
+   "en": "I will!"
+  },
+  {
+   "id": "EVENT031:48B1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Mamoru,\nyou come back home... You must come back."
+  },
+  {
+   "id": "EVENT031:48F0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I will!\nI'll be going now, Mom..."
+  },
+  {
+   "id": "EVENT031:492D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That was all so sudden.\nIt must have been a shock, huh, Mamoru..."
+  },
+  {
+   "id": "EVENT031:4987",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...No, I'm okay.\nMore importantly, how's Big Bro Guy?"
+  },
+  {
+   "id": "EVENT031:49BC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Oh, he'll be fine.\nHe's already Fused out, and he's resting\nin our makeshift intensive care unit."
+  },
+  {
+   "id": "EVENT031:4A03",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Dr. Leo drilled into me\nexactly how to treat Guy,\nso you don't need to worry."
+  },
+  {
+   "id": "EVENT031:4A5D",
+   "indent": [
+    true
+   ],
+   "en": "Phew, thank goodness."
+  },
+  {
+   "id": "EVENT031:4A82",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Let's see,\nhe should be coming to just about now, I think."
+  },
+  {
+   "id": "EVENT031:4AC2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Um...\nCan I go see Big Bro Guy?"
+  },
+  {
+   "id": "EVENT031:4B01",
+   "indent": [
+    true
+   ],
+   "en": "Sure, go ahead."
+  },
+  {
+   "id": "EVENT031:4B29",
+   "indent": [
+    true
+   ],
+   "en": "Thank you very much!"
+  },
+  {
+   "id": "EVENT031:4BC6",
+   "indent": [
+    true
+   ],
+   "en": "Big Bro Guy!"
+  },
+  {
+   "id": "EVENT031:4BE3",
+   "indent": [
+    true
+   ],
+   "en": "So it's you, Mamoru......"
+  },
+  {
+   "id": "EVENT031:4C0C",
+   "indent": [
+    true
+   ],
+   "en": "I'm so glad you're okay, Big Bro Guy..."
+  },
+  {
+   "id": "EVENT031:4C36",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yeah.\nBut everyone at GGG......"
+  },
+  {
+   "id": "EVENT031:4C6E",
+   "indent": [
+    true
+   ],
+   "en": "Big Bro Guy..."
+  },
+  {
+   "id": "EVENT031:4C8D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Strongest cyborg on Earth, my foot!\nSo this steel body is just for surviving\nalone while I fail to protect everyone?!",
+   "note": "Guy's bitter self-reproach kept at full force."
+  },
+  {
+   "id": "EVENT031:4CD7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I...!\nWhat am I even here for...!"
+  },
+  {
+   "id": "EVENT031:4D1D",
+   "indent": [
+    true
+   ],
+   "en": "......Huh?"
+  },
+  {
+   "id": "EVENT031:4D39",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "All the things you've done, Big Bro Guy...\nThey definitely weren't for nothing.\nSo......"
+  },
+  {
+   "id": "EVENT031:4D78",
+   "indent": [
+    true
+   ],
+   "en": "So don't say stuff like \"what for\"!"
+  },
+  {
+   "id": "EVENT031:4DA3",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Mamoru..."
+  },
+  {
+   "id": "EVENT031:4DC3",
+   "indent": [
+    true
+   ],
+   "en": "Big Bro Guy..."
+  },
+  {
+   "id": "EVENT031:4DE2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What I need to be doing\nisn't sitting here whining, is it?"
+  },
+  {
+   "id": "EVENT031:4E15",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I have to fight...\nfor everyone else's sake too!"
+  },
+  {
+   "id": "EVENT031:4E4D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Guy! Mamoru!\nWe'll be reaching satellite orbit soon.\nCould you come to the command room...?"
+  },
+  {
+   "id": "EVENT031:4EB8",
+   "indent": [
+    true
+   ],
+   "en": "Satellite... orbit?"
+  },
+  {
+   "id": "EVENT031:4F94",
+   "indent": [
+    true
+   ],
+   "en": "Th-that's...?!"
+  },
+  {
+   "id": "EVENT031:4FC6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...We've arrived\nat your home base...!",
+   "note": "review: proofread: stray comma split the sentence"
+  },
+  {
+   "id": "EVENT031:5008",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's the fortress of Earth's defense\nbuilt by the UN! The Orbit Base!"
+  },
+  {
+   "id": "EVENT031:5048",
+   "indent": [
+    true
+   ],
+   "en": "The Orbit Base...!"
+  },
+  {
+   "id": "EVENT031:5069",
+   "indent": [
+    true
+   ],
+   "en": "Whoa-ho! That's amazing!"
+  },
+  {
+   "id": "EVENT031:5096",
+   "indent": [
+    true
+   ],
+   "en": "Ahh!"
+  },
+  {
+   "id": "EVENT031:50AF",
+   "indent": [
+    true
+   ],
+   "en": "That emblem is...!"
+  },
+  {
+   "id": "EVENT031:50C9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...This is GGG Orbit Base,\nMain Order Room. VARS mobile fortress,\nthe Ark, come in!"
+  },
+  {
+   "id": "EVENT031:5193",
+   "indent": [
+    true
+   ],
+   "en": "This is the Ark, approaching on inertial flight."
+  },
+  {
+   "id": "EVENT031:51BE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We'll handle docking control from our end.\nPlease switch over your flight controls."
+  },
+  {
+   "id": "EVENT031:5268",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Mikoto...!\nThat voice... Is that you, Mikoto?!"
+  },
+  {
+   "id": "EVENT031:528E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Welcome back, Guy! Mamoru!\nFrom today on, this is our new base."
+  },
+  {
+   "id": "EVENT031:52DB",
+   "indent": [
+    true
+   ],
+   "en": "Mikoto..."
+  },
+  {
+   "id": "EVENT031:5302",
+   "indent": [
+    true
+   ],
+   "en": "Whoa-hooo!"
+  },
+  {
+   "id": "EVENT031:531C",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry... for making you worry, Guy."
+  },
+  {
+   "id": "EVENT031:5365",
+   "indent": [
+    true
+   ],
+   "en": "Docking with the Orbit Base, complete!"
+  },
+  {
+   "id": "EVENT031:5396",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "OK...!\nSending both Guy Shishioh and Mamoru Amami\nstraight to the Main Order Room!"
+  },
+  {
+   "id": "EVENT031:546E",
+   "indent": [
+    true
+   ],
+   "en": "Guy!"
+  },
+  {
+   "id": "EVENT031:5492",
+   "indent": [
+    true
+   ],
+   "en": "Mikoto..."
+  },
+  {
+   "id": "EVENT031:54BB",
+   "indent": [
+    true
+   ],
+   "en": "I'm so glad you're safe, Guy..."
+  },
+  {
+   "id": "EVENT031:54EA",
+   "indent": [
+    true
+   ],
+   "en": "Hey now, that's supposed to be my line."
+  },
+  {
+   "id": "EVENT031:5520",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh...?\n......I'm sorry.",
+   "note": "Mikoto answers Guy's 'that's my line' (he was the one worried about her)."
+  },
+  {
+   "id": "EVENT031:5550",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Come on, let's hurry.\nEveryone's been waiting for you two."
+  },
+  {
+   "id": "EVENT031:55A7",
+   "indent": [
+    true
+   ],
+   "en": "Everyone...?"
+  },
+  {
+   "id": "EVENT031:566E",
+   "indent": [
+    true
+   ],
+   "en": "We've been waiting for you, Guy! Mamoru!"
+  },
+  {
+   "id": "EVENT031:5708",
+   "indent": [
+    true
+   ],
+   "en": "Everyone!"
+  },
+  {
+   "id": "EVENT031:5731",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Now then!\nWith everyone assembled, allow me\nto make an announcement."
+  },
+  {
+   "id": "EVENT031:5798",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "GGG... the Gutsy Geoid Guard...\nis, as of today, disbanded and dissolved!"
+  },
+  {
+   "id": "EVENT031:57E5",
+   "indent": [
+    true
+   ],
+   "en": "......Huh?"
+  },
+  {
+   "id": "EVENT031:5801",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "All former members will now transfer to the\nUN's Earth Defense Brave Corps, the Gutsy\nGalaxy Guard! You're part of the new GGG!"
+  },
+  {
+   "id": "EVENT031:587A",
+   "indent": [
+    true
+   ],
+   "en": "Does anyone object...?"
+  },
+  {
+   "id": "EVENT031:589F",
+   "indent": [
+    true
+   ],
+   "en": "Hey now, who d'you think you're asking?"
+  },
+  {
+   "id": "EVENT031:58D3",
+   "indent": [
+    true
+   ],
+   "en": "......Good."
+  },
+  {
+   "id": "EVENT031:58FC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Once again, welcome to the new GGG!\nMobile Unit Captain, Guy Shishioh!\nAnd... Special Member, Mamoru Amami!"
+  },
+  {
+   "id": "EVENT031:595F",
+   "indent": [
+    true
+   ],
+   "en": "Gutsy Galaxy Guard!"
+  },
+  {
+   "id": "EVENT031:598E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's cold, everyone!\nKeeping something this big from us!",
+   "note": "Guy speaks for himself and Mamoru (both kept in the dark) -> 'from us'."
+  },
+  {
+   "id": "EVENT031:59CE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You said it...!\nWe didn't hear about it either\nuntil after we'd fled up here!"
+  },
+  {
+   "id": "EVENT031:5A23",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It couldn't be helped!\nIt was an international defense secret, after all."
+  },
+  {
+   "id": "EVENT031:5A5B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "With those three Primevals appearing,\nthe UN Earth Defense Council finally...\npassed its final resolution a little while ago."
+  },
+  {
+   "id": "EVENT031:5AC6",
+   "indent": [
+    true
+   ],
+   "en": "Primevals...?!"
+  },
+  {
+   "id": "EVENT031:5AED",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That's right.\nThe message from Galeon contained a warning\nabout the threat of extraterrestrial intelligence."
+  },
+  {
+   "id": "EVENT031:5B37",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The source of 31 kinds of Zonderians...\nWe call them the 31 Machine Primevals."
+  },
+  {
+   "id": "EVENT031:5B73",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "They are... the beings that stand at the top\nof all Zonderians, EI-01 included."
+  },
+  {
+   "id": "EVENT031:5BC4",
+   "indent": [
+    true
+   ],
+   "en": "Beings like that... here on Earth?!"
+  },
+  {
+   "id": "EVENT031:5BF2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This Orbit Base\nwas built to counter the Primevals,\nwith the combined strength of all humanity."
+  },
+  {
+   "id": "EVENT031:5C4F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "And with this,\nDoctor Liger and I have finally\nbecome official members of GGG."
+  },
+  {
+   "id": "EVENT031:5CA2",
+   "indent": [
+    true
+   ],
+   "en": "Who's that...?"
+  },
+  {
+   "id": "EVENT031:5CC9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This fellow is\nthe assistant of yours truly, Stallion White!\nHe's also the model for Mic's AI."
+  },
+  {
+   "id": "EVENT031:5D1B",
+   "indent": [
+    true
+   ],
+   "en": "Mic's...?!"
+  },
+  {
+   "id": "EVENT031:5D37",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeees!\n...And that's not all.\nStally is my brother~!"
+  },
+  {
+   "id": "EVENT031:5D84",
+   "indent": [
+    true
+   ],
+   "en": "So he's Swan's big brother~!"
+  },
+  {
+   "id": "EVENT031:5DB5",
+   "indent": [
+    true
+   ],
+   "en": "Nice to meet you, Mamoru!"
+  },
+  {
+   "id": "EVENT031:5DE3",
+   "indent": [
+    true
+   ],
+   "en": "The pleasure's mine! Nice to meet you!"
+  },
+  {
+   "id": "EVENT031:5E1A",
+   "indent": [
+    true
+   ],
+   "en": "Incoming transmission from the VARS Ark."
+  },
+  {
+   "id": "EVENT031:5E4B",
+   "indent": [
+    true
+   ],
+   "en": "Well then, we'll be heading back to Earth."
+  },
+  {
+   "id": "EVENT031:5E81",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes... I'm sorry for asking a favor\nof you so suddenly this time.\nThank you, truly..."
+  },
+  {
+   "id": "EVENT031:5F24",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Not at all.\nWe were just repaying our debt from\nthe Satan J-Decker incident!"
+  },
+  {
+   "id": "EVENT031:5F72",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Well then, everyone at the new GGG!\nLet's meet again on Earth~!\nBye-bye-byeee!"
+  },
+  {
+   "id": "EVENT031:608D",
+   "indent": [
+    true
+   ],
+   "en": "Transmission with VARS ended."
+  },
+  {
+   "id": "EVENT031:60BF",
+   "indent": [
+    true
+   ],
+   "en": "Looks like those ladies are as busy as ever."
+  },
+  {
+   "id": "EVENT031:60FA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Which just goes to show\nhow much danger the Earth is in."
+  },
+  {
+   "id": "EVENT031:613B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Once we've beaten all the Zonders,\nlet's all go help Manami and the others!"
+  },
+  {
+   "id": "EVENT031:617B",
+   "indent": [
+    true
+   ],
+   "en": "Now that's a good idea!"
+  },
+  {
+   "id": "EVENT031:61A9",
+   "indent": [
+    true
+   ],
+   "en": "Then we've gotta hurry and beat\nthe 31 Machine Primevals first!"
+  },
+  {
+   "id": "EVENT031:61E6",
+   "indent": [
+    true
+   ],
+   "en": "Yeah...!"
+  },
+  {
+   "id": "EVENT031:6207",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Then... as of now, we begin preparations\nto intercept our enemy, the 31 Machine Primevals!\nMembers of the new GGG! I'm counting on you!"
+  }
+ ]
+}

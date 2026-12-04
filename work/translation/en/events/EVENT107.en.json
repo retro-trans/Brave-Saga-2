@@ -1,0 +1,847 @@
+{
+ "file": "EVENT107.EVD",
+ "rows": [
+  {
+   "id": "EVENT107:0049",
+   "speaker": "",
+   "indent": [],
+   "en": "You shouldn't be able to get in here!",
+   "head": true,
+   "note": "head narration with no speaker; reads as a blocking message when the party tries to enter a restricted room. No earlier context in this file."
+  },
+  {
+   "id": "EVENT107:00A1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...What is it?\nAren't you in a hurry to be on your way...?"
+  },
+  {
+   "id": "EVENT107:00DF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Yes.\nThere's someone I have to find quickly,\nbut I don't know where to go to find them......",
+   "note": "'them' for the person Shunpei seeks (unspecified, gender unknown)."
+  },
+  {
+   "id": "EVENT107:013D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Up ahead, they say,\nthere's a fortune-teller famed for being right."
+  },
+  {
+   "id": "EVENT107:0183",
+   "indent": [
+    true
+   ],
+   "en": "A fortune-teller...?"
+  },
+  {
+   "id": "EVENT107:01A8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "There's a girl with mysterious powers...\n...or so the rumor that reached this castle goes.\nWhy not go and meet her...?"
+  },
+  {
+   "id": "EVENT107:0210",
+   "indent": [
+    true
+   ],
+   "en": "......Okay, I'll do that!"
+  },
+  {
+   "id": "EVENT107:023C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I hear there's always a crowd\naround the girl's fortune-telling hut.\nYou should find it right away."
+  },
+  {
+   "id": "EVENT107:0294",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Thank you so much,\nHai Shartat...!"
+  },
+  {
+   "id": "EVENT107:02CD",
+   "indent": [
+    true
+   ],
+   "en": "Yes, take care..."
+  },
+  {
+   "id": "EVENT107:0302",
+   "indent": [
+    true
+   ],
+   "en": "Okay!"
+  },
+  {
+   "id": "EVENT107:0344",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "When your journey hits a dead end,\ntry asking her for advice.\nI'm sure she will be a help to you all."
+  },
+  {
+   "id": "EVENT107:0395",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I hear there's always a crowd\naround the girl's fortune-telling hut.\nYou should find it right away."
+  },
+  {
+   "id": "EVENT107:03F2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Thank you so much,\nHai Shartat...!"
+  },
+  {
+   "id": "EVENT107:042B",
+   "indent": [
+    true
+   ],
+   "en": "Yes, take care..."
+  },
+  {
+   "id": "EVENT107:0460",
+   "indent": [
+    true
+   ],
+   "en": "Okay!"
+  },
+  {
+   "id": "EVENT107:04CA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The Iron Castle, huh...\n......It's like a fortress."
+  },
+  {
+   "id": "EVENT107:0513",
+   "indent": [
+    true
+   ],
+   "en": "Are you the one who called me here...?"
+  },
+  {
+   "id": "EVENT107:0553",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I am.\nMy name is Hai Shartat.\nI serve in Lord Marder's royal guard."
+  },
+  {
+   "id": "EVENT107:05A1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And...?\nWhat do you want with me?"
+  },
+  {
+   "id": "EVENT107:05D7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Nothing in particular.\nI simply wished to meet you and talk."
+  },
+  {
+   "id": "EVENT107:062A",
+   "indent": [
+    true
+   ],
+   "en": "Talk...? With me...?"
+  },
+  {
+   "id": "EVENT107:0655",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yes.\nWord of you has reached even my ears.\nThey say you are quite skilled..."
+  },
+  {
+   "id": "EVENT107:06A1",
+   "indent": [
+    true
+   ],
+   "en": "You must be a knight of some renown...?"
+  },
+  {
+   "id": "EVENT107:06D9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm no knight.\n......Just a mercenary."
+  },
+  {
+   "id": "EVENT107:0713",
+   "indent": [
+    true
+   ],
+   "en": "A mercenary......?"
+  },
+  {
+   "id": "EVENT107:073F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right, a mercenary...\nHired for money, fighting over and over for money.\n...That's what I am."
+  },
+  {
+   "id": "EVENT107:0790",
+   "indent": [
+    true,
+    true
+   ],
+   "en": ".........I see.\nForgive my rudeness, then......"
+  },
+  {
+   "id": "EVENT107:07D3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No, it doesn't bother me.\nOur reasons for fighting may differ, but knights and\nmercenaries alike can only live on the battlefield."
+  },
+  {
+   "id": "EVENT107:0833",
+   "indent": [
+    true
+   ],
+   "en": "Yes...{F6}that is so......"
+  },
+  {
+   "id": "EVENT107:0879",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I find myself longing for your strength.\n...It is probably a power\nI could never gain, even if I spent my whole life."
+  },
+  {
+   "id": "EVENT107:08DD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I don't have any such power.\nThe only thing I know is the hell of the battlefield."
+  },
+  {
+   "id": "EVENT107:0929",
+   "indent": [
+    true
+   ],
+   "en": "Even so, I respect you..."
+  },
+  {
+   "id": "EVENT107:0963",
+   "indent": [
+    true
+   ],
+   "en": "...You're an odd one."
+  },
+  {
+   "id": "EVENT107:09E4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Prince Jordy,\nis there not a place you must go now?"
+  },
+  {
+   "id": "EVENT107:0A3B",
+   "indent": [
+    true
+   ],
+   "en": "A place I must go...?"
+  },
+  {
+   "id": "EVENT107:0A66",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I hear that an ominous air hangs\nover an island nation in the east."
+  },
+  {
+   "id": "EVENT107:0AB8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The island nation in the east... You mean\nthe country called Nippon, where we're headed...?"
+  },
+  {
+   "id": "EVENT107:0B01",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Most likely, yes.\nIf you do not hurry, it may be too late..."
+  },
+  {
+   "id": "EVENT107:0B46",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, I know!"
+  },
+  {
+   "id": "EVENT107:0B7F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Prince Jordy,\nthe place you must go now\nis the island nation in the east, is it not...?"
+  },
+  {
+   "id": "EVENT107:0BE1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Yeah.\nI've heard that danger is closing in\non a country in the east called Nippon."
+  },
+  {
+   "id": "EVENT107:0C42",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Then hurry, Prince!\nIf you do not hurry, it may be too late..."
+  },
+  {
+   "id": "EVENT107:0C8A",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, I know!"
+  },
+  {
+   "id": "EVENT107:0CE7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Why will Lord Marder\nnot acknowledge me...?\nAm I truly inferior to JoJo?"
+  },
+  {
+   "id": "EVENT107:0D4E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Ah!\nIf only I, too, had a splendid armored soldier\nevery bit the equal of Galient...!"
+  },
+  {
+   "id": "EVENT107:0D94",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...And that power,\nI would devote it all to Lord Marder...!",
+   "note": "Likely an alternate continuation of 0D4E (branch); 'that power' = the armored soldier wished for."
+  },
+  {
+   "id": "EVENT107:0DCD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If Lord Marder desires it, I will seize\neven this planet, \"Beltarne\", for him!\nFor all my devotion belongs to Lord Marder!"
+  },
+  {
+   "id": "EVENT107:0E4D",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(......Was it my imagination?\nI felt as if someone had called me...)"
+  },
+  {
+   "id": "EVENT107:0E9E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Ah!\nIf only I, too, had a splendid armored soldier\nevery bit the equal of Galient...!"
+  },
+  {
+   "id": "EVENT107:0F27",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I'm so glad.\nI was able to protect Mom..."
+  },
+  {
+   "id": "EVENT107:0F5B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well then, I'll come again.\n......Mom."
+  },
+  {
+   "id": "EVENT107:0FC1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Feria,\nyour son has grown strong and sturdy.\nYou must look forward to his future..."
+  },
+  {
+   "id": "EVENT107:1008",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Even so,\nbehold the vitality of the people of this planet!\nHow dazzling is their radiance..."
+  },
+  {
+   "id": "EVENT107:1054",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This is truly\nthe light of life that illuminates the future,\nlost by the Crescent Galaxy long, long ago...",
+   "note": "review: editorial: avoided 'light ... lights' repetition."
+  },
+  {
+   "id": "EVENT107:1099",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I would show it to my people of Lamprate:\nthe breath of life that fills this world...!\nDo you not think so, Feria...?"
+  },
+  {
+   "id": "EVENT107:1107",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "My people of Lamprate know nothing\nof the breath of life that fills this world.\nLike you, they lie alive in a long sleep."
+  },
+  {
+   "id": "EVENT107:119E",
+   "indent": [
+    true
+   ],
+   "en": "So this is where you were, Jordy."
+  },
+  {
+   "id": "EVENT107:11CB",
+   "indent": [
+    true
+   ],
+   "en": "......Yanchar."
+  },
+  {
+   "id": "EVENT107:120E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This lady is your mother, Jordy, right?\nShe's beautiful...\nAnd she looks really kind, too."
+  },
+  {
+   "id": "EVENT107:1260",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Right after I was born,\nMom was taken away by Marder."
+  },
+  {
+   "id": "EVENT107:12A2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So then,\nshe's been like this ever since?"
+  },
+  {
+   "id": "EVENT107:12E3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Yeah.\nThat's why I don't have any memories of Mom."
+  },
+  {
+   "id": "EVENT107:1318",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I don't know what her voice sounds like,\nor what she looks like when she smiles..."
+  },
+  {
+   "id": "EVENT107:1365",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What're you moping for?!\nCheer up already...!"
+  },
+  {
+   "id": "EVENT107:139A",
+   "indent": [
+    true
+   ],
+   "en": "...Yanchar?"
+  },
+  {
+   "id": "EVENT107:13C1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Your mother's still alive, right?\nThen you don't need to be so sad!\nMemories...{F6}you can make lots of 'em from now on!"
+  },
+  {
+   "id": "EVENT107:141B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So cheer up already!\n...When you're sad, your mother's sad too, y'know."
+  },
+  {
+   "id": "EVENT107:1465",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......!{F6}\nI'm sorry, Yanchar!\nI was only thinking about myself......"
+  },
+  {
+   "id": "EVENT107:14B6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Don't worry about me...!\n......I'm fine!\nI've got real memories of my mother, after all!"
+  },
+  {
+   "id": "EVENT107:1510",
+   "indent": [
+    true
+   ],
+   "en": "Thanks, Yanchar."
+  },
+  {
+   "id": "EVENT107:153B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "My mother was a really kind person.\n...She was a little like Seiji's mother."
+  },
+  {
+   "id": "EVENT107:158E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Like Seiji's...?\nThen Seiji's mom must be a kind person too."
+  },
+  {
+   "id": "EVENT107:15D1",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah, really kind."
+  },
+  {
+   "id": "EVENT107:1616",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I bet your mother's a kind person too, Jordy.\n...Hey, if I say so, it's gotta be true!"
+  },
+  {
+   "id": "EVENT107:1669",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Yeah.\nThanks, Yanchar."
+  },
+  {
+   "id": "EVENT107:16D1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Prince Jordy, since coming to this world,\nyou have grown even stronger."
+  },
+  {
+   "id": "EVENT107:171A",
+   "indent": [
+    true
+   ],
+   "en": "I don't know about that......"
+  },
+  {
+   "id": "EVENT107:1744",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...What is it?\nYou cannot be glad of praise from me......?"
+  },
+  {
+   "id": "EVENT107:1787",
+   "indent": [
+    true
+   ],
+   "en": "......No."
+  },
+  {
+   "id": "EVENT107:17C0",
+   "indent": [
+    true
+   ],
+   "en": "JoJo! Why, you...!",
+   "note": "Hai Shartat flares up at Jordy's curt reply to Marder (row 79). Hai Shartat's gender is unknown: no he/she used anywhere in this part."
+  },
+  {
+   "id": "EVENT107:17EA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Enough...!\nHave you forgotten that we are\ncurrently under a truce?"
+  },
+  {
+   "id": "EVENT107:182C",
+   "indent": [
+    true
+   ],
+   "en": "Y-yes, Your Majesty... Forgive me.",
+   "note": "review: proofread: stutter capitalisation (Y-yes)."
+  },
+  {
+   "id": "EVENT107:186C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So...?\nWhat do you want with me today?"
+  },
+  {
+   "id": "EVENT107:18A8",
+   "indent": [
+    true
+   ],
+   "en": "Mm. The truth is......"
+  },
+  {
+   "id": "EVENT107:18E5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I was the one who asked His Majesty\nto summon you here."
+  },
+  {
+   "id": "EVENT107:1927",
+   "indent": [
+    true
+   ],
+   "en": "You did......?"
+  },
+  {
+   "id": "EVENT107:194E",
+   "indent": [
+    true
+   ],
+   "en": "......That's right."
+  },
+  {
+   "id": "EVENT107:197C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hai Shartat wishes\nto fight alongside you Braves."
+  },
+  {
+   "id": "EVENT107:19D7",
+   "indent": [
+    true
+   ],
+   "en": "Fight together with us?!"
+  },
+  {
+   "id": "EVENT107:1A19",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right...\nI want a chance to repay my debt to you!\nHis Majesty has given me his permission!"
+  },
+  {
+   "id": "EVENT107:1A64",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now I need only abide by your decision!\nJoJo! Give me a chance...!"
+  },
+  {
+   "id": "EVENT107:1AB1",
+   "indent": [
+    true
+   ],
+   "en": "What say you, Prince Jordy...?"
+  },
+  {
+   "id": "EVENT107:1AE3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...All right, do as you like.\nI'll explain it to everyone myself."
+  },
+  {
+   "id": "EVENT107:1B27",
+   "indent": [
+    true
+   ],
+   "en": "You have my thanks, JoJo...!"
+  },
+  {
+   "id": "EVENT107:1B5E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Now then, Hai Shartat!\nGo forth with Prince Jordy\nand strike down \"Dark Lord Bardot\"!"
+  },
+  {
+   "id": "EVENT107:1BB8",
+   "indent": [
+    true
+   ],
+   "en": "Yes, sire......!"
+  },
+  {
+   "id": "EVENT107:1BE7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Prince Jordy,\nI shall look forward to the day\nyou return to Arst."
+  },
+  {
+   "id": "EVENT107:1C2C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I know!\nBecause that will be the day\nof our final showdown!"
+  },
+  {
+   "id": "EVENT107:1C6F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Prince Jordy,\nI shall look forward to the day\nyou return to Arst.",
+   "note": "Rows 1C6F/1CB4 repeat 1BE7/1C2C (branch); kept word for word identical."
+  },
+  {
+   "id": "EVENT107:1CB4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I know!\nBecause that will be the day\nof our final showdown!"
+  },
+  {
+   "id": "EVENT107:1D16",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Mom.{F6}\nThe battle with Bardot is finally here."
+  },
+  {
+   "id": "EVENT107:1D4D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm going to fight, okay?\nWe'll beat Bardot and all go home\nto Arst together!"
+  },
+  {
+   "id": "EVENT107:1D85",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Now we're all heading to the Demon Lair,\nwhere the enemy is. ......So I won't be able\nto visit you for a while, but don't worry."
+  },
+  {
+   "id": "EVENT107:1DD7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm the son of the proud King of Volder!\nI'm Jordy, after all...!"
+  }
+ ]
+}

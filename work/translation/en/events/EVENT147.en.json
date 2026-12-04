@@ -1,0 +1,844 @@
+{
+ "file": "EVENT147.EVD",
+ "rows": [
+  {
+   "id": "EVENT147:00AC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, Yuta!\nYou've come at just the right time!"
+  },
+  {
+   "id": "EVENT147:00EC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh...?\nShadow-Maru, what are you doing here...?"
+  },
+  {
+   "id": "EVENT147:012A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What am I doing...?\nI'm here on the job, obviously."
+  },
+  {
+   "id": "EVENT147:016C",
+   "indent": [
+    true
+   ],
+   "en": "On the job...?"
+  },
+  {
+   "id": "EVENT147:0194",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Mm.\nThis job, you see...\nconcerns none other than \"Oedo Land.\"",
+   "note": "Rows 0194-03F0/0484 and 04EC-0787 look like two alternative branches of the same briefing (Yuta knows Oedo Land vs. does not). Repeated rows 03F0/06F3 and 0457/075A are worded identically; 0484 and 0787 differ only where the Japanese differs."
+  },
+  {
+   "id": "EVENT147:01E9",
+   "indent": [
+    true
+   ],
+   "en": "\"Oedo Land\"...?"
+  },
+  {
+   "id": "EVENT147:021D",
+   "indent": [
+    true
+   ],
+   "en": "\"Oedo Land\"... if I remember right......"
+  },
+  {
+   "id": "EVENT147:0255",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's Shogun Mifune's hideout, but\nin the last battle, wasn't the Shadow Army\ncompletely wiped out...?"
+  },
+  {
+   "id": "EVENT147:02B3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's the case where he tried to make\n\"Oedo Land\" an independent nation.",
+   "note": "Subject 'he' = Mifune (male, named in the previous row)."
+  },
+  {
+   "id": "EVENT147:02FC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I turned in my report like I was supposed to!\n......Deckerd did help me with it\njust a little, though..."
+  },
+  {
+   "id": "EVENT147:0358",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes, and I read that report carefully.\n...We, too, believed that had\nput the case to rest.",
+   "note": "review: editorial: 'had been closed with that' was stilted"
+  },
+  {
+   "id": "EVENT147:03BA",
+   "indent": [
+    true
+   ],
+   "en": "Some new information came in... right?"
+  },
+  {
+   "id": "EVENT147:03F0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Actually, lately... we've been getting\nmany reports of suspicious figures\nsighted around \"Oedo Land.\""
+  },
+  {
+   "id": "EVENT147:0457",
+   "indent": [
+    true
+   ],
+   "en": "Suspicious... figures...?"
+  },
+  {
+   "id": "EVENT147:0484",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It seems the underlings\nwho had scattered for a while are\ngathering inside \"Oedo Land\" once again."
+  },
+  {
+   "id": "EVENT147:04EC",
+   "indent": [
+    true
+   ],
+   "en": "\"Oedo Land\"......?"
+  },
+  {
+   "id": "EVENT147:0520",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It's Shogun Mifune's hideout!\nHe was in Maito's world,\ntrying to turn Japan back into the Edo period..."
+  },
+  {
+   "id": "EVENT147:0585",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......I've got it!\nHe's one of the convicts who broke out\nof Sea Prison No. 6!"
+  },
+  {
+   "id": "EVENT147:05D7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Still, I never imagined\n\"Oedo Land\" would turn up\nin this world......"
+  },
+  {
+   "id": "EVENT147:0626",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Maybe it's because Maito's world\nand our world got merged together."
+  },
+  {
+   "id": "EVENT147:0679",
+   "indent": [
+    true
+   ],
+   "en": "...Well, something like that, I'd say."
+  },
+  {
+   "id": "EVENT147:06AC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And...?\nDid something happen at \"Oedo Land\"...?"
+  },
+  {
+   "id": "EVENT147:06F3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Actually, lately... we've been getting\nmany reports of suspicious figures\nsighted around \"Oedo Land.\""
+  },
+  {
+   "id": "EVENT147:075A",
+   "indent": [
+    true
+   ],
+   "en": "Suspicious... figures...?"
+  },
+  {
+   "id": "EVENT147:0787",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It seems the underlings who scattered\nwhen the dimensions merged are\ngathering inside \"Oedo Land\" once again."
+  },
+  {
+   "id": "EVENT147:07F7",
+   "indent": [
+    true
+   ],
+   "en": "By underlings, you mean ninja, right?"
+  },
+  {
+   "id": "EVENT147:0834",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If the underlings are gathering there,\nthen whoever's in charge of 'em\nis bound to be there too!"
+  },
+  {
+   "id": "EVENT147:0896",
+   "indent": [
+    true
+   ],
+   "en": "It must be Shogun Mifune!"
+  },
+  {
+   "id": "EVENT147:08C7",
+   "indent": [
+    true
+   ],
+   "en": "That's almost certainly right."
+  },
+  {
+   "id": "EVENT147:08F8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So you all think so too...\nIt looks like we'll have to investigate closely."
+  },
+  {
+   "id": "EVENT147:094D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Mr. Saejima!\nIf it's an investigation, leave it to me!\nEye for eye, tooth for tooth, ninja for ninja!"
+  },
+  {
+   "id": "EVENT147:09B6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What are you talking about?\nNinja or not,\nyou're way too big, Shadow-Maru!"
+  },
+  {
+   "id": "EVENT147:0A08",
+   "indent": [
+    true
+   ],
+   "en": "Me...? Too big?"
+  },
+  {
+   "id": "EVENT147:0A3C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah.\nHow'll you hide in the rafters at your height?\nShogun Mifune's castle is made of wood!"
+  },
+  {
+   "id": "EVENT147:0A9E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...He's got a point.\nSmall robot or not,\nhe weighs over 3 tons in total...",
+   "note": "Shizuma talks about Shadow-Maru in third person (agreeing with Yuta), so 'He's got a point' = Yuta; 'he weighs' = Shadow-Maru."
+  },
+  {
+   "id": "EVENT147:0AF2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......I know!\nWhy don't we ask Ryuu?"
+  },
+  {
+   "id": "EVENT147:0B2F",
+   "indent": [
+    true
+   ],
+   "en": "Come to think of it, Ryuu's a real ninja too!"
+  },
+  {
+   "id": "EVENT147:0B6F",
+   "indent": [
+    true
+   ],
+   "en": "...Oh well, I guess it can't be helped."
+  },
+  {
+   "id": "EVENT147:0BA4",
+   "indent": [
+    true
+   ],
+   "en": "And of course, we'll help out too!"
+  },
+  {
+   "id": "EVENT147:0BDE",
+   "indent": [
+    true
+   ],
+   "en": "Right, Shunpei?"
+  },
+  {
+   "id": "EVENT147:0C10",
+   "indent": [
+    true
+   ],
+   "en": "Yeah...!"
+  },
+  {
+   "id": "EVENT147:0C36",
+   "indent": [
+    true
+   ],
+   "en": "Guess we can't just leave it alone..."
+  },
+  {
+   "id": "EVENT147:0C6D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Then I'll leave this investigation\nentirely in your hands.\n......I'm counting on you!"
+  },
+  {
+   "id": "EVENT147:0CD1",
+   "indent": [
+    true
+   ],
+   "en": "Roger...!"
+  },
+  {
+   "id": "EVENT147:0DA5",
+   "indent": [
+    true
+   ],
+   "en": "This place is pretty deserted."
+  },
+  {
+   "id": "EVENT147:0DE7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It hasn't been used since\nthe last battle, supposedly..."
+  },
+  {
+   "id": "EVENT147:0E2D",
+   "indent": [
+    true
+   ],
+   "en": "...So, where do we start looking?"
+  },
+  {
+   "id": "EVENT147:0E68",
+   "indent": [
+    true
+   ],
+   "en": "Even if you ask me where..."
+  },
+  {
+   "id": "EVENT147:0EA9",
+   "indent": [
+    true
+   ],
+   "en": "......Hn?!"
+  },
+  {
+   "id": "EVENT147:0F94",
+   "indent": [
+    true
+   ],
+   "en": "A shuriken...?!"
+  },
+  {
+   "id": "EVENT147:0FC0",
+   "indent": [
+    true
+   ],
+   "en": "Who's there...?!"
+  },
+  {
+   "id": "EVENT147:105C",
+   "indent": [
+    true
+   ],
+   "en": "So you finally showed up!"
+  },
+  {
+   "id": "EVENT147:1087",
+   "indent": [
+    true
+   ],
+   "en": "......Saves us the trouble of searching."
+  },
+  {
+   "id": "EVENT147:10B9",
+   "indent": [
+    true
+   ],
+   "en": "Shunpei, you guys stay back!"
+  },
+  {
+   "id": "EVENT147:10EA",
+   "indent": [
+    true
+   ],
+   "en": "B-but......"
+  },
+  {
+   "id": "EVENT147:1114",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We'll be fine.\nDon't worry...!"
+  },
+  {
+   "id": "EVENT147:1152",
+   "indent": [
+    true
+   ],
+   "en": "......Okay."
+  },
+  {
+   "id": "EVENT147:117C",
+   "indent": [
+    true
+   ],
+   "en": "Don't do anything reckless!"
+  },
+  {
+   "id": "EVENT147:11A7",
+   "indent": [
+    true
+   ],
+   "en": "...Right!"
+  },
+  {
+   "id": "EVENT147:11FA",
+   "indent": [
+    true
+   ],
+   "en": "Alright, let's go!"
+  },
+  {
+   "id": "EVENT147:138F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Tch...!\nWhat the hell, it's nothing but small fry!"
+  },
+  {
+   "id": "EVENT147:13C6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Don't be so hasty.\nHe'll show up soon enough..."
+  },
+  {
+   "id": "EVENT147:1409",
+   "indent": [
+    true
+   ],
+   "en": "A ninja's intuition, huh..."
+  },
+  {
+   "id": "EVENT147:1436",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That's right.\nHere he comes......!"
+  },
+  {
+   "id": "EVENT147:1488",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Cuuurse youuu!\nThou darest defy me, Shogun Mifune?!\nWhat ninja clan dost thou hail from~?!"
+  },
+  {
+   "id": "EVENT147:14D4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hmph...!\nI have no name to give the likes of you!"
+  },
+  {
+   "id": "EVENT147:152D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey, you lot!\nWorkin' your wicked deeds here in Oedo?\nYou've got some nerve, ya scoundrels!"
+  },
+  {
+   "id": "EVENT147:156B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Heaven may let it slide, but I sure won't!\nYou're comin' quietly, in ropes!"
+  },
+  {
+   "id": "EVENT147:164E",
+   "indent": [
+    true
+   ],
+   "en": "We'll back you up, Shadow Ryuu!"
+  },
+  {
+   "id": "EVENT147:1679",
+   "indent": [
+    true
+   ],
+   "en": "We can handle these guys on our own!"
+  },
+  {
+   "id": "EVENT147:16AD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't be like that.\nLet's make this a united front!"
+  },
+  {
+   "id": "EVENT147:16EF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ugh, man...\nLook at that tacky kabuki face paint..."
+  },
+  {
+   "id": "EVENT147:1729",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wh-What was that...?!\nDost thou dare mock me, Shogun Mifune?!"
+  },
+  {
+   "id": "EVENT147:1771",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "He doesn't seem to be Japanese.\nI'd judge him to be \"an Anglo-Saxon American\"\n...or thereabouts, wouldn't you say?"
+  },
+  {
+   "id": "EVENT147:17D8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Shogun, ninja, who cares?! Bad guys are bad guys!\nAnd every last one of those bad guys\ngets called a crook, that's what!"
+  },
+  {
+   "id": "EVENT147:1834",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ryuu-senpai!\nLet's take this guy down, fast!"
+  },
+  {
+   "id": "EVENT147:186E",
+   "indent": [
+    true
+   ],
+   "en": "......Right!"
+  },
+  {
+   "id": "EVENT147:18B5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Here we go...!\nShogun Mifune!"
+  },
+  {
+   "id": "EVENT147:18FF",
+   "indent": [
+    true
+   ],
+   "en": "Underestimate me 'cause I'm a woman,\nand you're gonna get hurt!"
+  },
+  {
+   "id": "EVENT147:1986",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Insolent fools who know not their place!\nI shall teach thee a lesson~~~!"
+  },
+  {
+   "id": "EVENT147:19FC",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!",
+   "note": "[unified with EVENT002:1BE4]"
+  },
+  {
+   "id": "EVENT147:1A25",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Cuuurse youuu~!\nYou'll pay for thiiis~!"
+  },
+  {
+   "id": "EVENT147:1A5A",
+   "indent": [
+    true
+   ],
+   "en": "Tch! So he ran off...!"
+  },
+  {
+   "id": "EVENT147:1AD4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......I see.\nSo Shogun Mifune was hiding out\nin \"Oedo Land\" after all...",
+   "note": "Rows 1AD4-1C0F and 1F09-2044 are two branches of the same debrief; first four rows match word for word, the final Saejima line differs as in the Japanese."
+  },
+  {
+   "id": "EVENT147:1B28",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm sorry.\nWe almost had him under arrest,\nbut in the end he got away from us..."
+  },
+  {
+   "id": "EVENT147:1B7E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No, our objective this time was\nstrictly to investigate \"Oedo Land.\"\nYou all carried out your mission splendidly!"
+  },
+  {
+   "id": "EVENT147:1BE4",
+   "indent": [
+    true
+   ],
+   "en": "Really...?"
+  },
+  {
+   "id": "EVENT147:1C0F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Well,\nI did hope to arrest them while we were at it,\nbut that will have to wait for next time."
+  },
+  {
+   "id": "EVENT147:1C6A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Next time, I'm heading out too!\nLeaving this case to you little ones alone\nmakes me a tad uneasy, see..."
+  },
+  {
+   "id": "EVENT147:1CCF",
+   "indent": [
+    true
+   ],
+   "en": "Got it, Shadow-Maru!"
+  },
+  {
+   "id": "EVENT147:1D1E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Cuuurse youuu~!\nWhy must those wretches always get in my way?!"
+  },
+  {
+   "id": "EVENT147:1D7E",
+   "indent": [
+    true
+   ],
+   "en": "Shogun Mifune, my lord."
+  },
+  {
+   "id": "EVENT147:1DAB",
+   "indent": [
+    true
+   ],
+   "en": "What is it?"
+  },
+  {
+   "id": "EVENT147:1DD3",
+   "indent": [
+    true
+   ],
+   "en": "Take a look at this...!"
+  },
+  {
+   "id": "EVENT147:1E16",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Ohh!\nWhy, this is a map to the buried treasure\nleft behind by the old Edo shogunate!"
+  },
+  {
+   "id": "EVENT147:1E61",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Well done!\nWith this, rebuilding Great Edo will be a snap!\nNow then! Off to hunt for buried treasuuure~!"
+  },
+  {
+   "id": "EVENT147:1F09",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......I see.\nSo Shogun Mifune was hiding out\nin \"Oedo Land\" after all..."
+  },
+  {
+   "id": "EVENT147:1F5D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm sorry.\nWe almost had him under arrest,\nbut in the end he got away from us..."
+  },
+  {
+   "id": "EVENT147:1FB3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No, our objective this time was\nstrictly to investigate \"Oedo Land.\"\nYou all carried out your mission splendidly!"
+  },
+  {
+   "id": "EVENT147:2019",
+   "indent": [
+    true
+   ],
+   "en": "Really...?"
+  },
+  {
+   "id": "EVENT147:2044",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Well,\nI did hope to arrest them while we were at it,\nbut it seems best to leave that to Maito's team."
+  },
+  {
+   "id": "EVENT147:20A8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah.\nNouvelle Tokio has its own police too, after all."
+  },
+  {
+   "id": "EVENT147:20EA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I bet the people there\nare itching to arrest\nShogun Mifune too."
+  },
+  {
+   "id": "EVENT147:2142",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Why, I reckon they want it\nwaaay more than the likes of us do."
+  },
+  {
+   "id": "EVENT147:218E",
+   "indent": [
+    true
+   ],
+   "en": "We'd better not go sticking our noses in."
+  },
+  {
+   "id": "EVENT147:21C6",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  }
+ ]
+}

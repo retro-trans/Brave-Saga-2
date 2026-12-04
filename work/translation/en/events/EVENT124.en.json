@@ -1,0 +1,866 @@
+{
+ "file": "EVENT124.EVD",
+ "rows": [
+  {
+   "id": "EVENT124:006A",
+   "indent": [
+    true
+   ],
+   "en": "Brother, please wait!"
+  },
+  {
+   "id": "EVENT124:009A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Flash!\nI told you to leave me alone, didn't I?!\nStop following me...!"
+  },
+  {
+   "id": "EVENT124:00E6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Why...!\nWhy did you suddenly announce\nthat you're \"leaving the Ark\"...?!"
+  },
+  {
+   "id": "EVENT124:0132",
+   "indent": [
+    true
+   ],
+   "en": "Th-that's... well......"
+  },
+  {
+   "id": "EVENT124:015B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Teacher Baan has been revived\nand will guide us again just like before.\nWeren't you overjoyed about it too, Brother?!"
+  },
+  {
+   "id": "EVENT124:01B7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Well, duh!\nGetting to see Master Baan again\nmade me crazy happy, y'know...!"
+  },
+  {
+   "id": "EVENT124:0209",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Then why\nare you saying you'll \"leave the ship\"?!\nYour actions are incomprehensible, Brother...!"
+  },
+  {
+   "id": "EVENT124:0260",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You don't have to understand, okay?\nJust leave me alone...!"
+  },
+  {
+   "id": "EVENT124:02A3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I can't do that!\nI promised Teacher Baan and Shunpei\nthat I would \"bring Brother back\"!"
+  },
+  {
+   "id": "EVENT124:02FC",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(...Jeez, he's persistent.\nShould I cook up some excuse and send him back?\nHmm, but what kind of excuse... Got it!)"
+  },
+  {
+   "id": "EVENT124:036A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "There's something I have to do!\nSince that guy... Master Baan is here now,\n...you can handle the rest yourselves somehow......"
+  },
+  {
+   "id": "EVENT124:03C7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Imitating Shizuma\nwon't work on me, you know...!"
+  },
+  {
+   "id": "EVENT124:0400",
+   "indent": [
+    true
+   ],
+   "en": "......Mmph! Busted!",
+   "note": "review: proofread: ellipsis length"
+  },
+  {
+   "id": "EVENT124:0429",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Teacher Baan must surely be worried too.\nPlease, come back to the Ark with me...!"
+  },
+  {
+   "id": "EVENT124:0477",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Not yet...!\nI'm no good the way I am now...!"
+  },
+  {
+   "id": "EVENT124:04AE",
+   "indent": [
+    true
+   ],
+   "en": "Brother...?"
+  },
+  {
+   "id": "EVENT124:0552",
+   "indent": [
+    true
+   ],
+   "en": "......What the?! Who are these guys?!",
+   "note": "review: proofread: ellipsis length"
+  },
+  {
+   "id": "EVENT124:057A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It seems this place was a monster \"nest\"!\n...In any case,\nlet's contact the Ark and call for backup!"
+  },
+  {
+   "id": "EVENT124:05D4",
+   "indent": [
+    true
+   ],
+   "en": "............No.",
+   "note": "review: proofread: ellipsis length (8 x … = 12 dots)"
+  },
+  {
+   "id": "EVENT124:0600",
+   "indent": [
+    true
+   ],
+   "en": "Brother...?!"
+  },
+  {
+   "id": "EVENT124:0624",
+   "indent": [
+    true
+   ],
+   "en": "I can't go and face Master Baan right now."
+  },
+  {
+   "id": "EVENT124:0655",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Brother, you're still saying that...!\nDo you seriously think the two of us alone\ncan take on this many monsters...?!"
+  },
+  {
+   "id": "EVENT124:06B8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah, we can.\n...No! We have to!"
+  },
+  {
+   "id": "EVENT124:070D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Raising a crescent moon like a sword\nin hand, race on through!\nLegendary Iron Giant, Secret Detective, here!"
+  },
+  {
+   "id": "EVENT124:077E",
+   "indent": [
+    true
+   ],
+   "en": "Y-you're......!"
+  },
+  {
+   "id": "EVENT124:07A4",
+   "indent": [
+    true
+   ],
+   "en": "Why, it's the Warrior of Light, Secret Detective!"
+  },
+  {
+   "id": "EVENT124:07DF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Tsk, tsk, tsk...!\nI am no longer the \"Warrior of Light.\""
+  },
+  {
+   "id": "EVENT124:082B",
+   "indent": [
+    true
+   ],
+   "en": "Huh......?"
+  },
+  {
+   "id": "EVENT124:0853",
+   "indent": [
+    true
+   ],
+   "en": "I am the \"Legendary Iron Giant\"~~~!"
+  },
+  {
+   "id": "EVENT124:0898",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I-I dunno what's going on,\nbut man, what an incredible presence......"
+  },
+  {
+   "id": "EVENT124:08D4",
+   "indent": [
+    true
+   ],
+   "en": "Yes......"
+  },
+  {
+   "id": "EVENT124:08EC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "None of the books I have read so far\nsaid there was a Brave like this on Earth,\nand Teacher Baan... never told us either."
+  },
+  {
+   "id": "EVENT124:0966",
+   "indent": [
+    true
+   ],
+   "en": "Wh-Who are you......?"
+  },
+  {
+   "id": "EVENT124:0996",
+   "indent": [
+    true
+   ],
+   "en": "I am the hero of justice and truth~~~!"
+  },
+  {
+   "id": "EVENT124:09DD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Justice and truth...\nWhat wonderful words!"
+  },
+  {
+   "id": "EVENT124:0A17",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The Legendary Iron Giant, Secret Detective...\nThis universe still holds\nmany Braves we have yet to meet!",
+   "note": "review: editorial: same sentence as EVENT121:1118, aligned (only the title differs)"
+  },
+  {
+   "id": "EVENT124:0A7B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I shall come to your aid...!\nYoung Brave \"apprentices\"...!"
+  },
+  {
+   "id": "EVENT124:0ACD",
+   "indent": [
+    true
+   ],
+   "en": "Now that's a big help...!"
+  },
+  {
+   "id": "EVENT124:0B05",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You said we didn't need to call for backup...\nand now you change your tune just like that...",
+   "note": "Flash muttering about Magna; rendered as addressed to Magna ('You said') since Magna overhears and asks 'Did you say something?'. Could also be 3rd person aside ('He said...'). | review: editorial: 'flip your attitude' unidiomatic"
+  },
+  {
+   "id": "EVENT124:0B51",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Hm?\nDid you say something...?"
+  },
+  {
+   "id": "EVENT124:0B7F",
+   "indent": [
+    true
+   ],
+   "en": "No, nothing at aaall...!"
+  },
+  {
+   "id": "EVENT124:0BA9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We're grateful to you!\nLegendary Iron Giant, Secret Detective!"
+  },
+  {
+   "id": "EVENT124:0C24",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "My justice and truth won't die from this!\nBut for today, I bid you farewell!\nIf fate allows, we'll meet again, friends...!"
+  },
+  {
+   "id": "EVENT124:0C8D",
+   "indent": [
+    true
+   ],
+   "en": "Dammiiit~~~!",
+   "note": "review: editorial: identical Magna defeat line, aligned to EVENT015:225B"
+  },
+  {
+   "id": "EVENT124:0CB6",
+   "indent": [
+    true
+   ],
+   "en": "...I'm sorry!"
+  },
+  {
+   "id": "EVENT124:0CE2",
+   "indent": [
+    true
+   ],
+   "en": "B-Braves~~~!"
+  },
+  {
+   "id": "EVENT124:0D50",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Thanks!\nYou showing up really saved us!"
+  },
+  {
+   "id": "EVENT124:0D82",
+   "indent": [
+    true
+   ],
+   "en": "Indeed, that was a close call."
+  },
+  {
+   "id": "EVENT124:0DB1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Won't you please come join us?\nOur friends would be delighted.\nLet's defeat \"Dark Lord Bardot\" together!"
+  },
+  {
+   "id": "EVENT124:0E0B",
+   "indent": [
+    true
+   ],
+   "en": "...That, I cannot do."
+  },
+  {
+   "id": "EVENT124:0E34",
+   "indent": [
+    true
+   ],
+   "en": "Wh-why...?!"
+  },
+  {
+   "id": "EVENT124:0E54",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I am the hero of justice and truth!\nIf justice and truth stay in one place,\nthey grow murky... and in time, they rot."
+  },
+  {
+   "id": "EVENT124:0EBA",
+   "indent": [
+    true
+   ],
+   "en": "Just like water and wind, then...",
+   "note": "review: proofread: ellipsis length"
+  },
+  {
+   "id": "EVENT124:0EE5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Come now, there's no need to worry!\nBrave \"apprentices\"...!\nWherever evil lurks, my wind shall blow...!"
+  },
+  {
+   "id": "EVENT124:0F35",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If fate allows, we will meet again!\n...Isn't that right? My friends...!"
+  },
+  {
+   "id": "EVENT124:0F77",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah, that's right!"
+  },
+  {
+   "id": "EVENT124:0F98",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Then farewell, my friends...!\nUntil the day we meet again...!"
+  },
+  {
+   "id": "EVENT124:1061",
+   "indent": [
+    true
+   ],
+   "en": "Any word from Flash...?",
+   "note": "review: proofread: ellipsis length"
+  },
+  {
+   "id": "EVENT124:1090",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Nooope!\nNot a peep out of him!"
+  },
+  {
+   "id": "EVENT124:10C6",
+   "indent": [
+    true
+   ],
+   "en": "I hope Flash is okay...",
+   "note": "review: proofread: ellipsis length"
+  },
+  {
+   "id": "EVENT124:10F5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Seeing how long he's taking to get back,\nhe must be having a pretty rough time...?"
+  },
+  {
+   "id": "EVENT124:113E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Magna, y'know,\nhe's the act-before-you-think type, isn't he?\nLike, thinking's not really his thing, right?"
+  },
+  {
+   "id": "EVENT124:118A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So I figured if Flash could drag him\ninto an argument, Flash would \"win.\""
+  },
+  {
+   "id": "EVENT124:1202",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We came to this planet to look for\nMaster Baan, and to protect Shunpei\nin Master Baan's place......{F6}Right?"
+  },
+  {
+   "id": "EVENT124:1266",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Yes, that's right.\nWe promised Shunpei, didn't we, that we'd\nfind Teacher Baan together."
+  },
+  {
+   "id": "EVENT124:12BF",
+   "indent": [
+    true
+   ],
+   "en": "Until we found Master Baan, that is......"
+  },
+  {
+   "id": "EVENT124:12F1",
+   "indent": [
+    true
+   ],
+   "en": "......!"
+  },
+  {
+   "id": "EVENT124:1314",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Master Baan has come back.\nProtecting Shunpei is Master Baan's job now.\nSo...{F6}what are we supposed to do?"
+  },
+  {
+   "id": "EVENT124:136D",
+   "indent": [
+    true
+   ],
+   "en": "We......"
+  },
+  {
+   "id": "EVENT124:1396",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, hey, don't go thinking hard on that.\nYou should know the answer already too!"
+  },
+  {
+   "id": "EVENT124:13DC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Brother...?\nWhat is it you intend to do......?"
+  },
+  {
+   "id": "EVENT124:141A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Isn't it obvious?!\nTeam up with Master Baan, Shizuma and\nthe other Braves, and smash \"Dark Lord Bardot\"!"
+  },
+  {
+   "id": "EVENT124:1475",
+   "indent": [
+    true
+   ],
+   "en": ".........!"
+  },
+  {
+   "id": "EVENT124:149A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "For that, I gotta get way more experience,\nand grow way, way...\nstronger and bigger. I just have to."
+  },
+  {
+   "id": "EVENT124:14F1",
+   "indent": [
+    true
+   ],
+   "en": "Is that why you went so far as to leave the ship...?"
+  },
+  {
+   "id": "EVENT124:1522",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I wanted Master Baan, who I hadn't seen\nin ages, to see how much I've grown.\n......That's part of it too, though."
+  },
+  {
+   "id": "EVENT124:1582",
+   "indent": [
+    true
+   ],
+   "en": "Brother...{F6}you truly are......"
+  },
+  {
+   "id": "EVENT124:1608",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...They sure are taking a while, though.\nDon't tell me......"
+  },
+  {
+   "id": "EVENT124:1640",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Maybe the persuading failed,\nand a brotherly brawl broke out!\n...Bet it'd be one heck of a fight."
+  },
+  {
+   "id": "EVENT124:16A5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Aha, ahahahaha...\n.........No way,{F6} right?",
+   "note": "review: proofread: ellipsis length"
+  },
+  {
+   "id": "EVENT124:1709",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Flash!\nWhat did you just say to me...!",
+   "note": "Scene cut: Long-Long's 'brothers' fight' guess (1640) comes true. Flash's insult follows in 173F."
+  },
+  {
+   "id": "EVENT124:173F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Brother, you have no idea at all\nhow to use your \"words\" or your \"head\"!\n...That's what I said."
+  },
+  {
+   "id": "EVENT124:1792",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What was that?!\nYou're making me sound like some \"kid\"!"
+  },
+  {
+   "id": "EVENT124:17CA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Well, at the very least,\nyour mental age is younger than mine, isn't it?",
+   "note": "Joke relies on Magna and Flash being twins; kept literal 'mental age'."
+  },
+  {
+   "id": "EVENT124:180B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Flash!\nEver since you got that latest-model body,\nyou've been getting cockier and cockier!"
+  },
+  {
+   "id": "EVENT124:185B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Look who's talking, Brother!\nIf you don't at least try to use your head,\nyou'll only get more forgetful than you are!"
+  },
+  {
+   "id": "EVENT124:18AF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Come on, Flash!\nThat precious body of yours...{F6}I'll turn it\nfrom \"Flash\" into \"Crash\"!",
+   "note": "Flash/Crash pun works directly in English."
+  },
+  {
+   "id": "EVENT124:1914",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Go ahead and show me, if you can!\nWhen it comes to speed, I won't lose to you...!"
+  },
+  {
+   "id": "EVENT124:196D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa...?!\nGet back here! Flaaa~~~sh!"
+  },
+  {
+   "id": "EVENT124:19C3",
+   "indent": [
+    true
+   ],
+   "en": "......Those guys..."
+  },
+  {
+   "id": "EVENT124:19DF",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma......?"
+  },
+  {
+   "id": "EVENT124:19FE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Nah,\nI was just wondering what those guys\nare up to right about now."
+  },
+  {
+   "id": "EVENT124:1A31",
+   "indent": [
+    true
+   ],
+   "en": "You mean Magna and Flash..."
+  },
+  {
+   "id": "EVENT124:1A67",
+   "indent": [
+    true
+   ],
+   "en": "You figured that out, huh."
+  },
+  {
+   "id": "EVENT124:1A81",
+   "indent": [
+    true
+   ],
+   "en": "I was thinking the same thing."
+  },
+  {
+   "id": "EVENT124:1AB2",
+   "indent": [
+    true
+   ],
+   "en": "You were...?"
+  },
+  {
+   "id": "EVENT124:1AC9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "As beings, they are still young and immature.\nThey stand in an unstable balance\nand grow as their pendulum gently sways..."
+  },
+  {
+   "id": "EVENT124:1B3A",
+   "indent": [
+    true
+   ],
+   "en": "You're awfully talkative today."
+  },
+  {
+   "id": "EVENT124:1B5F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...It is likely because I sense\nthe \"Afeta of Earth\" nearby......"
+  },
+  {
+   "id": "EVENT124:1BB3",
+   "indent": [
+    true
+   ],
+   "en": "So that guy's castle is close by, huh..."
+  },
+  {
+   "id": "EVENT124:1BDA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Let us go, Shizuma.\nOnce we recover the third \"Afeta\"......",
+   "note": "Line trails off deliberately (Varion's memory glitch follows)."
+  },
+  {
+   "id": "EVENT124:1C20",
+   "indent": [
+    true
+   ],
+   "en": "What's wrong...?"
+  },
+  {
+   "id": "EVENT124:1C38",
+   "indent": [
+    true
+   ],
+   "en": "............"
+  },
+  {
+   "id": "EVENT124:1C6F",
+   "indent": [
+    true
+   ],
+   "en": "...Hey, Varion?"
+  },
+  {
+   "id": "EVENT124:1C8B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": ".........Noise detected in memory.\nNow searching......"
+  },
+  {
+   "id": "EVENT124:1CC2",
+   "indent": [
+    true
+   ],
+   "en": "Search complete. No abnormalities..."
+  },
+  {
+   "id": "EVENT124:1CF3",
+   "indent": [
+    true
+   ],
+   "en": ".........All right. Let's get going, then."
+  },
+  {
+   "id": "EVENT124:1D1A",
+   "indent": [
+    true
+   ],
+   "en": "......Acknowledged."
+  }
+ ]
+}

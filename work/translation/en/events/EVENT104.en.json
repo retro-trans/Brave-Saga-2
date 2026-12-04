@@ -1,0 +1,727 @@
+{
+ "file": "EVENT104.EVD",
+ "rows": [
+  {
+   "id": "EVENT104:006E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I see.\nSo now even Shunpei has gone missing..."
+  },
+  {
+   "id": "EVENT104:00B2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah... Well, knowing him,\nI really don't think there's much\nto worry about, but..."
+  },
+  {
+   "id": "EVENT104:0102",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Please cheer up, Manami.\nI'm sure Shunpei will be found!"
+  },
+  {
+   "id": "EVENT104:0149",
+   "indent": [
+    true
+   ],
+   "en": "Thank you, Maito."
+  },
+  {
+   "id": "EVENT104:01C1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shunpei...!\nDo you know what it takes to be a hero?"
+  },
+  {
+   "id": "EVENT104:0207",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes......!\nWhat it takes to be a hero is\neffort, friendship, and... victory, right?!"
+  },
+  {
+   "id": "EVENT104:0254",
+   "indent": [
+    true
+   ],
+   "en": "Yes, that's exactly right...!"
+  },
+  {
+   "id": "EVENT104:027C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What it takes to be a hero is\neffort! Friendship! And... victory!\nThose three are the golden rules!"
+  },
+  {
+   "id": "EVENT104:0319",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, Hamada!\nDo you know what it takes to be a hero?"
+  },
+  {
+   "id": "EVENT104:0364",
+   "indent": [
+    true
+   ],
+   "en": "Of course I do!"
+  },
+  {
+   "id": "EVENT104:038B",
+   "indent": [
+    true
+   ],
+   "en": "Effort!"
+  },
+  {
+   "id": "EVENT104:03AE",
+   "indent": [
+    true
+   ],
+   "en": "Friendship!"
+  },
+  {
+   "id": "EVENT104:03D1",
+   "indent": [
+    true
+   ],
+   "en": "And... victory!"
+  },
+  {
+   "id": "EVENT104:03F9",
+   "indent": [
+    true
+   ],
+   "en": "Whaaaat?! No, that's wrong!"
+  },
+  {
+   "id": "EVENT104:0426",
+   "indent": [
+    true
+   ],
+   "en": "Did we... get something wrong?"
+  },
+  {
+   "id": "EVENT104:0453",
+   "indent": [
+    true
+   ],
+   "en": "No, I don't think any of it was wrong..."
+  },
+  {
+   "id": "EVENT104:0489",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Liiisten, okay?\nThe last thing it takes to be a hero is,\nin a word...! \"Love\"!"
+  },
+  {
+   "id": "EVENT104:04EA",
+   "indent": [
+    true
+   ],
+   "en": "\"Love\"...?"
+  },
+  {
+   "id": "EVENT104:0511",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Huh, was that wrong?\nUmmm, I kinda feel like it was \"courage\",\nor maybe it was \"justice\" and \"truth\"..."
+  },
+  {
+   "id": "EVENT104:0573",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ahahahahaha......\nI've gotten all mixed up.\nPleeease forget I ever said anythiiing~."
+  },
+  {
+   "id": "EVENT104:0625",
+   "indent": [
+    true
+   ],
+   "en": "Maito...!"
+  },
+  {
+   "id": "EVENT104:0651",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I heard about it.\nArea 1 is in serious trouble, isn't it?"
+  },
+  {
+   "id": "EVENT104:0695",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I don't know the details, but it seems\nsome enormous evil has started to move.\nAnyway, we're heading to Area 1 now!"
+  },
+  {
+   "id": "EVENT104:0708",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Be careful, Maito...!\nI've got a bad feeling about this."
+  },
+  {
+   "id": "EVENT104:0795",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Got it!\nThanks, Hamada!"
+  },
+  {
+   "id": "EVENT104:083D",
+   "indent": [
+    true
+   ],
+   "en": "I hope Maito's going to be okay......"
+  },
+  {
+   "id": "EVENT104:0905",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Wow~!\nSo this is the famous Battle Bomber!\nI'm totally smitten, just as I thought!"
+  },
+  {
+   "id": "EVENT104:0953",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Is that because Hamada was\ninvolved in designing it?"
+  },
+  {
+   "id": "EVENT104:0999",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Of course that's part of it!\nBut above all, the clincher\nhas to be its \"name\"!"
+  },
+  {
+   "id": "EVENT104:0A15",
+   "indent": [
+    true
+   ],
+   "en": "Its name...?"
+  },
+  {
+   "id": "EVENT104:0A87",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Battle Bomber!\nAn enchanting ring that holds my heart fast...\nI'm totally head over heels~"
+  },
+  {
+   "id": "EVENT104:0B61",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Um... exactly which part of\nthe name \"Battle Bomber\"\ndo you like...?"
+  },
+  {
+   "id": "EVENT104:0BB4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hmmm, if I had to pick,\nmaybe the \"Bomber\" part?"
+  },
+  {
+   "id": "EVENT104:0C04",
+   "indent": [
+    true
+   ],
+   "en": "\"Bomber\"... As in bombs, huh."
+  },
+  {
+   "id": "EVENT104:0C92",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ahh, Battle Bomber!\nAn enchanting ring that holds my heart fast...\nI'm totally head over heels~"
+  },
+  {
+   "id": "EVENT104:0D4B",
+   "indent": [
+    true
+   ],
+   "en": "...Ah! Here he comes, here he comes!"
+  },
+  {
+   "id": "EVENT104:0D95",
+   "indent": [
+    true
+   ],
+   "en": "Sorry! I'm late!"
+  },
+  {
+   "id": "EVENT104:0DC1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm used to it by now.\nYou being late to meet up\nis nothing new, Maito...!"
+  },
+  {
+   "id": "EVENT104:0E1E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Just don't be late when we sortie\nas the Brave Express team, Maito...!"
+  },
+  {
+   "id": "EVENT104:0E83",
+   "indent": [
+    true
+   ],
+   "en": "Might Gunner!"
+  },
+  {
+   "id": "EVENT104:0EE4",
+   "indent": [
+    true
+   ],
+   "en": "I'm finally back in action!"
+  },
+  {
+   "id": "EVENT104:0F1A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's great...!\nWith you here, we're stronger than ever!\nThere's nothing left to fear!"
+  },
+  {
+   "id": "EVENT104:0F69",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah!\nFrom now on, I'm gonna get out there and go wild!\nI was bored stiff in that cramped factory."
+  },
+  {
+   "id": "EVENT104:0FC9",
+   "indent": [
+    true
+   ],
+   "en": "Sorry my factory's so cramped."
+  },
+  {
+   "id": "EVENT104:0FFD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Good grief...\nThat mouth of yours hasn't changed a bit."
+  },
+  {
+   "id": "EVENT104:102F",
+   "indent": [
+    true
+   ],
+   "en": "Hamadaaa~!"
+  },
+  {
+   "id": "EVENT104:1078",
+   "indent": [
+    true
+   ],
+   "en": "And you are......?"
+  },
+  {
+   "id": "EVENT104:10B1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm Runna Naito!\nHamada's future bri......"
+  },
+  {
+   "id": "EVENT104:10F3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wh-wh-whoa-whoa!\nR-Runna...!"
+  },
+  {
+   "id": "EVENT104:1137",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa~!\nHamada, since when......?"
+  },
+  {
+   "id": "EVENT104:1180",
+   "indent": [
+    true
+   ],
+   "en": "Wh-when? I don't know how to answer that......"
+  },
+  {
+   "id": "EVENT104:11BD",
+   "indent": [
+    true
+   ],
+   "en": "They make a pretty good couple, don't they?"
+  },
+  {
+   "id": "EVENT104:11F5",
+   "indent": [
+    true
+   ],
+   "en": "Yes...!"
+  },
+  {
+   "id": "EVENT104:1218",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm Maito Senpuuji, Hamada's best friend.\nNice to meet you...!"
+  },
+  {
+   "id": "EVENT104:12C6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Nice to meet you too...!\nThanks for always looking after Hamada!\nPlease keep taking good care of him~!"
+  },
+  {
+   "id": "EVENT104:1372",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Well, well.\nAll that's gone is Might Gunner,\nbut somehow the place suddenly feels bigger."
+  },
+  {
+   "id": "EVENT104:13CF",
+   "indent": [
+    true
+   ],
+   "en": "It sure does......"
+  },
+  {
+   "id": "EVENT104:1403",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It feels a little lonely,\nbut with Runna around too,\nI'm sure we'll get used to it soon......"
+  },
+  {
+   "id": "EVENT104:1459",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, I'm sure we will."
+  },
+  {
+   "id": "EVENT104:1487",
+   "indent": [
+    true
+   ],
+   "en": "That girl is a really good kid."
+  },
+  {
+   "id": "EVENT104:14C6",
+   "indent": [
+    true
+   ],
+   "en": "She'll make a fine wife. Treat her well."
+  },
+  {
+   "id": "EVENT104:14FD",
+   "indent": [
+    true
+   ],
+   "en": "Wha?!"
+  },
+  {
+   "id": "EVENT104:1531",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It feels a little lonely,\nbut I'm sure we'll get used to it soon...",
+   "note": "Branch variant of 1403 without the Runna clause; wording kept parallel. 1575 matches 1459 word for word."
+  },
+  {
+   "id": "EVENT104:1575",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, I'm sure we will."
+  },
+  {
+   "id": "EVENT104:15EF",
+   "indent": [
+    true
+   ],
+   "en": "Ahh, this feels nice..."
+  },
+  {
+   "id": "EVENT104:1617",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "Maito..."
+  },
+  {
+   "id": "EVENT104:1662",
+   "indent": [
+    true
+   ],
+   "en": "Huh...?"
+  },
+  {
+   "id": "EVENT104:1698",
+   "indent": [
+    true
+   ],
+   "en": "Dad... Mom......?"
+  },
+  {
+   "id": "EVENT104:16C0",
+   "indent": [
+    true
+   ],
+   "en": "Maito, you look well."
+  },
+  {
+   "id": "EVENT104:1707",
+   "indent": [
+    true
+   ],
+   "en": "But you two died three years ago..."
+  },
+  {
+   "id": "EVENT104:1736",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hahahahaha...!\nWhat are you saying? Still half asleep?"
+  },
+  {
+   "id": "EVENT104:176A",
+   "indent": [
+    true
+   ],
+   "en": "Honestly, what a silly boy."
+  },
+  {
+   "id": "EVENT104:17B0",
+   "indent": [
+    true
+   ],
+   "en": "Is this a dream...?"
+  },
+  {
+   "id": "EVENT104:17E2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ow!\n...So that means!"
+  },
+  {
+   "id": "EVENT104:1810",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "And here we are, home for the first\ntime in three years... Maito...!\nA whole mountain of souvenirs is coming later!"
+  },
+  {
+   "id": "EVENT104:1865",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's it...!\nDad and Mom were away on a trip overseas!\nWelcome home! Dad! Mom!"
+  },
+  {
+   "id": "EVENT104:18EB",
+   "indent": [
+    true
+   ],
+   "en": "Whoa...!"
+  },
+  {
+   "id": "EVENT104:190B",
+   "indent": [
+    true
+   ],
+   "en": "So it was a dream after all......"
+  },
+  {
+   "id": "EVENT104:195F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I haven't dreamed about Dad and Mom\nin such a long time......\nIs there something they want to tell me...?"
+  },
+  {
+   "id": "EVENT104:1A0C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Maito! Shunpei!\nThis is it, the final battle...!"
+  },
+  {
+   "id": "EVENT104:1A51",
+   "indent": [
+    true
+   ],
+   "en": "Yes...!"
+  },
+  {
+   "id": "EVENT104:1A7A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I... No, we believe!\nIn life, in peace, in justice!\nIn this wonderful world!"
+  },
+  {
+   "id": "EVENT104:1AD6",
+   "indent": [
+    true
+   ],
+   "en": "Maito...!"
+  },
+  {
+   "id": "EVENT104:1B02",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "To protect this world so full of life!\nTo fight for countless lives and futures!\nThat is what it means to be a Brave!"
+  },
+  {
+   "id": "EVENT104:1B66",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Even if... you fall, even if you're hurt,\nyou just have to stand up again!"
+  },
+  {
+   "id": "EVENT104:1BAC",
+   "indent": [
+    true
+   ],
+   "en": "Yes, that's exactly right!"
+  },
+  {
+   "id": "EVENT104:1BFB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What awaits us at the end of this fight...\nnobody knows.\nBut this much I can tell you."
+  },
+  {
+   "id": "EVENT104:1C55",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If we don't end this fight,\n\"Earth\" will never come back...\n\"Earth's\" future will be sealed in darkness forever!"
+  },
+  {
+   "id": "EVENT104:1CBD",
+   "indent": [
+    true
+   ],
+   "en": "Yeah...!"
+  },
+  {
+   "id": "EVENT104:1CE6",
+   "indent": [
+    true
+   ],
+   "en": "I will never let that happen!"
+  },
+  {
+   "id": "EVENT104:1D27",
+   "indent": [
+    true
+   ],
+   "en": "I'm counting on you both...!"
+  },
+  {
+   "id": "EVENT104:1D56",
+   "indent": [
+    true
+   ],
+   "en": "Roger...!"
+  },
+  {
+   "id": "EVENT104:1D81",
+   "indent": [
+    true
+   ],
+   "en": "I understand!"
+  }
+ ]
+}

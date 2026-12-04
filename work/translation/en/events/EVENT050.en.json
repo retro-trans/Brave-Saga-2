@@ -1,0 +1,408 @@
+{
+ "file": "EVENT050.EVD",
+ "rows": [
+  {
+   "id": "EVENT050:0027",
+   "speaker": "？？？",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...At last,\nat last the time has come...",
+   "note": "??? speaker (rows 0-1) unidentified, likely Bardot; no pronouns used."
+  },
+  {
+   "id": "EVENT050:004B",
+   "speaker": "？？？",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The long age of humiliation is over,\nand now is the time for our return......"
+  },
+  {
+   "id": "EVENT050:009A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "O great Bardot, king of the demons!\nThe recapture of our homeland,\n\"Beltarne\", is close at hand!"
+  },
+  {
+   "id": "EVENT050:00E0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Driven from our homeland, we wandered\nas a people in exile, in days of humiliation...\nBut... that, too, will soon be over."
+  },
+  {
+   "id": "EVENT050:012A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Now is the time! Our people shall be\nfreed from that accursed bondage,\nand at last descend as the true rulers!"
+  },
+  {
+   "id": "EVENT050:017D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Those... \"humans\" seem to have\nevolved a little while we were away,\nbut they still have it all wrong..."
+  },
+  {
+   "id": "EVENT050:01CA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "They carry on as if they, the \"humans\",\nwere the one and only absolute being.\nThere is no clearer proof of it..."
+  },
+  {
+   "id": "EVENT050:0216",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "To have forgotten even who\ntheir true leader is... How pitiful."
+  },
+  {
+   "id": "EVENT050:024E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "To prepare for Lord Bardot's triumphant return,\nour elite generals are heading for Earth.\nAnd..."
+  },
+  {
+   "id": "EVENT050:0296",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "As for those so-called \"Braves\"\nwho side with the \"humans\"...\nGaap has erased every last one of them."
+  },
+  {
+   "id": "EVENT050:02DC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Nothing remains that could hinder us.\nPray, rest assured..."
+  },
+  {
+   "id": "EVENT050:0352",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "A new enemy, appearing out of nowhere...\nWho on earth is this \"Dark Lord Bardot\"?",
+   "head": true
+  },
+  {
+   "id": "EVENT050:0388",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "Even the power of the \"Holy Braves\"\nis no match for this enemy...",
+   "head": true
+  },
+  {
+   "id": "EVENT050:03BC",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "...And so,\nonce again, the Earth faces a crisis.",
+   "head": true
+  },
+  {
+   "id": "EVENT050:0462",
+   "indent": [
+    true
+   ],
+   "en": "...Ngh!"
+  },
+  {
+   "id": "EVENT050:0495",
+   "indent": [
+    true
+   ],
+   "en": "What the hell... just happened...?"
+  },
+  {
+   "id": "EVENT050:04F6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Mom!\nWhere are you, Mom...!"
+  },
+  {
+   "id": "EVENT050:0584",
+   "indent": [
+    true
+   ],
+   "en": "Wh-what the...?! Who are you bastards?!"
+  },
+  {
+   "id": "EVENT050:05A7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...To think there's still breath in him.\nQuite the tenacious one..."
+  },
+  {
+   "id": "EVENT050:05DE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hone~stly!\nWhat brazen creatures humans are!\nBut......"
+  },
+  {
+   "id": "EVENT050:0612",
+   "indent": [
+    true
+   ],
+   "en": "This is the end for you."
+  },
+  {
+   "id": "EVENT050:065A",
+   "indent": [
+    true
+   ],
+   "en": "Gah...!"
+  },
+  {
+   "id": "EVENT050:0EB3",
+   "indent": [
+    true
+   ],
+   "en": "Now the preparations are complete..."
+  },
+  {
+   "id": "EVENT050:1292",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "O Dark Sword!\nAwaken from thy long slumber\nand show thy power before me!"
+  },
+  {
+   "id": "EVENT050:1B5C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Upon the foolish \"humans\",\nthe curse of the earth!"
+  },
+  {
+   "id": "EVENT050:1CDB",
+   "indent": [
+    true
+   ],
+   "en": "Pour forth, torrent of wrath!"
+  },
+  {
+   "id": "EVENT050:1E4C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Upon the world of the \"humans\",\ncrimson destruction!"
+  },
+  {
+   "id": "EVENT050:1FC7",
+   "indent": [
+    true
+   ],
+   "en": "Eerie wind, blow wild and rage!"
+  },
+  {
+   "id": "EVENT050:2143",
+   "indent": [
+    true
+   ],
+   "en": "I shall lead thee into the labyrinth of darkness...!"
+  },
+  {
+   "id": "EVENT050:22B6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And then... bestow it!\nThe judgment of light...!"
+  },
+  {
+   "id": "EVENT050:242E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A body bearing the blood of the Sword Clan...\nThere could be no vessel more fitting\nto serve as the Dark Sword's sheath."
+  },
+  {
+   "id": "EVENT050:2481",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "O Dark Sword!\nTake this body as thy sheath, and be one with us!"
+  },
+  {
+   "id": "EVENT050:24EA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Hmm?\nWhat is this...?"
+  },
+  {
+   "id": "EVENT050:2554",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I see.\nSo this is that brat's lingering will."
+  },
+  {
+   "id": "EVENT050:2580",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Robbed of his body, robbed of his Afeta,\nand still his \"heart\"\ngoes on defying us, does it...?"
+  },
+  {
+   "id": "EVENT050:25C7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What an eyesore... but, well... no matter.\nEven if I leave it be,\nits time to vanish will come soon enough."
+  },
+  {
+   "id": "EVENT050:260C",
+   "indent": [
+    true
+   ],
+   "en": "Stay just as you are, until you vanish completely."
+  },
+  {
+   "id": "EVENT050:2643",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now, onward!\nTo our homeland, Beltarne!"
+  },
+  {
+   "id": "EVENT050:2A62",
+   "indent": [
+    true
+   ],
+   "en": "Sh... Shizuma..."
+  },
+  {
+   "id": "EVENT050:2AA3",
+   "indent": [
+    true
+   ],
+   "en": "This is Shizuma's...!",
+   "note": "Chigusa senses something of Shizuma's (his will / the sword); object left unstated as in the Japanese."
+  },
+  {
+   "id": "EVENT050:2AED",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh...\nThe hour of fate has come at last..."
+  },
+  {
+   "id": "EVENT050:2B1B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Shizuma... as the last child\nof our clan, you must shoulder\nthe destiny of battle."
+  },
+  {
+   "id": "EVENT050:2B62",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It is said that a warrior of the clan's blood\ncarries within them a sword, along with\nthe Afeta, the source of all creation.",
+   "note": "Generic clan warrior: 'them' to avoid assigning gender."
+  },
+  {
+   "id": "EVENT050:2BA9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "And... when every last Afeta\ndwelling within is stolen away...\nthat very moment, the Final Blade awakens."
+  },
+  {
+   "id": "EVENT050:2BFB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Your power... and your body will be taken,\nand your days of hardship will begin.\nEven so......"
+  },
+  {
+   "id": "EVENT050:2C35",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Even so,\nso that you may go on living\nwithout cursing your fate..."
+  },
+  {
+   "id": "EVENT050:2C8A",
+   "indent": [
+    true
+   ],
+   "en": "Now is... the time of awakening......"
+  },
+  {
+   "id": "EVENT050:2CDF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "O last life to inherit our clan's blood,\nby the clan's law, ordained since ancient times,\nlet the Final Blade come forth here...!"
+  },
+  {
+   "id": "EVENT050:2D71",
+   "indent": [
+    true
+   ],
+   "en": "Unbind...!"
+  }
+ ]
+}

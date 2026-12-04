@@ -1,0 +1,896 @@
+{
+ "file": "EVENT109.EVD",
+ "rows": [
+  {
+   "id": "EVENT109:003A",
+   "speaker": "",
+   "indent": [],
+   "en": "You shouldn't be able to get in here!",
+   "head": true,
+   "note": "Head row; looks like a fallback/debug message for an unreachable map spot."
+  },
+  {
+   "id": "EVENT109:01EA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ahem! Ladies and gentlemen, what you see here\nis the \"Sweet Home\" of our very own\nBrave of Legendra, Dran~!",
+   "note": "Takuya as a tour guide (de gozaimasu). Row 0841 repeats it word for word."
+  },
+  {
+   "id": "EVENT109:026A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoaaa!\nSo this is where Dran used to live...!"
+  },
+  {
+   "id": "EVENT109:03ED",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Huh?\nYou big brothers came back again...?"
+  },
+  {
+   "id": "EVENT109:0429",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yup...!\nI figured I'd introduce you guys to everyone!"
+  },
+  {
+   "id": "EVENT109:0470",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So... all of these people\nknow Dad...?",
+   "note": "review: editorial: 'all these people are people Dad knows' clumsy"
+  },
+  {
+   "id": "EVENT109:04C5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's right. Pretty amazing, huh...?\n......There are actually a lot more of us, though."
+  },
+  {
+   "id": "EVENT109:0510",
+   "indent": [
+    true
+   ],
+   "en": "Y-yeah...!"
+  },
+  {
+   "id": "EVENT109:054F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ladies and gentlemen, these are Dran's sons!\nDorataro, Dorajiro and Dorasaburo."
+  },
+  {
+   "id": "EVENT109:05AC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoooa!\nThey really do look just like Dran!"
+  },
+  {
+   "id": "EVENT109:05E1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So that thing about Dran being a Brave with kids\nwasn't a lie after all..."
+  },
+  {
+   "id": "EVENT109:062F",
+   "indent": [
+    true
+   ],
+   "en": "I just... can't believe it."
+  },
+  {
+   "id": "EVENT109:065B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But they're all super cute!\n...I'm so jealous.\nI wish Exkaiser had kids too..."
+  },
+  {
+   "id": "EVENT109:06B6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That's a line that'd make Exkaiser\nfaint dead away on hearing it......"
+  },
+  {
+   "id": "EVENT109:06F9",
+   "indent": [
+    true
+   ],
+   "en": "......Y-yeah."
+  },
+  {
+   "id": "EVENT109:0841",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ahem! Ladies and gentlemen, what you see here\nis the \"Sweet Home\" of our very own\nBrave of Legendra, Dran~!"
+  },
+  {
+   "id": "EVENT109:08BB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoaaa!\nSo this is the place we've heard about..."
+  },
+  {
+   "id": "EVENT109:09C9",
+   "indent": [
+    true
+   ],
+   "en": "...Oh my, it's all of you."
+  },
+  {
+   "id": "EVENT109:0A02",
+   "indent": [
+    true
+   ],
+   "en": "It's the big brothers who are Papa's friends!"
+  },
+  {
+   "id": "EVENT109:0A45",
+   "indent": [
+    true
+   ],
+   "en": "Heheh...! We came by again."
+  },
+  {
+   "id": "EVENT109:0A72",
+   "indent": [
+    true
+   ],
+   "en": "Thank you for always looking after my husband."
+  },
+  {
+   "id": "EVENT109:0AB0",
+   "indent": [
+    true
+   ],
+   "en": "...Oh, please, not at all!"
+  },
+  {
+   "id": "EVENT109:0ADB",
+   "indent": [
+    true
+   ],
+   "en": "If anything, he's always the one looking after us."
+  },
+  {
+   "id": "EVENT109:0B10",
+   "indent": [
+    true
+   ],
+   "en": "My... what well-mannered young men you are."
+  },
+  {
+   "id": "EVENT109:0B42",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You think so?\nAww, you're making me blush...!"
+  },
+  {
+   "id": "EVENT109:0B73",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hmm, I wonder, in this case,\ndoes En count as \"well-mannered\" too...?"
+  },
+  {
+   "id": "EVENT109:0BB8",
+   "indent": [
+    true
+   ],
+   "en": "Who knows what Kai would say if he heard that......",
+   "note": "Kai (glossary: male, disciplinary chair) presumably wouldn't call En polite."
+  },
+  {
+   "id": "EVENT109:0BF1",
+   "indent": [
+    true
+   ],
+   "en": "Guests like you are welcome here any time."
+  },
+  {
+   "id": "EVENT109:0C1E",
+   "indent": [
+    true
+   ],
+   "en": "Isn't that right, Dorayo...?"
+  },
+  {
+   "id": "EVENT109:0C37",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Dorayo, you'd be happy too\nif handsome young men like these\ncame over to play, wouldn't you...?"
+  },
+  {
+   "id": "EVENT109:0C80",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "But...{F6}Dorayo isn't\npretty like Mama is..."
+  },
+  {
+   "id": "EVENT109:0CCF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What are you saying?\nYou're very cute, Dorayo."
+  },
+  {
+   "id": "EVENT109:0D1E",
+   "indent": [
+    true
+   ],
+   "en": "When you grow up, you're gonna be a real beauty!"
+  },
+  {
+   "id": "EVENT109:0D69",
+   "indent": [
+    true
+   ],
+   "en": "That's right...!"
+  },
+  {
+   "id": "EVENT109:0D8C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Try having a little more confidence in yourself.\n......Otherwise,\nyou'll spoil all that beauty...!"
+  },
+  {
+   "id": "EVENT109:0DE0",
+   "indent": [
+    true
+   ],
+   "en": ".........Okay."
+  },
+  {
+   "id": "EVENT109:0E1F",
+   "indent": [
+    true
+   ],
+   "en": "Oh my, look at her, getting all shy...!"
+  },
+  {
+   "id": "EVENT109:0EA2",
+   "indent": [
+    true
+   ],
+   "en": "Did you hear what he just said...?"
+  },
+  {
+   "id": "EVENT109:0ECF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yeah.\nThat's Maito for you..."
+  },
+  {
+   "id": "EVENT109:0F02",
+   "indent": [
+    true
+   ],
+   "en": "Girls are suckers for lines like that."
+  },
+  {
+   "id": "EVENT109:0F36",
+   "indent": [
+    true
+   ],
+   "en": "Fearsome!\nThat's Maito Senpuuji...{F6} for ya."
+  },
+  {
+   "id": "EVENT109:0FC3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Fighting monsters must be very dangerous, isn't it?\n......Please be careful.\nWe'll be praying that your journey goes safely."
+  },
+  {
+   "id": "EVENT109:101E",
+   "indent": [
+    true
+   ],
+   "en": "Isn't that right, Dorayo...?"
+  },
+  {
+   "id": "EVENT109:1055",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Uh-huh...!\nDorayo's gonna cheer really, really hard\nfor Big Bro Maito and everyone!"
+  },
+  {
+   "id": "EVENT109:10A1",
+   "indent": [
+    true
+   ],
+   "en": "Thank you. That's very reassuring."
+  },
+  {
+   "id": "EVENT109:10DF",
+   "indent": [
+    true
+   ],
+   "en": "Thanks a bunch, Dorayo!"
+  },
+  {
+   "id": "EVENT109:110A",
+   "indent": [
+    true
+   ],
+   "en": "Wow, I'm really touched...!"
+  },
+  {
+   "id": "EVENT109:1148",
+   "indent": [
+    true
+   ],
+   "en": "She's totally warmed up to Maito and the others."
+  },
+  {
+   "id": "EVENT109:117B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yeah.\nMaybe she's more attached to Maito and the others\nthan she is to Dran...?"
+  },
+  {
+   "id": "EVENT109:11C7",
+   "indent": [
+    true
+   ],
+   "en": "...Impressive, as always."
+  },
+  {
+   "id": "EVENT109:1217",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I heard a rumor on the wind\nthat a country called Nippon\nis apparently in grave danger."
+  },
+  {
+   "id": "EVENT109:1274",
+   "indent": [
+    true
+   ],
+   "en": "Y-yes..."
+  },
+  {
+   "id": "EVENT109:1298",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You knew about it, dear...?\nIf you have time to loaf around here,\nthen hurry up and go fight the monsters!"
+  },
+  {
+   "id": "EVENT109:12E7",
+   "indent": [
+    true
+   ],
+   "en": "And you call yourself a Brave?!"
+  },
+  {
+   "id": "EVENT109:131B",
+   "indent": [
+    true
+   ],
+   "en": "U-understood...!"
+  },
+  {
+   "id": "EVENT109:134A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Honestly...!\nI told you, if you have time to loaf around here,\nhurry up and go fight the monsters...!"
+  },
+  {
+   "id": "EVENT109:1399",
+   "indent": [
+    true
+   ],
+   "en": "Dear, you're still hanging around here?!"
+  },
+  {
+   "id": "EVENT109:13D1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "F-forgive me...!\nI was just about to head out..."
+  },
+  {
+   "id": "EVENT109:1414",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "De~a~r~~~!\nIf you don't beat the monsters soon, it'll be too late!"
+  },
+  {
+   "id": "EVENT109:1463",
+   "indent": [
+    true
+   ],
+   "en": "U-understood...!"
+  },
+  {
+   "id": "EVENT109:14C0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh my...~\nA house, in a place like this...!\nI wonder whose house it could be..."
+  },
+  {
+   "id": "EVENT109:151E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If my intuition is correct,\nthis house is home to a father, a mother,\nthree boys and one girl..."
+  },
+  {
+   "id": "EVENT109:157E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Truly,\na warm family, the very picture of happiness!"
+  },
+  {
+   "id": "EVENT109:15B9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ahh~n!\nSharanla wants to build a lovey-dovey~ family\nwith Lord Walter soon, too~!",
+   "note": "16D0 repeats it word for word."
+  },
+  {
+   "id": "EVENT109:161B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Our first child, a boy just like Lord Walter...?\nOr would a girl be better...?\nThey'll surely be adorable, just like me~"
+  },
+  {
+   "id": "EVENT109:1684",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......But, but~\nI want lovey-dovey time for just us two, too~\nOh, what's Sharanla to do~?"
+  },
+  {
+   "id": "EVENT109:16D0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ahh~n!\nSharanla wants to build a lovey-dovey~ family\nwith Lord Walter soon, too~!"
+  },
+  {
+   "id": "EVENT109:1764",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What is wrong, Maria...?\nYou seem rather downhearted..."
+  },
+  {
+   "id": "EVENT109:17A8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Dear,\nthe truth is, Dorataro and the others......"
+  },
+  {
+   "id": "EVENT109:17EA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Dorataro and the others...?!\nHave they been hurt? Have they fallen ill?!"
+  },
+  {
+   "id": "EVENT109:1830",
+   "indent": [
+    true
+   ],
+   "en": "*shake shake*..."
+  },
+  {
+   "id": "EVENT109:185C",
+   "indent": [
+    true
+   ],
+   "en": "But something has happened to them, has it not?"
+  },
+  {
+   "id": "EVENT109:189A",
+   "indent": [
+    true
+   ],
+   "en": "*nod nod*..."
+  },
+  {
+   "id": "EVENT109:18C6",
+   "indent": [
+    true
+   ],
+   "en": "What on earth is it...?"
+  },
+  {
+   "id": "EVENT109:1A28",
+   "indent": [
+    true
+   ],
+   "en": "Dad!"
+  },
+  {
+   "id": "EVENT109:1A4E",
+   "indent": [
+    true
+   ],
+   "en": "We've made up our minds!"
+  },
+  {
+   "id": "EVENT109:1A84",
+   "indent": [
+    true
+   ],
+   "en": "Made up your minds...?"
+  },
+  {
+   "id": "EVENT109:1AA8",
+   "indent": [
+    true
+   ],
+   "en": "We're coming with you, Dad!"
+  },
+  {
+   "id": "EVENT109:1ADD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We're gonna go with you, Dad,\nand beat up the bad monsters!"
+  },
+  {
+   "id": "EVENT109:1B2A",
+   "indent": [
+    true
+   ],
+   "en": "Y-you boys...!"
+  },
+  {
+   "id": "EVENT109:1B50",
+   "indent": [
+    true
+   ],
+   "en": "We're Braves of Legendra too!"
+  },
+  {
+   "id": "EVENT109:1B87",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "On our own, each of us is only half a Brave,\nbut if us brothers team up,\nwe can definitely be a help!"
+  },
+  {
+   "id": "EVENT109:1BD9",
+   "indent": [
+    true
+   ],
+   "en": "So take us with you...!"
+  },
+  {
+   "id": "EVENT109:1C0E",
+   "indent": [
+    true
+   ],
+   "en": "B-but......",
+   "note": "review: proofread: 'B-But' -> 'B-but'"
+  },
+  {
+   "id": "EVENT109:1C54",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Please, dear.\nLet them do as they wish.\nI'll protect this home and Dorayo myself..."
+  },
+  {
+   "id": "EVENT109:1CB6",
+   "indent": [
+    true
+   ],
+   "en": "Maria......"
+  },
+  {
+   "id": "EVENT109:1CDB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "They say every boy sets out on a journey one day.\n......I just never imagined\nit would come this soon, though..."
+  },
+  {
+   "id": "EVENT109:1D29",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...These children are already fine Braves.\nPlease, take them along with you."
+  },
+  {
+   "id": "EVENT109:1D7C",
+   "indent": [
+    true
+   ],
+   "en": "Please! Dad...!"
+  },
+  {
+   "id": "EVENT109:1DB4",
+   "indent": [
+    true
+   ],
+   "en": "......All right. Come along with your dad."
+  },
+  {
+   "id": "EVENT109:1DEA",
+   "indent": [
+    true
+   ],
+   "en": "Yaaay! We did it...!"
+  },
+  {
+   "id": "EVENT109:1E1E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But you must never push yourselves too hard.\n...And so you don't cause the others trouble,\nyou'll keep quiet and be good boys!"
+  },
+  {
+   "id": "EVENT109:1E71",
+   "indent": [
+    true
+   ],
+   "en": "Is that clear...?"
+  },
+  {
+   "id": "EVENT109:1E96",
+   "indent": [
+    true
+   ],
+   "en": "Oka~~~y!"
+  },
+  {
+   "id": "EVENT109:1F2B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Dear.\nPlease take good care of the boys for me."
+  },
+  {
+   "id": "EVENT109:1F6F",
+   "indent": [
+    true
+   ],
+   "en": "Yes, I know."
+  },
+  {
+   "id": "EVENT109:1F96",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Whatever you do...!\nDon't you put them in any danger.\nIf you let them get hurt or anything......!",
+   "note": "Maria's trailing threat (＃ ending) left unfinished: 'If you let them get hurt or anything......!'"
+  },
+  {
+   "id": "EVENT109:1FF2",
+   "indent": [
+    true
+   ],
+   "en": "U-understood...!"
+  },
+  {
+   "id": "EVENT109:2061",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well...?\nAre you all being good boys?"
+  },
+  {
+   "id": "EVENT109:2097",
+   "indent": [
+    true
+   ],
+   "en": "We're being goood!"
+  },
+  {
+   "id": "EVENT109:20C2",
+   "indent": [
+    true
+   ],
+   "en": "I'm being good too!"
+  },
+  {
+   "id": "EVENT109:20F0",
+   "indent": [
+    true
+   ],
+   "en": "So am I...!"
+  },
+  {
+   "id": "EVENT109:2118",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Good, then that's fine.\nMake sure you're sons your papa can be proud of!"
+  },
+  {
+   "id": "EVENT109:215B",
+   "indent": [
+    true
+   ],
+   "en": "Understoo~d!"
+  },
+  {
+   "id": "EVENT109:21D3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Dear.\nPlease take good care of the boys for me.",
+   "note": "Rows 21D3-22AA repeat 1F2B-1FF2 (alternate branch); English kept word for word identical."
+  },
+  {
+   "id": "EVENT109:2217",
+   "indent": [
+    true
+   ],
+   "en": "Yes, I know."
+  },
+  {
+   "id": "EVENT109:224E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Whatever you do...!\nDon't you put them in any danger.\nIf you let them get hurt or anything......!"
+  },
+  {
+   "id": "EVENT109:22AA",
+   "indent": [
+    true
+   ],
+   "en": "U-understood...!",
+   "note": "review: editorial/proofread: repeat of 1FF2, same fix"
+  },
+  {
+   "id": "EVENT109:2315",
+   "indent": [
+    true
+   ],
+   "en": "So the time for the final battle has come at last."
+  },
+  {
+   "id": "EVENT109:234D",
+   "indent": [
+    true
+   ],
+   "en": "......Yes."
+  },
+  {
+   "id": "EVENT109:2381",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "C'mon, don't worry about it!\nDran's got us on his side, after all!"
+  },
+  {
+   "id": "EVENT109:23D4",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, yeah...!"
+  },
+  {
+   "id": "EVENT109:2408",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Once we beat Bardot,\nwe can keep on adventuring,\nand you can all live together, just your family!"
+  },
+  {
+   "id": "EVENT109:246E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yes.\nFor me, for the children... and for all life,\nfight with everything you've got, dear..."
+  },
+  {
+   "id": "EVENT109:24CB",
+   "indent": [
+    true
+   ],
+   "en": "Understood...!"
+  }
+ ]
+}

@@ -1,0 +1,999 @@
+{
+ "file": "EVENT016.EVD",
+ "rows": [
+  {
+   "id": "EVENT016:0053",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...So those robots aren't\nfriends of yours, then,\nDeckerd?",
+   "note": "Sally is talking with Deckerd at the hospital (after EVENT015); the robots are Magna and Flash."
+  },
+  {
+   "id": "EVENT016:00AC",
+   "indent": [
+    true
+   ],
+   "en": "No."
+  },
+  {
+   "id": "EVENT016:00C0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "My memory holds no data\non them whatsoever.\nBut......"
+  },
+  {
+   "id": "EVENT016:00FD",
+   "indent": [
+    true
+   ],
+   "en": "They seemed to know who I am..."
+  },
+  {
+   "id": "EVENT016:013B",
+   "indent": [
+    true
+   ],
+   "en": "Strange things really do happen, don't they?"
+  },
+  {
+   "id": "EVENT016:01A9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...But still,\nthe way you two look......"
+  },
+  {
+   "id": "EVENT016:01E8",
+   "indent": [
+    true
+   ],
+   "en": "Well? Pretty cool, huh?"
+  },
+  {
+   "id": "EVENT016:0219",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We borrowed the bullet train bodies\nthat were here... Do we look strange?"
+  },
+  {
+   "id": "EVENT016:026B",
+   "indent": [
+    true
+   ],
+   "en": "Nuh-uh, you look super cool!"
+  },
+  {
+   "id": "EVENT016:029E",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(...But a state-of-the-art bullet train\nin the middle of a desert like this...\nmight be kinda weird......)"
+  },
+  {
+   "id": "EVENT016:02F9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So,\nabout what we do from here on..."
+  },
+  {
+   "id": "EVENT016:033B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What're we gonna do, Shunpei?\nDon't you need to go find your friends?"
+  },
+  {
+   "id": "EVENT016:0382",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...No.\nI think I'll hold off on meeting up\nwith everyone a little longer."
+  },
+  {
+   "id": "EVENT016:03C8",
+   "indent": [
+    true
+   ],
+   "en": "Right now, finding Baan is more important."
+  },
+  {
+   "id": "EVENT016:040C",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah, you're right."
+  },
+  {
+   "id": "EVENT016:0430",
+   "indent": [
+    true
+   ],
+   "en": "Besides... there's something on my mind."
+  },
+  {
+   "id": "EVENT016:046A",
+   "indent": [
+    true
+   ],
+   "en": "Something on your mind...?"
+  },
+  {
+   "id": "EVENT016:049D",
+   "indent": [
+    true
+   ],
+   "en": "Yeah..."
+  },
+  {
+   "id": "EVENT016:04B1",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(The enemies Deckerd was fighting...\nthey looked just like the Earth Federation\nweapons I fought on Deloyer.)"
+  },
+  {
+   "id": "EVENT016:04FE",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(...If so, then just like Chirico is\non \"Earth,\" could Crinn and the others\nbe in \"this world\" too...?)",
+   "note": "Shunpei's thought: Chirico (Votoms) is on 'Earth', so maybe Crinn's group (Dougram) is in 'this world' too. Quotes kept as in source."
+  },
+  {
+   "id": "EVENT016:0550",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Anyway,\nI think I'll start by properly understanding\nwhat's happening on this Earth."
+  },
+  {
+   "id": "EVENT016:05AB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Right.\nI think that's the right choice, too."
+  },
+  {
+   "id": "EVENT016:0619",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But if everyone's in danger, help them out, OK?\n...Please!\nMagna! Flash!"
+  },
+  {
+   "id": "EVENT016:066F",
+   "indent": [
+    true
+   ],
+   "en": "We know, we know!"
+  },
+  {
+   "id": "EVENT016:069B",
+   "indent": [
+    true
+   ],
+   "en": "Of course!"
+  },
+  {
+   "id": "EVENT016:075F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Damn it!\nThose guerrilla bastards...!"
+  },
+  {
+   "id": "EVENT016:07A3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Where the hell are they getting\nthese new weapons from...?"
+  },
+  {
+   "id": "EVENT016:07FC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Meanwhile we can't even get\nreinforcements from HQ!"
+  },
+  {
+   "id": "EVENT016:084E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Forget reinforcements...!\nWe can't even get a decent signal through!"
+  },
+  {
+   "id": "EVENT016:088A",
+   "indent": [
+    true
+   ],
+   "en": "Shall I lend you boys a hand?"
+  },
+  {
+   "id": "EVENT016:0AEA",
+   "indent": [
+    true
+   ],
+   "en": "Wh-what the...?!"
+  },
+  {
+   "id": "EVENT016:0BD6",
+   "indent": [
+    true
+   ],
+   "en": "A m-monster!"
+  },
+  {
+   "id": "EVENT016:0BF9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh my, oh my...\nCalling someone you've just met a \"monster\"?\nWhat rude little boys!"
+  },
+  {
+   "id": "EVENT016:0C3F",
+   "indent": [
+    true
+   ],
+   "en": "Wh-whoaaaaaaa!"
+  },
+  {
+   "id": "EVENT016:0C64",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But fine.\nJust this once, I'll forgive you.\n...As a special treat!"
+  },
+  {
+   "id": "EVENT016:0CF1",
+   "indent": [
+    true
+   ],
+   "en": "...Earth... It seems we somehow made it."
+  },
+  {
+   "id": "EVENT016:0D30",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Exkaiser,\nwe made it thanks to joining up with you.",
+   "note": "Thunder Baron credits reaching Earth to having joined up with Exkaiser. | review: editorial: 'we owe it to joining up' was awkward; same meaning"
+  },
+  {
+   "id": "EVENT016:0D6C",
+   "indent": [
+    true
+   ],
+   "en": "Now we must rejoin our comrades\nas soon as we......",
+   "note": "Exkaiser trails off (collapses); kept unfinished after 'as soon as we'."
+  },
+  {
+   "id": "EVENT016:0DA4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Exkaiser?!\nHang in there, Exkaiser!"
+  },
+  {
+   "id": "EVENT016:0ED1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ngh...!\nOur pursuers have caught up even here...?!"
+  },
+  {
+   "id": "EVENT016:0F4F",
+   "indent": [
+    true
+   ],
+   "en": "Eek!"
+  },
+  {
+   "id": "EVENT016:0F77",
+   "indent": [
+    true
+   ],
+   "en": "...An enemy attack?!"
+  },
+  {
+   "id": "EVENT016:0FB7",
+   "indent": [
+    true
+   ],
+   "en": "Ya got that right, Mister Deckerd!"
+  },
+  {
+   "id": "EVENT016:1038",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Giorgio!\nDid you sneak out of your hospital room again?!"
+  },
+  {
+   "id": "EVENT016:107A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ain't no call to get so mad!\nCountin' the suns three times a day\nis my daily routine, see!",
+   "note": "Deloyer has two suns (Fang of the Sun); 'countin' the suns' kept literal."
+  },
+  {
+   "id": "EVENT016:10DB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Never mind that,\nMister Deckerd!\nYer buddies are gettin' jumped by the Feds!"
+  },
+  {
+   "id": "EVENT016:113D",
+   "indent": [
+    true
+   ],
+   "en": "My comrades...?!"
+  },
+  {
+   "id": "EVENT016:116C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Robots came fallin' outta the sky!\n\"Talkin' robots,\" same as you...!"
+  },
+  {
+   "id": "EVENT016:11BD",
+   "indent": [
+    true
+   ],
+   "en": "The same as me...?"
+  },
+  {
+   "id": "EVENT016:123D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Two robots fell, all told!\nThe Feds got 'em boxed in good,\nso we gotta hurry and help 'em...!"
+  },
+  {
+   "id": "EVENT016:1312",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Exkaiser!\nThunder Baron!"
+  },
+  {
+   "id": "EVENT016:1349",
+   "indent": [
+    true
+   ],
+   "en": "It's you... Deckerd!",
+   "note": "review: editorial: recognition, not identification"
+  },
+  {
+   "id": "EVENT016:1374",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So the \"talking robots\"\nGiorgio told me about\nwere you two...!"
+  },
+  {
+   "id": "EVENT016:13C9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Damn guerrillas...!\nThey've brought out even more new models...!"
+  },
+  {
+   "id": "EVENT016:1404",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So what!\nWe've got some new muscle on our side too!",
+   "note": "New muscle = Gaap's monsters, from the soldiers' point of view."
+  },
+  {
+   "id": "EVENT016:14DE",
+   "indent": [
+    true
+   ],
+   "en": "What are those enemies...?!"
+  },
+  {
+   "id": "EVENT016:1514",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Exkaiser!\nThose monsters...!"
+  },
+  {
+   "id": "EVENT016:154B",
+   "indent": [
+    true
+   ],
+   "en": "...Yes."
+  },
+  {
+   "id": "EVENT016:1573",
+   "indent": [
+    true
+   ],
+   "en": "Hey, you three over there...!"
+  },
+  {
+   "id": "EVENT016:159A",
+   "indent": [
+    true
+   ],
+   "en": "That voice...?!"
+  },
+  {
+   "id": "EVENT016:1667",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Taking on this many enemies\nwith just the three of you?\nYou've sure got some nerve!"
+  },
+  {
+   "id": "EVENT016:16A5",
+   "indent": [
+    true
+   ],
+   "en": "B-{F6}u-{F6}t{F6}... don't do anything reckless!"
+  },
+  {
+   "id": "EVENT016:16D7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Manami!\nI'm glad I managed to reach you...!"
+  },
+  {
+   "id": "EVENT016:1716",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Exkaiser!\nThunder Baron!\nI'm so glad you're both safe!"
+  },
+  {
+   "id": "EVENT016:174C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...But you know, there are people\nwho are way happier to see you again than me."
+  },
+  {
+   "id": "EVENT016:1786",
+   "indent": [
+    true
+   ],
+   "en": "You mean......"
+  },
+  {
+   "id": "EVENT016:18B5",
+   "indent": [
+    true
+   ],
+   "en": "Exkaiser!"
+  },
+  {
+   "id": "EVENT016:18D1",
+   "indent": [
+    true
+   ],
+   "en": "...Kouta!"
+  },
+  {
+   "id": "EVENT016:1902",
+   "indent": [
+    true
+   ],
+   "en": "I'm so glad you're okay, Exkaiser..."
+  },
+  {
+   "id": "EVENT016:192B",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry I made you worry, Kouta..."
+  },
+  {
+   "id": "EVENT016:1964",
+   "indent": [
+    true
+   ],
+   "en": "It's okay."
+  },
+  {
+   "id": "EVENT016:198C",
+   "indent": [
+    true
+   ],
+   "en": "Deckerd!"
+  },
+  {
+   "id": "EVENT016:19A7",
+   "indent": [
+    true
+   ],
+   "en": "That voice... Yuta!"
+  },
+  {
+   "id": "EVENT016:19DA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Deckerd!\n...Thank goodness,\nyou're okay, Deckerd!"
+  },
+  {
+   "id": "EVENT016:1AB1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes, I'm all right!\n...Yuta!\nGive me the order to combine!"
+  },
+  {
+   "id": "EVENT016:1AEF",
+   "indent": [
+    true
+   ],
+   "en": "...Right!"
+  },
+  {
+   "id": "EVENT016:1B3C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoaaah?!\nTh-they combined...?!"
+  },
+  {
+   "id": "EVENT016:1B68",
+   "indent": [
+    true
+   ],
+   "en": "Th-these guys are monsters too,\naren't they...!"
+  },
+  {
+   "id": "EVENT016:1C31",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...How rude!\nIf it's monsters you want, there's a whole\nswarm of 'em on your side!"
+  },
+  {
+   "id": "EVENT016:1C78",
+   "indent": [
+    true
+   ],
+   "en": "......I'm going out."
+  },
+  {
+   "id": "EVENT016:1CBA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Uh-oh!\nOpening Hatch 3!"
+  },
+  {
+   "id": "EVENT016:1CED",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Shizuma looks\nkinda happy..."
+  },
+  {
+   "id": "EVENT016:1D26",
+   "indent": [
+    true
+   ],
+   "en": "Well, for him, sure he is..."
+  },
+  {
+   "id": "EVENT016:1D67",
+   "indent": [
+    true
+   ],
+   "en": "Huh...?"
+  },
+  {
+   "id": "EVENT016:1D8C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If monsters are swarming all over the place,\nthat means some of Bardot's minions\nare definitely in this area, right?"
+  },
+  {
+   "id": "EVENT016:1DF4",
+   "indent": [
+    true
+   ],
+   "en": "...Oh, I get it!"
+  },
+  {
+   "id": "EVENT016:1E21",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Everyone...!\nExkaiser and the others are giving it their all!\nLet's put some fire into it!"
+  },
+  {
+   "id": "EVENT016:1F07",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "J-Decker!\nWork together with everyone\nand defeat the enemy!"
+  },
+  {
+   "id": "EVENT016:1F41",
+   "indent": [
+    true
+   ],
+   "en": "...Roger, Boss!"
+  },
+  {
+   "id": "EVENT016:1F64",
+   "indent": [
+    true
+   ],
+   "en": "Go for it, Exkaiser!"
+  },
+  {
+   "id": "EVENT016:1F8C",
+   "indent": [
+    true
+   ],
+   "en": "Right!"
+  },
+  {
+   "id": "EVENT016:1FC0",
+   "indent": [
+    true
+   ],
+   "en": "We're going too, Flash!"
+  },
+  {
+   "id": "EVENT016:1FE8",
+   "indent": [
+    true
+   ],
+   "en": "I know, Brother!"
+  },
+  {
+   "id": "EVENT016:207F",
+   "indent": [
+    true
+   ],
+   "en": "We get to fight together again!"
+  },
+  {
+   "id": "EVENT016:20A7",
+   "indent": [
+    true
+   ],
+   "en": "Yeah!"
+  },
+  {
+   "id": "EVENT016:20D0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey!\nBeen a long time, ain't it!"
+  },
+  {
+   "id": "EVENT016:2100",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "GunMax!\nSo you're safe too!"
+  },
+  {
+   "id": "EVENT016:2134",
+   "indent": [
+    true
+   ],
+   "en": "Figured you'd be needin' my power.",
+   "note": "GunMax cowboy slang kept light ('needin'')."
+  },
+  {
+   "id": "EVENT016:2169",
+   "indent": [
+    true
+   ],
+   "en": "Yes."
+  },
+  {
+   "id": "EVENT016:2192",
+   "indent": [
+    true
+   ],
+   "en": "I believed we would meet again."
+  },
+  {
+   "id": "EVENT016:21BD",
+   "indent": [
+    true
+   ],
+   "en": "As did I, McCrane."
+  },
+  {
+   "id": "EVENT016:21ED",
+   "indent": [
+    true
+   ],
+   "en": "I kept my promise, Mister!"
+  },
+  {
+   "id": "EVENT016:2219",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yes.\nThank you, Shadow-Maru!"
+  },
+  {
+   "id": "EVENT016:2296",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!",
+   "note": "Rows 2296-22E2 are retreat/defeat quotes (Shizuma, Magna, Flash). [unified with EVENT002:1BE4]"
+  },
+  {
+   "id": "EVENT016:22BD",
+   "indent": [
+    true
+   ],
+   "en": "Dammiiit~~~!",
+   "note": "[unified with EVENT015:225B]"
+  },
+  {
+   "id": "EVENT016:22E2",
+   "indent": [
+    true
+   ],
+   "en": "...I'm sorry!"
+  },
+  {
+   "id": "EVENT016:233F",
+   "indent": [
+    true
+   ],
+   "en": "Deckerd!"
+  },
+  {
+   "id": "EVENT016:236C",
+   "indent": [
+    true
+   ],
+   "en": "Yuta...!"
+  },
+  {
+   "id": "EVENT016:23A3",
+   "indent": [
+    true
+   ],
+   "en": "Deckerd!"
+  },
+  {
+   "id": "EVENT016:23E4",
+   "indent": [
+    true
+   ],
+   "en": "Look out, Yuta!"
+  },
+  {
+   "id": "EVENT016:2407",
+   "indent": [
+    true
+   ],
+   "en": "Huh...?!"
+  },
+  {
+   "id": "EVENT016:256F",
+   "indent": [
+    true
+   ],
+   "en": "Deckerd...?"
+  },
+  {
+   "id": "EVENT016:25E0",
+   "indent": [
+    true
+   ],
+   "en": "Deckerd!"
+  },
+  {
+   "id": "EVENT016:261E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Deckerd!\n...Deckerd!\nHang in there, Deckerd!"
+  },
+  {
+   "id": "EVENT016:2664",
+   "indent": [
+    true
+   ],
+   "en": "...Yuta......"
+  },
+  {
+   "id": "EVENT016:268E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's okay, this is nothing!\nSo cheer up!"
+  },
+  {
+   "id": "EVENT016:26C2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Oh, I know!\nLook at this...!"
+  },
+  {
+   "id": "EVENT016:26FD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I drew it!\n...I thought having a portrait would\nmake it easier to find you, Deckerd!"
+  },
+  {
+   "id": "EVENT016:2740",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And... when I finally found you,\nI was going to give it to you as a present...!"
+  },
+  {
+   "id": "EVENT016:27A3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Look at this and cheer up!\nI really want to give it to you properly.\n{F6}...So you can't die!"
+  },
+  {
+   "id": "EVENT016:2854",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry...{F6}Yuta."
+  },
+  {
+   "id": "EVENT016:2871",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...If I'd known it would come to this,\nI'd never have left your side back then,\n{F6}......Aaaaaagh!"
+  },
+  {
+   "id": "EVENT016:293B",
+   "indent": [
+    true
+   ],
+   "en": "Deckerd!"
+  },
+  {
+   "id": "EVENT016:297B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yuta,\nfor giving me a heart...{F6}thank you......",
+   "note": "Word order flipped so {F6} stays between 'heart...' and 'thank you', matching the Japanese pause."
+  },
+  {
+   "id": "EVENT016:29A9",
+   "indent": [
+    true
+   ],
+   "en": "Deckerd!"
+  },
+  {
+   "id": "EVENT016:29E1",
+   "indent": [
+    true
+   ],
+   "en": "Yu...{F6}ta......"
+  },
+  {
+   "id": "EVENT016:2A55",
+   "indent": [
+    true
+   ],
+   "en": "Deckerrrrd!!"
+  },
+  {
+   "id": "EVENT016:2A6F",
+   "indent": [
+    true
+   ],
+   "en": "No... I don't want this... Deckerd!"
+  },
+  {
+   "id": "EVENT016:2A8F",
+   "indent": [
+    true
+   ],
+   "en": "Deckerd! Deckerd...!"
+  }
+ ]
+}

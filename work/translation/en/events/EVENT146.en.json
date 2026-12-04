@@ -1,0 +1,1105 @@
+{
+ "file": "EVENT146.EVD",
+ "rows": [
+  {
+   "id": "EVENT146:0040",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Fufufu no fu!\nQueen Sodra is back!\nNow! Come on out, Braves!",
+   "note": "Sodra's catchphrase kept as 'Fufufu no fu!' per glossary personality; ＃ -> '!'."
+  },
+  {
+   "id": "EVENT146:0109",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Wow.\nThat queen still wants to fight us."
+  },
+  {
+   "id": "EVENT146:0141",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Golsodran, huh...\nSure, it's 22 percent stronger,\nbut in the end it's just one of 'em..."
+  },
+  {
+   "id": "EVENT146:01A1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "But that queen sounds totally sure of winning.\nMaybe there's some kind of trap......"
+  },
+  {
+   "id": "EVENT146:01E3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What a pain!\nWe don't have THAT much free time, y'know..."
+  },
+  {
+   "id": "EVENT146:028C",
+   "indent": [
+    true
+   ],
+   "en": "Quit grumbling and get out there already!"
+  },
+  {
+   "id": "EVENT146:02BE",
+   "indent": [
+    true
+   ],
+   "en": "R-roger...!"
+  },
+  {
+   "id": "EVENT146:0365",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Come on, come on!\nTakuya, you guys hurry and get ready too!"
+  },
+  {
+   "id": "EVENT146:03A0",
+   "indent": [
+    true
+   ],
+   "en": "Okaaay!"
+  },
+  {
+   "id": "EVENT146:03DD",
+   "indent": [
+    true
+   ],
+   "en": "Time to sortie! Dran...!"
+  },
+  {
+   "id": "EVENT146:0417",
+   "indent": [
+    true
+   ],
+   "en": "The enemy's that haniwa jerk from last time!"
+  },
+  {
+   "id": "EVENT146:0455",
+   "indent": [
+    true
+   ],
+   "en": "I'm sure you'll be fine, but be careful, okay?"
+  },
+  {
+   "id": "EVENT146:047B",
+   "indent": [
+    true
+   ],
+   "en": "Understood...!"
+  },
+  {
+   "id": "EVENT146:0515",
+   "indent": [
+    true
+   ],
+   "en": "So you've shown up, Braves...!"
+  },
+  {
+   "id": "EVENT146:0543",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A \"fake Brave\" can never\nhope to defeat a \"real Brave\"!\nWhy can't you understand that...!"
+  },
+  {
+   "id": "EVENT146:059A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Not counting your \"friends\"\nis the reason I lost last time!\n......This time, I won't lose!"
+  },
+  {
+   "id": "EVENT146:05F0",
+   "indent": [
+    true
+   ],
+   "en": "...Listen to that."
+  },
+  {
+   "id": "EVENT146:0618",
+   "indent": [
+    true
+   ],
+   "en": "It seems nothing we say will do any good."
+  },
+  {
+   "id": "EVENT146:063F",
+   "indent": [
+    true
+   ],
+   "en": "Now! Come forth, my Brave Army!"
+  },
+  {
+   "id": "EVENT146:0673",
+   "indent": [
+    true
+   ],
+   "en": "What......?!"
+  },
+  {
+   "id": "EVENT146:0730",
+   "indent": [
+    true
+   ],
+   "en": "They came out again...?"
+  },
+  {
+   "id": "EVENT146:0750",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Of course!\nI went to all the trouble of repairing them,\nso it'd be a waste not to use them..."
+  },
+  {
+   "id": "EVENT146:0819",
+   "indent": [
+    true
+   ],
+   "en": "...So basically, it's recycling."
+  },
+  {
+   "id": "EVENT146:0848",
+   "indent": [
+    true
+   ],
+   "en": "That queen's more thrifty than I thought."
+  },
+  {
+   "id": "EVENT146:0883",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, look!\nWhat's that black robot?!"
+  },
+  {
+   "id": "EVENT146:08C9",
+   "indent": [
+    true
+   ],
+   "en": "Which one...?!"
+  },
+  {
+   "id": "EVENT146:08FC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......?!\nThat's.........!"
+  },
+  {
+   "id": "EVENT146:09D9",
+   "indent": [
+    true
+   ],
+   "en": "Behold my coming! Black Might Gaine!"
+  },
+  {
+   "id": "EVENT146:0A06",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Black Might Gaine!\nWhy would Black be in a place like this...?!",
+   "note": "Black Might Gaine gender unknown: 'Why would Black be...' instead of a pronoun."
+  },
+  {
+   "id": "EVENT146:0A46",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I picked it up a little ways ahead.\nI figured if I repaired it, it might work.",
+   "note": "Sodra treats Black as an object; 'it' kept in Sodra's mouth."
+  },
+  {
+   "id": "EVENT146:0A95",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "My name is Black Might Gaine!\nThe strongest warrior...!"
+  },
+  {
+   "id": "EVENT146:0AD2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Now, do it!\nBlack Might Gaine!\nShow them your power!"
+  },
+  {
+   "id": "EVENT146:0B34",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No way...!\nJust like back with Hoi Kow Lou...\nis Black being controlled again...?!",
+   "note": "Shunpei muttering about Black (not addressing it); 'is Black being controlled' keeps the unknown gender."
+  },
+  {
+   "id": "EVENT146:0B8A",
+   "indent": [
+    true
+   ],
+   "en": "Black!"
+  },
+  {
+   "id": "EVENT146:0BAD",
+   "indent": [
+    true
+   ],
+   "en": "It's been a while, Gaine...!"
+  },
+  {
+   "id": "EVENT146:0BDD",
+   "indent": [
+    true
+   ],
+   "en": "...Y-yeah."
+  },
+  {
+   "id": "EVENT146:0C02",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What's wrong, Gaine?!\nHave you forgotten your own brother's face...?"
+  },
+  {
+   "id": "EVENT146:0C41",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...No,\nI remember you perfectly well, Black!\nHow could I ever forget...!"
+  },
+  {
+   "id": "EVENT146:0C82",
+   "indent": [
+    true
+   ],
+   "en": "So you made it through okay, Black!"
+  },
+  {
+   "id": "EVENT146:0CAE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Of course...\nA member of the Brave Express team, who guard\njustice and peace, doesn't go down that easily...!"
+  },
+  {
+   "id": "EVENT146:0D0A",
+   "indent": [
+    true
+   ],
+   "en": "Thank goodness...!"
+  },
+  {
+   "id": "EVENT146:0D34",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Wrong! Your master is me...!\nYou're an evil Brave!\nHurry up and finish off Might Gaine!"
+  },
+  {
+   "id": "EVENT146:0D9D",
+   "indent": [
+    true
+   ],
+   "en": "Nonsense! I am a warrior of justice!"
+  },
+  {
+   "id": "EVENT146:0DCE",
+   "indent": [
+    true
+   ],
+   "en": "Haniii~~~?!"
+  },
+  {
+   "id": "EVENT146:0DF7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Turning black power into justice, light\nthe red signal against evil! Brave Express\nBlack Might Gaine, cheered on, has arrived!"
+  },
+  {
+   "id": "EVENT146:0E68",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hanihaniii~~~?!\nWith a body that pitch-black,\nI was so sure you'd be a villain......"
+  },
+  {
+   "id": "EVENT146:0EB4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Looks like your plan backfired!\nQueen Sodra...!"
+  },
+  {
+   "id": "EVENT146:0EE8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Not yet!\nEven without Black,\nI've still got my mighty Haniwa Brave Army!"
+  },
+  {
+   "id": "EVENT146:0F2B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'll defeat you all\nand become a real Brave!"
+  },
+  {
+   "id": "EVENT146:0F61",
+   "indent": [
+    true
+   ],
+   "en": "We won't let you do that...!"
+  },
+  {
+   "id": "EVENT146:0FE1",
+   "indent": [
+    true
+   ],
+   "en": "Let's go, Gaine...!"
+  },
+  {
+   "id": "EVENT146:100E",
+   "indent": [
+    true
+   ],
+   "en": "OK! Black...!"
+  },
+  {
+   "id": "EVENT146:1080",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei...!"
+  },
+  {
+   "id": "EVENT146:10A3",
+   "indent": [
+    true
+   ],
+   "en": "Baan!"
+  },
+  {
+   "id": "EVENT146:10BC",
+   "indent": [
+    true
+   ],
+   "en": "You've gotta be kidding...!",
+   "note": "[unified with EVENT145:2BDD]"
+  },
+  {
+   "id": "EVENT146:10DA",
+   "indent": [
+    true
+   ],
+   "en": "The \"real thing\" lost to the \"fake\"!",
+   "note": "[unified with EVENT145:2BFB]"
+  },
+  {
+   "id": "EVENT146:1106",
+   "indent": [
+    true
+   ],
+   "en": "......Awww, man.",
+   "note": "[unified with EVENT145:2C27]"
+  },
+  {
+   "id": "EVENT146:1124",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei...!",
+   "note": "Rows 1124-11AE repeat 1080-1106 (Great Baan Gaan branch) word for word."
+  },
+  {
+   "id": "EVENT146:114B",
+   "indent": [
+    true
+   ],
+   "en": "Baan!"
+  },
+  {
+   "id": "EVENT146:1164",
+   "indent": [
+    true
+   ],
+   "en": "You've gotta be kidding...!",
+   "note": "[unified with EVENT145:2BDD]"
+  },
+  {
+   "id": "EVENT146:1182",
+   "indent": [
+    true
+   ],
+   "en": "The \"real thing\" lost to the \"fake\"!",
+   "note": "[unified with EVENT145:2BFB]"
+  },
+  {
+   "id": "EVENT146:11AE",
+   "indent": [
+    true
+   ],
+   "en": "......Awww, man.",
+   "note": "[unified with EVENT145:2C27]"
+  },
+  {
+   "id": "EVENT146:1272",
+   "indent": [
+    true
+   ],
+   "en": "So Gaine had a brother, huh..."
+  },
+  {
+   "id": "EVENT146:12BC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Hey, Shizuma.\nIs it weird for a robot to have a brother...?"
+  },
+  {
+   "id": "EVENT146:130E",
+   "indent": [
+    true
+   ],
+   "en": "......No."
+  },
+  {
+   "id": "EVENT146:1333",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Right!\nA robot having a brother...\nthat's not strange at all, is it?"
+  },
+  {
+   "id": "EVENT146:1397",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Having a brother is\nno big deal, is it?"
+  },
+  {
+   "id": "EVENT146:13EB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah, yeah!\nIf that surprises you,\nwhat're you gonna do about Dran?"
+  },
+  {
+   "id": "EVENT146:1431",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That's right.\nDran has a wife and kids, you know.",
+   "note": "Dran's wife and kids: cf. EVENT025 (Dran as a father of four)."
+  },
+  {
+   "id": "EVENT146:1478",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I was built by one Hoi Kow Lou,\nof the Chinese mafia..."
+  },
+  {
+   "id": "EVENT146:14CE",
+   "indent": [
+    true
+   ],
+   "en": "By copying my Super AI, that is..."
+  },
+  {
+   "id": "EVENT146:14FF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hoi\nmeant to build an evil robot,\nbut he made one single mistake."
+  },
+  {
+   "id": "EVENT146:1551",
+   "indent": [
+    true
+   ],
+   "en": "A mistake...?"
+  },
+  {
+   "id": "EVENT146:1573",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "He went and copied Gaine's\n\"heart of justice\", stored in the Super AI,\nright into Black too."
+  },
+  {
+   "id": "EVENT146:1614",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Gaine and Black\nhave the exact same artificial brain.\nThey're kind of like brothers."
+  },
+  {
+   "id": "EVENT146:1669",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Still, it's a surprise.\nWho'd have thought Gaine would get a brother..."
+  },
+  {
+   "id": "EVENT146:16AB",
+   "indent": [
+    true
+   ],
+   "en": "Yeah."
+  },
+  {
+   "id": "EVENT146:16CB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But...\nhow did that Hoi Kow Lou\nlearn the secret of Gaine's Super AI?"
+  },
+  {
+   "id": "EVENT146:171E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Black ended up joining our side,\nso Hoi Kow Lou\nreally dug his own grave, huh."
+  },
+  {
+   "id": "EVENT146:178B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Gaine! Black!\nI'll give you two a language skills test."
+  },
+  {
+   "id": "EVENT146:17D1",
+   "indent": [
+    true
+   ],
+   "en": "Language skills...?"
+  },
+  {
+   "id": "EVENT146:17FF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\"Permit the patent, Tokyo's\nPatent Permit Bureau!\"\nGo on, say it...?"
+  },
+  {
+   "id": "EVENT146:184F",
+   "indent": [
+    true
+   ],
+   "en": "\"Permit the patent, Tokyo's\nPatent Permit Bureau!\""
+  },
+  {
+   "id": "EVENT146:1894",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Permit the patent,\nPatent's Tokyo...{F6}Permit......",
+   "note": "Black fumbles the twister (Japanese slurs Tokyo-to into Tokkyo-to). Rendered as a jumbled word order ('Patent's Tokyo'). {F6} kept; .... = 6 dots."
+  },
+  {
+   "id": "EVENT146:18D8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Thank goodness.\nI'm so glad Black didn't end up\nturning against us..."
+  },
+  {
+   "id": "EVENT146:190E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "With Gaine and Black on our side,\nnobody can stand up to us!"
+  },
+  {
+   "id": "EVENT146:195D",
+   "indent": [
+    true
+   ],
+   "en": "I'm counting on you, Black Might Gaine!"
+  },
+  {
+   "id": "EVENT146:1999",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Patent... Oh?\nOh, I'm counting on you too!"
+  },
+  {
+   "id": "EVENT146:1A1F",
+   "indent": [
+    true
+   ],
+   "en": "Ugh!"
+  },
+  {
+   "id": "EVENT146:1A3F",
+   "indent": [
+    true
+   ],
+   "en": "Black Might Gaine...?!"
+  },
+  {
+   "id": "EVENT146:1A61",
+   "indent": [
+    true
+   ],
+   "en": "Are you all right, Black?!"
+  },
+  {
+   "id": "EVENT146:1A96",
+   "indent": [
+    true
+   ],
+   "en": "Ngh, NNGAAAAAAAAAH!"
+  },
+  {
+   "id": "EVENT146:1ABD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What's wrong, Black?!\nAre you all right......?!"
+  },
+  {
+   "id": "EVENT146:1AFF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Black wings bearing murderous intent, light\nthe red signal of misfortune! Villain Express\nBlack Might Gaine, arriving off schedule!"
+  },
+  {
+   "id": "EVENT146:1B63",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This time, this time for sure,\nthe true Black Might Gaine is born!"
+  },
+  {
+   "id": "EVENT146:1BA5",
+   "indent": [
+    true
+   ],
+   "en": "B-Black..."
+  },
+  {
+   "id": "EVENT146:1BD6",
+   "indent": [
+    true
+   ],
+   "en": "Gaine...{F6} I will destroy you."
+  },
+  {
+   "id": "EVENT146:1C00",
+   "indent": [
+    true
+   ],
+   "en": "Black! Come to your senses!"
+  },
+  {
+   "id": "EVENT146:1C36",
+   "indent": [
+    true
+   ],
+   "en": "I will destroy you."
+  },
+  {
+   "id": "EVENT146:1C5A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Stop it, Black Might Gaine!\nYou're supposed to be Gaine's brother!\nWeren't you a warrior of justice?!"
+  },
+  {
+   "id": "EVENT146:1CA8",
+   "indent": [
+    true
+   ],
+   "en": "Stop it, Black!"
+  },
+  {
+   "id": "EVENT146:1CC9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It's no use!\nBlack Might Gaine has been reborn\nas a warrior of evil!"
+  },
+  {
+   "id": "EVENT146:1D0B",
+   "indent": [
+    true
+   ],
+   "en": "Isn't that right, Lord Hoi...!"
+  },
+  {
+   "id": "EVENT146:1D2F",
+   "indent": [
+    true
+   ],
+   "en": "N-no way...?!"
+  },
+  {
+   "id": "EVENT146:1D4C",
+   "indent": [
+    true
+   ],
+   "en": "That's impossible...!"
+  },
+  {
+   "id": "EVENT146:1D69",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now go, Black Might Gaine!\nShow them your power!"
+  },
+  {
+   "id": "EVENT146:1DA5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Stop it, Black!\nYou and I are one. I can't fight you!"
+  },
+  {
+   "id": "EVENT146:1DEF",
+   "indent": [
+    true
+   ],
+   "en": "Hmph! Don't lump me in with you!"
+  },
+  {
+   "id": "EVENT146:1EAD",
+   "indent": [
+    true
+   ],
+   "en": "Black turned against you...?",
+   "note": "Takuya, hearing the flashback (rows 88-107 are Black's past turn under Hoi's control), asks whether Black became their enemy; 'turned against you' since Takuya was not there."
+  },
+  {
+   "id": "EVENT146:1EDE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's shameful to admit... but I had\nbecome Hoi Kow Lou's puppet."
+  },
+  {
+   "id": "EVENT146:1F3E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It wasn't Black's fault!\nHoi Kow Lou is the bad guy...!"
+  },
+  {
+   "id": "EVENT146:1F7C",
+   "indent": [
+    true
+   ],
+   "en": "Yeah."
+  },
+  {
+   "id": "EVENT146:1F9D",
+   "indent": [
+    true
+   ],
+   "en": "......And then?"
+  },
+  {
+   "id": "EVENT146:1FCA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We destroyed the machine\nHoi Kow Lou was using to control Black,\nand managed to set Black free.",
+   "note": "Subject 'We' restored (Might Gaine speaking for the Brave Express team)."
+  },
+  {
+   "id": "EVENT146:2073",
+   "indent": [
+    true
+   ],
+   "en": "Wh-what have I been doing...?"
+  },
+  {
+   "id": "EVENT146:20AC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Black!\nYou're back to your senses!"
+  },
+  {
+   "id": "EVENT146:20E9",
+   "indent": [
+    true
+   ],
+   "en": "Forgive me, Gaine..."
+  },
+  {
+   "id": "EVENT146:210A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Even if I was being controlled,\nwhat I did has stained\nthe name of a warrior of justice..."
+  },
+  {
+   "id": "EVENT146:2170",
+   "indent": [
+    true
+   ],
+   "en": "What are you saying, Black?!"
+  },
+  {
+   "id": "EVENT146:219D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right!\nIt's not Black's fault!\nThe bad guy is... Hoi Kow Lou!"
+  },
+  {
+   "id": "EVENT146:21ED",
+   "indent": [
+    true
+   ],
+   "en": "Black, come back with us!"
+  },
+  {
+   "id": "EVENT146:2221",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You're Gaine's brother, and\na precious comrade to us, the Brave Express team!"
+  },
+  {
+   "id": "EVENT146:2277",
+   "indent": [
+    true
+   ],
+   "en": "A precious... comrade..."
+  },
+  {
+   "id": "EVENT146:22B9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Come on, let's go together,\nBlack...!"
+  },
+  {
+   "id": "EVENT146:22F6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...All right.\nUse this power of mine for world peace!"
+  },
+  {
+   "id": "EVENT146:233F",
+   "indent": [
+    true
+   ],
+   "en": "Thank you, Black...!"
+  },
+  {
+   "id": "EVENT146:2372",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Turning black power into justice, light\nthe red signal against evil! Brave Express\nBlack Might Gaine, cheered on, has arrived!"
+  },
+  {
+   "id": "EVENT146:2456",
+   "indent": [
+    true
+   ],
+   "en": "I'm so glad Black got saved\nand is safe and sound..."
+  },
+  {
+   "id": "EVENT146:248A",
+   "indent": [
+    true
+   ],
+   "en": "Well, duh! If Black weren't safe,\nBlack wouldn't even be here!",
+   "note": "Black's gender is unknown, so 'Black' repeated instead of he/she. | review: proofread: tag 'would ya?!' did not agree with the clause; gender-neutral kept"
+  },
+  {
+   "id": "EVENT146:24BF",
+   "indent": [
+    true
+   ],
+   "en": "...Oh, right!"
+  },
+  {
+   "id": "EVENT146:24E9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Still, it's a good thing.\nWhen brothers fight each other,\nit's hard on everyone watching, too..."
+  },
+  {
+   "id": "EVENT146:2538",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT146:255C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Walter and Serious\nmade up completely too, didn't they!"
+  },
+  {
+   "id": "EVENT146:2596",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah, they did."
+  },
+  {
+   "id": "EVENT146:25BA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Let's all get along!\nIt's way more fun that way!"
+  },
+  {
+   "id": "EVENT146:25FF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Maito, Gaine,\nuse this power of mine for world peace!"
+  },
+  {
+   "id": "EVENT146:265D",
+   "indent": [
+    true
+   ],
+   "en": "Thank you, Black...!"
+  },
+  {
+   "id": "EVENT146:2690",
+   "indent": [
+    true
+   ],
+   "en": "I'm counting on you!"
+  },
+  {
+   "id": "EVENT146:26C1",
+   "indent": [
+    true
+   ],
+   "en": "Yeah...!"
+  },
+  {
+   "id": "EVENT146:26FD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Grrrr~!\nSo I can't make a perfect \"fake\" after all,\nnot unless I clear the game!"
+  },
+  {
+   "id": "EVENT146:274E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...For now, I suppose\nI'll head back to Planet Sodra.\nI must clear the game, for my research...",
+   "note": "[unified with EVENT145:30C4]"
+  }
+ ]
+}

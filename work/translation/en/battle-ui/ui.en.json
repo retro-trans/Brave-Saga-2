@@ -1,0 +1,39 @@
+{
+  "objective_heading": "Victory Condition",
+  "objectives": {
+    "005": ["Defeat the enemy!"],
+    "006": ["Defeat all enemies!"],
+    "007": ["Defeat all enemies", "and put out every fire!"],
+    "008": ["Defeat the enemy boss!"],
+    "009": ["Defeat all enemies", "and rescue Advenger!"],
+    "010": ["Destroy the enemy's", "main body!"],
+    "011": ["Defeat all enemies", "except Satan J-Decker!"],
+    "012": ["Defeat all enemies", "and rescue Usarin MkII!"],
+    "013": ["Put out every fire and", "defeat all enemies", "within 5 turns!"],
+    "014": ["Reach the designated", "location!"],
+    "015": ["Defeat all enemies", "and rescue Panda!"],
+    "016": ["Put out every fire", "within 5 turns!"],
+    "017": ["Defeat all enemies", "and protect the mystery robot!"],
+    "018": ["Defeat Shale!"],
+    "019": ["Defeat all enemies", "within 5 turns!"]
+  },
+  "map_commands": ["Attack", "Guts", "Drill", "Wait", "System", "Transform", "Combine", "Douse", "Repair"],
+  "status_commands": ["Dodge", "Defend", "Normal Atk", "Ability", "Sp. Guard", "Status", "Guts"],
+  "combine_transform": "Comb/Morph",
+  "hud_affinity": "Attr",
+  "remaining": "Left",
+  "stats": [
+    [152, 0, 24, "Level"], [176, 0, 24, "Attack"], [200, 0, 24, "Defense"], [224, 0, 24, "Hit"],
+    [0, 8, 24, "Evade"], [24, 8, 16, "Attr"], [40, 8, 32, "Move Type"], [72, 8, 24, "Move"], [96, 8, 24, "EXP"],
+    [176, 8, 16, "Walk"], [192, 8, 16, "Land"], [208, 8, 16, "Air"], [224, 8, 16, "Dive"], [240, 8, 16, "Space"],
+    [0, 16, 16, "Rng"], [16, 16, 24, "Strike"], [40, 16, 24, "Slash"], [64, 16, 24, "Shot"],
+    [88, 16, 24, "Laser"], [112, 16, 24, "Missile"], [136, 16, 16, "Type"],
+    [192, 16, 32, "Max HP"], [224, 16, 32, "Max EP"], [0, 24, 16, "Blast"]
+  ],
+  "affinities": ["--", "ER", "WA", "FI", "WI", "LT", "DK"],
+  "turn_name_aliases": {"72": 71, "74": 68},
+  "deploy": ["Cursor", "Auto Deploy", "Place", "Confirm", "Cancel", "Unit Deployment", "Deploy units in this formation?"],
+  "system": ["Save", "Rumble", "Messages", "Return to Title", "Return to the title screen?"],
+  "system_toggles": ["ON", "OFF"],
+  "rewards": ["EXP", "Gained", "Attack", "Defense", "Hit", "Evade"]
+}

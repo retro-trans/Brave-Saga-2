@@ -1,0 +1,364 @@
+{
+ "file": "EVENT126.EVD",
+ "rows": [
+  {
+   "id": "EVENT126:003F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "After failure upon failure,\nonly a single piece of Zonder Metal remains.\nWhat do you intend to do, Four Machine Kings?"
+  },
+  {
+   "id": "EVENT126:009F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "There is no need to worry, Lord Pasder.\nPolonaise and Primarda are already\npreparing for that operation."
+  },
+  {
+   "id": "EVENT126:00F5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "However, we still need a little more time\nbefore the operation can begin......"
+  },
+  {
+   "id": "EVENT126:0136",
+   "indent": [
+    true
+   ],
+   "en": "In that case, I shall draw their attention."
+  },
+  {
+   "id": "EVENT126:0170",
+   "indent": [
+    true
+   ],
+   "en": "I'll be making use of this.",
+   "note": "'This' = the last Zonder Metal (Pizza takes it to Zonderize Toru)."
+  },
+  {
+   "id": "EVENT126:0197",
+   "indent": [
+    true
+   ],
+   "en": "Gyurururururu...!"
+  },
+  {
+   "id": "EVENT126:01EB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A world between the sky and the sea...\nIs that what you wish for, boy......?",
+   "note": "Speaker slot is Pinchernone (per data) though the tempting voice fits Pizza; translated as written."
+  },
+  {
+   "id": "EVENT126:0246",
+   "indent": [
+    true
+   ],
+   "en": "Who's there...?"
+  },
+  {
+   "id": "EVENT126:03B3",
+   "indent": [
+    true
+   ],
+   "en": "Gyurururururu...!"
+  },
+  {
+   "id": "EVENT126:03F5",
+   "indent": [
+    true
+   ],
+   "en": "Waaaaah!"
+  },
+  {
+   "id": "EVENT126:044F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There is nothing to fear.\nI will make your dream come true."
+  },
+  {
+   "id": "EVENT126:04A2",
+   "indent": [
+    true
+   ],
+   "en": "My... dream......?"
+  },
+  {
+   "id": "EVENT126:0561",
+   "indent": [
+    true
+   ],
+   "en": "Huh......?"
+  },
+  {
+   "id": "EVENT126:0591",
+   "indent": [
+    true
+   ],
+   "en": "What's wrong, Mamoru?"
+  },
+  {
+   "id": "EVENT126:05BA",
+   "indent": [
+    true
+   ],
+   "en": "It's a Zonder!"
+  },
+  {
+   "id": "EVENT126:05E0",
+   "indent": [
+    true
+   ],
+   "en": "What...?!"
+  },
+  {
+   "id": "EVENT126:0635",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Now, go!\nDo as you wish...!\nThe sky, the sea... they are yours to roam!"
+  },
+  {
+   "id": "EVENT126:0689",
+   "indent": [
+    true
+   ],
+   "en": "Gyurururururu...!"
+  },
+  {
+   "id": "EVENT126:082F",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT126:08FA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "GaiGar is sending out\na signal\nrequesting Final Fusion!",
+   "note": "review: editorial: identical Mikoto line, aligned to EVENT001:1F6B"
+  },
+  {
+   "id": "EVENT126:094C",
+   "indent": [
+    true
+   ],
+   "en": "Dividing Driver,\nprepare for launch!"
+  },
+  {
+   "id": "EVENT126:0979",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa, whoa.\n...Is it really okay to go splitting\nthe sea open again?"
+  },
+  {
+   "id": "EVENT126:09C0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We've made improvements based on the data\nfrom when we used it in the EI-05 battle.\n...It'll be fine this time."
+  },
+  {
+   "id": "EVENT126:0A17",
+   "indent": [
+    true
+   ],
+   "en": "Well, if you say so..."
+  },
+  {
+   "id": "EVENT126:0A43",
+   "indent": [
+    true
+   ],
+   "en": "Launch the Dividing Driver!"
+  },
+  {
+   "id": "EVENT126:0A6C",
+   "indent": [
+    true
+   ],
+   "en": "Roger!"
+  },
+  {
+   "id": "EVENT126:0A95",
+   "indent": [
+    true
+   ],
+   "en": "Arresting Field, locked!"
+  },
+  {
+   "id": "EVENT126:0ABE",
+   "indent": [
+    true
+   ],
+   "en": "Repulsion Field, stable!"
+  },
+  {
+   "id": "EVENT126:0AE5",
+   "indent": [
+    true
+   ],
+   "en": "Dividing Core, dissipated!"
+  },
+  {
+   "id": "EVENT126:0B0D",
+   "indent": [
+    true
+   ],
+   "en": "Combat field formed... success!"
+  },
+  {
+   "id": "EVENT126:0B39",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "GaoGaiGar, DD Mode released!\nSwitching to combat mode!"
+  },
+  {
+   "id": "EVENT126:0B71",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "GGG Mobile Unit has arrived on site!\nProceeding straight into combat formation!"
+  },
+  {
+   "id": "EVENT126:0BB7",
+   "indent": [
+    false
+   ],
+   "en": "(Good luck, everyone...!)"
+  },
+  {
+   "id": "EVENT126:0C79",
+   "indent": [
+    true
+   ],
+   "en": "Let's go, everyone...!"
+  },
+  {
+   "id": "EVENT126:0CA6",
+   "indent": [
+    true
+   ],
+   "en": "Roger...!"
+  },
+  {
+   "id": "EVENT126:0CCF",
+   "indent": [
+    true
+   ],
+   "en": "Understood!"
+  },
+  {
+   "id": "EVENT126:0CFD",
+   "indent": [
+    true
+   ],
+   "en": "I'll smash this thing flat!"
+  },
+  {
+   "id": "EVENT126:0D68",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry... Mikoto!"
+  },
+  {
+   "id": "EVENT126:0E17",
+   "indent": [
+    true
+   ],
+   "en": "Mamoru, I'm counting on you."
+  },
+  {
+   "id": "EVENT126:0E48",
+   "indent": [
+    true
+   ],
+   "en": "Okay!"
+  },
+  {
+   "id": "EVENT126:10FE",
+   "indent": [
+    true
+   ],
+   "en": ".........Huh?"
+  },
+  {
+   "id": "EVENT126:1143",
+   "indent": [
+    false
+   ],
+   "en": "(...But I haven't even done anything yet......)"
+  },
+  {
+   "id": "EVENT126:1204",
+   "indent": [
+    true
+   ],
+   "en": "What?! He turned back into a human\nall on his own?!",
+   "note": "'He' = Toru (male per glossary)."
+  },
+  {
+   "id": "EVENT126:123F",
+   "indent": [
+    true
+   ],
+   "en": "What does this mean?"
+  },
+  {
+   "id": "EVENT126:1266",
+   "indent": [
+    true
+   ],
+   "en": "I don't know..."
+  },
+  {
+   "id": "EVENT126:1293",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "When it comes to Zonders,\nthere's still a lot we don't understand..."
+  },
+  {
+   "id": "EVENT126:12FE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Gyurururururu...!\nHuman juveniles may have power, but they\nare ill-suited as Zonder hosts after all."
+  },
+  {
+   "id": "EVENT126:135A",
+   "indent": [
+    true
+   ],
+   "en": "We cannot take the feelings of Earthling\nchildren lightly."
+  }
+ ]
+}

@@ -1,0 +1,916 @@
+{
+ "file": "EVENT041.EVD",
+ "rows": [
+  {
+   "id": "EVENT041:0043",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(It's true... Believing it was for \"justice,\"\nI've hurt so many lives\nup until now...)"
+  },
+  {
+   "id": "EVENT041:0086",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(To go on living, we kill animals\nand fish and eat them. We pick flowers,\nand we end up killing bugs, too...)"
+  },
+  {
+   "id": "EVENT041:00D3",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(We hate people, resent them,\nend up hurting them...\neven though, deep down, we surely don't want to...)"
+  },
+  {
+   "id": "EVENT041:011D",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(...I don't want to hurt anyone.\nNot even if that person is an enemy......\nBut... in the end, I always hurt them anyway.)"
+  },
+  {
+   "id": "EVENT041:0171",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(......I wonder\nhow many more lives\nI'm going to hurt from here on...?)"
+  },
+  {
+   "id": "EVENT041:01AF",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(Maybe living my life means\nthat I'll keep on hurting someone.\nAnd if that's true, then I......)"
+  },
+  {
+   "id": "EVENT041:0276",
+   "indent": [
+    true
+   ],
+   "en": "Yo! If it isn't Shunpei!"
+  },
+  {
+   "id": "EVENT041:02AF",
+   "indent": [
+    true
+   ],
+   "en": "......En?"
+  },
+  {
+   "id": "EVENT041:02D5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What's wrong?\nYou look really down.\n...A gloomy face like that doesn't suit you."
+  },
+  {
+   "id": "EVENT041:031A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Shizuma? That guy'll be fine, for sure!\nI guarantee it...!\nGot that? You've got Brave Dagwon's guarantee!"
+  },
+  {
+   "id": "EVENT041:037D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Yeah.\nThanks, En..."
+  },
+  {
+   "id": "EVENT041:03BE",
+   "indent": [
+    true
+   ],
+   "en": "So that didn't work..."
+  },
+  {
+   "id": "EVENT041:0450",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I figured En could pull it off,\nsince Shunpei really looks up to him\nand all..."
+  },
+  {
+   "id": "EVENT041:04A3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Y'know,\nmaybe you guys, being his own age,\nwould've been better than me...?"
+  },
+  {
+   "id": "EVENT041:04F5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...No.\nWe were no good at all."
+  },
+  {
+   "id": "EVENT041:052F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Shunpei's worrying about\nsomething reeeally hard and complicated."
+  },
+  {
+   "id": "EVENT041:056F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What is true \"justice\"...?\n......We can't answer something like that."
+  },
+  {
+   "id": "EVENT041:05B7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "True \"justice,\" huh...\nThen isn't Maito just the guy for it...?\nI mean, he's the one everybody looks up to, right?"
+  },
+  {
+   "id": "EVENT041:0612",
+   "indent": [
+    true
+   ],
+   "en": "Maito, huh..."
+  },
+  {
+   "id": "EVENT041:063E",
+   "indent": [
+    true
+   ],
+   "en": "...It might be worth asking him."
+  },
+  {
+   "id": "EVENT041:0670",
+   "indent": [
+    true
+   ],
+   "en": "Let's go see him!"
+  },
+  {
+   "id": "EVENT041:06DC",
+   "indent": [
+    true
+   ],
+   "en": "Sheesh......"
+  },
+  {
+   "id": "EVENT041:0719",
+   "indent": [
+    true
+   ],
+   "en": "Huh? Is that you over there, En?"
+  },
+  {
+   "id": "EVENT041:0757",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Satoru...!\nThat's rare, running into you in a place like this!"
+  },
+  {
+   "id": "EVENT041:0795",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I just this minute\nfinished repairing Victorion."
+  },
+  {
+   "id": "EVENT041:07D1",
+   "indent": [
+    true
+   ],
+   "en": "I see, so that's why you came to Shizuma's room......"
+  },
+  {
+   "id": "EVENT041:0802",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I thought I'd let him know, just in case.\nBut... from the look of things,\nShizuma still hasn't......"
+  },
+  {
+   "id": "EVENT041:0854",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah."
+  },
+  {
+   "id": "EVENT041:0887",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Oh, right!\nThe repairs on your Fire Jumbo\nare completely finished, too."
+  },
+  {
+   "id": "EVENT041:08E3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What?!\nIs that for real...?"
+  },
+  {
+   "id": "EVENT041:0911",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yep, of course!\nI've got it ready to launch at a moment's notice."
+  },
+  {
+   "id": "EVENT041:0950",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "All riiight...!\nNow I can combine into Fire Dagwon again,\nand when it counts, into Super Fire Dagwon...!"
+  },
+  {
+   "id": "EVENT041:09AB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Just don't overdo it, okay?\nI don't want Shunpei worrying any more than he is."
+  },
+  {
+   "id": "EVENT041:09F6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm fine, I told you!\nAfter all,\nI'm the leader of Brave Dagwon!"
+  },
+  {
+   "id": "EVENT041:0ABB",
+   "indent": [
+    true
+   ],
+   "en": "......So that's the situation."
+  },
+  {
+   "id": "EVENT041:0AF4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So... En said\nthat maybe you, Maito,\ncould answer what Shunpei's struggling with."
+  },
+  {
+   "id": "EVENT041:0B42",
+   "indent": [
+    true
+   ],
+   "en": "......That's a hard one."
+  },
+  {
+   "id": "EVENT041:0B7A",
+   "indent": [
+    true
+   ],
+   "en": "So even you can't answer it, Maito...?"
+  },
+  {
+   "id": "EVENT041:0BAF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "For example... if I\nwere asked the same question by the same enemy,\nI don't think I'd waver the way Shunpei did..."
+  },
+  {
+   "id": "EVENT041:0C04",
+   "indent": [
+    true
+   ],
+   "en": "Because I believe in my own \"justice.\""
+  },
+  {
+   "id": "EVENT041:0C3B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah, that's true... If an enemy asked you,\n\"Are you justice?\", Maito, I bet you'd\nanswer \"Of course I am!\" right off the bat."
+  },
+  {
+   "id": "EVENT041:0C9F",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT041:0CC3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "When it comes to this problem,\nunless Shunpei finds the answer himself,\nhe'll never be able to move forward..."
+  },
+  {
+   "id": "EVENT041:0D1A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...This is one thing that\nneither Katori nor I can do anything about."
+  },
+  {
+   "id": "EVENT041:0D5A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So in the end,\nShunpei can only work it out himself... huh."
+  },
+  {
+   "id": "EVENT041:0DD9",
+   "indent": [
+    true
+   ],
+   "en": "You are......"
+  },
+  {
+   "id": "EVENT041:0E10",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Thank goodness.\nYour repairs went fine, Varion.",
+   "note": "Varion is gender unknown; no pronouns used for Varion."
+  },
+  {
+   "id": "EVENT041:0E5B",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma has still not awakened, then..."
+  },
+  {
+   "id": "EVENT041:0E89",
+   "indent": [
+    true
+   ],
+   "en": ".........No."
+  },
+  {
+   "id": "EVENT041:0EB7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There is no need for worry.\nShizuma should awaken soon."
+  },
+  {
+   "id": "EVENT041:0EF0",
+   "indent": [
+    true
+   ],
+   "en": "...But if he collapses again......"
+  },
+  {
+   "id": "EVENT041:0F29",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shizuma collapsed this time\nbecause he unleashed an unfamiliar \"power\"\nall at once."
+  },
+  {
+   "id": "EVENT041:0F77",
+   "indent": [
+    true
+   ],
+   "en": "An unfamiliar...{F6}power...?"
+  },
+  {
+   "id": "EVENT041:0FAD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Until now, there was only \"revenge\"\nin Shizuma's heart. It was enough for him to fight\nwith \"revenge\" alone as his \"power.\""
+  },
+  {
+   "id": "EVENT041:0FFD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......But this battle was different.\nShizuma did not fight for himself, but for you,\nfor Manami... for his comrades."
+  },
+  {
+   "id": "EVENT041:1052",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...It is the first time Shizuma\nhas done so since he lost\nhis \"body\" and his \"Afeta.\""
+  },
+  {
+   "id": "EVENT041:109E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I think... Sis said\nsomething like that, too..."
+  },
+  {
+   "id": "EVENT041:10E5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The sense of \"comrades\" awakened in Shizuma\ngave him great \"energy\" and \"power\"... though\nhe has not fully regained his \"Afeta.\""
+  },
+  {
+   "id": "EVENT041:1144",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "He could not master that \"power\"\nand was carried away by it. The result\nis the state he is in now."
+  },
+  {
+   "id": "EVENT041:1190",
+   "indent": [
+    true
+   ],
+   "en": "...So that's what happened."
+  },
+  {
+   "id": "EVENT041:11BF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Once Shizuma grows enough to master that \"power,\"\nno further problems should arise."
+  },
+  {
+   "id": "EVENT041:121D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Then...\nonce he gets all his \"Afeta\" back,\nShizuma won't collapse anymore...?"
+  },
+  {
+   "id": "EVENT041:1275",
+   "indent": [
+    true
+   ],
+   "en": "Yes...!"
+  },
+  {
+   "id": "EVENT041:1299",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Thank you very much.\nSomehow, I feel a lot clearer now."
+  },
+  {
+   "id": "EVENT041:12E0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now, go back.\nYour comrades are waiting for you......"
+  },
+  {
+   "id": "EVENT041:131E",
+   "indent": [
+    true
+   ],
+   "en": "Okay...!"
+  },
+  {
+   "id": "EVENT041:1390",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "......Shizuma.\nShizuma, spirit-forged body of the \"Final Blade.\"",
+   "head": true
+  },
+  {
+   "id": "EVENT041:13C6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Who's there?\nWho's calling me......?"
+  },
+  {
+   "id": "EVENT041:13ED",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "Reclaim it... the power......\nThe power of the \"Final Blade\"...",
+   "head": true
+  },
+  {
+   "id": "EVENT041:1427",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shut up!\nI'm already doing it, you don't have to tell me...!"
+  },
+  {
+   "id": "EVENT041:1454",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "...Release it.\nThe Afeta...{F6}release them......",
+   "head": true
+  },
+  {
+   "id": "EVENT041:1488",
+   "indent": [
+    true
+   ],
+   "en": ".........I...!"
+  },
+  {
+   "id": "EVENT041:14EC",
+   "indent": [
+    true
+   ],
+   "en": ".........A dream...{F6}huh..."
+  },
+  {
+   "id": "EVENT041:1536",
+   "indent": [
+    true
+   ],
+   "en": "......An enemy attack!"
+  },
+  {
+   "id": "EVENT041:1604",
+   "indent": [
+    true
+   ],
+   "en": "Judgment... of light..."
+  },
+  {
+   "id": "EVENT041:163B",
+   "indent": [
+    true
+   ],
+   "en": "Punishment... of death..."
+  },
+  {
+   "id": "EVENT041:1673",
+   "indent": [
+    true
+   ],
+   "en": "Punishment... of death..."
+  },
+  {
+   "id": "EVENT041:16AB",
+   "indent": [
+    true
+   ],
+   "en": "Punishment... of death..."
+  },
+  {
+   "id": "EVENT041:1771",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "\"Judgment\" this, \"punishment\" that...\nThrowing around such high-and-mighty words...!\nWhat a nasty, snide bunch!"
+  },
+  {
+   "id": "EVENT041:17CA",
+   "indent": [
+    true
+   ],
+   "en": "...Well, maybe they take after their boss?"
+  },
+  {
+   "id": "EVENT041:17F6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ab~~~solutely!\nThose guys are making total fools of us!"
+  },
+  {
+   "id": "EVENT041:1832",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...We'll have to punish them\nfor boarding the Ark's deck\nwithout permission!"
+  },
+  {
+   "id": "EVENT041:1882",
+   "indent": [
+    true
+   ],
+   "en": "You bet we will...!"
+  },
+  {
+   "id": "EVENT041:18A4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hiromi...!\nPatch me through to everyone!"
+  },
+  {
+   "id": "EVENT041:18D6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Roger...!\nOpening the conference room comm line."
+  },
+  {
+   "id": "EVENT041:198C",
+   "indent": [
+    true
+   ],
+   "en": "...Understood. We'll sortie right away!",
+   "note": "Maito answering Manami over the comm line on behalf of the team; subject 'we'."
+  },
+  {
+   "id": "EVENT041:19B1",
+   "indent": [
+    true
+   ],
+   "en": "I'm counting on you...!"
+  },
+  {
+   "id": "EVENT041:19E1",
+   "indent": [
+    true
+   ],
+   "en": "...Good luck!"
+  },
+  {
+   "id": "EVENT041:1A04",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, just leave it to me...!"
+  },
+  {
+   "id": "EVENT041:1A2D",
+   "indent": [
+    true
+   ],
+   "en": "What about Shunpei......",
+   "note": "Katori trails off asking about Shunpei; Hiro answers in the next row."
+  },
+  {
+   "id": "EVENT041:1A56",
+   "indent": [
+    true
+   ],
+   "en": "The way he is now, he can't possibly fight......"
+  },
+  {
+   "id": "EVENT041:1A81",
+   "indent": [
+    true
+   ],
+   "en": "...I'll fight too!"
+  },
+  {
+   "id": "EVENT041:1AF0",
+   "indent": [
+    true
+   ],
+   "en": "Shunpei...!"
+  },
+  {
+   "id": "EVENT041:1B16",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "My doubts haven't completely gone away yet,\nbut sitting here thinking won't find me the answer.\nMy doubts... are part of me now."
+  },
+  {
+   "id": "EVENT041:1B72",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But... right now, so I won't have regrets,\nI'll fight with everything I've got...!\nBelieving in my own \"justice\"!"
+  },
+  {
+   "id": "EVENT041:1BD5",
+   "indent": [
+    true
+   ],
+   "en": "Good for you for realizing that, Shunpei!"
+  },
+  {
+   "id": "EVENT041:1C17",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yes!\nI'll...{F6}give it my all, for Shizuma too!"
+  },
+  {
+   "id": "EVENT041:1C49",
+   "indent": [
+    true
+   ],
+   "en": "What's that about me...?"
+  },
+  {
+   "id": "EVENT041:1C90",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma?!",
+   "note": "[unified with EVENT030:2737]"
+  },
+  {
+   "id": "EVENT041:1CBA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...What's with you,\nlooking at me like you've seen a ghost!\nAs you can see, I'm alive and kicking!"
+  },
+  {
+   "id": "EVENT041:1D07",
+   "indent": [
+    true
+   ],
+   "en": "You can move already...?"
+  },
+  {
+   "id": "EVENT041:1D36",
+   "indent": [
+    true
+   ],
+   "en": "......I'm fine. I can fight."
+  },
+  {
+   "id": "EVENT041:1D64",
+   "indent": [
+    true
+   ],
+   "en": "I see. That's a relief..."
+  },
+  {
+   "id": "EVENT041:1D9D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Please, Shizuma!\nPromise me something...!"
+  },
+  {
+   "id": "EVENT041:1DD5",
+   "indent": [
+    true
+   ],
+   "en": "A promise...?"
+  },
+  {
+   "id": "EVENT041:1DF4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That you won't do anything that reckless again...!\nThat you'll never, ever do a crazy power-up\nthat puts a strain on your body!"
+  },
+  {
+   "id": "EVENT041:1E55",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......All right.\nI said all right...\nso quit looking at me like that.",
+   "note": "review: proofread: stray comma after the ellipsis."
+  },
+  {
+   "id": "EVENT041:1EA0",
+   "indent": [
+    true
+   ],
+   "en": ".........Okay!"
+  },
+  {
+   "id": "EVENT041:1ED7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What are you all doing?!\nThe enemy's right above us!\nGet out there and sortie already!"
+  },
+  {
+   "id": "EVENT041:1F37",
+   "indent": [
+    true
+   ],
+   "en": "R-roger...!"
+  },
+  {
+   "id": "EVENT041:20A5",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT041:20CA",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT041:20F3",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(...I won't run away!\nSo that even when my punishment comes someday,\nI'll still be able to hold my head high!)"
+  },
+  {
+   "id": "EVENT041:2180",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Back then, I paid him no mind,\nbut that boy...\ncould he have the makings of \"Light\"......?"
+  },
+  {
+   "id": "EVENT041:21DB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Getting ahead of me, of all people...\nI will never let him do such a thing.\nNever......!"
+  }
+ ]
+}

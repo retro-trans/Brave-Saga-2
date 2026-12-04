@@ -1,0 +1,1368 @@
+{
+ "file": "EVENT048.EVD",
+ "rows": [
+  {
+   "id": "EVENT048:013E",
+   "indent": [
+    true
+   ],
+   "en": "Manami...!"
+  },
+  {
+   "id": "EVENT048:016A",
+   "indent": [
+    true
+   ],
+   "en": "......It's finally shown itself."
+  },
+  {
+   "id": "EVENT048:0198",
+   "indent": [
+    true
+   ],
+   "en": "Is that... \"Dark Lord Bardot\"......?"
+  },
+  {
+   "id": "EVENT048:01D1",
+   "indent": [
+    true
+   ],
+   "en": "......No doubt about it..."
+  },
+  {
+   "id": "EVENT048:10BE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......It really is\none hell of a monster...!"
+  },
+  {
+   "id": "EVENT048:11A9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Long-Long!\nDrop all energy supply levels to the minimum!\nCut everything we don't need!"
+  },
+  {
+   "id": "EVENT048:1220",
+   "indent": [
+    true
+   ],
+   "en": "Sis, you're not going to......"
+  },
+  {
+   "id": "EVENT048:1259",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "She's gonna use the \"Gobaku\" for the same plan\nwe used when we charged in at the \"Gobaku\"...!\n...Honestly, she's so reckless!"
+  },
+  {
+   "id": "EVENT048:12C5",
+   "indent": [
+    true
+   ],
+   "en": "Gobaku, beginning firing preparations."
+  },
+  {
+   "id": "EVENT048:1300",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Everyone, are you listening?\nWe're about to fire the \"Gobaku\"\nright at \"Dark Lord Bardot\"!"
+  },
+  {
+   "id": "EVENT048:1387",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We're pouring all of the Ark's energy into it,\nbut whether it'll have any effect on that thing,\nI have absolutely no idea..."
+  },
+  {
+   "id": "EVENT048:142D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Even so,\nif we can halt its advance for even an instant,\nthat instant is our chance!"
+  },
+  {
+   "id": "EVENT048:14D7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I bet you're used to this by now, but\nwe only get one chance, got it?!"
+  },
+  {
+   "id": "EVENT048:1559",
+   "indent": [
+    false
+   ],
+   "en": "(Shunpei... Shizuma...)"
+  },
+  {
+   "id": "EVENT048:1634",
+   "indent": [
+    true
+   ],
+   "en": "Come on! You guys hurry up\nand get ready to sortie too...!"
+  },
+  {
+   "id": "EVENT048:166C",
+   "indent": [
+    true
+   ],
+   "en": "Roger...!"
+  },
+  {
+   "id": "EVENT048:1775",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Big Sister...!\nThe energy charge is complete!"
+  },
+  {
+   "id": "EVENT048:17BE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Alriiight!\nLet's start the operation!"
+  },
+  {
+   "id": "EVENT048:17F6",
+   "indent": [
+    true
+   ],
+   "en": "Okay! Ready whenever you are!"
+  },
+  {
+   "id": "EVENT048:1885",
+   "indent": [
+    true
+   ],
+   "en": "Gobaku, fire!"
+  },
+  {
+   "id": "EVENT048:18B1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Roger!\nGobaku, fiiiiiiiire!!"
+  },
+  {
+   "id": "EVENT048:1A02",
+   "indent": [
+    true
+   ],
+   "en": "......Insolent pests! You wretched humans!"
+  },
+  {
+   "id": "EVENT048:1AFF",
+   "indent": [
+    true
+   ],
+   "en": "We did it...!"
+  },
+  {
+   "id": "EVENT048:1B80",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Wait!\nIt's still too early to celebrate...!"
+  },
+  {
+   "id": "EVENT048:1BEE",
+   "indent": [
+    true
+   ],
+   "en": "So that's Bardot's true body...?!"
+  },
+  {
+   "id": "EVENT048:1C15",
+   "indent": [
+    true
+   ],
+   "en": "Not even a scratch on it...!"
+  },
+  {
+   "id": "EVENT048:1C37",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Monsters. Tons of monsters\nare wrapped around Bardot's body...!\nThat's what looked like a giant fortress..."
+  },
+  {
+   "id": "EVENT048:1D1D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...All who bar my path shall be shown no mercy!\nO \"Dark Sword\"!\nShow your power before me...!"
+  },
+  {
+   "id": "EVENT048:1EA3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "To defeat \"Dark Lord Bardot\"...!\nTo defeat the \"Dark Sword,\" it takes me...!\nIt takes the \"Final Blade\"...!"
+  },
+  {
+   "id": "EVENT048:1EF8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...So, Shunpei!\nThe power of my \"Final Blade\"...!\nI'm entrusting it to you \"Braves\"!",
+   "note": "Direction: Shizuma entrusts his Final Blade power to Shunpei and the Braves."
+  },
+  {
+   "id": "EVENT048:1F41",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma...!"
+  },
+  {
+   "id": "EVENT048:1F60",
+   "indent": [
+    true
+   ],
+   "en": "All of it... to defeat \"Dark Lord Bardot\"...!"
+  },
+  {
+   "id": "EVENT048:2029",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......",
+   "note": "Rows 2029/2053/2080 (Baan forms) and 20B1/20FA (Shizuma) are repeated defeat quotes; identical wording kept."
+  },
+  {
+   "id": "EVENT048:2053",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT048:2080",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT048:20B1",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!"
+  },
+  {
+   "id": "EVENT048:20D4",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma...!"
+  },
+  {
+   "id": "EVENT048:20FA",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!"
+  },
+  {
+   "id": "EVENT048:211D",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma...!"
+  },
+  {
+   "id": "EVENT048:213F",
+   "indent": [
+    true
+   ],
+   "en": "...So my \"Light\" was, after all......"
+  },
+  {
+   "id": "EVENT048:216F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Do not forget.\nEven if I fall, the darkness will never perish...\nremember... that......"
+  },
+  {
+   "id": "EVENT048:21BA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wait for me, my homeland...\nNow... the true ruler... returns......"
+  },
+  {
+   "id": "EVENT048:2205",
+   "indent": [
+    true
+   ],
+   "en": "Ahh! Dark Lord Bardot is...!"
+  },
+  {
+   "id": "EVENT048:222E",
+   "indent": [
+    true
+   ],
+   "en": "That bastard...!\nIt means to drag the Earth down with it!"
+  },
+  {
+   "id": "EVENT048:225E",
+   "indent": [
+    true
+   ],
+   "en": "No way!"
+  },
+  {
+   "id": "EVENT048:227A",
+   "indent": [
+    true
+   ],
+   "en": "Tchhh......!"
+  },
+  {
+   "id": "EVENT048:246B",
+   "speaker": "",
+   "indent": [],
+   "en": "...I have kept you waiting, my homeland......",
+   "head": true,
+   "note": "Head rows 246B, 2B1A, 2BCF are unnamed Bardot voice lines (narration head)."
+  },
+  {
+   "id": "EVENT048:2A98",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Bardot!\n...Like hell I'll let youuuu!"
+  },
+  {
+   "id": "EVENT048:2B1A",
+   "speaker": "",
+   "indent": [],
+   "en": "So... it's... you...",
+   "head": true
+  },
+  {
+   "id": "EVENT048:2B5B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Earth isn't your homeland!\n...Dark Lord Bardot!\nThere's no place for you... on Earth!"
+  },
+  {
+   "id": "EVENT048:2BCF",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "...If I cannot have it,\nthen by my own hand......\nby my own hand, I shall destroy it......",
+   "head": true
+  },
+  {
+   "id": "EVENT048:2C38",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Screw you...!\nEarth... is OUR planet!"
+  },
+  {
+   "id": "EVENT048:2C63",
+   "indent": [
+    true
+   ],
+   "en": "......Isn't that right, Shunpei!"
+  },
+  {
+   "id": "EVENT048:2C88",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma...!"
+  },
+  {
+   "id": "EVENT048:2CEF",
+   "indent": [
+    true
+   ],
+   "en": "Guh...! Gaahh...!"
+  },
+  {
+   "id": "EVENT048:2D12",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma...!"
+  },
+  {
+   "id": "EVENT048:2D56",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Stay back!\nThis thing... it has to be me, or...!"
+  },
+  {
+   "id": "EVENT048:2D87",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The only one who can stand against the \"Dark Sword\"\nis the \"Final Blade\"... Shizuma alone!"
+  },
+  {
+   "id": "EVENT048:2DC8",
+   "indent": [
+    true
+   ],
+   "en": "...Dammiiit!"
+  },
+  {
+   "id": "EVENT048:2DE6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "But... there are things\nwe can do too...!"
+  },
+  {
+   "id": "EVENT048:2E3D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That's right.\nShizuma... it's because you were with us\nthat we were able to fight our way this far...!"
+  },
+  {
+   "id": "EVENT048:2EBA",
+   "indent": [
+    true
+   ],
+   "en": "Now it's our turn to lend you our strength!"
+  },
+  {
+   "id": "EVENT048:2F16",
+   "indent": [
+    true
+   ],
+   "en": "So... you can't give up!"
+  },
+  {
+   "id": "EVENT048:2F6C",
+   "indent": [
+    true
+   ],
+   "en": "Go ahead and use our power all you want!"
+  },
+  {
+   "id": "EVENT048:2FB9",
+   "indent": [
+    true
+   ],
+   "en": "To protect our Earth...!"
+  },
+  {
+   "id": "EVENT048:3013",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shizuma!\nYou aren't fighting alone!"
+  },
+  {
+   "id": "EVENT048:3049",
+   "indent": [
+    true
+   ],
+   "en": "We will fight alongside you as well...!"
+  },
+  {
+   "id": "EVENT048:30C2",
+   "indent": [
+    true
+   ],
+   "en": "...Now, Shizuma!"
+  },
+  {
+   "id": "EVENT048:30E6",
+   "indent": [
+    true
+   ],
+   "en": "Take our courage...!"
+  },
+  {
+   "id": "EVENT048:3165",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......!\nEveryone's... courage, huh......"
+  },
+  {
+   "id": "EVENT048:3195",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Our courage is your courage!\nJust stay true to yourself, as you believe!"
+  },
+  {
+   "id": "EVENT048:3208",
+   "indent": [
+    true
+   ],
+   "en": "We're counting on you, Big Bro Shizuma!"
+  },
+  {
+   "id": "EVENT048:322E",
+   "indent": [
+    true
+   ],
+   "en": "The way you are right now... you're the coolest!"
+  },
+  {
+   "id": "EVENT048:328E",
+   "indent": [
+    true
+   ],
+   "en": "We'll cheer you on as hard as we can!"
+  },
+  {
+   "id": "EVENT048:32E7",
+   "indent": [
+    true
+   ],
+   "en": "Do my share too, Shizuma! I'm counting on you!"
+  },
+  {
+   "id": "EVENT048:332E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Believe! In humanity! In this world!\n......And in yourself!"
+  },
+  {
+   "id": "EVENT048:336F",
+   "indent": [
+    true
+   ],
+   "en": "So don't lose...!"
+  },
+  {
+   "id": "EVENT048:33E4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Shizuma!\nI'll lend you my strength!\nTo open the door to the future...!"
+  },
+  {
+   "id": "EVENT048:3451",
+   "indent": [
+    true
+   ],
+   "en": "Don't forget I'm here too!"
+  },
+  {
+   "id": "EVENT048:3471",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We may not be much to rely on, but...\neven so, we're cheering for you with all our hearts...!"
+  },
+  {
+   "id": "EVENT048:350A",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma!"
+  },
+  {
+   "id": "EVENT048:3526",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Do not forget hope...!\nHold on to it, and a chance of victory\nwill surely come!"
+  },
+  {
+   "id": "EVENT048:3590",
+   "indent": [
+    true
+   ],
+   "en": "You can't go down in a place like this!"
+  },
+  {
+   "id": "EVENT048:35E9",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma...!"
+  },
+  {
+   "id": "EVENT048:3605",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shizuma!\nTake our \"light\" and our \"courage\"...!"
+  },
+  {
+   "id": "EVENT048:3688",
+   "indent": [
+    true
+   ],
+   "en": "......Varion!"
+  },
+  {
+   "id": "EVENT048:36EF",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "The warrior who guards the \"Final Blade\"......\nWhy are you here......?",
+   "head": true,
+   "note": "Nameless head row: the voice of Bardot / the Dark Sword addressing Varion, inferred from the next rows (Varion answers; 37B6 is the dying voice). Ellipsis kept for its dying tone."
+  },
+  {
+   "id": "EVENT048:373B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The hearts of the Braves, who care for their\ncomrades, gave Shizuma infinite power,\nand guided me into this space."
+  },
+  {
+   "id": "EVENT048:37B6",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "...Ngh... so bright.\nSo this is the... radiance... of life......",
+   "head": true,
+   "note": "Same nameless dying voice (Bardot / Dark Sword) blinded by the 'radiance of life'."
+  },
+  {
+   "id": "EVENT048:37F1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "My power...! Everyone's courage...!\nI'm gonna pound every bit of it into you!\nLet's go, Varion!"
+  },
+  {
+   "id": "EVENT048:3851",
+   "indent": [
+    true
+   ],
+   "en": "Wooooooohhh!"
+  },
+  {
+   "id": "EVENT048:400D",
+   "indent": [
+    true
+   ],
+   "en": "Ghost of the past, get back\nto the world of the past where you belong!"
+  },
+  {
+   "id": "EVENT048:4256",
+   "indent": [
+    true
+   ],
+   "en": "What are you planning, Shizuma...!"
+  },
+  {
+   "id": "EVENT048:427B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......You can't mean...!\nYou'll go down with the Dark Sword...?!",
+   "note": "Jordy realizes Shizuma means to vanish together with the Dark Sword; 'You'll go down with' addresses Shizuma, who was just asked by Chirico."
+  },
+  {
+   "id": "EVENT048:42AC",
+   "indent": [
+    true
+   ],
+   "en": "It's too dangerous, Shizuma...!"
+  },
+  {
+   "id": "EVENT048:42DC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Shunpei,\nthe future of the Earth rests on your shoulders.\nLook after the Earth for me, too...!"
+  },
+  {
+   "id": "EVENT048:432B",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma?!",
+   "note": "[unified with EVENT030:2737]"
+  },
+  {
+   "id": "EVENT048:434A",
+   "indent": [
+    true
+   ],
+   "en": "...Don't make that face, Shunpei..."
+  },
+  {
+   "id": "EVENT048:4372",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......C'mon, let's go.\nYou and I are destined to keep fighting,\nafter all!",
+   "note": "'You and I' is aimed at the Dark Sword (Astral later says 'they' fight on beyond time); kept as plain 'you' since the scene does not name the addressee."
+  },
+  {
+   "id": "EVENT048:4B02",
+   "indent": [
+    true
+   ],
+   "en": "Don't go, Shizuma!"
+  },
+  {
+   "id": "EVENT048:4BA6",
+   "indent": [
+    true
+   ],
+   "en": "Where am I......?!"
+  },
+  {
+   "id": "EVENT048:4BCA",
+   "speaker": "",
+   "indent": [],
+   "en": "...Shunpei......",
+   "head": true,
+   "note": "Head rows 4BCA-4D7C are Shizuma's disembodied voice talking to Shunpei (Shunpei answers 'Shizuma...?')."
+  },
+  {
+   "id": "EVENT048:4BF7",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma...... is that you...?"
+  },
+  {
+   "id": "EVENT048:4C1D",
+   "speaker": "",
+   "indent": [],
+   "en": "...What are you crying for?",
+   "head": true
+  },
+  {
+   "id": "EVENT048:4C4C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Because, Shizuma...!\nYou're going to vanish along with\nthe Dark Sword......"
+  },
+  {
+   "id": "EVENT048:4C92",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "...This is\na job only I can do.\n......It's my role.",
+   "head": true
+  },
+  {
+   "id": "EVENT048:4CDD",
+   "indent": [
+    true
+   ],
+   "en": "Your... role......?"
+  },
+  {
+   "id": "EVENT048:4D06",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "......That's right.\nAnd... Shunpei,\nyou have a role of your own......",
+   "head": true
+  },
+  {
+   "id": "EVENT048:4D52",
+   "indent": [
+    true
+   ],
+   "en": "My... role......"
+  },
+  {
+   "id": "EVENT048:4D7C",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "The Earth...,\nand everyone... I'm counting on you!",
+   "head": true
+  },
+  {
+   "id": "EVENT048:4DB3",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma...!"
+  },
+  {
+   "id": "EVENT048:4DF4",
+   "indent": [
+    true
+   ],
+   "en": "Nanako...?"
+  },
+  {
+   "id": "EVENT048:4E1B",
+   "indent": [
+    true
+   ],
+   "en": "Shunpei...?"
+  },
+  {
+   "id": "EVENT048:4E49",
+   "indent": [
+    true
+   ],
+   "en": "Where are we......?"
+  },
+  {
+   "id": "EVENT048:4F05",
+   "indent": [
+    true
+   ],
+   "en": "......Young ones."
+  },
+  {
+   "id": "EVENT048:4F3C",
+   "indent": [
+    true
+   ],
+   "en": "Astral..."
+  },
+  {
+   "id": "EVENT048:4F64",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Astral... You mean the one\nwho saved Shunpei...?"
+  },
+  {
+   "id": "EVENT048:4F96",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yes. My name is Astral.\nPeople call me Astral, the Great Will..."
+  },
+  {
+   "id": "EVENT048:4FE2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Um... please tell us, Astral!\nWhere did Shizuma go...?\nAnd what about the \"Dark Sword\"......?!"
+  },
+  {
+   "id": "EVENT048:5034",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "They are destined to fight on forever,\nfar beyond the reaches of time..."
+  },
+  {
+   "id": "EVENT048:507A",
+   "indent": [
+    true
+   ],
+   "en": "Beyond time...?"
+  },
+  {
+   "id": "EVENT048:5097",
+   "indent": [
+    true
+   ],
+   "en": "......Yes."
+  },
+  {
+   "id": "EVENT048:50C0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No way...!\nThen we can't ever see Shizuma again?!"
+  },
+  {
+   "id": "EVENT048:50F1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That... no one can know.\n...For the flow of time\nis complex and capricious..."
+  },
+  {
+   "id": "EVENT048:5145",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Shizuma said\nthat was his role......"
+  },
+  {
+   "id": "EVENT048:5189",
+   "indent": [
+    true
+   ],
+   "en": "Big Bro Shizuma's...?"
+  },
+  {
+   "id": "EVENT048:51B8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Yeah.\nAnd he said\nI have a role of my own......"
+  },
+  {
+   "id": "EVENT048:5200",
+   "indent": [
+    true
+   ],
+   "en": "Your role, Shunpei...?"
+  },
+  {
+   "id": "EVENT048:521B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Young ones.\nEvery person has a role of their own.\nAnd... all live their lives by it..."
+  },
+  {
+   "id": "EVENT048:527C",
+   "indent": [
+    true
+   ],
+   "en": "Even us...?!"
+  },
+  {
+   "id": "EVENT048:5298",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Of course.\nA sacred role, which every living thing has,\nis the very wellspring of life..."
+  },
+  {
+   "id": "EVENT048:52F0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Then you mean\n\"Dark Lord Bardot\"\nhad a sacred role too...?"
+  },
+  {
+   "id": "EVENT048:5334",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "\"Dark Lord Bardot\" met its ruin\nbecause it lost sight of its own role...\nIts death came by the law of life.",
+   "note": "Bardot gender unknown; 'it/its' used since Bardot is a giant robot demon king; no he/she."
+  },
+  {
+   "id": "EVENT048:538F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The law that those who destroy others\nshall be destroyed by others... the law of life......"
+  },
+  {
+   "id": "EVENT048:53DB",
+   "indent": [
+    true
+   ],
+   "en": "Those who destroy others\nshall be destroyed by others..."
+  },
+  {
+   "id": "EVENT048:5407",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The sacred role... One who loses sight\nof it loses their balance as a being,\nand in time, meets their ruin...",
+   "note": "[unified with EVENT010:43B6]"
+  },
+  {
+   "id": "EVENT048:5465",
+   "indent": [
+    true
+   ],
+   "en": "Just like \"Dark Lord Bardot\"... huh......"
+  },
+  {
+   "id": "EVENT048:549B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So that means\nwe \"humans\" could too...?!"
+  },
+  {
+   "id": "EVENT048:54C7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Every ending is a beginning...\nYou \"humans\", too, may well become\nthe next \"Dark Lord Bardot\"..."
+  },
+  {
+   "id": "EVENT048:552C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Us, become \"Dark Lord Bardot\"?\nThat can't be...!"
+  },
+  {
+   "id": "EVENT048:556F",
+   "indent": [
+    true
+   ],
+   "en": "...It's not completely unthinkable, though."
+  },
+  {
+   "id": "EVENT048:55A7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The ones ruling the Earth right now\nare \"humans,\" more or less...\nBut it's not like it'll stay this way forever."
+  },
+  {
+   "id": "EVENT048:560F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Just like we \"humans\" evolved,\n\"animals\" and \"plants\" and stuff might evolve..."
+  },
+  {
+   "id": "EVENT048:5665",
+   "indent": [
+    true
+   ],
+   "en": "You mean we'd get driven off the Earth?!"
+  },
+  {
+   "id": "EVENT048:56A0",
+   "indent": [
+    true
+   ],
+   "en": "I don't want that...!"
+  },
+  {
+   "id": "EVENT048:56CD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't panic like that!\nNobody's decided it's gonna happen yet!"
+  },
+  {
+   "id": "EVENT048:5715",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Whether we \"humans\" become\n\"Dark Lord Bardot\" or not is up to us!\n......Right, Astral?"
+  },
+  {
+   "id": "EVENT048:5768",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yes.\nThe true outcome is yours to bring about."
+  },
+  {
+   "id": "EVENT048:5799",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Life goes round, and nature is passed on.\n......Young ones.\nThink on what your own role is."
+  },
+  {
+   "id": "EVENT048:57F6",
+   "indent": [
+    true
+   ],
+   "en": "My role......"
+  },
+  {
+   "id": "EVENT048:5813",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Whether sunk in despair or shining with hope,\nif you have trust and love,\nyou will surely find your own place..."
+  },
+  {
+   "id": "EVENT048:585D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Live out your sacred role,\nas one part of all this world..."
+  },
+  {
+   "id": "EVENT048:58AC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...My role...\nOur role as \"humans\"..."
+  },
+  {
+   "id": "EVENT048:58DA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...It's\nloving the world we live in.\nCherishing our lives."
+  },
+  {
+   "id": "EVENT048:5923",
+   "indent": [
+    true
+   ],
+   "en": "And living as one part of everything."
+  },
+  {
+   "id": "EVENT048:595E",
+   "indent": [
+    true
+   ],
+   "en": "Okay, let's head back to Earth!"
+  },
+  {
+   "id": "EVENT048:598F",
+   "indent": [
+    true
+   ],
+   "en": "Yeah...!"
+  },
+  {
+   "id": "EVENT048:59B6",
+   "indent": [
+    true
+   ],
+   "en": "Everyone's waiting for us, after all!"
+  },
+  {
+   "id": "EVENT048:59E7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There's so much stuff\nwe've gotta tell them...!"
+  },
+  {
+   "id": "EVENT048:5A27",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And there's way more stuff\nwe've gotta do...!"
+  },
+  {
+   "id": "EVENT048:5A66",
+   "indent": [
+    true
+   ],
+   "en": "It'll be tough... but we'll be okay, right?!"
+  },
+  {
+   "id": "EVENT048:5A9C",
+   "indent": [
+    true
+   ],
+   "en": "'Cause we're not on our own!"
+  },
+  {
+   "id": "EVENT048:5AD2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yeah.\nEveryone's there, and so we're here......"
+  },
+  {
+   "id": "EVENT048:5B0D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "As long as everyone remembers...\ntheir own role......"
+  },
+  {
+   "id": "EVENT048:5B50",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You can't forget it! Not ever...!\nYou get that, right, Shunpei?"
+  },
+  {
+   "id": "EVENT048:5B9A",
+   "indent": [
+    true
+   ],
+   "en": "Don't worry, Nanako."
+  },
+  {
+   "id": "EVENT048:5BB6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If we forgot, Shizuma would get\nmad at us... He told us he was\n\"leaving the Earth to us\"...!",
+   "note": "Sentence reordered within the row for English: 'If we forgot' restores the implied condition (follows Nanako's 'you can't forget')."
+  },
+  {
+   "id": "EVENT048:5BFB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Go forth, young ones.\nDo not fear the days to come; walk on.\nAll so that you may work miracles......"
+  },
+  {
+   "id": "EVENT048:5CAB",
+   "indent": [
+    true
+   ],
+   "en": "...Thank you so much, Astral!"
+  },
+  {
+   "id": "EVENT048:5D0B",
+   "indent": [
+    true
+   ],
+   "en": "All things are one."
+  },
+  {
+   "id": "EVENT048:5D26",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The \"individual\" is part of the species...,\nthe \"species\" is part of the planet.\nAnd......"
+  },
+  {
+   "id": "EVENT048:5D67",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The \"planet\" plays its part in the universe,\nand the \"universe\" is but a part of \"being,\"\nthe sole existence set against \"nothing.\""
+  },
+  {
+   "id": "EVENT048:5DC2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ever repeating birth and death, at times\ndestroying others, and accepting destruction\nin the same way. That...... is life."
+  },
+  {
+   "id": "EVENT048:5E17",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What matters is each one's role...\nThat you love your planet...\nThat you hold your own lives dear..."
+  },
+  {
+   "id": "EVENT048:5E64",
+   "indent": [
+    true
+   ],
+   "en": "And that you live as one part of everything."
+  }
+ ]
+}

@@ -1,0 +1,1481 @@
+{
+ "file": "EVENT028.EVD",
+ "rows": [
+  {
+   "id": "EVENT028:002B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......How pathetic.\nIf I hadn't separated at the last instant,\nI would have been annihilated..."
+  },
+  {
+   "id": "EVENT028:006C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "To think I would taste defeat\non a planet at the edge of the galaxy..."
+  },
+  {
+   "id": "EVENT028:00A5",
+   "indent": [
+    true
+   ],
+   "en": "GaoGaiGar!"
+  },
+  {
+   "id": "EVENT028:00F8",
+   "indent": [
+    true
+   ],
+   "en": "I am......"
+  },
+  {
+   "id": "EVENT028:0122",
+   "indent": [
+    true
+   ],
+   "en": "I am... Gwoh!",
+   "note": "[unified with EVENT027:2010]"
+  },
+  {
+   "id": "EVENT028:014D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yes!\nI am... I am... a warrior!"
+  },
+  {
+   "id": "EVENT028:01A6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If I wish to live as a warrior and die as one,\nthen... not yet...\nMy battle is not over yet...!"
+  },
+  {
+   "id": "EVENT028:021D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Guy!\nCan you hear me, Guy...?!"
+  },
+  {
+   "id": "EVENT028:025A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What are you doing?!\nYou need maintenance too, Guy!"
+  },
+  {
+   "id": "EVENT028:0296",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Mamoru has helped defend the Earth without\never caring about the danger to himself.\nNow it's GGG's turn to save Mamoru!"
+  },
+  {
+   "id": "EVENT028:02F1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......You're right.\nOkay...\nBut please don't push yourself too hard."
+  },
+  {
+   "id": "EVENT028:0334",
+   "indent": [
+    true
+   ],
+   "en": "Right!"
+  },
+  {
+   "id": "EVENT028:0351",
+   "indent": [
+    false
+   ],
+   "en": "(Please be safe, Mamoru...!)"
+  },
+  {
+   "id": "EVENT028:0592",
+   "indent": [
+    true
+   ],
+   "en": "Waaaahh!"
+  },
+  {
+   "id": "EVENT028:05A9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Even if I cannot touch you with my own hand,\nI can still seal you away.",
+   "note": "Pasder addressing the captured Mamoru (who cries out in the previous row); 'you' inferred from context, the Japanese has no object."
+  },
+  {
+   "id": "EVENT028:05E0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "When opposing energies collide,\nthe one with less power is annihilated first.\nI cannot afford to waste energy now!"
+  },
+  {
+   "id": "EVENT028:0675",
+   "indent": [
+    true
+   ],
+   "en": "There's a space like this under Tokyo Tower...!"
+  },
+  {
+   "id": "EVENT028:06C8",
+   "indent": [
+    true
+   ],
+   "en": "I've been waiting for you, cyborg!"
+  },
+  {
+   "id": "EVENT028:06EE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Pizza...!\nYou're still alive...!"
+  },
+  {
+   "id": "EVENT028:0720",
+   "indent": [
+    true
+   ],
+   "en": "I will not die until I have crushed you!"
+  },
+  {
+   "id": "EVENT028:074C",
+   "indent": [
+    true
+   ],
+   "en": "I don't have time to deal with you!"
+  },
+  {
+   "id": "EVENT028:0779",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You fought well.\nOf the Four Machine Kings, only I remain...\nTry to defeat me if you can... me, Pizza...!"
+  },
+  {
+   "id": "EVENT028:07CC",
+   "indent": [
+    true
+   ],
+   "en": "That is your passport\nto the hell that lies beyond!"
+  },
+  {
+   "id": "EVENT028:0832",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What's wrong, cyborg?!\nYou'll never beat me at that speed!"
+  },
+  {
+   "id": "EVENT028:086B",
+   "indent": [
+    true
+   ],
+   "en": "Ngh......!"
+  },
+  {
+   "id": "EVENT028:08B6",
+   "indent": [
+    true
+   ],
+   "en": "Hyper Mode!"
+  },
+  {
+   "id": "EVENT028:08D4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes...!\nThat's it, that power!\nThere's no point in defeating a weakened cyborg!",
+   "note": "review: editorial: 'no meaning in' -> idiomatic 'no point in'"
+  },
+  {
+   "id": "EVENT028:0924",
+   "indent": [
+    true
+   ],
+   "en": "It seems this is the end for you, cyborg...!"
+  },
+  {
+   "id": "EVENT028:098C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I... still\ncan't afford to fall...!"
+  },
+  {
+   "id": "EVENT028:0AC4",
+   "indent": [
+    true
+   ],
+   "en": "...M-my wings won't open!"
+  },
+  {
+   "id": "EVENT028:0AE8",
+   "indent": [
+    true
+   ],
+   "en": "You're coming with me, all the way down!"
+  },
+  {
+   "id": "EVENT028:0B71",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Not bad...!\nBut the victory will be mine!"
+  },
+  {
+   "id": "EVENT028:0BA8",
+   "indent": [
+    true
+   ],
+   "en": "I can't afford to lose!"
+  },
+  {
+   "id": "EVENT028:0CD7",
+   "indent": [
+    true
+   ],
+   "en": "...M-my wings won't open!"
+  },
+  {
+   "id": "EVENT028:0CFB",
+   "indent": [
+    true
+   ],
+   "en": "You're coming with me, all the way down!"
+  },
+  {
+   "id": "EVENT028:0D6E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I still\ncan't afford to fall yeeeeet!"
+  },
+  {
+   "id": "EVENT028:0DD3",
+   "indent": [
+    true
+   ],
+   "en": "...Dammit! I'm out of time!"
+  },
+  {
+   "id": "EVENT028:0DFB",
+   "indent": [
+    true
+   ],
+   "en": "You're mine!"
+  },
+  {
+   "id": "EVENT028:0E23",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ngh...!\nLike hell I'll let you do thaaaat!"
+  },
+  {
+   "id": "EVENT028:0F58",
+   "indent": [
+    true
+   ],
+   "en": "...M-my wings won't open!"
+  },
+  {
+   "id": "EVENT028:0F7C",
+   "indent": [
+    true
+   ],
+   "en": "You're coming with me, all the way down!"
+  },
+  {
+   "id": "EVENT028:103F",
+   "indent": [
+    true
+   ],
+   "en": "Big Bro Guy!"
+  },
+  {
+   "id": "EVENT028:1066",
+   "indent": [
+    true
+   ],
+   "en": "Mamoru...!"
+  },
+  {
+   "id": "EVENT028:107E",
+   "indent": [
+    true
+   ],
+   "en": "You...!"
+  },
+  {
+   "id": "EVENT028:10A6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Are you\nthe one who controlled the Four Machine Kings,\nthe boss of the Zonderians?!"
+  },
+  {
+   "id": "EVENT028:10E5",
+   "indent": [
+    true
+   ],
+   "en": "Ha ha... I have no obligation to answer."
+  },
+  {
+   "id": "EVENT028:115C",
+   "indent": [
+    true
+   ],
+   "en": "Big Bro Guy...!"
+  },
+  {
+   "id": "EVENT028:117B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...After the fight with Pizza,\nI've got no energy left...!"
+  },
+  {
+   "id": "EVENT028:11AA",
+   "indent": [
+    true
+   ],
+   "en": "Be shattered to pieces!"
+  },
+  {
+   "id": "EVENT028:11FC",
+   "indent": [
+    true
+   ],
+   "en": "Guoh...!"
+  },
+  {
+   "id": "EVENT028:121A",
+   "indent": [
+    true
+   ],
+   "en": "Pizza?!"
+  },
+  {
+   "id": "EVENT028:1235",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Because you and I\nhave yet to settle our score...",
+   "note": "Pizza shielding Guy from Pasder's attack; explains why he intervened. | review: editorial: awkward 'our score, yours and mine, is not settled' rephrased; same meaning"
+  },
+  {
+   "id": "EVENT028:1269",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "To think you would defy me...\nSuch is the fate of the weak-hearted, after all..."
+  },
+  {
+   "id": "EVENT028:12D7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I was only\nlooking for a place to die as a warrior..."
+  },
+  {
+   "id": "EVENT028:13B1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Guy,\nbecause of you, I remembered something precious.\nYou have my thanks..."
+  },
+  {
+   "id": "EVENT028:1403",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yes!\nI am... I am...!"
+  },
+  {
+   "id": "EVENT028:1427",
+   "indent": [
+    true
+   ],
+   "en": "What do you intend to do, Pizza?!"
+  },
+  {
+   "id": "EVENT028:144B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I am not Pizza!\nMy name is......!",
+   "note": "Pizza is about to name himself (Soldat J); trailing off kept."
+  },
+  {
+   "id": "EVENT028:148A",
+   "indent": [
+    true
+   ],
+   "en": "Pizzaaaaaaa!"
+  },
+  {
+   "id": "EVENT028:14BC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The sky is good...\nThe sky is good indeed...\nIf I must die... it should be up in the sky..."
+  },
+  {
+   "id": "EVENT028:15F7",
+   "indent": [
+    true
+   ],
+   "en": "Big Bro Guy!"
+  },
+  {
+   "id": "EVENT028:161E",
+   "indent": [
+    true
+   ],
+   "en": "Sorry I'm late, Mamoru."
+  },
+  {
+   "id": "EVENT028:1650",
+   "indent": [
+    true
+   ],
+   "en": "I knew you'd come for me."
+  },
+  {
+   "id": "EVENT028:169E",
+   "indent": [
+    true
+   ],
+   "en": "Aah...!"
+  },
+  {
+   "id": "EVENT028:16BC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "O weak-hearted ones,\nsavor the terror you have brought upon yourselves!"
+  },
+  {
+   "id": "EVENT028:1736",
+   "indent": [
+    true
+   ],
+   "en": "A giant object is emerging from the site\nwhere Tokyo Tower stood!"
+  },
+  {
+   "id": "EVENT028:176B",
+   "indent": [
+    true
+   ],
+   "en": "That's... It can't be?!"
+  },
+  {
+   "id": "EVENT028:1798",
+   "indent": [
+    true
+   ],
+   "en": "It's exactly... what you think."
+  },
+  {
+   "id": "EVENT028:17B9",
+   "indent": [
+    true
+   ],
+   "en": "EI-01...?!"
+  },
+  {
+   "id": "EVENT028:1811",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "EI-01...\nIt came to Earth two years ago.\nExtraterrestrial intelligence, designation No. 1."
+  },
+  {
+   "id": "EVENT028:1859",
+   "indent": [
+    true
+   ],
+   "en": "So that's......"
+  },
+  {
+   "id": "EVENT028:1878",
+   "indent": [
+    true
+   ],
+   "en": "...Ugh, it looks like a demon king."
+  },
+  {
+   "id": "EVENT028:192D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I can't believe it.\nIt's over 300 meters tall..."
+  },
+  {
+   "id": "EVENT028:1966",
+   "indent": [
+    true
+   ],
+   "en": "Jesus...!"
+  },
+  {
+   "id": "EVENT028:1984",
+   "indent": [
+    true
+   ],
+   "en": "That thing...!"
+  },
+  {
+   "id": "EVENT028:19A3",
+   "indent": [
+    true
+   ],
+   "en": "...No doubt about it."
+  },
+  {
+   "id": "EVENT028:19C4",
+   "indent": [
+    true
+   ],
+   "en": "The one that invaded Earth two years ago...!"
+  },
+  {
+   "id": "EVENT028:19EE",
+   "indent": [
+    true
+   ],
+   "en": "The one that took the lives\nof my father and mother...!"
+  },
+  {
+   "id": "EVENT028:1A46",
+   "indent": [
+    true
+   ],
+   "en": "It's EI-01!"
+  },
+  {
+   "id": "EVENT028:1A6A",
+   "indent": [
+    true
+   ],
+   "en": "Weak-hearted ones, the time has come...!"
+  },
+  {
+   "id": "EVENT028:1B98",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hiya there, everybody!\nGuess who's back again~!"
+  },
+  {
+   "id": "EVENT028:1BE8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Bro!\nWhat on earth do you want at a time like this?!"
+  },
+  {
+   "id": "EVENT028:1C24",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ohh...?!\nShould you really be talking to yours truly like that?"
+  },
+  {
+   "id": "EVENT028:1C53",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I've brought you the greatest masterpiece,\none that will carry humanity's future!"
+  },
+  {
+   "id": "EVENT028:1CAD",
+   "indent": [
+    true
+   ],
+   "en": "A masterpiece...?"
+  },
+  {
+   "id": "EVENT028:1D0D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It's because you put a half-baked\nprotection on Mic's System Change\nthat this whole mess happened!",
+   "note": "Mic's System Change (Leo's complaint about Liger's incomplete protection; cf. EVENT025:7BE2)."
+  },
+  {
+   "id": "EVENT028:1D87",
+   "indent": [
+    true
+   ],
+   "en": "What was that...?!"
+  },
+  {
+   "id": "EVENT028:1D9E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Is that any way to talk to the kind\nbig brother who came all this way\njust to release the protection for you?!"
+  },
+  {
+   "id": "EVENT028:1DFB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We're out of time.\nHurry up and release that protection, will you?"
+  },
+  {
+   "id": "EVENT028:1E3E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Honestly,\nwhat an impatient fellow...\nI wonder who he takes after...",
+   "note": "review: accuracy: restored subject 'I wonder'"
+  },
+  {
+   "id": "EVENT028:1EAB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm sorry, Thirteenth.\nUntil now, your activation program\nwas being controlled against your will."
+  },
+  {
+   "id": "EVENT028:1F1B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "But now you're free.\nGo out there and cut loose all you want...!"
+  },
+  {
+   "id": "EVENT028:1F5D",
+   "indent": [
+    true
+   ],
+   "en": "WHAT?!"
+  },
+  {
+   "id": "EVENT028:2016",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Can you hear me?!\nMain Order Room!",
+   "note": "Guy's voice calling the Main Order Room (GGG HQ)."
+  },
+  {
+   "id": "EVENT028:205C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Guy!\nYou're safe!"
+  },
+  {
+   "id": "EVENT028:207F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah, and Mamoru's with me.\n...Sorry I made you worry, Mikoto!"
+  },
+  {
+   "id": "EVENT028:20BB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Thank goodness.\nGuy...!\nCome back to base first for maintenance...",
+   "note": "Mikoto suggesting Guy return to base; trailing off kept (Guy cuts in)."
+  },
+  {
+   "id": "EVENT028:2127",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "There's no time...!\nIf we don't fight now,\nwe'll be right back to square one!"
+  },
+  {
+   "id": "EVENT028:2165",
+   "indent": [
+    true
+   ],
+   "en": "......!"
+  },
+  {
+   "id": "EVENT028:217B",
+   "indent": [
+    true
+   ],
+   "en": "Mamoru, I'm counting on you to adjust Guy.",
+   "note": "Leo's voice asking Mamoru (direction: Leo asks Mamoru) -> 'I'm counting on you'."
+  },
+  {
+   "id": "EVENT028:21B1",
+   "indent": [
+    true
+   ],
+   "en": "Right!"
+  },
+  {
+   "id": "EVENT028:2252",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Everyone,\nwe now enter the final battle\nagainst the Zonderian enemy."
+  },
+  {
+   "id": "EVENT028:22AE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Never forget that every single one of you\nhere is the hope of the Earth!\nCommit all of GGG's forces!"
+  },
+  {
+   "id": "EVENT028:230E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The only path left to us is victory!\nGutsy Geoid Guard,\nbegin the final operation!"
+  },
+  {
+   "id": "EVENT028:238E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I wonder if\nthat polar lion is fighting again..."
+  },
+  {
+   "id": "EVENT028:23CD",
+   "indent": [
+    true
+   ],
+   "en": "Maybe..."
+  },
+  {
+   "id": "EVENT028:23F1",
+   "indent": [
+    true
+   ],
+   "en": "Huh...?"
+  },
+  {
+   "id": "EVENT028:2415",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That polar lion\nmight have been watching over\nMamoru all this time..."
+  },
+  {
+   "id": "EVENT028:24BA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I have long awaited the coming of this day.\nWeak-hearted ones, receive my power!"
+  },
+  {
+   "id": "EVENT028:2518",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Same here!\nI'll pay you back for two years ago, in full!"
+  },
+  {
+   "id": "EVENT028:25AE",
+   "indent": [
+    true
+   ],
+   "en": "I leave the rest... to you!"
+  },
+  {
+   "id": "EVENT028:25E0",
+   "indent": [
+    true
+   ],
+   "en": "I can't... move another step..."
+  },
+  {
+   "id": "EVENT028:2614",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...M-\nMy power..."
+  },
+  {
+   "id": "EVENT028:264A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa-whoa-whoaaa~~!\nHelp me!"
+  },
+  {
+   "id": "EVENT028:2682",
+   "indent": [
+    true
+   ],
+   "en": "This one's in a whole other league from the rest...!"
+  },
+  {
+   "id": "EVENT028:275E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "EI-01 is using the power plants' supply grid\nto store a massive amount of electricity inside!"
+  },
+  {
+   "id": "EVENT028:27AB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Damn, this thing just won't give up!\nWhat's it planning, hoarding electricity?!"
+  },
+  {
+   "id": "EVENT028:280E",
+   "indent": [
+    true
+   ],
+   "en": "...N-no, it can't be!"
+  },
+  {
+   "id": "EVENT028:28A2",
+   "indent": [
+    true
+   ],
+   "en": "M-my power..."
+  },
+  {
+   "id": "EVENT028:28E1",
+   "indent": [
+    true
+   ],
+   "en": "The GS-Ride's output... is dropping...?"
+  },
+  {
+   "id": "EVENT028:290E",
+   "indent": [
+    true
+   ],
+   "en": "This is bad...!"
+  },
+  {
+   "id": "EVENT028:29C2",
+   "indent": [
+    true
+   ],
+   "en": "What's happening, Doctor?!"
+  },
+  {
+   "id": "EVENT028:29EB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That thing is\nreleasing the full energy\nof its Zonder Metal."
+  },
+  {
+   "id": "EVENT028:2A20",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Zonder Metal is, by its very nature,\nan energy with properties that are\nthe opposite of the G-Stone's."
+  },
+  {
+   "id": "EVENT028:2A61",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If the two collide, pair annihilation occurs,\nand each one wipes the other out."
+  },
+  {
+   "id": "EVENT028:2AB1",
+   "indent": [
+    true
+   ],
+   "en": "But... then it should be the same for the enemy too...!"
+  },
+  {
+   "id": "EVENT028:2AE2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't forget!\nEI-01 has all of Tokyo's electricity on its side."
+  },
+  {
+   "id": "EVENT028:2B43",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "GaoGaiGar!\nRemaining energy, 26 percent!\nAh... it keeps dropping!"
+  },
+  {
+   "id": "EVENT028:2B89",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We must act fast!\nOr all of the GS-Ride's energy\nwill vanish completely...!"
+  },
+  {
+   "id": "EVENT028:2BF0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Then...!\nEven Guy, who's kept alive by the G-Stone...?!"
+  },
+  {
+   "id": "EVENT028:2C46",
+   "indent": [
+    true
+   ],
+   "en": "Guyyyyyy!"
+  },
+  {
+   "id": "EVENT028:2CD4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Not bad, EI-01!\nBut... the real fight starts now!"
+  },
+  {
+   "id": "EVENT028:2D23",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Weak-hearted ones, your one and only hope...\nthe green power that Cain left behind...\nI shall erase it myself..."
+  },
+  {
+   "id": "EVENT028:2D7F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm the strongest cyborg humanity has.\nI'll come back alive, no matter what!"
+  },
+  {
+   "id": "EVENT028:2DBD",
+   "indent": [
+    true
+   ],
+   "en": "Aren't you all forgetting someone important~?!"
+  },
+  {
+   "id": "EVENT028:2DFD",
+   "indent": [
+    true
+   ],
+   "en": "Why, if it isn't Manami!"
+  },
+  {
+   "id": "EVENT028:2EE9",
+   "indent": [
+    true
+   ],
+   "en": "There are Braves right here too!"
+  },
+  {
+   "id": "EVENT028:2F1B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's everybody's Earth, isn't it?!\nLet's all protect it together!"
+  },
+  {
+   "id": "EVENT028:2F59",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah, yeah!\nEven we can help out a little, y'know!"
+  },
+  {
+   "id": "EVENT028:2F9B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You bet!\nDon't you dare leave us out of this!"
+  },
+  {
+   "id": "EVENT028:2FD9",
+   "indent": [
+    true
+   ],
+   "en": "We'll cheer you on with all our might!"
+  },
+  {
+   "id": "EVENT028:3011",
+   "indent": [
+    true
+   ],
+   "en": "So don't you lose to that thing, okay?!"
+  },
+  {
+   "id": "EVENT028:3048",
+   "indent": [
+    true
+   ],
+   "en": "Hang in there...!"
+  },
+  {
+   "id": "EVENT028:30D8",
+   "indent": [
+    true
+   ],
+   "en": "Everyone......!"
+  },
+  {
+   "id": "EVENT028:31C5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Guy...!\nPlease take our courage...!\nThe power of courage that protects you all...!"
+  },
+  {
+   "id": "EVENT028:3278",
+   "indent": [
+    true
+   ],
+   "en": "It's warm..."
+  },
+  {
+   "id": "EVENT028:32A3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yes.\nCould this be the power of everyone's courage...?"
+  },
+  {
+   "id": "EVENT028:32F9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Dunno what's going on,\nbut I'm brimming with power!"
+  },
+  {
+   "id": "EVENT028:3339",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah~!\nMic is totally in the groove~!"
+  },
+  {
+   "id": "EVENT028:337E",
+   "indent": [
+    true
+   ],
+   "en": "Thank you, Shunpei!"
+  },
+  {
+   "id": "EVENT028:33A4",
+   "indent": [
+    true
+   ],
+   "en": "We'll fight alongside you too!"
+  },
+  {
+   "id": "EVENT028:33CC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Because right now, the fate of this planet\nhas been placed in our hands...!"
+  },
+  {
+   "id": "EVENT028:3412",
+   "indent": [
+    true
+   ],
+   "en": "Yeah!"
+  },
+  {
+   "id": "EVENT028:349C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm placing my bet!\nOn the potential of the Braves, who have\nworked miracles time and time again!",
+   "note": "review: editorial: 'I'm betting on it!' had a dangling 'it' before the 'On...' object line"
+  },
+  {
+   "id": "EVENT028:34E9",
+   "indent": [
+    true
+   ],
+   "en": "All of it... to defeat EI-01!"
+  },
+  {
+   "id": "EVENT028:3569",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry... Mikoto!"
+  },
+  {
+   "id": "EVENT028:358F",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT028:35B9",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT028:3689",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "EI-01, energy level zero.\nIt has been completely annihilated."
+  },
+  {
+   "id": "EVENT028:36C9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "All G-Stones at zero energy.\nAll circuits disabled, reboot impossible..."
+  },
+  {
+   "id": "EVENT028:3719",
+   "indent": [
+    true
+   ],
+   "en": "So this is the wall of fate......",
+   "note": "Leo, after Mikoto reports all G-Stones at zero: resigned 'wall of fate'."
+  },
+  {
+   "id": "EVENT028:3773",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Big Bro Guy...!\nGaleon...!\nEverybody, answer me!"
+  },
+  {
+   "id": "EVENT028:37D3",
+   "indent": [
+    true
+   ],
+   "en": "This isn't real... right?"
+  },
+  {
+   "id": "EVENT028:37FC",
+   "indent": [
+    true
+   ],
+   "en": "Please, wake up!"
+  },
+  {
+   "id": "EVENT028:382F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What's the matter...?\nA GGG member blubbering like that...\nIt's a pretty sorry sight..."
+  },
+  {
+   "id": "EVENT028:3892",
+   "indent": [
+    true
+   ],
+   "en": "...Huh?"
+  },
+  {
+   "id": "EVENT028:394E",
+   "indent": [
+    true
+   ],
+   "en": "Guy...!"
+  },
+  {
+   "id": "EVENT028:3969",
+   "indent": [
+    true
+   ],
+   "en": "It's a miracle...!"
+  },
+  {
+   "id": "EVENT028:3995",
+   "indent": [
+    true
+   ],
+   "en": "That's... what makes them Braves!"
+  },
+  {
+   "id": "EVENT028:3A31",
+   "indent": [
+    true
+   ],
+   "en": "How are their repairs coming along?"
+  },
+  {
+   "id": "EVENT028:3AB5",
+   "indent": [
+    true
+   ],
+   "en": "The bodies are coming along fine, but..."
+  },
+  {
+   "id": "EVENT028:3AF2",
+   "indent": [
+    true
+   ],
+   "en": "So the problem is their AI..."
+  },
+  {
+   "id": "EVENT028:3B1F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We've already... done everything we can.\nAll that's left is to bet on\ntheir self-repair programs."
+  },
+  {
+   "id": "EVENT028:3BF5",
+   "indent": [
+    true
+   ],
+   "en": "Looks like they're nearly there."
+  },
+  {
+   "id": "EVENT028:3C20",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Still,\nwe shouldn't have to sortie for a while anyway."
+  },
+  {
+   "id": "EVENT028:3C5C",
+   "indent": [
+    true
+   ],
+   "en": "I hope you're right..."
+  },
+  {
+   "id": "EVENT028:3CCF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...They say Kaidou\nstill hasn't been found.\nWhere could he have gone...?"
+  },
+  {
+   "id": "EVENT028:3D19",
+   "indent": [
+    false
+   ],
+   "en": "(Hana...)"
+  },
+  {
+   "id": "EVENT028:3D9F",
+   "indent": [
+    true
+   ],
+   "en": "Ah, wait up! Josef...!"
+  },
+  {
+   "id": "EVENT028:3DE9",
+   "indent": [
+    true
+   ],
+   "en": "...Hana!"
+  },
+  {
+   "id": "EVENT028:3E30",
+   "indent": [
+    false
+   ],
+   "en": "(Isn't that......)"
+  },
+  {
+   "id": "EVENT028:3E69",
+   "indent": [
+    true
+   ],
+   "en": "U-um, excuse me......"
+  },
+  {
+   "id": "EVENT028:3E8D",
+   "indent": [
+    false
+   ],
+   "en": "(Ikumi...?)",
+   "note": "Kaidou's mother thinks Mamoru might be Ikumi for a moment (thought in parens)."
+  },
+  {
+   "id": "EVENT028:3EBA",
+   "indent": [
+    true
+   ],
+   "en": "Oh......"
+  },
+  {
+   "id": "EVENT028:3EE5",
+   "indent": [
+    true
+   ],
+   "en": "A-are you Kaidou's mom?"
+  },
+  {
+   "id": "EVENT028:3F12",
+   "indent": [
+    true
+   ],
+   "en": "Y-yes..."
+  },
+  {
+   "id": "EVENT028:3F40",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm Mamoru Amami. I'm in Kaidou's class.\n...U-um......\nI hope Kaidou comes back soon."
+  },
+  {
+   "id": "EVENT028:3F9B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm sure that boy...\nhas gone home to his real parents."
+  },
+  {
+   "id": "EVENT028:3FF6",
+   "indent": [
+    true
+   ],
+   "en": "His real parents...?"
+  },
+  {
+   "id": "EVENT028:4024",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm sorry for saying such a strange thing...\n...Mamoru,\nthank you for worrying about Ikumi.",
+   "note": "review: proofread: 'sorry, saying' -> 'sorry for saying'"
+  },
+  {
+   "id": "EVENT028:4070",
+   "indent": [
+    true
+   ],
+   "en": "Well then..."
+  },
+  {
+   "id": "EVENT028:40C8",
+   "indent": [
+    false
+   ],
+   "en": "(Kaidou's... real......?)"
+  }
+ ]
+}

@@ -1,0 +1,1822 @@
+{
+ "file": "EVENT021.EVD",
+ "rows": [
+  {
+   "id": "EVENT021:0027",
+   "indent": [
+    true
+   ],
+   "en": "Oh... you came?"
+  },
+  {
+   "id": "EVENT021:01E6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Gaap...\nIt seems you've been manipulating humans\ninto attacking the \"Braves\"...",
+   "note": "Godeath gender unknown: no pronouns for Godeath anywhere in this scene (0637 uses the name)."
+  },
+  {
+   "id": "EVENT021:023C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's right.\nI mean, it's fun, like watching kids squabble."
+  },
+  {
+   "id": "EVENT021:028D",
+   "indent": [
+    true
+   ],
+   "en": "Kids squabbling...?"
+  },
+  {
+   "id": "EVENT021:02BD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Even weaker, flimsier \"humans\"\nare picking fights with\nthe weak \"Braves\", after all."
+  },
+  {
+   "id": "EVENT021:02FC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "\"Go on, you weaklings, have a nice fight!\"\n...That kind of thing, you know?\nIt just cracks me up somehow~."
+  },
+  {
+   "id": "EVENT021:0358",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I've always thought so: humans are weak,\nbut they sure love war, don't they?"
+  },
+  {
+   "id": "EVENT021:03B3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What have you done...!\nStop this at once!"
+  },
+  {
+   "id": "EVENT021:03ED",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whyyy?\nWhat's the harm? It's so much fun!"
+  },
+  {
+   "id": "EVENT021:0422",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Have you forgotten?\nThe humans are our sustenance..."
+  },
+  {
+   "id": "EVENT021:0463",
+   "indent": [
+    true
+   ],
+   "en": "I know that much already."
+  },
+  {
+   "id": "EVENT021:0489",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If the humans slaughter each other,\nour food supply will dwindle, will it not?!"
+  },
+  {
+   "id": "EVENT021:04DE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yes, yes.\nI just have to make the humans stop their war.\nI get it, so stop yelling at me!"
+  },
+  {
+   "id": "EVENT021:0563",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Understood?!\nPut an end to this pointless war at once!"
+  },
+  {
+   "id": "EVENT021:0637",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Breeding like crazy is a human trait, too...\nGodeath is so petty...!"
+  },
+  {
+   "id": "EVENT021:0674",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Oh, well.\nI was getting bored of these\nplaying-house battles anyway...",
+   "note": "review: editorial: 'battles that are like playing house' -> 'playing-house battles'."
+  },
+  {
+   "id": "EVENT021:06B2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And I really have to finish off that\nlittle boy who wouldn't die, too... don't I?"
+  },
+  {
+   "id": "EVENT021:078B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Manami...\nYou've done so very much for us."
+  },
+  {
+   "id": "EVENT021:07C7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Come on!\nDon't just stand there gawking, you two.\nSay thank you!"
+  },
+  {
+   "id": "EVENT021:0811",
+   "indent": [
+    true
+   ],
+   "en": "R-right...!"
+  },
+  {
+   "id": "EVENT021:083C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Dr. Amano,\nthere's no need to thank me, really!\nI've been putting those two to good work."
+  },
+  {
+   "id": "EVENT021:0899",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What's that...?!\nYou've had even my precious grandson\nworking for you...?!"
+  },
+  {
+   "id": "EVENT021:08E1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\"Those who don't work don't eat.\"\n...As they say, Doctor!"
+  },
+  {
+   "id": "EVENT021:0923",
+   "indent": [
+    true
+   ],
+   "en": "...That's exactly what I'd expect from you."
+  },
+  {
+   "id": "EVENT021:09A4",
+   "indent": [
+    true
+   ],
+   "en": "Haruka...!"
+  },
+  {
+   "id": "EVENT021:09C7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Jeez!\nKenta, where on earth have you been?!\nEveryone was worried, you know!"
+  },
+  {
+   "id": "EVENT021:0A3C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's my line!\n...Jeez,\nit's your fault for vanishing with the whole lab!",
+   "note": "review: proofread: 'Geez' -> 'Jeez' to match Haruka's 09C7 in the same exchange."
+  },
+  {
+   "id": "EVENT021:0A95",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So what, then?\nYou're saying the lab ending up like this\nis aaall my fault?!"
+  },
+  {
+   "id": "EVENT021:0AE7",
+   "indent": [
+    true
+   ],
+   "en": "I didn't say that!"
+  },
+  {
+   "id": "EVENT021:0B12",
+   "indent": [
+    true
+   ],
+   "en": "You didn't have to, that's how it sounds!"
+  },
+  {
+   "id": "EVENT021:0B6C",
+   "indent": [
+    true
+   ],
+   "en": "Now, now, Haruka, Kenta, both of you calm down..."
+  },
+  {
+   "id": "EVENT021:0BAE",
+   "indent": [
+    true
+   ],
+   "en": "Katori...!"
+  },
+  {
+   "id": "EVENT021:0BDB",
+   "indent": [
+    true
+   ],
+   "en": "What is it, Haruka...?"
+  },
+  {
+   "id": "EVENT021:0C0A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Why didn't you come back sooner?\nYou were gone for so long that\nI... I got worried, you know."
+  },
+  {
+   "id": "EVENT021:0C6D",
+   "indent": [
+    true
+   ],
+   "en": "...I'm sorry, Haruka."
+  },
+  {
+   "id": "EVENT021:0CA2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...No, it's all right now.\nI'm just glad you and Kenta are safe."
+  },
+  {
+   "id": "EVENT021:0CEB",
+   "indent": [
+    true
+   ],
+   "en": "Yeah."
+  },
+  {
+   "id": "EVENT021:0D16",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh yeah... where's Dr. Yoshiko?\nIsn't she with you?"
+  },
+  {
+   "id": "EVENT021:0D56",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Dr. Yoshiko's inside.\nShe's got a patient who needs a lot of care,\nso she can't leave the hospital."
+  },
+  {
+   "id": "EVENT021:0DC7",
+   "indent": [
+    true
+   ],
+   "en": "Hospital...?"
+  },
+  {
+   "id": "EVENT021:0DF2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Since we came here, we've run into injured\npeople left and right, so we built an annex.\n...A rush job, mind you."
+  },
+  {
+   "id": "EVENT021:0EF5",
+   "indent": [
+    true
+   ],
+   "en": "He ain't here neither...",
+   "note": "Subject restored as 'He' = Rocky (settled at 1040); Giorgio's Kyushu dialect rendered as folksy drawl (ain't, ya, an'), as in EVENT015/016. No pronouns for Giorgio."
+  },
+  {
+   "id": "EVENT021:0F28",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That's strange.\nI'm sure this was the destination\nof his scouting run this time..."
+  },
+  {
+   "id": "EVENT021:0F78",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ya reckon maybe\nwe just went an' missed each other?"
+  },
+  {
+   "id": "EVENT021:0FC3",
+   "indent": [
+    true
+   ],
+   "en": "I hope that's all it is......"
+  },
+  {
+   "id": "EVENT021:0FEE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Aw, ain't no need to fret like that!\nC'mon, ya know what they say: \"A bad penny\nalways turns up!\""
+  },
+  {
+   "id": "EVENT021:1040",
+   "indent": [
+    true
+   ],
+   "en": "A bad penny... You mean Rocky?"
+  },
+  {
+   "id": "EVENT021:1079",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well, obviously!\nWho else would it be?"
+  },
+  {
+   "id": "EVENT021:10AA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You folks...\nare you acquainted with Rocky?"
+  },
+  {
+   "id": "EVENT021:1167",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yes.\nRocky is indeed a friend of mine, but..."
+  },
+  {
+   "id": "EVENT021:11AA",
+   "indent": [
+    true
+   ],
+   "en": "An' just who are you folks...?"
+  },
+  {
+   "id": "EVENT021:11D6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...We were\nsaved by Rocky."
+  },
+  {
+   "id": "EVENT021:1295",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey!\nIf you sit around in a place like this,\nyou'll get caught in the fighting and die.",
+   "note": "Rows 1295-175D are a flashback of Rocky meeting Wolfgang's group."
+  },
+  {
+   "id": "EVENT021:12E6",
+   "indent": [
+    true
+   ],
+   "en": "You say that, but..."
+  },
+  {
+   "id": "EVENT021:1313",
+   "indent": [
+    true
+   ],
+   "en": "We're so hungry we can't move another step..."
+  },
+  {
+   "id": "EVENT021:1366",
+   "indent": [
+    true
+   ],
+   "en": "Yes..."
+  },
+  {
+   "id": "EVENT021:13A5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Forgive me.\nIt's all because I'm so pathetic\nthat you three have to suffer too..."
+  },
+  {
+   "id": "EVENT021:13F8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa, whoa,\nthe old geezer over there's hurt!"
+  },
+  {
+   "id": "EVENT021:144E",
+   "indent": [
+    true
+   ],
+   "en": "\"Old geezer\", you say?!"
+  },
+  {
+   "id": "EVENT021:14D6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I can't just leave an injured guy behind...\n...Can't be helped.\nI'll share some of my food with you.",
+   "note": "review: accuracy: subject 'I' restored (Rocky)."
+  },
+  {
+   "id": "EVENT021:154D",
+   "indent": [
+    true
+   ],
+   "en": "...Huh?"
+  },
+  {
+   "id": "EVENT021:15A2",
+   "indent": [
+    true
+   ],
+   "en": "You......"
+  },
+  {
+   "id": "EVENT021:15D0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Head west from here and there's a field hospital.\nOnce you've eaten that and got your strength\nback, get the injured guy over there."
+  },
+  {
+   "id": "EVENT021:161F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'd take you there myself,\nbut I've got plans of my own, see.\nI don't have time for detours."
+  },
+  {
+   "id": "EVENT021:1683",
+   "indent": [
+    true
+   ],
+   "en": "...Young man, your name...?"
+  },
+  {
+   "id": "EVENT021:16F7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Me...?\nThe name's Rocky."
+  },
+  {
+   "id": "EVENT021:1734",
+   "indent": [
+    true
+   ],
+   "en": "I am......",
+   "note": "Wolfgang's name is cut off by Rocky's farewell; kept unfinished."
+  },
+  {
+   "id": "EVENT021:175D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "See ya!\nIf we're both lucky, we'll meet again!"
+  },
+  {
+   "id": "EVENT021:1843",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I see.\nSo Rocky did that..."
+  },
+  {
+   "id": "EVENT021:1881",
+   "indent": [
+    true
+   ],
+   "en": "That Rocky's a real show-off, I tell ya."
+  },
+  {
+   "id": "EVENT021:18B7",
+   "indent": [
+    true
+   ],
+   "en": "And... where did Rocky go?"
+  },
+  {
+   "id": "EVENT021:18E2",
+   "indent": [
+    true
+   ],
+   "en": "He was heading toward the mountains."
+  },
+  {
+   "id": "EVENT021:1921",
+   "indent": [
+    true
+   ],
+   "en": "Mountains...?"
+  },
+  {
+   "id": "EVENT021:1947",
+   "indent": [
+    true
+   ],
+   "en": "Up ahead, there's a strangely shaped mountain."
+  },
+  {
+   "id": "EVENT021:1987",
+   "indent": [
+    true
+   ],
+   "en": "Rocky was heading for that mountain."
+  },
+  {
+   "id": "EVENT021:19BC",
+   "indent": [
+    true
+   ],
+   "en": "A weird-shaped mountain up ahead... that'd be..."
+  },
+  {
+   "id": "EVENT021:19F3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I don't know why, but\nI smell terrible danger..."
+  },
+  {
+   "id": "EVENT021:1A32",
+   "indent": [
+    true
+   ],
+   "en": "Crinn, we gotta hurry...!"
+  },
+  {
+   "id": "EVENT021:1A69",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Right!\nI'm heading out in Dougram right now!\nGiorgio, you let Manami and the others know!"
+  },
+  {
+   "id": "EVENT021:1AEA",
+   "indent": [
+    true
+   ],
+   "en": "Leave it ta me!"
+  },
+  {
+   "id": "EVENT021:1B3E",
+   "indent": [
+    true
+   ],
+   "en": "The guerrillas appear to have fled deeper in here!"
+  },
+  {
+   "id": "EVENT021:1B76",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Very well.\nEverything is going according to plan..."
+  },
+  {
+   "id": "EVENT021:1BB2",
+   "indent": [
+    true
+   ],
+   "en": "Sir...!"
+  },
+  {
+   "id": "EVENT021:1BFB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Damn!\nGetting spotted by those guys... I really screwed up!"
+  },
+  {
+   "id": "EVENT021:1C2C",
+   "indent": [
+    true
+   ],
+   "en": "If only I had Dougram at a time like this...",
+   "note": "Rocky wishes he had Dougram with him (Crinn pilots it); kept literal."
+  },
+  {
+   "id": "EVENT021:1C9E",
+   "indent": [
+    true
+   ],
+   "en": "...Federation forces?!"
+  },
+  {
+   "id": "EVENT021:1CCD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I-It's Dougram!\nDougram has appeared...!"
+  },
+  {
+   "id": "EVENT021:1D05",
+   "indent": [
+    true
+   ],
+   "en": "...So he showed up after all."
+  },
+  {
+   "id": "EVENT021:1D40",
+   "indent": [
+    true
+   ],
+   "en": "What...?!"
+  },
+  {
+   "id": "EVENT021:1D6A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Your buddy's deep in there!\nAs bait to lure you in!"
+  },
+  {
+   "id": "EVENT021:1DC2",
+   "indent": [
+    true
+   ],
+   "en": "You mean it was a trap...?!"
+  },
+  {
+   "id": "EVENT021:1E56",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hurry...!\nCan't this ship go no faster?!"
+  },
+  {
+   "id": "EVENT021:1E9E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If I go any faster than this,\nyou'll get squashed flat, hon.\nIf you're fine with that, I'll speed up..."
+  },
+  {
+   "id": "EVENT021:1F0C",
+   "indent": [
+    true
+   ],
+   "en": "Squashed flat...?!"
+  },
+  {
+   "id": "EVENT021:1F3B",
+   "indent": [
+    true
+   ],
+   "en": "Long-Long...!"
+  },
+  {
+   "id": "EVENT021:1F6A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Oh, come on.\nIt was just a cute little joke."
+  },
+  {
+   "id": "EVENT021:1FAC",
+   "indent": [
+    true
+   ],
+   "en": "Coming from you, it's not a joke."
+  },
+  {
+   "id": "EVENT021:1FDC",
+   "indent": [
+    true
+   ],
+   "en": "...Why don't you calm down a little?",
+   "note": "Manami to Giorgio (Giorgio answers in 2017)."
+  },
+  {
+   "id": "EVENT021:2017",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...But still,\nwe gotta find Crinn, an' quick..."
+  },
+  {
+   "id": "EVENT021:2057",
+   "indent": [
+    true
+   ],
+   "en": "There he is, on top of that rocky mountain...!"
+  },
+  {
+   "id": "EVENT021:2144",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa!\nA whole bunch of the same sort showed up again!"
+  },
+  {
+   "id": "EVENT021:2178",
+   "indent": [
+    true
+   ],
+   "en": "It's them Federation forces!"
+  },
+  {
+   "id": "EVENT021:221F",
+   "indent": [
+    true
+   ],
+   "en": "Everyone's on standby and ready!"
+  },
+  {
+   "id": "EVENT021:2242",
+   "indent": [
+    true
+   ],
+   "en": "Please give the order to sortie...!"
+  },
+  {
+   "id": "EVENT021:2273",
+   "indent": [
+    true
+   ],
+   "en": "...Good luck, everyone!"
+  },
+  {
+   "id": "EVENT021:22A3",
+   "indent": [
+    true
+   ],
+   "en": "Take care of Crinn for me, y'hear!"
+  },
+  {
+   "id": "EVENT021:2386",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!"
+  },
+  {
+   "id": "EVENT021:23FD",
+   "indent": [
+    true
+   ],
+   "en": "Rocky!"
+  },
+  {
+   "id": "EVENT021:244E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yeah!\nSo you came for me, Crinn!"
+  },
+  {
+   "id": "EVENT021:24B1",
+   "indent": [
+    true
+   ],
+   "en": "I'm glad you're safe!"
+  },
+  {
+   "id": "EVENT021:24E2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah!\nLike I'd kick the bucket that easily!"
+  },
+  {
+   "id": "EVENT021:258E",
+   "indent": [
+    true
+   ],
+   "en": "...Told ya. A \"bad penny,\" just like I said."
+  },
+  {
+   "id": "EVENT021:2625",
+   "indent": [
+    true
+   ],
+   "en": "We'd better get away from here as fast as we can."
+  },
+  {
+   "id": "EVENT021:267B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey!\nWait, Crinn!\nThis place is......"
+  },
+  {
+   "id": "EVENT021:26AD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This place is my castle.\nI'd really rather you didn't just barge in."
+  },
+  {
+   "id": "EVENT021:2706",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Trespassing in the castle of the benefactor\nwho ended your war for you...\nEarthling manners are just the worst!"
+  },
+  {
+   "id": "EVENT021:2775",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's over...?\nOur war is...?"
+  },
+  {
+   "id": "EVENT021:27A5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right, your war is over.\nAren't you happy?\nWhy don't you celebrate a little more...?"
+  },
+  {
+   "id": "EVENT021:2805",
+   "indent": [
+    true
+   ],
+   "en": "...Are you saying Deloyer's independence\nhas been won?"
+  },
+  {
+   "id": "EVENT021:2836",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hmm, who knows? I don't know about that.\nBut the war being over,\nthat part's true."
+  },
+  {
+   "id": "EVENT021:2878",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Just a little while ago, the Federation's\nacting commissioner and the leader of the\nLiberation Army signed a peace accord."
+  },
+  {
+   "id": "EVENT021:28FF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A peace accord...?\nAre you saying Dr. Samarin\nsigned a peace accord with the Federation?!"
+  },
+  {
+   "id": "EVENT021:294D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You're so persistent!\nThat's what I've been telling you!"
+  },
+  {
+   "id": "EVENT021:29B3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That's a lie!\nCalling this independence... it's a total lie!"
+  },
+  {
+   "id": "EVENT021:29F7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Until I hear it from Dr. Samarin's own mouth,\nI will never believe it!"
+  },
+  {
+   "id": "EVENT021:2A3F",
+   "indent": [
+    true
+   ],
+   "en": "Yeah...!"
+  },
+  {
+   "id": "EVENT021:2A5D",
+   "indent": [
+    true
+   ],
+   "en": "Ugh~, you're all so stubborn, every last one of you!"
+  },
+  {
+   "id": "EVENT021:2AC8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Godeath might get mad at me again,\nbut it can't be helped...\nLet's just say it was unavoidable!"
+  },
+  {
+   "id": "EVENT021:2C91",
+   "indent": [
+    true
+   ],
+   "en": "Th-that's a monster...!",
+   "note": "review: editorial: 'A-A monster, that is' was garbled; stammer kept."
+  },
+  {
+   "id": "EVENT021:2CE5",
+   "indent": [
+    true
+   ],
+   "en": "So this place was his home base!"
+  },
+  {
+   "id": "EVENT021:2D84",
+   "indent": [
+    true
+   ],
+   "en": "Now then, whoever wants to die first, come at me!"
+  },
+  {
+   "id": "EVENT021:2DAE",
+   "indent": [
+    true
+   ],
+   "en": "You've got nowhere left to run, Gaap!"
+  },
+  {
+   "id": "EVENT021:2E09",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So you made it all the way here.\nLittle boy..."
+  },
+  {
+   "id": "EVENT021:2E40",
+   "indent": [
+    true
+   ],
+   "en": "Time we settled this!",
+   "note": "[unified with EVENT010:166B]"
+  },
+  {
+   "id": "EVENT021:2E7C",
+   "indent": [
+    true
+   ],
+   "en": "My, great minds think alike!"
+  },
+  {
+   "id": "EVENT021:2E99",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I was just thinking, too,\n\"I really have to finish you off,\"\nyou know~",
+   "note": "＠ heart -> '~' at the end."
+  },
+  {
+   "id": "EVENT021:2EF3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Heh!\nNow this'll be fun...!\nTry it if you think you can!"
+  },
+  {
+   "id": "EVENT021:2F24",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Back then...\nyou didn't finish me off.\nNow I'll make you regret it!"
+  },
+  {
+   "id": "EVENT021:3044",
+   "indent": [
+    true
+   ],
+   "en": "N-No way...!"
+  },
+  {
+   "id": "EVENT021:3064",
+   "indent": [
+    true
+   ],
+   "en": "Now, I'll be taking my body back!"
+  },
+  {
+   "id": "EVENT021:30A6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Me, of all people, losing...!\nTo a half-dead loser like thiiis...!"
+  },
+  {
+   "id": "EVENT021:337E",
+   "indent": [
+    true
+   ],
+   "en": "\"Afeta of Wind\" recovery complete."
+  },
+  {
+   "id": "EVENT021:33BD",
+   "indent": [
+    true
+   ],
+   "en": "\"Afeta of Wind\" recovery complete."
+  },
+  {
+   "id": "EVENT021:33FB",
+   "indent": [
+    true
+   ],
+   "en": "\"Afeta of Wind\" recovery complete."
+  },
+  {
+   "id": "EVENT021:342E",
+   "indent": [
+    true
+   ],
+   "en": "That's finally two of them... huh...",
+   "note": "Two Afeta recovered so far (Fire, Wind)."
+  },
+  {
+   "id": "EVENT021:3494",
+   "indent": [
+    true
+   ],
+   "en": "This feeling...?!"
+  },
+  {
+   "id": "EVENT021:34CC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Pegasus Saber?\nIt's you, Pegasus Saber, isn't it?!"
+  },
+  {
+   "id": "EVENT021:350C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I see...!\nBecause that Gaap fellow was defeated,\nthis area has returned to \"Earth.\"",
+   "note": "Rows 3494-3886 are three variants of the same scene (Da-Garn / Da-Garn X); translated identically. 'Earth' kept in quotes as in source."
+  },
+  {
+   "id": "EVENT021:3566",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Pegasus Saber,\nyou're sleeping somewhere\nin this area, aren't you?"
+  },
+  {
+   "id": "EVENT021:359D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Just wait.\nI'll wake you up, I swear!"
+  },
+  {
+   "id": "EVENT021:3606",
+   "indent": [
+    true
+   ],
+   "en": "This feeling...?!"
+  },
+  {
+   "id": "EVENT021:363E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Pegasus Saber?\nIt's you, Pegasus Saber, isn't it?!"
+  },
+  {
+   "id": "EVENT021:367E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I see...!\nBecause that Gaap fellow was defeated,\nthis area has returned to \"Earth.\""
+  },
+  {
+   "id": "EVENT021:36D9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Pegasus Saber,\nyou're sleeping somewhere\nin this area, aren't you?"
+  },
+  {
+   "id": "EVENT021:3710",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Just wait.\nI'll wake you up, I swear!"
+  },
+  {
+   "id": "EVENT021:377D",
+   "indent": [
+    true
+   ],
+   "en": "This feeling...?!"
+  },
+  {
+   "id": "EVENT021:37B5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Pegasus Saber?\nIt's you, Pegasus Saber, isn't it?!"
+  },
+  {
+   "id": "EVENT021:37F5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I see...!\nBecause that Gaap fellow was defeated,\nthis area has returned to \"Earth.\""
+  },
+  {
+   "id": "EVENT021:384F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Pegasus Saber,\nyou're sleeping somewhere\nin this area, aren't you?"
+  },
+  {
+   "id": "EVENT021:3886",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Just wait.\nI'll wake you up, I swear!"
+  },
+  {
+   "id": "EVENT021:3923",
+   "indent": [
+    true
+   ],
+   "en": "Well then, I'm off!"
+  },
+  {
+   "id": "EVENT021:394F",
+   "indent": [
+    true
+   ],
+   "en": "Right, go out there and fight hard!"
+  },
+  {
+   "id": "EVENT021:3981",
+   "indent": [
+    true
+   ],
+   "en": "Don't do anything reckless, Katori."
+  },
+  {
+   "id": "EVENT021:39C0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It'll be fine!\nAfter all, he's got ME with him!"
+  },
+  {
+   "id": "EVENT021:3A00",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ex-{F6}act-{F6}ly,{F6} that's why I'm worried!\nKenta, you always get carried away so fast!"
+  },
+  {
+   "id": "EVENT021:3A51",
+   "indent": [
+    true
+   ],
+   "en": "Tch...!"
+  },
+  {
+   "id": "EVENT021:3A86",
+   "indent": [
+    true
+   ],
+   "en": "Whenever you need our help,\njust say so, okay?"
+  },
+  {
+   "id": "EVENT021:3AC4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes!\n...And Dr. Yoshiko,\nwhenever you need me, just say the word."
+  },
+  {
+   "id": "EVENT021:3B0F",
+   "indent": [
+    true
+   ],
+   "en": "...O-okay.",
+   "note": "Yoshiko is flustered (she has feelings for Katori), so stammered 'O-Okay.'"
+  },
+  {
+   "id": "EVENT021:3BF8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...So then,\nRocky, you and the others are\nstill going to keep on fighting?"
+  },
+  {
+   "id": "EVENT021:3C44",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah.\n...This sort of thing\nisn't the independence we wanted."
+  },
+  {
+   "id": "EVENT021:3C79",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It might just be a last-ditch struggle,\nbut we figure we'll kick and flail a while longer."
+  },
+  {
+   "id": "EVENT021:3CBA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Besides... the Federation ain't our only enemy.\nNo tellin' when them monsters'll show up again."
+  },
+  {
+   "id": "EVENT021:3D0C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I see.\nThen what about you, Crinn...?"
+  },
+  {
+   "id": "EVENT021:3D55",
+   "indent": [
+    true
+   ],
+   "en": "I......"
+  },
+  {
+   "id": "EVENT021:3D7A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You want to go\nwith Shunpei and the others, don't you?"
+  },
+  {
+   "id": "EVENT021:3DBE",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT021:3DE9",
+   "indent": [
+    true
+   ],
+   "en": "Then go, Crinn!"
+  },
+  {
+   "id": "EVENT021:3E27",
+   "indent": [
+    true
+   ],
+   "en": "Rocky?"
+  },
+  {
+   "id": "EVENT021:3E3B",
+   "indent": [
+    true
+   ],
+   "en": "But if I do that, then who'll..."
+  },
+  {
+   "id": "EVENT021:3E5E",
+   "indent": [
+    true
+   ],
+   "en": "You've got us, nasshi."
+  },
+  {
+   "id": "EVENT021:3F6C",
+   "indent": [
+    true
+   ],
+   "en": "Everyone...!"
+  },
+  {
+   "id": "EVENT021:3F96",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Us members of the \"Fang of the Sun\" have got\nyour back. Don't you worry about things here!"
+  },
+  {
+   "id": "EVENT021:3FE8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So go fight without worrying.\n...Crinn,\nyou act the way you think is right."
+  },
+  {
+   "id": "EVENT021:403D",
+   "indent": [
+    true
+   ],
+   "en": "B-but..."
+  },
+  {
+   "id": "EVENT021:4068",
+   "indent": [
+    true
+   ],
+   "en": "There's no need to worry, nasshi!"
+  },
+  {
+   "id": "EVENT021:409B",
+   "indent": [
+    true
+   ],
+   "en": "Trust me a little, would ya!"
+  },
+  {
+   "id": "EVENT021:40F0",
+   "indent": [
+    true
+   ],
+   "en": "Crinn..."
+  },
+  {
+   "id": "EVENT021:4130",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...All right.\nThank you, everyone!\nI'll... go fight alongside Shunpei and the others!"
+  },
+  {
+   "id": "EVENT021:4171",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "To see for myself... the enemy\nthat, for now, we still can't see...!"
+  },
+  {
+   "id": "EVENT021:41B9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah!\nNow that's our comrade talkin'!",
+   "note": "＃ rendered '!'."
+  },
+  {
+   "id": "EVENT021:420C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...So then,\nCrinn, you and the others are\nstill going to keep on fighting?"
+  },
+  {
+   "id": "EVENT021:4258",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah.\n...I just can't believe that this\nis the independence we wanted."
+  },
+  {
+   "id": "EVENT021:42A8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It might just be a last-ditch struggle,\nbut we figure we'll kick and flail a while longer.",
+   "note": "review: accuracy: subject restored; matches 3C79."
+  },
+  {
+   "id": "EVENT021:42E9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Besides... the Federation ain't our only enemy.\nNo tellin' when them monsters'll show up again."
+  },
+  {
+   "id": "EVENT021:433B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I see.\nThen what about you, Crinn...?"
+  },
+  {
+   "id": "EVENT021:4384",
+   "indent": [
+    true
+   ],
+   "en": "I......"
+  },
+  {
+   "id": "EVENT021:43A9",
+   "indent": [
+    true
+   ],
+   "en": "You want to go with everyone, don't you?"
+  },
+  {
+   "id": "EVENT021:43E6",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT021:4411",
+   "indent": [
+    true
+   ],
+   "en": "Then go, Crinn!"
+  },
+  {
+   "id": "EVENT021:444F",
+   "indent": [
+    true
+   ],
+   "en": "Rocky?"
+  },
+  {
+   "id": "EVENT021:4463",
+   "indent": [
+    true
+   ],
+   "en": "But if I do that, then who'll..."
+  },
+  {
+   "id": "EVENT021:4486",
+   "indent": [
+    true
+   ],
+   "en": "You've got us, nasshi."
+  },
+  {
+   "id": "EVENT021:4594",
+   "indent": [
+    true
+   ],
+   "en": "Everyone...!"
+  },
+  {
+   "id": "EVENT021:45BE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Us members of the \"Fang of the Sun\" have got\nyour back. Don't you worry about things here!"
+  },
+  {
+   "id": "EVENT021:4610",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So go fight without worrying.\n...Crinn,\nyou act the way you think is right."
+  },
+  {
+   "id": "EVENT021:4665",
+   "indent": [
+    true
+   ],
+   "en": "B-but..."
+  },
+  {
+   "id": "EVENT021:4690",
+   "indent": [
+    true
+   ],
+   "en": "There's no need to worry, nasshi!"
+  },
+  {
+   "id": "EVENT021:46C3",
+   "indent": [
+    true
+   ],
+   "en": "Trust me a little, would ya!"
+  },
+  {
+   "id": "EVENT021:4718",
+   "indent": [
+    true
+   ],
+   "en": "Crinn..."
+  },
+  {
+   "id": "EVENT021:4758",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...All right.\nThank you, everyone!\nI'm... setting out on a journey to fight!"
+  },
+  {
+   "id": "EVENT021:478E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "To see for myself... the enemy\nthat, for now, we still can't see...!",
+   "note": "review: editorial: matches 4171."
+  },
+  {
+   "id": "EVENT021:47D6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah!\nNow that's our comrade talkin'!"
+  },
+  {
+   "id": "EVENT021:487D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Phew~~~!\nSo much stuff happened here, huh?"
+  },
+  {
+   "id": "EVENT021:48C3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Our reunion with Exkaiser,\nand the Satan J-Decker incident...\nI guess we owe GGG a \"favor\" now, too."
+  },
+  {
+   "id": "EVENT021:4946",
+   "indent": [
+    true
+   ],
+   "en": "...And Shunpei came back, too..."
+  },
+  {
+   "id": "EVENT021:4975",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT021:499E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We got the second \"Afeta\" back,\nand gained a reliable new ally in Crinn!\nAll in all, everything's OK! ...More or less?"
+  },
+  {
+   "id": "EVENT021:4A19",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, I guess so."
+  },
+  {
+   "id": "EVENT021:4A3B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Alll riiight~!\nOn to the next area, let's go!",
+   "note": "＃ rendered '!' (merged into existing '!')."
+  },
+  {
+   "id": "EVENT021:4A86",
+   "speaker": "",
+   "indent": [],
+   "en": "Members newly confirmed this time:",
+   "head": true,
+   "note": "Roll-call format follows EVENT014:4C09 / EVENT010:4502 ('<name>, of <group>')."
+  },
+  {
+   "id": "EVENT021:4AA8",
+   "speaker": "",
+   "indent": [],
+   "en": "Exkaiser, of the Space Police Kaisers.",
+   "head": true
+  },
+  {
+   "id": "EVENT021:4ACD",
+   "speaker": "",
+   "indent": [
+    false,
+    false,
+    false
+   ],
+   "en": "Thunder Baron, of the Space Guard.\nDr. Amano, of the Amano Rescue Team.\nHaruka Amano, of the Amano Rescue Team.\nYoshiko Kunieda, of the Amano Rescue Team.",
+   "head": true
+  },
+  {
+   "id": "EVENT021:4B3E",
+   "speaker": "",
+   "indent": [],
+   "en": "Guard Diver, of the Brave Express team.",
+   "head": true
+  },
+  {
+   "id": "EVENT021:4B60",
+   "speaker": "",
+   "indent": [
+    false,
+    false,
+    false
+   ],
+   "en": "Deckerd, of the Brave Police.\n(Currently out of action for repairs)\nPower Joe, of the Brave Police.\nDuke, of the Brave Police.",
+   "head": true
+  },
+  {
+   "id": "EVENT021:4BBD",
+   "speaker": "",
+   "indent": [],
+   "en": "Regina Argine, Brave Police chief engineer.",
+   "head": true
+  },
+  {
+   "id": "EVENT021:4BE5",
+   "speaker": "",
+   "indent": [],
+   "en": "Sharanla Sheathluh, daughter of the Sheathluh family.",
+   "head": true
+  },
+  {
+   "id": "EVENT021:4C09",
+   "speaker": "",
+   "indent": [],
+   "en": "En Daidouji, of Space Police Organization Dagwon.",
+   "head": true
+  },
+  {
+   "id": "EVENT021:4C32",
+   "speaker": "",
+   "indent": [],
+   "en": "Crinn Cashim, of the guerrilla unit \"Fang of the Sun\".",
+   "head": true
+  },
+  {
+   "id": "EVENT021:4C5A",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "Magna, Apprentice Holy Brave.\nFlash, Apprentice Holy Brave.",
+   "head": true
+  },
+  {
+   "id": "EVENT021:4C89",
+   "speaker": "",
+   "indent": [],
+   "en": "Shunpei Serizawa, no affiliation.",
+   "head": true
+  },
+  {
+   "id": "EVENT021:4CA1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\n  Crab Gunner",
+   "note": "Unit-intro caption box: kept the empty first line; the full-width indent space rendered as two ASCII spaces."
+  }
+ ]
+}

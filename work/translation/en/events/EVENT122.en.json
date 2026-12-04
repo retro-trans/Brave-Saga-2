@@ -1,0 +1,824 @@
+{
+ "file": "EVENT122.EVD",
+ "rows": [
+  {
+   "id": "EVENT122:0054",
+   "indent": [
+    true
+   ],
+   "en": "Fyanaaaa!"
+  },
+  {
+   "id": "EVENT122:0096",
+   "indent": [
+    true
+   ],
+   "en": "Are you all right...?"
+  },
+  {
+   "id": "EVENT122:00C4",
+   "indent": [
+    true
+   ],
+   "en": "Yes, somehow..."
+  },
+  {
+   "id": "EVENT122:0113",
+   "indent": [
+    true
+   ],
+   "en": "Just now... you called me \"Fyana,\" didn't you?"
+  },
+  {
+   "id": "EVENT122:0163",
+   "indent": [
+    true
+   ],
+   "en": "Huh...?"
+  },
+  {
+   "id": "EVENT122:018C",
+   "indent": [
+    true
+   ],
+   "en": "That's... the name you gave me, isn't it?"
+  },
+  {
+   "id": "EVENT122:01BD",
+   "indent": [
+    true
+   ],
+   "en": "Th-that was..."
+  },
+  {
+   "id": "EVENT122:01E9",
+   "indent": [
+    true
+   ],
+   "en": "It is, isn't it?"
+  },
+  {
+   "id": "EVENT122:027F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Fyana...\nFor some reason, that's what I'd been calling her."
+  },
+  {
+   "id": "EVENT122:02C0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...So you mean\nbefore you called her \"Fyana,\" Chirico,\nshe didn't have a name...?"
+  },
+  {
+   "id": "EVENT122:030F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No... it's the opposite.\nShe'd been called by all sorts of names."
+  },
+  {
+   "id": "EVENT122:0342",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "To her organization, she was \"Proto One.\"\nTo the people of Uoodo, the \"Phantom Lady.\"\nAnd... \"the Reaper,\" too."
+  },
+  {
+   "id": "EVENT122:03A9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yeah.\nI think Gotho called her\n\"Phantom Lady\" too..."
+  },
+  {
+   "id": "EVENT122:03F7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...What a pain.\nOne name oughta be plenty for anybody..."
+  },
+  {
+   "id": "EVENT122:0434",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And then...?\nWhat happened to her after that?"
+  },
+  {
+   "id": "EVENT122:046C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I managed to escape\nfrom the burning city of Uoodo,\nbut I couldn't bring the subject out with me."
+  },
+  {
+   "id": "EVENT122:04D2",
+   "indent": [
+    true
+   ],
+   "en": "The subject......?"
+  },
+  {
+   "id": "EVENT122:04F8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Fyana, I mean.\nShe was a \"Perfect Soldier\" the military\nhad been developing in total secrecy."
+  },
+  {
+   "id": "EVENT122:0567",
+   "indent": [
+    true
+   ],
+   "en": "A Perfect Soldier?"
+  },
+  {
+   "id": "EVENT122:0595",
+   "indent": [
+    true
+   ],
+   "en": "Yeah."
+  },
+  {
+   "id": "EVENT122:05A7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A human with a modified nervous system,\nwho lives for nothing but fighting...\nA \"Perfect Soldier\"... PS for short."
+  },
+  {
+   "id": "EVENT122:05F5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "On the outside, you can't tell one\nfrom an ordinary human. Sex: female.\n...That's all."
+  },
+  {
+   "id": "EVENT122:068B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's horrible!\nRebuilding a living person just to fight...\nNo human being should ever do that...!"
+  },
+  {
+   "id": "EVENT122:0727",
+   "indent": [
+    true
+   ],
+   "en": "Is it done already...?"
+  },
+  {
+   "id": "EVENT122:0758",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yep, the maintenance is all finished.\n...And I rewrote the combat program\njust like you told me to.",
+   "note": "Satoru gender unknown; no pronoun needed."
+  },
+  {
+   "id": "EVENT122:07BA",
+   "indent": [
+    true
+   ],
+   "en": ".........I see."
+  },
+  {
+   "id": "EVENT122:08A6",
+   "indent": [
+    true
+   ],
+   "en": "There you are......"
+  },
+  {
+   "id": "EVENT122:090C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Chirico...!\nYou're going to fight all by yourself?!"
+  },
+  {
+   "id": "EVENT122:094E",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT122:0972",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Shunpei,\nChirico wants to find out for himself\nwhat's in her heart... \"Fyana's\" heart......"
+  },
+  {
+   "id": "EVENT122:09BE",
+   "indent": [
+    true
+   ],
+   "en": "\"Fyana's\"... heart......?"
+  },
+  {
+   "id": "EVENT122:09F5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Right.\nSo let him go alone this time."
+  },
+  {
+   "id": "EVENT122:0A36",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma, that goes for you too...!"
+  },
+  {
+   "id": "EVENT122:0A66",
+   "indent": [
+    true
+   ],
+   "en": "......I know."
+  },
+  {
+   "id": "EVENT122:0A8D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So there you have it.\nGo fight until you're satisfied!"
+  },
+  {
+   "id": "EVENT122:0ACB",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT122:0B3D",
+   "indent": [
+    true
+   ],
+   "en": "Fyana!"
+  },
+  {
+   "id": "EVENT122:0B51",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Fyana! It's me!\nDon't you recognize me?!"
+  },
+  {
+   "id": "EVENT122:0B96",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "She has to know it's me,\nso why is she..."
+  },
+  {
+   "id": "EVENT122:0BD7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The anti-PS program is working.\nI should be able to fight her evenly for a while."
+  },
+  {
+   "id": "EVENT122:0C5F",
+   "indent": [
+    true
+   ],
+   "en": "Fyana!"
+  },
+  {
+   "id": "EVENT122:0CB0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Fyana... As a PS, you'll understand this.\nIt's a Melkian military signal."
+  },
+  {
+   "id": "EVENT122:0D2E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It's me, Chirico!\nYou can't have forgotten me.\nWhy are you fighting me, Fyana?!"
+  },
+  {
+   "id": "EVENT122:0D84",
+   "indent": [
+    true
+   ],
+   "en": "You understand now, Fyana!"
+  },
+  {
+   "id": "EVENT122:0DB7",
+   "indent": [
+    true
+   ],
+   "en": "......Hm?"
+  },
+  {
+   "id": "EVENT122:0DCC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...No!\nWho are you...?!"
+  },
+  {
+   "id": "EVENT122:0DFC",
+   "indent": [
+    true
+   ],
+   "en": "So you're Chirico..."
+  },
+  {
+   "id": "EVENT122:0E30",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This makes the third time we've fought.\n......Chirico,\nso it was you after all.",
+   "note": "0DFC/0E30/0E7D look like alternate Ypsilon lines (branches); 0E7D matches the end of 0E30 word for word."
+  },
+  {
+   "id": "EVENT122:0E7D",
+   "indent": [
+    true
+   ],
+   "en": "...Chirico, so it was you after all."
+  },
+  {
+   "id": "EVENT122:0EBF",
+   "indent": [
+    true
+   ],
+   "en": "You're a... Perfect Soldier too!"
+  },
+  {
+   "id": "EVENT122:0EFF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right.\nI am a Perfect Soldier who has transcended\nhumanity. ...A chosen warrior."
+  },
+  {
+   "id": "EVENT122:0F41",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Proto One was meant to walk that path too.\nAnd the one who led her astray...\nwas you, Chirico!"
+  },
+  {
+   "id": "EVENT122:0F9E",
+   "indent": [
+    true
+   ],
+   "en": "Is she... here on this Earth too?"
+  },
+  {
+   "id": "EVENT122:0FDF",
+   "indent": [
+    true
+   ],
+   "en": "I have no need to answer that."
+  },
+  {
+   "id": "EVENT122:101E",
+   "indent": [
+    true
+   ],
+   "en": "Then I'll find her myself!"
+  },
+  {
+   "id": "EVENT122:1059",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Then it can't be helped.\nI'll take you on.\nLearn your place."
+  },
+  {
+   "id": "EVENT122:10C2",
+   "indent": [
+    true
+   ],
+   "en": "So this is as far as my fate goes......"
+  },
+  {
+   "id": "EVENT122:1133",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Chirico!\nI wanted to show your final moments...\n...to Proto One!",
+   "note": "Rows 1133-124B are repeated word for word in 173D-1854."
+  },
+  {
+   "id": "EVENT122:1180",
+   "indent": [
+    true
+   ],
+   "en": "Hold it right there, Ypsilon!"
+  },
+  {
+   "id": "EVENT122:11C3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "To strike a foe who cannot move\nis a disgrace for a warrior. ......Since when\nhave you sunk to such cowardice?"
+  },
+  {
+   "id": "EVENT122:121B",
+   "indent": [
+    true
+   ],
+   "en": "Heh, your pride won't allow it...?"
+  },
+  {
+   "id": "EVENT122:124B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Very well.\nFor your sake, I'll let him go this time.\nBut next time...... remember that."
+  },
+  {
+   "id": "EVENT122:12F9",
+   "indent": [
+    true
+   ],
+   "en": "Chirico...!"
+  },
+  {
+   "id": "EVENT122:1325",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Chirico,\nI thought I'd never see you again......"
+  },
+  {
+   "id": "EVENT122:1361",
+   "indent": [
+    true
+   ],
+   "en": "Come with me."
+  },
+  {
+   "id": "EVENT122:138B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I made up my mind to, once.\nBut still, I......\nI can't go on living unless I'm with them.",
+   "note": "review: accuracy: same Japanese in both branches (1325-14BA = 192E-1AC3); English unified word for word"
+  },
+  {
+   "id": "EVENT122:13EB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "My comrades are with me, too.\nIf you come with me, we'll find a way."
+  },
+  {
+   "id": "EVENT122:142D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...No.\nAs long as I am a Perfect Soldier,\nit's the same no matter where I run.",
+   "note": "review: accuracy: same Japanese in both branches (1325-14BA = 192E-1AC3); English unified word for word"
+  },
+  {
+   "id": "EVENT122:148F",
+   "indent": [
+    true
+   ],
+   "en": "Fyana..."
+  },
+  {
+   "id": "EVENT122:14BA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Chirico... Just seeing you again\nand hearing you call me by that name\nis enough for me.",
+   "note": "review: accuracy: same Japanese in both branches (1325-14BA = 192E-1AC3); English unified word for word"
+  },
+  {
+   "id": "EVENT122:1516",
+   "indent": [
+    true
+   ],
+   "en": "Fyana!"
+  },
+  {
+   "id": "EVENT122:1583",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(Fyana hadn't forgotten me\nafter all. Knowing that much\nwas enough for me...)"
+  },
+  {
+   "id": "EVENT122:166B",
+   "indent": [
+    true
+   ],
+   "en": "Now... you're going to answer my question."
+  },
+  {
+   "id": "EVENT122:16A3",
+   "indent": [
+    true
+   ],
+   "en": "......!"
+  },
+  {
+   "id": "EVENT122:1700",
+   "indent": [
+    true
+   ],
+   "en": "The tables have turned, Chirico...",
+   "note": "Ypsilon's line in the branch where he gains the upper hand; kept as written."
+  },
+  {
+   "id": "EVENT122:173D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Chirico!\nI wanted to show your final moments...\n...to Proto One!"
+  },
+  {
+   "id": "EVENT122:178A",
+   "indent": [
+    true
+   ],
+   "en": "Hold it right there, Ypsilon!"
+  },
+  {
+   "id": "EVENT122:17CC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "To strike a foe who cannot move\nis a disgrace for a warrior. ......Since when\nhave you sunk to such cowardice?"
+  },
+  {
+   "id": "EVENT122:1824",
+   "indent": [
+    true
+   ],
+   "en": "Heh, your pride won't allow it...?"
+  },
+  {
+   "id": "EVENT122:1854",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Very well.\nFor your sake, I'll let him go this time.\nBut next time...... remember that."
+  },
+  {
+   "id": "EVENT122:1902",
+   "indent": [
+    true
+   ],
+   "en": "Chirico...!"
+  },
+  {
+   "id": "EVENT122:192E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Chirico,\nI thought I'd never see you again......"
+  },
+  {
+   "id": "EVENT122:196A",
+   "indent": [
+    true
+   ],
+   "en": "Come with me."
+  },
+  {
+   "id": "EVENT122:1994",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I made up my mind to, once.\nBut still, I......\nI can't go on living unless I'm with them."
+  },
+  {
+   "id": "EVENT122:19F4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "My comrades are with me, too.\nIf you come with me, we'll find a way."
+  },
+  {
+   "id": "EVENT122:1A36",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...No.\nAs long as I am a Perfect Soldier,\nit's the same no matter where I run.",
+   "note": "review: accuracy: same Japanese in both branches (1325-14BA = 192E-1AC3); English unified word for word"
+  },
+  {
+   "id": "EVENT122:1A98",
+   "indent": [
+    true
+   ],
+   "en": "Fyana..."
+  },
+  {
+   "id": "EVENT122:1AC3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Chirico... Just seeing you again\nand hearing you call me by that name\nis enough for me."
+  },
+  {
+   "id": "EVENT122:1B1F",
+   "indent": [
+    true
+   ],
+   "en": "Fyana!"
+  },
+  {
+   "id": "EVENT122:1BBD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So there was another\nPerfect Soldier besides her..."
+  },
+  {
+   "id": "EVENT122:1BF9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Fyana\nhadn't forgotten about me.\nKnowing that much is enough......"
+  },
+  {
+   "id": "EVENT122:1C55",
+   "indent": [
+    true
+   ],
+   "en": "I suppose so..."
+  },
+  {
+   "id": "EVENT122:1C7E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Manami,\nyou seem to know your stuff."
+  },
+  {
+   "id": "EVENT122:1CB8",
+   "indent": [
+    true
+   ],
+   "en": "Need you even ask?"
+  },
+  {
+   "id": "EVENT122:1CDD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Perfect Soldiers grow stronger\nthe more combat experience they gain.\n...My AT has hit its limit at this level."
+  },
+  {
+   "id": "EVENT122:1D46",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You need an upgraded AT.\n......Got it."
+  },
+  {
+   "id": "EVENT122:1D7F",
+   "indent": [
+    true
+   ],
+   "en": "Sorry to put this on you..."
+  },
+  {
+   "id": "EVENT122:1DCB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......But you know, Chirico,\nno matter how upgraded a machine is,\nit can't make up for the pilot's skill."
+  },
+  {
+   "id": "EVENT122:1E26",
+   "indent": [
+    true
+   ],
+   "en": "...I know."
+  },
+  {
+   "id": "EVENT122:1E71",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "On your pride as a Perfect Soldier, you want\nto defeat Chirico fair and square in battle.\n......Am I wrong?",
+   "note": "Godeath (gender unknown) addresses Ypsilon; 4 Japanese lines' meaning fitted into 3."
+  },
+  {
+   "id": "EVENT122:1EE1",
+   "indent": [
+    true
+   ],
+   "en": "......!"
+  },
+  {
+   "id": "EVENT122:1F5D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ypsilon,\nI shall honor that pride of yours.\nBut do not forget..."
+  },
+  {
+   "id": "EVENT122:1F99",
+   "indent": [
+    true
+   ],
+   "en": "...it is also your weakness."
+  },
+  {
+   "id": "EVENT122:1FDC",
+   "indent": [
+    true
+   ],
+   "en": ".........!"
+  }
+ ]
+}

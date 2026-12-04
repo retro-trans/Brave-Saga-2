@@ -1,0 +1,809 @@
+{
+ "file": "EVENT008.EVD",
+ "rows": [
+  {
+   "id": "EVENT008:0067",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Roger.\nSo is that everything you need from us?",
+   "note": "Long-Long is on comms with the caller (Seia's side) as the event opens; 'from us' read as what the caller wants of the ship."
+  },
+  {
+   "id": "EVENT008:00D2",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Manami...!"
+  },
+  {
+   "id": "EVENT008:0115",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A transmission...?\nFrom where...?"
+  },
+  {
+   "id": "EVENT008:0144",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Umm...\nI don't really get it, but\nI think it's some bigwig from the Defense Force..."
+  },
+  {
+   "id": "EVENT008:018E",
+   "indent": [
+    true
+   ],
+   "en": "From the Defense Force...?"
+  },
+  {
+   "id": "EVENT008:01AA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "To hand over intelligence data in this emergency,\nwe request permission to board your vessel."
+  },
+  {
+   "id": "EVENT008:0203",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If it's data,\nthey could just transmit it to us directly."
+  },
+  {
+   "id": "EVENT008:0241",
+   "indent": [
+    true
+   ],
+   "en": "So there's some reason they can only tell us\nface to face..."
+  },
+  {
+   "id": "EVENT008:02F3",
+   "indent": [
+    true
+   ],
+   "en": "Roger. Permission to board granted."
+  },
+  {
+   "id": "EVENT008:0317",
+   "indent": [
+    true
+   ],
+   "en": "Thank you very much."
+  },
+  {
+   "id": "EVENT008:0344",
+   "indent": [
+    true
+   ],
+   "en": "Then we'll be waiting for you."
+  },
+  {
+   "id": "EVENT008:03A4",
+   "indent": [
+    true
+   ],
+   "en": "Let's go, McCrane...!"
+  },
+  {
+   "id": "EVENT008:03D7",
+   "indent": [
+    true
+   ],
+   "en": "...Roger!"
+  },
+  {
+   "id": "EVENT008:04B2",
+   "indent": [
+    true
+   ],
+   "en": "Come in..."
+  },
+  {
+   "id": "EVENT008:04CA",
+   "indent": [
+    true
+   ],
+   "en": "Excuse me!"
+  },
+  {
+   "id": "EVENT008:0588",
+   "indent": [
+    true
+   ],
+   "en": "Ah, it's you...!"
+  },
+  {
+   "id": "EVENT008:05B7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I am Colonel Seia Onoue, transferred from the\nGround Defense Force, Tohoku Regional Battalion,\n9th Division, to the Special Intelligence Unit!"
+  },
+  {
+   "id": "EVENT008:0620",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Under Special Order No. 813,\nI have been ordered to deliver intelligence data,\nand I have come to do so!"
+  },
+  {
+   "id": "EVENT008:0671",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ah...!\nUmm... I-I'm..."
+  },
+  {
+   "id": "EVENT008:06AA",
+   "indent": [
+    true
+   ],
+   "en": "I am Fighbird of the Space Guard!"
+  },
+  {
+   "id": "EVENT008:06F3",
+   "indent": [
+    true
+   ],
+   "en": "B-Big Bro Katori...!"
+  },
+  {
+   "id": "EVENT008:0737",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, that's right...\nI have another name, too."
+  },
+  {
+   "id": "EVENT008:0776",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I am Yutaro Katori,\nof the Amano Rescue Team!"
+  },
+  {
+   "id": "EVENT008:07BE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Hey, you know,\nyou don't have to salute every single time, right?",
+   "note": "Seiji has gender: unknown in glossary; no pronouns used for Seiji in this slice."
+  },
+  {
+   "id": "EVENT008:0801",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Heheh... Sorry.\nBut formally, I'm required to say it that way."
+  },
+  {
+   "id": "EVENT008:0848",
+   "indent": [
+    true
+   ],
+   "en": "Seia...!"
+  },
+  {
+   "id": "EVENT008:0877",
+   "indent": [
+    true
+   ],
+   "en": "It's been a while, Yuta."
+  },
+  {
+   "id": "EVENT008:08B0",
+   "indent": [
+    true
+   ],
+   "en": "Whaaat, so she's someone you know, Yuta...",
+   "note": "Kenta addresses Yuta directly ('someone you know, Yuta'); the Japanese could also be musing about Yuta in 3rd person."
+  },
+  {
+   "id": "EVENT008:08ED",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah...!\nSeia is a really important ally\nof the Brave Police."
+  },
+  {
+   "id": "EVENT008:0936",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...But,\nwhy are you here, Seia...?"
+  },
+  {
+   "id": "EVENT008:096F",
+   "indent": [
+    true
+   ],
+   "en": "To bring you all some top-secret information."
+  },
+  {
+   "id": "EVENT008:09BE",
+   "indent": [
+    true
+   ],
+   "en": "Top-secret information...?"
+  },
+  {
+   "id": "EVENT008:09ED",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm sorry to rush you,\nbut could you give us your report right away?"
+  },
+  {
+   "id": "EVENT008:0A35",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Let's see.\nShowing you is probably the easiest way."
+  },
+  {
+   "id": "EVENT008:0A7C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...This footage was taken during\nour own investigation, based on information\nwe obtained through a top-secret channel."
+  },
+  {
+   "id": "EVENT008:0AD5",
+   "indent": [
+    true
+   ],
+   "en": "So what's the deal with this mountain?"
+  },
+  {
+   "id": "EVENT008:0B04",
+   "indent": [
+    true
+   ],
+   "en": "It's a volcano...!"
+  },
+  {
+   "id": "EVENT008:0B23",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wait a moment, please.\nNear the crater... don't you see a strange object?"
+  },
+  {
+   "id": "EVENT008:0B66",
+   "indent": [
+    true
+   ],
+   "en": "Near the crater...?"
+  },
+  {
+   "id": "EVENT008:0B85",
+   "indent": [
+    true
+   ],
+   "en": "I can't really... tell."
+  },
+  {
+   "id": "EVENT008:0BA8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I have a close-up of the area around the crater.\nTake a look at that."
+  },
+  {
+   "id": "EVENT008:0BEF",
+   "indent": [
+    true
+   ],
+   "en": "This is......!"
+  },
+  {
+   "id": "EVENT008:0C0D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's kinda creepy.\n...What on earth is this thing?"
+  },
+  {
+   "id": "EVENT008:0C44",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We don't know exactly.\nBut judging from our investigation, we suspect\nit's something like a railway gun..."
+  },
+  {
+   "id": "EVENT008:0C99",
+   "indent": [
+    true
+   ],
+   "en": "A railway gun...?"
+  },
+  {
+   "id": "EVENT008:0CBB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A railway gun is a big cannon\nmounted on a train's flatcar, so it can\nbe fired while it's still on the train."
+  },
+  {
+   "id": "EVENT008:0D10",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Its biggest strength is that it can not only\nmove to the firing point quickly, but also\nfire and pull out again just as quickly."
+  },
+  {
+   "id": "EVENT008:0E02",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I get it... after it attacks,\nit can just dash right off\nand get away."
+  },
+  {
+   "id": "EVENT008:0E51",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No... more than that,\nif it makes full use of its mobility,\nit can attack an even wider area...!"
+  },
+  {
+   "id": "EVENT008:0EAD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Looks like they're trying to carry out\none outrageous plan..."
+  },
+  {
+   "id": "EVENT008:0EF3",
+   "indent": [
+    true
+   ],
+   "en": "...Yes."
+  },
+  {
+   "id": "EVENT008:0F07",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If a railway gun this size were used,\nno matter where you were in this country,\nthere'd be no way to escape its attack."
+  },
+  {
+   "id": "EVENT008:0F63",
+   "indent": [
+    true
+   ],
+   "en": "No way......"
+  },
+  {
+   "id": "EVENT008:0F8C",
+   "indent": [
+    true
+   ],
+   "en": "It's not... finished yet."
+  },
+  {
+   "id": "EVENT008:0FC2",
+   "indent": [
+    true
+   ],
+   "en": "Seiji...?"
+  },
+  {
+   "id": "EVENT008:1004",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This railway gun knockoff...\nany way you look at it, it's half-built.\nSo if we smash it before it's done...?!"
+  },
+  {
+   "id": "EVENT008:1063",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Destroy it completely before it's done...\nA plan to catch the enemy off guard."
+  },
+  {
+   "id": "EVENT008:10AB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yes...!\nWe can't let the enemy run loose like this!"
+  },
+  {
+   "id": "EVENT008:10EE",
+   "indent": [
+    true
+   ],
+   "en": "And while we're at it, let's smash their hideout too!"
+  },
+  {
+   "id": "EVENT008:1127",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Exactly!\nDon't people always say \"Strike first, win first\"?\nLet's launch right away!"
+  },
+  {
+   "id": "EVENT008:11A8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa!\nWh-What...?!"
+  },
+  {
+   "id": "EVENT008:11CD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It's an enemy attack...!\nThey're going after the Moby Dick!\nThere are... um......"
+  },
+  {
+   "id": "EVENT008:1272",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Long-Long!\nLook! That black shadow!"
+  },
+  {
+   "id": "EVENT008:12BA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's...!\nThis ID code... it's the Brave Police?!"
+  },
+  {
+   "id": "EVENT008:13E1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So they showed up after all.\nI was right to wait here."
+  },
+  {
+   "id": "EVENT008:1426",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This is McCrane.\nI've engaged the enemy atop the Moby Dick!"
+  },
+  {
+   "id": "EVENT008:1514",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...McCrane?!\nThank goodness! We couldn't reach you,\nso I was really worried!"
+  },
+  {
+   "id": "EVENT008:154E",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry to have worried you, Boss!"
+  },
+  {
+   "id": "EVENT008:1579",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No, it's okay!\nYou're safe, McCrane, and that's what matters!"
+  },
+  {
+   "id": "EVENT008:15B0",
+   "indent": [
+    true
+   ],
+   "en": "Boss... give me your orders!"
+  },
+  {
+   "id": "EVENT008:15D6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Got it...!\nMcCrane!\nBeat the enemy and protect the Moby Dick!"
+  },
+  {
+   "id": "EVENT008:1654",
+   "indent": [
+    true
+   ],
+   "en": "Long-Long!"
+  },
+  {
+   "id": "EVENT008:1681",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You don't have to spell it out...!\nOK! Ready whenever you are!"
+  },
+  {
+   "id": "EVENT008:16CB",
+   "indent": [
+    true
+   ],
+   "en": "...You heard her."
+  },
+  {
+   "id": "EVENT008:172F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Allll right!\nEveryone, sortie!"
+  },
+  {
+   "id": "EVENT008:181A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Shadow-Maru!\nSo you're the one who's been protecting the Boss.",
+   "note": "review: proofread: tense mismatch ('it was you who's been')"
+  },
+  {
+   "id": "EVENT008:1855",
+   "indent": [
+    true
+   ],
+   "en": "Mister Deckerd asked me to, y'see."
+  },
+  {
+   "id": "EVENT008:1908",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!",
+   "note": "Shizuma's retreat line (end of battle). [unified with EVENT002:1BE4]"
+  },
+  {
+   "id": "EVENT008:1941",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That day,\nMcCrane was on a special mission,\noperating with us in the Defense Force."
+  },
+  {
+   "id": "EVENT008:198C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...If I remember right,\nyou were investigating a volcano\nthat had started getting more active, right?"
+  },
+  {
+   "id": "EVENT008:19D3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes...\nAnd that's where we got caught up\nin that earthquake."
+  },
+  {
+   "id": "EVENT008:1A81",
+   "indent": [
+    true
+   ],
+   "en": "Any signs of an eruption...?!",
+   "note": "Flashback: Seia asking (presumably the survey team / McCrane) whether there are signs of an eruption; ＄ rendered ?!."
+  },
+  {
+   "id": "EVENT008:1ACB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's strange...\nFor the quakes to start this soon..."
+  },
+  {
+   "id": "EVENT008:1B01",
+   "indent": [
+    true
+   ],
+   "en": "......!"
+  },
+  {
+   "id": "EVENT008:1B38",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Seia...!\nThis earthquake isn't volcanic!"
+  },
+  {
+   "id": "EVENT008:1B82",
+   "indent": [
+    true
+   ],
+   "en": "What did you say...?!"
+  },
+  {
+   "id": "EVENT008:1BAF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If I calculate the epicenter from these tremors,\nthe earthquakes are happening on a global scale!"
+  },
+  {
+   "id": "EVENT008:1C06",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No...!\nA worldwide earthquake...?"
+  },
+  {
+   "id": "EVENT008:1C50",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Either way, it's dangerous here!\nLet's pull back for now!"
+  },
+  {
+   "id": "EVENT008:1C96",
+   "indent": [
+    true
+   ],
+   "en": "Understood."
+  },
+  {
+   "id": "EVENT008:1CBD",
+   "indent": [
+    true
+   ],
+   "en": "All units, withdraw!"
+  },
+  {
+   "id": "EVENT008:1D90",
+   "indent": [
+    true
+   ],
+   "en": "Then, when we went back\nto survey the volcano again..."
+  },
+  {
+   "id": "EVENT008:1DC1",
+   "indent": [
+    true
+   ],
+   "en": "...you found that railway gun knockoff, huh?",
+   "note": "review: editorial: match Seiji's 'railway gun knockoff' (1004) within the scene"
+  },
+  {
+   "id": "EVENT008:1DFD",
+   "indent": [
+    true
+   ],
+   "en": "Yes."
+  },
+  {
+   "id": "EVENT008:1E34",
+   "indent": [
+    true
+   ],
+   "en": "...That concludes my report."
+  },
+  {
+   "id": "EVENT008:1E69",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Shocking top-secret intel, and dependable allies.\n...Thank you!\nI've received them both, loud and clear."
+  },
+  {
+   "id": "EVENT008:1EBE",
+   "indent": [
+    true
+   ],
+   "en": "Well then, I'll be going..."
+  },
+  {
+   "id": "EVENT008:1EFF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Huh...?\nSeia, you're not\ncoming with us?"
+  },
+  {
+   "id": "EVENT008:1F46",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm going back to Defense Force HQ\nto take up a rear-support post for VARS."
+  },
+  {
+   "id": "EVENT008:1F91",
+   "indent": [
+    true
+   ],
+   "en": "Rear support, huh... That sounds kinda cool!"
+  },
+  {
+   "id": "EVENT008:1FCA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm actually pretty useful, you know!\nSo go ahead and count on me a little!"
+  },
+  {
+   "id": "EVENT008:200D",
+   "indent": [
+    true
+   ],
+   "en": "Thank you, Seia...!"
+  },
+  {
+   "id": "EVENT008:2056",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...It won't be long now.\nBrace yourselves, Braves...!"
+  }
+ ]
+}

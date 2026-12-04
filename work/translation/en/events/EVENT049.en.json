@@ -1,0 +1,421 @@
+{
+ "file": "EVENT049.EVD",
+ "rows": [
+  {
+   "id": "EVENT049:001C",
+   "speaker": "",
+   "indent": [
+    false,
+    false,
+    false
+   ],
+   "en": "Parallel worlds.\nOther universes, existing in a different space...\nWorlds where countless \"unknown realities\" exist,\nunlike the \"reality\" that we perceive...",
+   "head": true,
+   "note": "Rows 001C-0168 (opening narration) already had English in EVENT049.json; kept unchanged."
+  },
+  {
+   "id": "EVENT049:0086",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "Everyone has a \"turning point,\"\nand the choice made then decides their \"reality.\"",
+   "head": true
+  },
+  {
+   "id": "EVENT049:00B7",
+   "speaker": "",
+   "indent": [
+    false,
+    false,
+    false
+   ],
+   "en": "When the \"resolve\" one chose\ngives birth to \"one reality,\"\nthe \"resolve\" one did not choose\ngives birth to \"another reality\"...",
+   "head": true
+  },
+  {
+   "id": "EVENT049:010F",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Countless \"other realities.\"\nThey are an unknown realm no one can see.\nAnd they are the \"what-if worlds\" everyone dreams of.",
+   "head": true
+  },
+  {
+   "id": "EVENT049:0168",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "This is the story of the Braves,\nwhich began in a \"what-if world.\"",
+   "head": true
+  },
+  {
+   "id": "EVENT049:01E5",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "...Respond!\nKaisers, respond!",
+   "head": true,
+   "note": "Head rows 01E5-0355: unseen HQ/operator voices (no name box) during the Kaisers' disappearance; rendered as radio/operator calls."
+  },
+  {
+   "id": "EVENT049:0239",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "The energy mass near the target point\nis rising sharply!\n...We can't measure it!",
+   "head": true
+  },
+  {
+   "id": "EVENT049:02A5",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "Spatial stability rate dropping!\nIt's going to tear open!",
+   "head": true
+  },
+  {
+   "id": "EVENT049:0304",
+   "speaker": "",
+   "indent": [],
+   "en": "...We still can't reestablish contact\nwith the Kaisers!",
+   "head": true
+  },
+  {
+   "id": "EVENT049:0355",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Life signs confirmed inside the energy hole!\n...Unidentified! They don't match\nthe pattern of any known life form!",
+   "head": true
+  },
+  {
+   "id": "EVENT049:03E2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This is the Space Guard, Fighbird.\nWe'll make contact with the target shortly!",
+   "note": "Format follows EVENT003 ('This is the Space Guard, Fighbird.'). 'We'll' because Thunder Baron and Guardion are with Fighbird (rows 0C2E/0C5E)."
+  },
+  {
+   "id": "EVENT049:049B",
+   "indent": [
+    true
+   ],
+   "en": "This is... What on earth happened here?!"
+  },
+  {
+   "id": "EVENT049:04DA",
+   "indent": [
+    true
+   ],
+   "en": "Exkaiser!"
+  },
+  {
+   "id": "EVENT049:06B1",
+   "indent": [
+    true
+   ],
+   "en": "That voice... Is that you, Fighbird......?"
+  },
+  {
+   "id": "EVENT049:06EE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Exkaiser!\nThis new enemy... what on earth is it...?"
+  },
+  {
+   "id": "EVENT049:0727",
+   "indent": [
+    true
+   ],
+   "en": "...I don't know."
+  },
+  {
+   "id": "EVENT049:0745",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "All I know...\nis that it's something immensely powerful...\nThat much... is... certain..."
+  },
+  {
+   "id": "EVENT049:079D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Something immensely... powerful?!\nWhat could that......"
+  },
+  {
+   "id": "EVENT049:0B04",
+   "indent": [
+    true
+   ],
+   "en": "Waaaaaagh!"
+  },
+  {
+   "id": "EVENT049:0B38",
+   "indent": [
+    true
+   ],
+   "en": "Exkaiser!"
+  },
+  {
+   "id": "EVENT049:0C2E",
+   "indent": [
+    true
+   ],
+   "en": "Fighbird!"
+  },
+  {
+   "id": "EVENT049:0C5E",
+   "indent": [
+    true
+   ],
+   "en": "What's that...?!"
+  },
+  {
+   "id": "EVENT049:0F61",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Fighbird! Everyone!\nRun!"
+  },
+  {
+   "id": "EVENT049:1386",
+   "indent": [
+    true
+   ],
+   "en": "Baan Gaan!"
+  },
+  {
+   "id": "EVENT049:1480",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Leave this to me!\nHurry up and get away...!"
+  },
+  {
+   "id": "EVENT049:14C2",
+   "indent": [
+    true
+   ],
+   "en": "B-but..."
+  },
+  {
+   "id": "EVENT049:15A7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Earth is in danger!\nFighbird, I'm leaving Earth to you!"
+  },
+  {
+   "id": "EVENT049:15EA",
+   "indent": [
+    true
+   ],
+   "en": "......Understood."
+  },
+  {
+   "id": "EVENT049:1616",
+   "indent": [
+    true
+   ],
+   "en": "We're heading for Earth now...!"
+  },
+  {
+   "id": "EVENT049:1749",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "Just what I'd expect of a \"Holy Brave\"...",
+   "note": "??? here is presumably Gaap (named two rows later); campy sarcasm."
+  },
+  {
+   "id": "EVENT049:176D",
+   "indent": [
+    true
+   ],
+   "en": "You bastard...!"
+  },
+  {
+   "id": "EVENT049:17B1",
+   "speaker": "？？？",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey, now!\nDon't go calling me \"bastard\"\nso casually, would you?"
+  },
+  {
+   "id": "EVENT049:17FE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm Gaap the Ripper.\nAnd I won't be holding back one bit,\nmy dear \"Holy Brave\"...!"
+  },
+  {
+   "id": "EVENT049:19E7",
+   "indent": [
+    true
+   ],
+   "en": "Kh......!"
+  },
+  {
+   "id": "EVENT049:1A08",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "My, my, how pathetic.\nAnd something like you is a \"Holy Brave\"?\nDon't make me laugh~!"
+  },
+  {
+   "id": "EVENT049:1A4E",
+   "indent": [
+    false
+   ],
+   "en": "(...Shunpei!)"
+  },
+  {
+   "id": "EVENT049:1AC9",
+   "indent": [
+    true
+   ],
+   "en": "......?!"
+  },
+  {
+   "id": "EVENT049:1B19",
+   "indent": [
+    true
+   ],
+   "en": "Baan......?"
+  },
+  {
+   "id": "EVENT049:1BB7",
+   "indent": [
+    true
+   ],
+   "en": "...What?!"
+  },
+  {
+   "id": "EVENT049:1C60",
+   "indent": [
+    true
+   ],
+   "en": "One... whose heart is joined\nwith the \"Holy Brave\"...",
+   "note": "Monster's katakana-stilted speech: 'One whose heart is joined with the Holy Brave' = Shunpei. Kept halting with ellipses."
+  },
+  {
+   "id": "EVENT049:1D2B",
+   "indent": [
+    true
+   ],
+   "en": "In... the way..."
+  },
+  {
+   "id": "EVENT049:2494",
+   "indent": [
+    true
+   ],
+   "en": "In... the way..."
+  },
+  {
+   "id": "EVENT049:2BFD",
+   "indent": [
+    true
+   ],
+   "en": "In... the way..."
+  },
+  {
+   "id": "EVENT049:2C25",
+   "indent": [
+    true
+   ],
+   "en": "D-don't come any closer!"
+  },
+  {
+   "id": "EVENT049:2DDC",
+   "indent": [
+    true
+   ],
+   "en": "......Baan!"
+  },
+  {
+   "id": "EVENT049:2E44",
+   "indent": [
+    true
+   ],
+   "en": "...Shunpei?"
+  },
+  {
+   "id": "EVENT049:2E64",
+   "indent": [
+    true
+   ],
+   "en": "Now's my chance...!"
+  },
+  {
+   "id": "EVENT049:32A4",
+   "indent": [
+    true
+   ],
+   "en": "Ngh, waaaaaaaaaagh!"
+  },
+  {
+   "id": "EVENT049:3313",
+   "indent": [
+    true
+   ],
+   "en": "Baan Gaan!"
+  },
+  {
+   "id": "EVENT049:38DA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Fighbird!\nHurry...... to Earth!",
+   "note": "review: proofread: missing space after ellipsis"
+  },
+  {
+   "id": "EVENT049:3EB9",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "This will do...",
+   "note": "??? at the end: unidentified mastermind (not Gaap's voice style); kept neutral, no gender."
+  },
+  {
+   "id": "EVENT049:3ED0",
+   "speaker": "？？？",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Even \"Braves,\" when crushed\none at a time, are nothing to fear..."
+  }
+ ]
+}

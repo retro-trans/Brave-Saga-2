@@ -1,0 +1,342 @@
+{
+ "file": "EVENT120.EVD",
+ "rows": [
+  {
+   "id": "EVENT120:00BB",
+   "indent": [
+    true
+   ],
+   "en": "Bye-bye, Hana!"
+  },
+  {
+   "id": "EVENT120:02E1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Pinchernone and Pizza seem to fear\nthat child, but I am different.",
+   "note": "Polonaise gender unknown: no pronoun used for Polonaise. 'that child' = Mamoru."
+  },
+  {
+   "id": "EVENT120:031E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I intend to make good use of\nthat boy's existence."
+  },
+  {
+   "id": "EVENT120:0710",
+   "indent": [
+    true
+   ],
+   "en": "That was... a Zonderian?!"
+  },
+  {
+   "id": "EVENT120:07BB",
+   "indent": [
+    true
+   ],
+   "en": "Haaah... ahh."
+  },
+  {
+   "id": "EVENT120:07DF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I know you're bored, but don't\nwalk around with such a slack face."
+  },
+  {
+   "id": "EVENT120:0820",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's right. It's a good thing\nwhen we have nothing to do."
+  },
+  {
+   "id": "EVENT120:0859",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Good grief...\nBy the way, what about Mamoru?\nWhat if a Zonder attacks him...",
+   "note": "Hyuuma worries the Zonder might attack Mamoru; trailing off kept. | review: proofread: 'the Zonder attack him' (plural without -s per glossary); singular a Zonder"
+  },
+  {
+   "id": "EVENT120:089F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No need to worry!\nMamoru has a really stro~ng bodyguard\nwatching over him!"
+  },
+  {
+   "id": "EVENT120:0901",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We've got a message from that bodyguard.\nIt seems he's made contact with a Zonderian.",
+   "note": "Bodyguard = Volfogg (male per glossary), so 'he' is used."
+  },
+  {
+   "id": "EVENT120:094B",
+   "indent": [
+    true
+   ],
+   "en": "What?!"
+  },
+  {
+   "id": "EVENT120:0F1D",
+   "indent": [
+    true
+   ],
+   "en": "Hm...?!"
+  },
+  {
+   "id": "EVENT120:1131",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Found you!\nHolographic Camouflage!"
+  },
+  {
+   "id": "EVENT120:16D0",
+   "indent": [
+    true
+   ],
+   "en": "Where are you... Zonderian!"
+  },
+  {
+   "id": "EVENT120:16F2",
+   "indent": [
+    true
+   ],
+   "en": "Waaah!"
+  },
+  {
+   "id": "EVENT120:1712",
+   "indent": [
+    true
+   ],
+   "en": "Blast! So it was a trap!"
+  },
+  {
+   "id": "EVENT120:1775",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The greatest obstacle in our path:\nCain's Legacy, the mecha-lion."
+  },
+  {
+   "id": "EVENT120:17AD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I shall use that child as bait\nto lure the beast out."
+  },
+  {
+   "id": "EVENT120:1818",
+   "indent": [
+    true
+   ],
+   "en": "I won't let you!"
+  },
+  {
+   "id": "EVENT120:18B5",
+   "indent": [
+    true
+   ],
+   "en": "Mobile Unit, launch at once!"
+  },
+  {
+   "id": "EVENT120:18DE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Cyborg Guy has begun Fusion with Galeon\ninside the Triple-Deck Aircraft Carrier!"
+  },
+  {
+   "id": "EVENT120:1929",
+   "indent": [
+    true
+   ],
+   "en": "Usshi! Are HyoRyu and EnRyu\nready to launch?!"
+  },
+  {
+   "id": "EVENT120:195B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Maintenance after the last sortie is\ntaking longer than expected. It'll be\na little while before they can launch..."
+  },
+  {
+   "id": "EVENT120:19A5",
+   "indent": [
+    true
+   ],
+   "en": "Then hurry 'em up!"
+  },
+  {
+   "id": "EVENT120:19D1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Volfogg, hold the Zonder back\nuntil the Mobile Unit arrives."
+  },
+  {
+   "id": "EVENT120:1A10",
+   "indent": [
+    true
+   ],
+   "en": "Understood."
+  },
+  {
+   "id": "EVENT120:1A78",
+   "indent": [
+    true
+   ],
+   "en": "Now, I'll be taking Member Mamoru back!"
+  },
+  {
+   "id": "EVENT120:1ADA",
+   "indent": [
+    true
+   ],
+   "en": "Nn! Blast!"
+  },
+  {
+   "id": "EVENT120:1B28",
+   "indent": [
+    true
+   ],
+   "en": "Are you all right, Volfogg?!"
+  },
+  {
+   "id": "EVENT120:1B52",
+   "indent": [
+    true
+   ],
+   "en": "You saved me, GaoGaiGar!"
+  },
+  {
+   "id": "EVENT120:1B7B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Is that it?!\nThe lousy creep who kidnapped Mamoru?!"
+  },
+  {
+   "id": "EVENT120:1BB1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Let's defeat it quickly\nand rescue Member Mamoru!",
+   "note": "review: accuracy: same referent as 1B7B; 'him' -> 'it'"
+  },
+  {
+   "id": "EVENT120:1BE6",
+   "indent": [
+    true
+   ],
+   "en": "Understood!"
+  },
+  {
+   "id": "EVENT120:1C20",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Blast!\nMember Mamoru is being carried off!"
+  },
+  {
+   "id": "EVENT120:1C60",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Guah!\nM-Mamoru~!",
+   "note": "Rows 1C20-1C89 appear to be the failure branch (Mamoru carried off, GaoGaiGar down); 1CDC onward the success branch."
+  },
+  {
+   "id": "EVENT120:1C89",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Heh heh heh...\nCain's Legacy has been buried!\nNow there is nothing left for me to fear!"
+  },
+  {
+   "id": "EVENT120:1CDC",
+   "indent": [
+    true
+   ],
+   "en": "GaoGaiGar!"
+  },
+  {
+   "id": "EVENT120:1CFD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Looks like I wasn't needed\nhere after all."
+  },
+  {
+   "id": "EVENT120:1D6E",
+   "indent": [
+    true
+   ],
+   "en": "I'm glad to see you're safe."
+  },
+  {
+   "id": "EVENT120:1D94",
+   "indent": [
+    true
+   ],
+   "en": "Thank you, Volfogg!"
+  },
+  {
+   "id": "EVENT120:1DB6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now, Member Mamoru,\nplease perform the Purification."
+  },
+  {
+   "id": "EVENT120:20F4",
+   "indent": [
+    true
+   ],
+   "en": "All right! Operation complete!"
+  },
+  {
+   "id": "EVENT120:2119",
+   "indent": [
+    true
+   ],
+   "en": "Jeez, you sure had me sweating there."
+  },
+  {
+   "id": "EVENT120:2345",
+   "indent": [
+    true
+   ],
+   "en": "Curse you, Cain's Legacy!",
+   "note": "Polonaise's retreat line; short."
+  }
+ ]
+}

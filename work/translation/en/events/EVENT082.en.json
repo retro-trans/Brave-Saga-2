@@ -1,0 +1,48 @@
+{
+ "file": "EVENT082.EVD",
+ "rows": [
+  {
+   "id": "EVENT082:0063",
+   "speaker": "",
+   "indent": [],
+   "en": "You shouldn't be able to get here.",
+   "head": true
+  },
+  {
+   "id": "EVENT082:007D",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "Episode 30 has been cleared,\nbut Episode 29 hasn't been.",
+   "head": true
+  },
+  {
+   "id": "EVENT082:00A9",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "Episode 31 has been cleared,\nbut Episode 30 hasn't been.",
+   "head": true
+  },
+  {
+   "id": "EVENT082:00D5",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "Episode 33 has been cleared,\nbut Episode 32 hasn't been.",
+   "head": true
+  },
+  {
+   "id": "EVENT082:0101",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "Episode 35 has been cleared,\nbut Episode 34 hasn't been.",
+   "head": true
+  }
+ ]
+}

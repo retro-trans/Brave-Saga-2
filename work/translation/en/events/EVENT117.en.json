@@ -1,0 +1,765 @@
+{
+ "file": "EVENT117.EVD",
+ "rows": [
+  {
+   "id": "EVENT117:0282",
+   "indent": [
+    true
+   ],
+   "en": "Long-Long, what happened?"
+  },
+  {
+   "id": "EVENT117:02B8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A little while ago I intercepted\nan emergency call on the Defense Force's\nfrequency, and it sounded kinda weird~."
+  },
+  {
+   "id": "EVENT117:0317",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "One of them sounds like that Defense\nForce officer we met the other day, but..."
+  },
+  {
+   "id": "EVENT117:0371",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Whaaat?!\nYou mean... it could be Seia?\nDid something happen to Seia?!"
+  },
+  {
+   "id": "EVENT117:03C7",
+   "indent": [
+    true
+   ],
+   "en": "Play it."
+  },
+  {
+   "id": "EVENT117:03ED",
+   "indent": [
+    true
+   ],
+   "en": "Okaaay~!"
+  },
+  {
+   "id": "EVENT117:0419",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "...What on earth happened?!",
+   "note": "??? on the intercepted call is Saejima (Yuta identifies him in 0524)."
+  },
+  {
+   "id": "EVENT117:0439",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...P-\nPan........."
+  },
+  {
+   "id": "EVENT117:045A",
+   "speaker": "？？？",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Hm?\nPan......?"
+  },
+  {
+   "id": "EVENT117:0483",
+   "speaker": "？？？",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What about the pan...!\nHey! What about the pan?!\nWhat's going on with the paaan~?!"
+  },
+  {
+   "id": "EVENT117:04DB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yes, one of them is definitely\nColonel Onoue.\nAnd the other one is..."
+  },
+  {
+   "id": "EVENT117:0524",
+   "indent": [
+    true
+   ],
+   "en": "It's Mr. Saejima! No doubt about it!"
+  },
+  {
+   "id": "EVENT117:054E",
+   "indent": [
+    true
+   ],
+   "en": "Where are they?"
+  },
+  {
+   "id": "EVENT117:0574",
+   "indent": [
+    true
+   ],
+   "en": "Shinjuku!"
+  },
+  {
+   "id": "EVENT117:05A5",
+   "indent": [
+    true
+   ],
+   "en": "Hurry!"
+  },
+  {
+   "id": "EVENT117:05CA",
+   "indent": [
+    true
+   ],
+   "en": "We're already on our way!"
+  },
+  {
+   "id": "EVENT117:0602",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Everyone! Get ready to sortie!\nIt sounds like Seia and Mr. Saejima\nare in big trouble!"
+  },
+  {
+   "id": "EVENT117:0641",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...What did you say?!\nUnderstood......!"
+  },
+  {
+   "id": "EVENT117:0679",
+   "indent": [
+    true
+   ],
+   "en": "It should come into view any second!"
+  },
+  {
+   "id": "EVENT117:0718",
+   "indent": [
+    true
+   ],
+   "en": "Th... that's...!"
+  },
+  {
+   "id": "EVENT117:0774",
+   "indent": [
+    true
+   ],
+   "en": "Uu~  Uu~"
+  },
+  {
+   "id": "EVENT117:0791",
+   "indent": [
+    true
+   ],
+   "en": "A p-panda?!"
+  },
+  {
+   "id": "EVENT117:09D6",
+   "indent": [
+    true
+   ],
+   "en": "Mr. Saejima! Seia!"
+  },
+  {
+   "id": "EVENT117:0A06",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Yuta."
+  },
+  {
+   "id": "EVENT117:0A36",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And Manami and the others too!\n...Thank you for coming."
+  },
+  {
+   "id": "EVENT117:0A75",
+   "indent": [
+    true
+   ],
+   "en": "I'm so glad to see you both safe."
+  },
+  {
+   "id": "EVENT117:0AAA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Indeed.\nYuta, Manami,\nI'm glad to see you again."
+  },
+  {
+   "id": "EVENT117:0AF3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We're the ones who were worried!\nEver since that quake we couldn't find anyone,\nand your call cut out in a weird way..."
+  },
+  {
+   "id": "EVENT117:0B5C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yes.\nI lost contact with the Defense Force too,\nso I rushed over here, but..."
+  },
+  {
+   "id": "EVENT117:0BB7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm sorry.\nHow unlike me...\nI lost my head right in the middle of a call..."
+  },
+  {
+   "id": "EVENT117:0C09",
+   "indent": [
+    true
+   ],
+   "en": "After seeing that, I can't say I blame you."
+  },
+  {
+   "id": "EVENT117:0C4B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Apparently that panda grew giant in an\naccident while testing a growth accelerant\nmeant to solve the food problem."
+  },
+  {
+   "id": "EVENT117:0CAB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Honestly, there are reckless\nscientists everywhere, aren't there?"
+  },
+  {
+   "id": "EVENT117:0CE9",
+   "indent": [
+    true
+   ],
+   "en": "But still..."
+  },
+  {
+   "id": "EVENT117:0DBC",
+   "indent": [
+    true
+   ],
+   "en": "S... so cute...~~~",
+   "note": "＠＠＠ -> '~~~' per heart convention; Saejima gushing over the panda."
+  },
+  {
+   "id": "EVENT117:0E2F",
+   "indent": [
+    true
+   ],
+   "en": "This is the Brave Police! Settle down!"
+  },
+  {
+   "id": "EVENT117:0E81",
+   "indent": [
+    true
+   ],
+   "en": "......It can't understand me..."
+  },
+  {
+   "id": "EVENT117:0EAB",
+   "indent": [
+    true
+   ],
+   "en": "Well, obviously..."
+  },
+  {
+   "id": "EVENT117:0ED7",
+   "indent": [
+    true
+   ],
+   "en": "Hey! Come down from there!"
+  },
+  {
+   "id": "EVENT117:0F12",
+   "indent": [
+    true
+   ],
+   "en": "Uu~  Uu~"
+  },
+  {
+   "id": "EVENT117:0F2F",
+   "indent": [
+    true
+   ],
+   "en": "I... I still think it's cute..."
+  },
+  {
+   "id": "EVENT117:0F6C",
+   "indent": [
+    true
+   ],
+   "en": "Wh-why are you saying such carefree things?!"
+  },
+  {
+   "id": "EVENT117:0F99",
+   "indent": [
+    true
+   ],
+   "en": "Y-you're right..."
+  },
+  {
+   "id": "EVENT117:0FC1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Listen, that thing is a monster\nthat just looks like a panda!"
+  },
+  {
+   "id": "EVENT117:0FF3",
+   "indent": [
+    true
+   ],
+   "en": "Do as I say!"
+  },
+  {
+   "id": "EVENT117:1038",
+   "indent": [
+    true
+   ],
+   "en": "Uu~  Uu~"
+  },
+  {
+   "id": "EVENT117:1055",
+   "indent": [
+    true
+   ],
+   "en": "No choice. I'll aim for its legs so it can't move..."
+  },
+  {
+   "id": "EVENT117:1087",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Stop!\nDon't you dare hurt the pandaaa!"
+  },
+  {
+   "id": "EVENT117:10B8",
+   "indent": [
+    true
+   ],
+   "en": "Don't hurt the panda, McCrane!"
+  },
+  {
+   "id": "EVENT117:10E3",
+   "indent": [
+    true
+   ],
+   "en": "Are you still saying that?!"
+  },
+  {
+   "id": "EVENT117:1114",
+   "indent": [
+    true
+   ],
+   "en": "Uwaaah~n!"
+  },
+  {
+   "id": "EVENT117:1157",
+   "indent": [
+    true
+   ],
+   "en": "Ah, wait...!"
+  },
+  {
+   "id": "EVENT117:1184",
+   "indent": [
+    true
+   ],
+   "en": "Stop it! McCrane!"
+  },
+  {
+   "id": "EVENT117:11A0",
+   "indent": [
+    true
+   ],
+   "en": "...The operation is called off. Let's regroup."
+  },
+  {
+   "id": "EVENT117:11DB",
+   "indent": [
+    true
+   ],
+   "en": "Ngh......!"
+  },
+  {
+   "id": "EVENT117:125A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm sorry, Boss.\nIt's all because I let it get away..."
+  },
+  {
+   "id": "EVENT117:1288",
+   "indent": [
+    true
+   ],
+   "en": "Next time, I'll get that monster for sure..."
+  },
+  {
+   "id": "EVENT117:12BF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No way!\nI told you, don't hurt the panda!"
+  },
+  {
+   "id": "EVENT117:1301",
+   "indent": [
+    true
+   ],
+   "en": "Boss..."
+  },
+  {
+   "id": "EVENT117:134E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "McCrane,\nif you go at it like that, it'll end\nthe same way it did before."
+  },
+  {
+   "id": "EVENT117:1396",
+   "indent": [
+    true
+   ],
+   "en": "But it's a monster!"
+  },
+  {
+   "id": "EVENT117:13C7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Is it?\nThen tell me, all of you,\nif Yuta grew giant, would you attack him?",
+   "note": "review: editorial: 'got giant' -> 'grew giant' (matches 0C4B)."
+  },
+  {
+   "id": "EVENT117:1418",
+   "indent": [
+    true
+   ],
+   "en": "Huh? Me?"
+  },
+  {
+   "id": "EVENT117:1445",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There's no way we could ever do that...\n...! I see!"
+  },
+  {
+   "id": "EVENT117:1481",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Looks like you've realized it, McCrane.\nI think I can count on you this time."
+  },
+  {
+   "id": "EVENT117:14C9",
+   "indent": [
+    true
+   ],
+   "en": "Yes!"
+  },
+  {
+   "id": "EVENT117:1527",
+   "indent": [
+    true
+   ],
+   "en": "Sorry to rush you, but the panda's\nshown up again."
+  },
+  {
+   "id": "EVENT117:155E",
+   "indent": [
+    true
+   ],
+   "en": "Yuta, send out the Brave Police!"
+  },
+  {
+   "id": "EVENT117:1597",
+   "indent": [
+    true
+   ],
+   "en": "Roger!"
+  },
+  {
+   "id": "EVENT117:1614",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The Boss is still the Boss even if he gets big,\nand a panda's still a panda even if it gets big..."
+  },
+  {
+   "id": "EVENT117:164A",
+   "indent": [
+    true
+   ],
+   "en": "Come on now... come here..."
+  },
+  {
+   "id": "EVENT117:1686",
+   "indent": [
+    true
+   ],
+   "en": "Haha... Now we've made up."
+  },
+  {
+   "id": "EVENT117:16B6",
+   "indent": [
+    true
+   ],
+   "en": "Kuuu~n!"
+  },
+  {
+   "id": "EVENT117:1701",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Gyahahahaha!\nThere's some weirdo on my turf!"
+  },
+  {
+   "id": "EVENT117:173B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Gyahahaha! A cage of fire!\nBoys, that black-and-white thing is my pet.\nHaul it back home!"
+  },
+  {
+   "id": "EVENT117:1823",
+   "indent": [
+    true
+   ],
+   "en": "Ngh...! At a time like this!"
+  },
+  {
+   "id": "EVENT117:187E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Everyone!\nDon't hurt the panda!"
+  },
+  {
+   "id": "EVENT117:1922",
+   "indent": [
+    true
+   ],
+   "en": "Kyauuu~n!"
+  },
+  {
+   "id": "EVENT117:193E",
+   "indent": [
+    true
+   ],
+   "en": "Ah! The panda!"
+  },
+  {
+   "id": "EVENT117:1962",
+   "indent": [
+    true
+   ],
+   "en": "Aah! Everyone...!"
+  },
+  {
+   "id": "EVENT117:1984",
+   "indent": [
+    true
+   ],
+   "en": "Oh no! They've all been wiped out...!"
+  },
+  {
+   "id": "EVENT117:19A8",
+   "indent": [
+    true
+   ],
+   "en": "Now we can focus on the enemy!"
+  },
+  {
+   "id": "EVENT117:19D7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Gwah!\n...Pan...da......"
+  },
+  {
+   "id": "EVENT117:1A63",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whaaat!\nMr. Saejima, you're not coming with us~?!"
+  },
+  {
+   "id": "EVENT117:1AA2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Mm. I'd truly like to go with you all,\nbut protecting the people who live here\nis also an important duty for us police.",
+   "note": "review: proofread: 'duty of us police' -> 'duty for us police'."
+  },
+  {
+   "id": "EVENT117:1B0E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I see...\nMr. Saejima, you're not just the boss of the\nBrave Police, you're every police officer's boss."
+  },
+  {
+   "id": "EVENT117:1B63",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Indeed.\nThe panda seems to have calmed down too,\nso leave the rest to me."
+  },
+  {
+   "id": "EVENT117:1BAE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We will join the Defense Force and GGG\nin rescuing citizens\nand defending Japan!"
+  },
+  {
+   "id": "EVENT117:1BFA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "As for the search for the Brave Police,\nwe'll leave that to all of you at VARS.\nI'm counting on you, Manami!",
+   "note": "review: editorial: 'I'll ask you at VARS to handle it' was awkward."
+  },
+  {
+   "id": "EVENT117:1C63",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "On the pride of VARS,\nwe will find them without fail.\nOh, and also..."
+  },
+  {
+   "id": "EVENT117:1CB2",
+   "indent": [
+    true
+   ],
+   "en": "Hm? What is it?"
+  },
+  {
+   "id": "EVENT117:1CE1",
+   "indent": [
+    true
+   ],
+   "en": "Hehehe..."
+  },
+  {
+   "id": "EVENT117:1D0B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Please tell McCrane,\n\"If you take too long, we're leaving you\nbehind!\"~",
+   "note": "Long-Long's message is for McCrane, who stays with Seia; quoted line turned into direct address ('you'). ＠ -> '~'."
+  },
+  {
+   "id": "EVENT117:1D88",
+   "indent": [
+    true
+   ],
+   "en": "What a strange day it's been~."
+  },
+  {
+   "id": "EVENT117:1DC2",
+   "indent": [
+    true
+   ],
+   "en": "It really was."
+  },
+  {
+   "id": "EVENT117:1DEF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Seia,\neven if you were to grow big,\nI would protect you, no matter what."
+  },
+  {
+   "id": "EVENT117:1E3A",
+   "indent": [
+    true
+   ],
+   "en": "Huh?"
+  },
+  {
+   "id": "EVENT117:1E61",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A panda's still a panda even if it gets big.\nAnd even if you got big, Seia,\nyou'd still be Seia."
+  },
+  {
+   "id": "EVENT117:1EB7",
+   "indent": [
+    true
+   ],
+   "en": "Hehe... Good answer!"
+  }
+ ]
+}

@@ -1,0 +1,780 @@
+{
+ "file": "EVENT133.EVD",
+ "rows": [
+  {
+   "id": "EVENT133:0076",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Man, Earth sure is great!\nIt's a whole lot better than\nthe Space Police's cramped cells!"
+  },
+  {
+   "id": "EVENT133:00D1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There's plenty here worth smashing,\nand loads of \"treasure\" too...!"
+  },
+  {
+   "id": "EVENT133:0122",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Me...\nlike \"treasure\"......",
+   "note": "review: proofread: dot counts (……=3, …………=6)"
+  },
+  {
+   "id": "EVENT133:0169",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey, you lot!\nYou do remember what we came\nall the way here for, right...?!"
+  },
+  {
+   "id": "EVENT133:01BC",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, sure we remember!"
+  },
+  {
+   "id": "EVENT133:01E6",
+   "indent": [
+    true
+   ],
+   "en": "We came to scout out the Braves' moves...\nis what you're gonna say, right?",
+   "note": "review: editorial: line break split 'are / up to'"
+  },
+  {
+   "id": "EVENT133:0225",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Exactly.\nIf you get it, then fine!"
+  },
+  {
+   "id": "EVENT133:025B",
+   "indent": [
+    true
+   ],
+   "en": "Scout! Scout!"
+  },
+  {
+   "id": "EVENT133:0286",
+   "indent": [
+    true
+   ],
+   "en": "......Good grief, these guys never learn."
+  },
+  {
+   "id": "EVENT133:02C1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's our first time on Earth in ages!\nWhat's wrong with raising a little hell?!",
+   "note": "review: proofread: rhetorical question needs '?!'"
+  },
+  {
+   "id": "EVENT133:0305",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You idiot!\nJust try getting spotted by the Braves!\nThen there'd be no point in scouting!"
+  },
+  {
+   "id": "EVENT133:0354",
+   "speaker": "？？？",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You Geister villains!\nI will not allow you to do evil\non this Earth!"
+  },
+  {
+   "id": "EVENT133:0397",
+   "indent": [
+    true
+   ],
+   "en": "Th-that voice! You're...?!"
+  },
+  {
+   "id": "EVENT133:03E2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hero of justice and truth! Secret Detective, here!\nUntil the light of my life goes out,\nyou villains won't have your way!"
+  },
+  {
+   "id": "EVENT133:0450",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Wh-why you!\nYou followed us all the way here......{F6} wait,\n......who the heck is this?"
+  },
+  {
+   "id": "EVENT133:049A",
+   "indent": [
+    true
+   ],
+   "en": "Never seen this one before..."
+  },
+  {
+   "id": "EVENT133:04C9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Scaring us like that!\nI thought it was Exkaiser!"
+  },
+  {
+   "id": "EVENT133:0515",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now you've seen us, you ain't leaving alive!\nBoys! Get 'em...!"
+  },
+  {
+   "id": "EVENT133:0565",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Come at me...! Minions of evil!\nSpace Pirate Geis...... what was it again?"
+  },
+  {
+   "id": "EVENT133:05CB",
+   "indent": [
+    true
+   ],
+   "en": "Space Pirate Geisters!"
+  },
+  {
+   "id": "EVENT133:0606",
+   "indent": [
+    true
+   ],
+   "en": "We'll be your opponents...!"
+  },
+  {
+   "id": "EVENT133:063A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oho...?\nYou two are......!"
+  },
+  {
+   "id": "EVENT133:067A",
+   "indent": [
+    true
+   ],
+   "en": "It's been a long time,\nhero of justice and truth!"
+  },
+  {
+   "id": "EVENT133:06AF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Great to see ya!\nWe've been looking for you all this time."
+  },
+  {
+   "id": "EVENT133:06EC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We heard a rumor that you were on this island,\nand we really wanted to meet you\nonce more...!"
+  },
+  {
+   "id": "EVENT133:073B",
+   "indent": [
+    true
+   ],
+   "en": "Didn't think we'd find you this fast, though!"
+  },
+  {
+   "id": "EVENT133:0770",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The Geisters are formidable foes!\nPlease let us help you!\nWe want to repay you for all your help!"
+  },
+  {
+   "id": "EVENT133:07CE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "And besides...!\nWe want you to see how much we've grown!\nC'mon, please......!"
+  },
+  {
+   "id": "EVENT133:0828",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Very well.\nI see the shine of justice and truth\nin your hearts! I shall trust in it!"
+  },
+  {
+   "id": "EVENT133:0889",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Quit acting cool!\nYou're nothing but a pack of scum anyway!"
+  },
+  {
+   "id": "EVENT133:08D5",
+   "indent": [
+    true
+   ],
+   "en": "Hey! Where are you going, Ptera?!",
+   "note": "review: proofread: question mark"
+  },
+  {
+   "id": "EVENT133:0906",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Tch...! I'm out!\nFighting trash like you\nain't any fun at all...!"
+  },
+  {
+   "id": "EVENT133:095F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That bastard Ptera...!\nThinks being able to fly\nmakes them such hot stuff!",
+   "note": "Ptera's gender unknown -> singular 'them'."
+  },
+  {
+   "id": "EVENT133:09B5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Ngh?!\nY-you're......?!"
+  },
+  {
+   "id": "EVENT133:09E9",
+   "indent": [
+    true
+   ],
+   "en": "Spherion, the Holy Brave who rules \"Hope\"!"
+  },
+  {
+   "id": "EVENT133:0A1D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A Holy Brave, huh...{F6} Now this is fun!\nYou might actually put up a fight!"
+  },
+  {
+   "id": "EVENT133:0A74",
+   "indent": [
+    true
+   ],
+   "en": "Th-that red robot is......"
+  },
+  {
+   "id": "EVENT133:0AB2",
+   "indent": [
+    true
+   ],
+   "en": "A friend of our Teacher's...",
+   "note": "Spherion gender unknown: subject kept implicit ('A friend of our Teacher's') to avoid he/she."
+  },
+  {
+   "id": "EVENT133:0AE6",
+   "indent": [
+    true
+   ],
+   "en": "Your Teacher's...{F6} friend...?"
+  },
+  {
+   "id": "EVENT133:0B21",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right...! Spherion, that's who!\nMaster's \"best friend\", and among the\n\"Holy Braves\", the number-one sharpshooter!",
+   "note": "review: editorial: 'The name's Spherion' is a self-introduction form; Magna is introducing someone else (gender unknown)"
+  },
+  {
+   "id": "EVENT133:0B8F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Quit yakking already!\nWe're the ones you're fighting!"
+  },
+  {
+   "id": "EVENT133:0C29",
+   "indent": [
+    true
+   ],
+   "en": "......Impossible...",
+   "note": "Defeat quote (Spherion / Mach Spherion identical, as in JP)."
+  },
+  {
+   "id": "EVENT133:0C4A",
+   "indent": [
+    true
+   ],
+   "en": "......Don't tell me...",
+   "note": "[unified with EVENT032:0F5C]"
+  },
+  {
+   "id": "EVENT133:0C6F",
+   "indent": [
+    true
+   ],
+   "en": "Dammiiit~~~!",
+   "note": "[unified with EVENT015:225B]"
+  },
+  {
+   "id": "EVENT133:0C8F",
+   "indent": [
+    true
+   ],
+   "en": "...I'm sorry!"
+  },
+  {
+   "id": "EVENT133:0CAB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "OK! I'll let you off for today.\nYou should thank your lucky stars!\nFuhahahahaha...... Farewell!"
+  },
+  {
+   "id": "EVENT133:0D07",
+   "indent": [
+    true
+   ],
+   "en": "Cr-crap...!"
+  },
+  {
+   "id": "EVENT133:0D33",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Today just ain't my day!"
+  },
+  {
+   "id": "EVENT133:0D6D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Damn it!\nI'll let you off with this for today!"
+  },
+  {
+   "id": "EVENT133:0DAE",
+   "indent": [
+    true
+   ],
+   "en": "Retreat...! Retreat...!"
+  },
+  {
+   "id": "EVENT133:0E24",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "With your help, justice has been upheld!\nMy thanks, you young Brave \"apprentices\"!\nFrom today, you are Secret Detectives No. 2 and 3!"
+  },
+  {
+   "id": "EVENT133:0E97",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Secret Detective No. 2, huh!\nThat sounds pretty cool.\nI like it...!"
+  },
+  {
+   "id": "EVENT133:0EE2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wait just a moment!\nWhy are you No. 2, Brother?"
+  },
+  {
+   "id": "EVENT133:0F20",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Why...?\nWell, 'cause I'm the \"big brother\",\nso obviously I'm No. 2!"
+  },
+  {
+   "id": "EVENT133:0F6A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "When was that decided, and by whom?\nI don't accept it...!"
+  },
+  {
+   "id": "EVENT133:0FAC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Flash...!\nYou always do this, you always..."
+  },
+  {
+   "id": "EVENT133:1009",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...These two are still in training.\nIt's too soon for them to inherit that name,\nfighting over the order without knowing its meaning."
+  },
+  {
+   "id": "EVENT133:106B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Hmmm, what a pity.\nI thought it was the perfect name for you...\nOh well, never mind......",
+   "note": "review: proofread: ………… = 6 dots"
+  },
+  {
+   "id": "EVENT133:10B2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now then, farewell, friends...!\nIf fate allows, let us meet again!"
+  },
+  {
+   "id": "EVENT133:11A0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...U-um.\nAbout today... Master Baan doesn't\nhave to......",
+   "note": "Magna's unfinished request (about today, to Master Baan...) - he means 'don't tell'; kept trailing. | review: proofread: ………… = 6 dots"
+  },
+  {
+   "id": "EVENT133:11F4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'll keep quiet about it.\n...You can rest easy."
+  },
+  {
+   "id": "EVENT133:1234",
+   "indent": [
+    true
+   ],
+   "en": "Wh-what a reliiief~~~!"
+  },
+  {
+   "id": "EVENT133:1257",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(...It's all way too pathetic.\nI can't even tell Shunpei about it......)",
+   "note": "Hiro's thought: the whole episode is too embarrassing to tell even Shunpei."
+  },
+  {
+   "id": "EVENT133:12AC",
+   "indent": [
+    true
+   ],
+   "en": "Hiro, we're going back to the Ark."
+  },
+  {
+   "id": "EVENT133:12DD",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, let's..."
+  },
+  {
+   "id": "EVENT133:1317",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You two should stay here\nand cool your heads for a while\nbefore you come back..."
+  },
+  {
+   "id": "EVENT133:136B",
+   "indent": [
+    true
+   ],
+   "en": "Y-yes...!"
+  },
+  {
+   "id": "EVENT133:1399",
+   "indent": [
+    true
+   ],
+   "en": "...Understoooood."
+  },
+  {
+   "id": "EVENT133:13CB",
+   "indent": [
+    true
+   ],
+   "en": "Oh, there you are...!"
+  },
+  {
+   "id": "EVENT133:1403",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Well?\nMy info was right on the money, wasn't it...?"
+  },
+  {
+   "id": "EVENT133:1448",
+   "indent": [
+    true
+   ],
+   "en": "Yeah..."
+  },
+  {
+   "id": "EVENT133:147A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What's up...?\nYou seem kinda down..."
+  },
+  {
+   "id": "EVENT133:14BE",
+   "indent": [
+    true
+   ],
+   "en": "A lot of things happened......"
+  },
+  {
+   "id": "EVENT133:14EF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Hmmm.\nYou guys have it rough too, huh..."
+  },
+  {
+   "id": "EVENT133:1547",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Oh, shoot!\nIt's already time for my next job...!\nGotta hurry...!"
+  },
+  {
+   "id": "EVENT133:1586",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well then, I'm off.\nCheer up and keep at it, you hear?"
+  },
+  {
+   "id": "EVENT133:15D1",
+   "indent": [
+    true
+   ],
+   "en": "Y-yeah......"
+  },
+  {
+   "id": "EVENT133:15FF",
+   "indent": [
+    true
+   ],
+   "en": "Are you leaving already?"
+  },
+  {
+   "id": "EVENT133:162F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm super busy these days.\nI may not look it, but I'm\na reporter in high demand!"
+  },
+  {
+   "id": "EVENT133:16DF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Tell Dumpson and Yuta\nI said \"hi\"...!\n......See ya!"
+  },
+  {
+   "id": "EVENT133:1733",
+   "indent": [
+    true
+   ],
+   "en": "Take care...!"
+  },
+  {
+   "id": "EVENT133:1797",
+   "indent": [
+    true
+   ],
+   "en": "......And she's gone."
+  },
+  {
+   "id": "EVENT133:17C9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "She's always so full of energy.\nThe kind of person who makes\neven those watching feel brighter..."
+  },
+  {
+   "id": "EVENT133:181F",
+   "indent": [
+    true
+   ],
+   "en": "Guess we should head back to the Ark too."
+  },
+  {
+   "id": "EVENT133:1854",
+   "indent": [
+    true
+   ],
+   "en": "......Yes."
+  },
+  {
+   "id": "EVENT133:18CB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Whaaat?!\nThat mysterious robot is......?!"
+  },
+  {
+   "id": "EVENT133:18FD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right, Shunpei...\nIf my guess isn't wrong,\nthat robot is none other than......"
+  },
+  {
+   "id": "EVENT133:1952",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I always thought there was\nsomething kind of odd about that person,\nbut I never dreamed they'd build that......",
+   "note": "The robot's developer is never named here; gender-neutral 'that person' / 'they'."
+  },
+  {
+   "id": "EVENT133:19AB",
+   "indent": [
+    true
+   ],
+   "en": "...This is a SHOCKING truth."
+  },
+  {
+   "id": "EVENT133:19D2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That robot slipped past every last one\nof my sensors whenever it showed up...\nand its developer is someone like THAT?!"
+  },
+  {
+   "id": "EVENT133:1A31",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Are you telling me I,\nof all people, lost to a total amateur?\nSo frustratiiiiing~~~!"
+  },
+  {
+   "id": "EVENT133:1AE1",
+   "indent": [
+    true
+   ],
+   "en": "...What's wrong?"
+  },
+  {
+   "id": "EVENT133:1B06",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "She found out who that...{F6} mysterious\nrobot really is, and it gave her\na big shock......"
+  },
+  {
+   "id": "EVENT133:1B5F",
+   "indent": [
+    true
+   ],
+   "en": "Ah, you mean that person......"
+  },
+  {
+   "id": "EVENT133:1B95",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "To a total amateur like that!\nTo a total amateur like thaaat!\nTo a total amateur like thaaaaaaat!"
+  },
+  {
+   "id": "EVENT133:1BDF",
+   "indent": [
+    true
+   ],
+   "en": "......Well, I get how she feels, though."
+  },
+  {
+   "id": "EVENT133:1C14",
+   "speaker": "",
+   "indent": [],
+   "en": "Sub Ep. 33",
+   "head": true
+  }
+ ]
+}

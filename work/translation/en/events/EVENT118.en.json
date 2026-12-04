@@ -1,0 +1,1094 @@
+{
+ "file": "EVENT118.EVD",
+ "rows": [
+  {
+   "id": "EVENT118:008D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh...?\nYuta, what are you doing here?"
+  },
+  {
+   "id": "EVENT118:00CF",
+   "indent": [
+    true
+   ],
+   "en": "I'm drawing a picture of Deckerd!"
+  },
+  {
+   "id": "EVENT118:0105",
+   "indent": [
+    true
+   ],
+   "en": "Of Deckerd...?"
+  },
+  {
+   "id": "EVENT118:012C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah...!\nI figured if we had a picture,\nit'd be easier to look for Deckerd.",
+   "note": "[unified with EVENT103:0156]"
+  },
+  {
+   "id": "EVENT118:016B",
+   "indent": [
+    true
+   ],
+   "en": "Good idea, right...!",
+   "note": "[unified with EVENT103:0195]"
+  },
+  {
+   "id": "EVENT118:0199",
+   "indent": [
+    true
+   ],
+   "en": "Kind of like looking for a lost dog or cat... huh.",
+   "note": "[unified with EVENT103:01C3]"
+  },
+  {
+   "id": "EVENT118:01D2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Me, I was\npicturing a wanted criminal's sketch."
+  },
+  {
+   "id": "EVENT118:0228",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's mean, both of you...!\nI'm being serious here, you know!"
+  },
+  {
+   "id": "EVENT118:026F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Sorry, sorry...!\nBut... it's a good idea, isn't it?"
+  },
+  {
+   "id": "EVENT118:02AB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Rather than asking around blindly,\nhaving a photo or a sketch makes\na huge difference in the info you get!",
+   "note": "[unified with EVENT103:02D5]"
+  },
+  {
+   "id": "EVENT118:030B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Geez...!\nI told you, this isn't a wanted poster!"
+  },
+  {
+   "id": "EVENT118:039F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh...?\nYuta, are you drawing again?"
+  },
+  {
+   "id": "EVENT118:03E1",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, it's harder than I thought..."
+  },
+  {
+   "id": "EVENT118:041B",
+   "indent": [
+    true
+   ],
+   "en": "So you're redrawing it...?"
+  },
+  {
+   "id": "EVENT118:0448",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT118:0474",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You'd better draw him nice and handsome.\n...Otherwise,\nDeckerd's going to be disappointed."
+  },
+  {
+   "id": "EVENT118:04C6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whaaat?!\nOh no! I have to redraw it again...!"
+  },
+  {
+   "id": "EVENT118:0508",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, hey... at this rate,\nthe picture won't be done before you meet Deckerd!"
+  },
+  {
+   "id": "EVENT118:0557",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whaaaaat?!\nThen it won't be any use at all!"
+  },
+  {
+   "id": "EVENT118:0595",
+   "indent": [
+    true
+   ],
+   "en": "You're a boy, aren't you? No whining!"
+  },
+  {
+   "id": "EVENT118:06D2",
+   "indent": [
+    true
+   ],
+   "en": "What's that sound...?!"
+  },
+  {
+   "id": "EVENT118:06FD",
+   "indent": [
+    true
+   ],
+   "en": "Looks like the sensors caught an intruder."
+  },
+  {
+   "id": "EVENT118:074F",
+   "indent": [
+    true
+   ],
+   "en": "...Damn, they're back again!"
+  },
+  {
+   "id": "EVENT118:077D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Intruder... you mean the enemy?!\nThen we have to sortie, quick...!"
+  },
+  {
+   "id": "EVENT118:07C4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It's fine, Yuta.\n...Around here, we've got\nsomebody with a reeeally short temper."
+  },
+  {
+   "id": "EVENT118:0824",
+   "indent": [
+    true
+   ],
+   "en": "Somebody with a short temper......Ah!"
+  },
+  {
+   "id": "EVENT118:086A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Seeee?\nSpeak of the devil...!"
+  },
+  {
+   "id": "EVENT118:08A2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey...!\nIf anybody's listening, answer me!"
+  },
+  {
+   "id": "EVENT118:08DD",
+   "indent": [
+    true
+   ],
+   "en": "......I knew it, it's Shizuma."
+  },
+  {
+   "id": "EVENT118:0902",
+   "indent": [
+    true
+   ],
+   "en": "Are you listening or what, hey...!"
+  },
+  {
+   "id": "EVENT118:092F",
+   "indent": [
+    true
+   ],
+   "en": "Yes, yes, I can hear you just fiiine."
+  },
+  {
+   "id": "EVENT118:09AE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Manami...!\n'When a call comes in, answer it right away'--\nyou're the one who said that...!",
+   "note": "Quotes Manami's earlier order to Satoru (EVENT011:1177 'When a call comes in, you pick it up right away'); wording adapted to a quote."
+  },
+  {
+   "id": "EVENT118:09F1",
+   "indent": [
+    true
+   ],
+   "en": "Did I say that...?"
+  },
+  {
+   "id": "EVENT118:0A21",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh boy... Manami's already forgotten\nshe was yelling at Satoru about that.\nAnd it wasn't even that long ago......"
+  },
+  {
+   "id": "EVENT118:0A8F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "They say you get forgetful as you get older,\nso I guess it's true after all..."
+  },
+  {
+   "id": "EVENT118:0AED",
+   "indent": [
+    true
+   ],
+   "en": "...Hey, how old is Manami, anyway......?"
+  },
+  {
+   "id": "EVENT118:0B13",
+   "indent": [
+    true
+   ],
+   "en": "Why, you...!"
+  },
+  {
+   "id": "EVENT118:0B83",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "My age has nothing to do with this right now!\nMore importantly, Shizuma?\nAre you still hanging around there.........",
+   "note": "Trailing ………………(6) rendered as 9 dots; line cut off as in source."
+  },
+  {
+   "id": "EVENT118:0C16",
+   "indent": [
+    true
+   ],
+   "en": "......Wait, where's Shizuma?"
+  },
+  {
+   "id": "EVENT118:0C42",
+   "indent": [
+    true
+   ],
+   "en": "He just left this second~..."
+  },
+  {
+   "id": "EVENT118:0C6E",
+   "indent": [
+    true
+   ],
+   "en": "He ran out on me, didn't he~~~!"
+  },
+  {
+   "id": "EVENT118:0CC2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Alrighty! All set!\nThen here we go...!"
+  },
+  {
+   "id": "EVENT118:0CFF",
+   "indent": [
+    true
+   ],
+   "en": "Everybody, sortieee...!"
+  },
+  {
+   "id": "EVENT118:0D95",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Sorry to keep you waiting, punks!\nLet's go, Varion...!"
+  },
+  {
+   "id": "EVENT118:0DC9",
+   "indent": [
+    true
+   ],
+   "en": "...Roger."
+  },
+  {
+   "id": "EVENT118:0E1E",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!",
+   "note": "Defeat quote. [unified with EVENT002:1BE4]"
+  },
+  {
+   "id": "EVENT118:0ECA",
+   "indent": [
+    true
+   ],
+   "en": "...Looks like that's all of them.",
+   "note": "Rows 1544-18D2 repeat 0ECA-125A (Ace Varion branch) word for word; the third branch (EVENT118:193A on, next chunk) and its later copies must match too."
+  },
+  {
+   "id": "EVENT118:0EF2",
+   "indent": [
+    true
+   ],
+   "en": "......No, not yet."
+  },
+  {
+   "id": "EVENT118:0F49",
+   "indent": [
+    true
+   ],
+   "en": "What...?!"
+  },
+  {
+   "id": "EVENT118:0F7C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Suspicious unit detected ahead.\nAffiliation code unknown..."
+  },
+  {
+   "id": "EVENT118:0FC8",
+   "indent": [
+    true
+   ],
+   "en": "Who's there...?!"
+  },
+  {
+   "id": "EVENT118:0FF9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If it is my destiny, my mind is made up!\nThe Secret Detective has arrived...!"
+  },
+  {
+   "id": "EVENT118:104B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Insufficient data. Analysis impossible.\nAlso, life signs detected inside the unit.\nA pilot appears to be aboard......"
+  },
+  {
+   "id": "EVENT118:10AA",
+   "indent": [
+    true
+   ],
+   "en": "A pilot...?"
+  },
+  {
+   "id": "EVENT118:10FF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Why...!\nThe greatest superhero in history is here,\nso why is there only one spectator...?!"
+  },
+  {
+   "id": "EVENT118:114F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "And what's more......!\nOf all those minions of evil,\nnot a single one is left...!"
+  },
+  {
+   "id": "EVENT118:11C2",
+   "indent": [
+    true
+   ],
+   "en": "Then how am I supposed to be a hero~~~!"
+  },
+  {
+   "id": "EVENT118:11FA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......I see!\nThe minions of evil ran away in fear of me!\nFuhahahahaha...!"
+  },
+  {
+   "id": "EVENT118:125A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Some error data detected in the speech.\nLanguage functions likely need correction.",
+   "note": "Varion's flat analysis of the Mysterious Robot's ranting (precedes the doubled-word line 12C3)."
+  },
+  {
+   "id": "EVENT118:12C3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "To win without fighting is to win-win...!\nTruly, this is the tactic of a king-king!\nThe proof of a hero who loves justice and truth!"
+  },
+  {
+   "id": "EVENT118:1325",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You there, robot...!\nI have no need for words of thanks...!\nIf fate wills it, we shall meet again!"
+  },
+  {
+   "id": "EVENT118:13A5",
+   "indent": [
+    true
+   ],
+   "en": "Fuhahahahahaha......Now, farewell!"
+  },
+  {
+   "id": "EVENT118:13EC",
+   "indent": [
+    true
+   ],
+   "en": "Target has fled out of attack range."
+  },
+  {
+   "id": "EVENT118:1422",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Varion,\nits ID code is 'Other.'\nWe don't need to bother with it..."
+  },
+  {
+   "id": "EVENT118:1473",
+   "indent": [
+    true
+   ],
+   "en": "......Roger."
+  },
+  {
+   "id": "EVENT118:14AA",
+   "indent": [
+    true
+   ],
+   "en": "......We're heading back."
+  },
+  {
+   "id": "EVENT118:14CB",
+   "indent": [
+    true
+   ],
+   "en": "Roger. Returning to base."
+  },
+  {
+   "id": "EVENT118:1544",
+   "indent": [
+    true
+   ],
+   "en": "...Looks like that's all of them."
+  },
+  {
+   "id": "EVENT118:156C",
+   "indent": [
+    true
+   ],
+   "en": "......No, not yet."
+  },
+  {
+   "id": "EVENT118:15C2",
+   "indent": [
+    true
+   ],
+   "en": "What...?!"
+  },
+  {
+   "id": "EVENT118:15F5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Suspicious unit detected ahead.\nAffiliation code unknown..."
+  },
+  {
+   "id": "EVENT118:1640",
+   "indent": [
+    true
+   ],
+   "en": "Who's there...?!"
+  },
+  {
+   "id": "EVENT118:1671",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If it is my destiny, my mind is made up!\nThe Secret Detective has arrived...!"
+  },
+  {
+   "id": "EVENT118:16C3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Insufficient data. Analysis impossible.\nAlso, life signs detected inside the unit.\nA pilot appears to be aboard......"
+  },
+  {
+   "id": "EVENT118:1721",
+   "indent": [
+    true
+   ],
+   "en": "A pilot...?"
+  },
+  {
+   "id": "EVENT118:1776",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Why...!\nThe greatest superhero in history is here,\nso why is there only one spectator...?!"
+  },
+  {
+   "id": "EVENT118:17C6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "And what's more......!\nOf all those minions of evil,\nnot a single one is left...!"
+  },
+  {
+   "id": "EVENT118:183A",
+   "indent": [
+    true
+   ],
+   "en": "Then how am I supposed to be a hero~~~!"
+  },
+  {
+   "id": "EVENT118:1872",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......I see!\nThe minions of evil ran away in fear of me!\nFuhahahahaha...!"
+  },
+  {
+   "id": "EVENT118:18D2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Some error data detected in the speech.\nLanguage functions likely need correction."
+  },
+  {
+   "id": "EVENT118:193A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "To win without fighting is to win-win...!\nTruly, this is the tactic of a king-king!\nThe proof of a hero who loves justice and truth!",
+   "note": "193A-21BF repeat the Mysterious Robot scene of 12C3-14CB / 1544-18D2 (two branches, Ace and Max Varion); copied word for word from the merged EVENT118.json (all Japanese identical)."
+  },
+  {
+   "id": "EVENT118:199C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You there, robot...!\nI have no need for words of thanks...!\nIf fate wills it, we shall meet again!"
+  },
+  {
+   "id": "EVENT118:1A1C",
+   "indent": [
+    true
+   ],
+   "en": "Fuhahahahahaha......Now, farewell!"
+  },
+  {
+   "id": "EVENT118:1A65",
+   "indent": [
+    true
+   ],
+   "en": "Target has fled out of attack range."
+  },
+  {
+   "id": "EVENT118:1A9A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Varion,\nits ID code is 'Other.'\nWe don't need to bother with it..."
+  },
+  {
+   "id": "EVENT118:1AEB",
+   "indent": [
+    true
+   ],
+   "en": "......Roger."
+  },
+  {
+   "id": "EVENT118:1B21",
+   "indent": [
+    true
+   ],
+   "en": "......We're heading back."
+  },
+  {
+   "id": "EVENT118:1B42",
+   "indent": [
+    true
+   ],
+   "en": "Roger. Returning to base."
+  },
+  {
+   "id": "EVENT118:1BBB",
+   "indent": [
+    true
+   ],
+   "en": "...Looks like that's all of them."
+  },
+  {
+   "id": "EVENT118:1BE3",
+   "indent": [
+    true
+   ],
+   "en": "......No, not yet."
+  },
+  {
+   "id": "EVENT118:1C3A",
+   "indent": [
+    true
+   ],
+   "en": "What...?!"
+  },
+  {
+   "id": "EVENT118:1C6D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Suspicious unit detected ahead.\nAffiliation code unknown..."
+  },
+  {
+   "id": "EVENT118:1CB9",
+   "indent": [
+    true
+   ],
+   "en": "Who's there...?!"
+  },
+  {
+   "id": "EVENT118:1CEA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If it is my destiny, my mind is made up!\nThe Secret Detective has arrived...!"
+  },
+  {
+   "id": "EVENT118:1D3C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Insufficient data. Analysis impossible.\nAlso, life signs detected inside the unit.\nA pilot appears to be aboard......"
+  },
+  {
+   "id": "EVENT118:1D9B",
+   "indent": [
+    true
+   ],
+   "en": "A pilot...?"
+  },
+  {
+   "id": "EVENT118:1DF0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Why...!\nThe greatest superhero in history is here,\nso why is there only one spectator...?!"
+  },
+  {
+   "id": "EVENT118:1E40",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "And what's more......!\nOf all those minions of evil,\nnot a single one is left...!"
+  },
+  {
+   "id": "EVENT118:1EB4",
+   "indent": [
+    true
+   ],
+   "en": "Then how am I supposed to be a hero~~~!"
+  },
+  {
+   "id": "EVENT118:1EEC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......I see!\nThe minions of evil ran away in fear of me!\nFuhahahahaha...!"
+  },
+  {
+   "id": "EVENT118:1F4C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Some error data detected in the speech.\nLanguage functions likely need correction."
+  },
+  {
+   "id": "EVENT118:1FB5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "To win without fighting is to win-win...!\nTruly, this is the tactic of a king-king!\nThe proof of a hero who loves justice and truth!"
+  },
+  {
+   "id": "EVENT118:2017",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You there, robot...!\nI have no need for words of thanks...!\nIf fate wills it, we shall meet again!"
+  },
+  {
+   "id": "EVENT118:2097",
+   "indent": [
+    true
+   ],
+   "en": "Fuhahahahahaha......Now, farewell!"
+  },
+  {
+   "id": "EVENT118:20E0",
+   "indent": [
+    true
+   ],
+   "en": "Target has fled out of attack range."
+  },
+  {
+   "id": "EVENT118:2116",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Varion,\nits ID code is 'Other.'\nWe don't need to bother with it..."
+  },
+  {
+   "id": "EVENT118:2167",
+   "indent": [
+    true
+   ],
+   "en": "......Roger."
+  },
+  {
+   "id": "EVENT118:219E",
+   "indent": [
+    true
+   ],
+   "en": "......We're heading back."
+  },
+  {
+   "id": "EVENT118:21BF",
+   "indent": [
+    true
+   ],
+   "en": "Roger. Returning to base."
+  },
+  {
+   "id": "EVENT118:224B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh...?\nThe sensors are still picking something up."
+  },
+  {
+   "id": "EVENT118:22BC",
+   "indent": [
+    true
+   ],
+   "en": "You mean another enemy showed up...?!"
+  },
+  {
+   "id": "EVENT118:22F5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There does seem to be an intruder,\n...though that doesn't mean it's an enemy."
+  },
+  {
+   "id": "EVENT118:234E",
+   "indent": [
+    true
+   ],
+   "en": "...Oh, so that's what it was."
+  },
+  {
+   "id": "EVENT118:2382",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I've figured out who the intruders are!\nSome very unexpected guests...!"
+  },
+  {
+   "id": "EVENT118:23C5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Guests...?\nSo there's more than one intruder."
+  },
+  {
+   "id": "EVENT118:2401",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Two of them...\nPeople you know very well, Yuta."
+  },
+  {
+   "id": "EVENT118:2446",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "People I know...?\n......No way!"
+  },
+  {
+   "id": "EVENT118:2488",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "They're getting on the lift up top right now.\nThey'll be here any minute..."
+  },
+  {
+   "id": "EVENT118:24E1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "H-hey! Hold on, Sis!\nIs it really okay to just walk in here...?!"
+  },
+  {
+   "id": "EVENT118:251F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's fine~.\nHonestly, Kurumi, you worry way too much..."
+  },
+  {
+   "id": "EVENT118:255B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...But still!\nThis is supposed to be the police's secret factory!\nIf they find out we just snuck in..."
+  },
+  {
+   "id": "EVENT118:2628",
+   "indent": [
+    true
+   ],
+   "en": "You got found out ages ago!"
+  },
+  {
+   "id": "EVENT118:265D",
+   "indent": [
+    true
+   ],
+   "en": "Y-Yuta...?!"
+  },
+  {
+   "id": "EVENT118:268B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So you were here after all.\nI had a feeling you might be.\n...I'm so glad we got to see you again."
+  },
+  {
+   "id": "EVENT118:2724",
+   "indent": [
+    true
+   ],
+   "en": "Siiis~!"
+  },
+  {
+   "id": "EVENT118:274C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm so glad...\nthat you're both safe,\nI'm really... so gla......"
+  },
+  {
+   "id": "EVENT118:278F",
+   "indent": [
+    true
+   ],
+   "en": "My, my, Yuta..."
+  },
+  {
+   "id": "EVENT118:27C2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Jeez, Yuta, you're such a crybaby!\nKeep that up and everyone'll laugh at you."
+  },
+  {
+   "id": "EVENT118:2807",
+   "indent": [
+    true
+   ],
+   "en": "But... but..."
+  },
+  {
+   "id": "EVENT118:282B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "When tears come even though you're happy,\nit's because you've been holding in\nall the hard and sad things."
+  },
+  {
+   "id": "EVENT118:2884",
+   "indent": [
+    true
+   ],
+   "en": "Holding in...?"
+  },
+  {
+   "id": "EVENT118:28AF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yes.\nNo matter how hard or sad it got,\nyou kept going without crying, didn't you...?"
+  },
+  {
+   "id": "EVENT118:2904",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah... I didn't cry.\nEven though Deckerd and you two\nall went away and left me..."
+  },
+  {
+   "id": "EVENT118:294F",
+   "indent": [
+    true
+   ],
+   "en": "I believed I'd see you again, so I didn't cry!"
+  },
+  {
+   "id": "EVENT118:298C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The tears you're crying now, Yuta,\nare the ones from back then..."
+  },
+  {
+   "id": "EVENT118:29BE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You were so brave through the hard, sad times.\nI'm proud of you, Yuta.\n...So you don't have to hold it in anymore."
+  },
+  {
+   "id": "EVENT118:2A20",
+   "indent": [
+    true
+   ],
+   "en": "Yuta...!"
+  },
+  {
+   "id": "EVENT118:2A4B",
+   "indent": [
+    true
+   ],
+   "en": "Siiis~..."
+  },
+  {
+   "id": "EVENT118:2A7A",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(...I'm glad for you, Yuta.\nYou got to see your sisters again......)"
+  }
+ ]
+}

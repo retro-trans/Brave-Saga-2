@@ -1,0 +1,1479 @@
+{
+ "file": "EVENT101.EVD",
+ "rows": [
+  {
+   "id": "EVENT101:00CF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You shouldn't be here.\nThis is a bug.\nPlease report it properly."
+  },
+  {
+   "id": "EVENT101:0125",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Other\nTalk Event 1: \"GGG Pager\""
+  },
+  {
+   "id": "EVENT101:0156",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Other\nTalk Event 2: \"Old Man\""
+  },
+  {
+   "id": "EVENT101:0184",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Other\nTalk Event 3: \"The Advisor and the Kids\""
+  },
+  {
+   "id": "EVENT101:01B7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Other\nTalk Event 4: \"The Advisor and the Kids, Again\""
+  },
+  {
+   "id": "EVENT101:01EE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Other\nTalk Event 5: \"Hide-and-Seek\""
+  },
+  {
+   "id": "EVENT101:021D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Other\nTalk Event 6: \"The Gorilla Throw\""
+  },
+  {
+   "id": "EVENT101:024E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Other\nTalk Event 7: \"Dragon on the Chest\""
+  },
+  {
+   "id": "EVENT101:027D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Other\nTalk Event 8: \"Kids and Zonderization\""
+  },
+  {
+   "id": "EVENT101:02B2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Other\nTalk Event 9: \"Best Design\""
+  },
+  {
+   "id": "EVENT101:02E3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Other\nTalk Event 10: \"A Premonition of Primevals\""
+  },
+  {
+   "id": "EVENT101:03CE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You don't really understand\nwhat you're doing yourself...?"
+  },
+  {
+   "id": "EVENT101:0411",
+   "indent": [
+    true
+   ],
+   "en": "Yeah..."
+  },
+  {
+   "id": "EVENT101:0423",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What Zonders even are...\nHow I can turn them back into people...\nI don't get any of it."
+  },
+  {
+   "id": "EVENT101:0471",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Flying all the way up into the sky\nwithout even meaning to?\nThat's one amazing psychic power."
+  },
+  {
+   "id": "EVENT101:04B8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey... you can't ever tell\nMom or Dad about this, okay?\n...Promise."
+  },
+  {
+   "id": "EVENT101:0506",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, I know."
+  },
+  {
+   "id": "EVENT101:0544",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Oh, right!\nHere, take this......"
+  },
+  {
+   "id": "EVENT101:05A3",
+   "indent": [
+    true
+   ],
+   "en": "?"
+  },
+  {
+   "id": "EVENT101:05BE",
+   "indent": [
+    true
+   ],
+   "en": "A pager?"
+  },
+  {
+   "id": "EVENT101:05E4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If you sense a Zonder,\nor if you remember anything,\nmake sure you contact me with that."
+  },
+  {
+   "id": "EVENT101:0638",
+   "indent": [
+    true
+   ],
+   "en": "Okay!"
+  },
+  {
+   "id": "EVENT101:065A",
+   "indent": [
+    true
+   ],
+   "en": "The instructions are written on the back."
+  },
+  {
+   "id": "EVENT101:068B",
+   "indent": [
+    true
+   ],
+   "en": "Whoooa~~~!"
+  },
+  {
+   "id": "EVENT101:06B0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We might contact you from our end too,\nso keep it on you at all times."
+  },
+  {
+   "id": "EVENT101:06F3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa-ho!\nIt's like being a spy! So cool!"
+  },
+  {
+   "id": "EVENT101:0747",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I wonder where that Zonder\nthat got away is hiding..."
+  },
+  {
+   "id": "EVENT101:0784",
+   "indent": [
+    true
+   ],
+   "en": "Don't worry, we'll find it in no time!"
+  },
+  {
+   "id": "EVENT101:07B6",
+   "indent": [
+    true
+   ],
+   "en": "Okay......"
+  },
+  {
+   "id": "EVENT101:082E",
+   "indent": [
+    true
+   ],
+   "en": "What on earth is this room...?"
+  },
+  {
+   "id": "EVENT101:0878",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh...?\nWho's that sleeping over there...?"
+  },
+  {
+   "id": "EVENT101:08C2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm sure this person is......\nWhat was his name again...?\nHmmmmmmm..."
+  },
+  {
+   "id": "EVENT101:0928",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That's it!\nI'm pretty sure they called him \"Old Man\"!"
+  },
+  {
+   "id": "EVENT101:09BB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Katori, you are NOT\nallowed anywhere near Guy!"
+  },
+  {
+   "id": "EVENT101:09F3",
+   "indent": [
+    true
+   ],
+   "en": "......Yes, ma'am."
+  },
+  {
+   "id": "EVENT101:0A28",
+   "indent": [
+    true
+   ],
+   "en": "Um... don't let it get to you, old man Katori."
+  },
+  {
+   "id": "EVENT101:0A5E",
+   "indent": [
+    true
+   ],
+   "en": "...I know, Mamoru."
+  },
+  {
+   "id": "EVENT101:0B30",
+   "indent": [
+    true
+   ],
+   "en": "What's going on?!"
+  },
+  {
+   "id": "EVENT101:0B58",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We've got trouble!\nGuy's life signs are in the red zone!"
+  },
+  {
+   "id": "EVENT101:0B95",
+   "indent": [
+    true
+   ],
+   "en": "Whaaat?!"
+  },
+  {
+   "id": "EVENT101:0BB9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Guy...!\nGuy's going to die!"
+  },
+  {
+   "id": "EVENT101:0C4D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Call Mamoru!\n...Hurry!"
+  },
+  {
+   "id": "EVENT101:0CE4",
+   "indent": [
+    true
+   ],
+   "en": "Are you okay...?"
+  },
+  {
+   "id": "EVENT101:0D02",
+   "indent": [
+    true
+   ],
+   "en": "Yeah."
+  },
+  {
+   "id": "EVENT101:0D25",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Even so,\nfor the G-Stone's output to drop so suddenly...\nwhat on earth happened?"
+  },
+  {
+   "id": "EVENT101:0D9E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, you!\nYou really didn't do anything, did you?!"
+  },
+  {
+   "id": "EVENT101:0DDE",
+   "indent": [
+    true
+   ],
+   "en": "I didn't."
+  },
+  {
+   "id": "EVENT101:0E09",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Really...?!\nYou didn't touch any of the machines around him?!"
+  },
+  {
+   "id": "EVENT101:0E47",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No, I didn't touch them.\nI just......",
+   "note": "Sentence runs across rows 0E47 -> 0E9D -> (reenactment) -> 101D; English cut at matching points."
+  },
+  {
+   "id": "EVENT101:0E9D",
+   "indent": [
+    true
+   ],
+   "en": "came in through that door, stood right here..."
+  },
+  {
+   "id": "EVENT101:0EE1",
+   "indent": [
+    true
+   ],
+   "en": "What on earth is this room...?"
+  },
+  {
+   "id": "EVENT101:0F2B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh...?\nWho's that sleeping over there...?"
+  },
+  {
+   "id": "EVENT101:0F75",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm sure this person is......\nWhat was his name again...?\nHmmmmmmm..."
+  },
+  {
+   "id": "EVENT101:0FDB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That's it!\nI'm pretty sure they called him \"Old Man\"!"
+  },
+  {
+   "id": "EVENT101:101D",
+   "indent": [
+    true
+   ],
+   "en": "...and that's all I did."
+  },
+  {
+   "id": "EVENT101:1041",
+   "indent": [
+    true
+   ],
+   "en": "...............!"
+  },
+  {
+   "id": "EVENT101:1081",
+   "indent": [
+    true
+   ],
+   "en": "Guy...?"
+  },
+  {
+   "id": "EVENT101:10A6",
+   "indent": [
+    true
+   ],
+   "en": "Big Bro Guy?!"
+  },
+  {
+   "id": "EVENT101:10CD",
+   "indent": [
+    true
+   ],
+   "en": "What's wrong, \"Old Man\"...?"
+  },
+  {
+   "id": "EVENT101:10FB",
+   "indent": [
+    true
+   ],
+   "en": "...............!"
+  },
+  {
+   "id": "EVENT101:1134",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This is bad!\nGuy's life-support graph\nis in the red zone again...!"
+  },
+  {
+   "id": "EVENT101:117E",
+   "indent": [
+    true
+   ],
+   "en": "Hang in there, \"Old Man\"!"
+  },
+  {
+   "id": "EVENT101:11AC",
+   "indent": [
+    true
+   ],
+   "en": "...............!"
+  },
+  {
+   "id": "EVENT101:11D3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Nooooooo!\nGuy's going to diiie~~~!"
+  },
+  {
+   "id": "EVENT101:120B",
+   "indent": [
+    true
+   ],
+   "en": "Old... Maaaaaaaan!"
+  },
+  {
+   "id": "EVENT101:12A5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So...\ndid you figure out what caused Guy's attack?"
+  },
+  {
+   "id": "EVENT101:12E0",
+   "indent": [
+    true
+   ],
+   "en": "Yes."
+  },
+  {
+   "id": "EVENT101:12F3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It seems his nervous system overreacted\nto being called \"Old Man\" by Katori,\nwho's the same age as he is."
+  },
+  {
+   "id": "EVENT101:1359",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Apparently he heard Mamoru and Manabu\ncalling Guy \"Old Man\" and mistook it\nfor Guy's name."
+  },
+  {
+   "id": "EVENT101:13BD",
+   "indent": [
+    true
+   ],
+   "en": "Guy... he must've really been sore about that."
+  },
+  {
+   "id": "EVENT101:13EA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I understaaand Katori's mistake very well.\nJapanese is veeery difficult!"
+  },
+  {
+   "id": "EVENT101:142C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This was a special situation, but...\nwe must also take care not to give Guy\nany major shocks."
+  },
+  {
+   "id": "EVENT101:14C6",
+   "indent": [
+    true
+   ],
+   "en": "Whoa-ho!"
+  },
+  {
+   "id": "EVENT101:14F9",
+   "indent": [
+    true
+   ],
+   "en": "Oh...?"
+  },
+  {
+   "id": "EVENT101:153A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, Mamoru!\nDidn't they teach you at school\nnot to run in the halls?"
+  },
+  {
+   "id": "EVENT101:158D",
+   "indent": [
+    true
+   ],
+   "en": "Oh, sorry!"
+  },
+  {
+   "id": "EVENT101:15B5",
+   "indent": [
+    true
+   ],
+   "en": "Good, good. As long as you get it."
+  },
+  {
+   "id": "EVENT101:15D7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Mamoru~!\nWanna come over here and have some juice~?"
+  },
+  {
+   "id": "EVENT101:1604",
+   "indent": [
+    true
+   ],
+   "en": "We've got cake toooo!"
+  },
+  {
+   "id": "EVENT101:1633",
+   "indent": [
+    true
+   ],
+   "en": "Whoa-ho!"
+  },
+  {
+   "id": "EVENT101:1658",
+   "indent": [
+    true
+   ],
+   "en": "Ah! Hey...!"
+  },
+  {
+   "id": "EVENT101:169A",
+   "indent": [
+    true
+   ],
+   "en": "......Good grief."
+  },
+  {
+   "id": "EVENT101:16E3",
+   "indent": [
+    true
+   ],
+   "en": "Whoa-ho!"
+  },
+  {
+   "id": "EVENT101:1716",
+   "indent": [
+    true
+   ],
+   "en": "Oh...?"
+  },
+  {
+   "id": "EVENT101:1755",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, Mamoru!\nI told you not to run in the halls, didn't I!"
+  },
+  {
+   "id": "EVENT101:17A2",
+   "indent": [
+    true
+   ],
+   "en": "S-sorry!"
+  },
+  {
+   "id": "EVENT101:17CA",
+   "indent": [
+    true
+   ],
+   "en": "Do you really get it, huh?"
+  },
+  {
+   "id": "EVENT101:17FA",
+   "indent": [
+    true
+   ],
+   "en": "...I'll be careful."
+  },
+  {
+   "id": "EVENT101:1815",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Mamoru~!\nGuy says he's got something he wants to show you...!\nCan you come over here for a sec...?"
+  },
+  {
+   "id": "EVENT101:1871",
+   "indent": [
+    true
+   ],
+   "en": "Coming~!"
+  },
+  {
+   "id": "EVENT101:1886",
+   "indent": [
+    true
+   ],
+   "en": "Hurry up and get over here, Mamoru...!"
+  },
+  {
+   "id": "EVENT101:18B7",
+   "indent": [
+    true
+   ],
+   "en": "Whoa-ho!"
+  },
+  {
+   "id": "EVENT101:18DC",
+   "indent": [
+    true
+   ],
+   "en": "Ah! Hey...!"
+  },
+  {
+   "id": "EVENT101:191E",
+   "indent": [
+    true
+   ],
+   "en": "......Good grief. He doesn't get it after all."
+  },
+  {
+   "id": "EVENT101:199E",
+   "indent": [
+    true
+   ],
+   "en": "Whoa-ho!"
+  },
+  {
+   "id": "EVENT101:19D1",
+   "indent": [
+    true
+   ],
+   "en": "Oh...?"
+  },
+  {
+   "id": "EVENT101:1A83",
+   "indent": [
+    true
+   ],
+   "en": "Whoa-oh-oh-ohhh...?!"
+  },
+  {
+   "id": "EVENT101:1AC7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......This is why...\nI... hate... kids... so... much......",
+   "note": "Deliberately broken, trailing line (Hyuuma collapses after the kids run him over)."
+  },
+  {
+   "id": "EVENT101:1B7C",
+   "indent": [
+    true
+   ],
+   "en": "Hyuuma...?"
+  },
+  {
+   "id": "EVENT101:1BA4",
+   "indent": [
+    true
+   ],
+   "en": "What's wrong? Why are you sitting down here?"
+  },
+  {
+   "id": "EVENT101:1BDA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You're drenched in sweat. Are you okay...?\nAren't you feeling sick or something...?"
+  },
+  {
+   "id": "EVENT101:1C1A",
+   "indent": [
+    true
+   ],
+   "en": "I ain't... feeling sick... at all......"
+  },
+  {
+   "id": "EVENT101:1C4F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "But you're all out of breath.\nShouldn't you get a doctor to take a look at you?"
+  },
+  {
+   "id": "EVENT101:1CAD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I told you I don't need no damn doctor!\nI'm not sick, got it!\n......I'm just in a bad mood!"
+  },
+  {
+   "id": "EVENT101:1D67",
+   "indent": [
+    true
+   ],
+   "en": ".........Hmph!"
+  },
+  {
+   "id": "EVENT101:1DDE",
+   "indent": [
+    true
+   ],
+   "en": "What on earth is Hyuuma doing?"
+  },
+  {
+   "id": "EVENT101:1E16",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Looks like he's playing a survival game\nwith Mamoru and the others!"
+  },
+  {
+   "id": "EVENT101:1E53",
+   "indent": [
+    true
+   ],
+   "en": "Ohh...!"
+  },
+  {
+   "id": "EVENT101:1EDE",
+   "indent": [
+    true
+   ],
+   "en": "What's up, Mamoru?"
+  },
+  {
+   "id": "EVENT101:1F0B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I was playing hide-and-seek,\nbut I can't figure out where everybody hid...\nDid anyone come over this way...?"
+  },
+  {
+   "id": "EVENT101:1F68",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Nope, nobody's come by here.\nRight, HyoRyu...?"
+  },
+  {
+   "id": "EVENT101:1FA9",
+   "indent": [
+    true
+   ],
+   "en": "It is just as EnRyu says."
+  },
+  {
+   "id": "EVENT101:1FD9",
+   "indent": [
+    true
+   ],
+   "en": "Oh......"
+  },
+  {
+   "id": "EVENT101:2003",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Master Mamoru,\nit is dangerous here, so please\nplay your hide-and-seek somewhere else."
+  },
+  {
+   "id": "EVENT101:2056",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Okay, got it.\nThanks, HyoRyu! EnRyu!"
+  },
+  {
+   "id": "EVENT101:20AC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Still... who the heck\nwas Mamoru playing with...?"
+  },
+  {
+   "id": "EVENT101:20F3",
+   "indent": [
+    true
+   ],
+   "en": "Who knows......"
+  },
+  {
+   "id": "EVENT101:210E",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "...That would be me."
+  },
+  {
+   "id": "EVENT101:229E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa?!\nV-Volfogg...!"
+  },
+  {
+   "id": "EVENT101:22D6",
+   "indent": [
+    true
+   ],
+   "en": "I see. No wonder Mamoru could not find anyone."
+  },
+  {
+   "id": "EVENT101:23AE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Who was it?!\nWho started a game of hide-and-seek\nin the Main Order Room...!"
+  },
+  {
+   "id": "EVENT101:2444",
+   "indent": [
+    true
+   ],
+   "en": "Wait, wait, waaait~!"
+  },
+  {
+   "id": "EVENT101:2461",
+   "indent": [
+    true
+   ],
+   "en": "C-calm down, please! Geki-senpai...!"
+  },
+  {
+   "id": "EVENT101:24F9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey, Rai...!\nQuit stalling, give up already\nand combine with me!"
+  },
+  {
+   "id": "EVENT101:2544",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's impossible!\nRyuu-senpai and I don't have any\nfunction for combining with the Liners...!"
+  },
+  {
+   "id": "EVENT101:259B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Pfft, who cares!\nSpirit, guts and friendship'll sort that out...!"
+  },
+  {
+   "id": "EVENT101:25DF",
+   "indent": [
+    true
+   ],
+   "en": "No, they won't...!"
+  },
+  {
+   "id": "EVENT101:2607",
+   "indent": [
+    true
+   ],
+   "en": "Aw man, they're squabbling about combining again!"
+  },
+  {
+   "id": "EVENT101:263B",
+   "indent": [
+    true
+   ],
+   "en": "\"Again\"... you mean it happened before too?"
+  },
+  {
+   "id": "EVENT101:2671",
+   "indent": [
+    true
+   ],
+   "en": "Yeah...!"
+  },
+  {
+   "id": "EVENT101:269B",
+   "indent": [
+    true
+   ],
+   "en": "I've heard that story too."
+  },
+  {
+   "id": "EVENT101:26BB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......If I remember right,\nthat was back when Geki-senpai\nhad just joined Dagwon, wasn't it?"
+  },
+  {
+   "id": "EVENT101:270E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yep, yep!\nHe tried to force a combination and\nchased En and Ryuu all over the place!"
+  },
+  {
+   "id": "EVENT101:2761",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And as a result,\nSuper Liner Dagwon was born, right?"
+  },
+  {
+   "id": "EVENT101:27A3",
+   "indent": [
+    true
+   ],
+   "en": "Yes..."
+  },
+  {
+   "id": "EVENT101:27C8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Kai and the others aren't here,\nso he can't combine into Super Liner Dagwon,\nand he's looking for new combining buddies, huh..."
+  },
+  {
+   "id": "EVENT101:282A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right!\nHonestly...!\nNobody's ever around when it really counts!"
+  },
+  {
+   "id": "EVENT101:287D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Anyway... Ryuu-senpai, En-senpai and I\ncan't combine with you, Geki-senpai!\nPlease remember that properly..."
+  },
+  {
+   "id": "EVENT101:28E2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......I've got it!\nIt ain't only Dagwon members\nwho can combine!"
+  },
+  {
+   "id": "EVENT101:291A",
+   "indent": [
+    true
+   ],
+   "en": "Let's try a Friendship Combination\nwith Might Kaiser!"
+  },
+  {
+   "id": "EVENT101:2957",
+   "indent": [
+    true
+   ],
+   "en": "Whaaat?!"
+  },
+  {
+   "id": "EVENT101:2981",
+   "indent": [
+    true
+   ],
+   "en": "Sorry, but we're already set for drills."
+  },
+  {
+   "id": "EVENT101:29BE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Grrr...\nThen Goldy, combine with me~!"
+  },
+  {
+   "id": "EVENT101:2A36",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Gaaah! Get off me!\nYou gorilla in a school uniform...!"
+  },
+  {
+   "id": "EVENT101:2C6D",
+   "indent": [
+    true
+   ],
+   "en": "That's some destructive power..."
+  },
+  {
+   "id": "EVENT101:2C9C",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah."
+  },
+  {
+   "id": "EVENT101:2CDC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah! Look at that destructive power...!\nBorn of spirit, guts and friendship, it's\nthe combo finisher of me and Goldy!",
+   "note": "Rows 2CDC/2DE4 and 2D42/2EAF are the same Japanese (two branches); translated word for word identically. | review: editorial: reordered the clumsy 'The combo finisher of me and Goldy, born of... that's what it is'; 2CDC and 2DE4 are the same line and stay identical"
+  },
+  {
+   "id": "EVENT101:2D42",
+   "indent": [
+    true
+   ],
+   "en": "Guess it pays to try anything..."
+  },
+  {
+   "id": "EVENT101:2D6A",
+   "speaker": "",
+   "indent": [],
+   "en": "Goldymarg learned a new technique.",
+   "head": true
+  },
+  {
+   "id": "EVENT101:2DE4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah! Look at that destructive power...!\nBorn of spirit, guts and friendship, it's\nthe combo finisher of me and Goldy!",
+   "note": "review: editorial: reordered the clumsy 'The combo finisher of me and Goldy, born of... that's what it is'; 2CDC and 2DE4 are the same line and stay identical"
+  },
+  {
+   "id": "EVENT101:2E4E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Well, all of this is just the skill of\nthe great me, the GGG Mobile Unit's\nlast trump card...!"
+  },
+  {
+   "id": "EVENT101:2EAF",
+   "indent": [
+    true
+   ],
+   "en": "Guess it pays to try anything..."
+  },
+  {
+   "id": "EVENT101:2F1C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "HyoRyu! EnRyu!\n...Why is it that you two\ndon't have a \"dragon\" on your chests?!"
+  },
+  {
+   "id": "EVENT101:2F75",
+   "indent": [
+    true
+   ],
+   "en": "W-well......"
+  },
+  {
+   "id": "EVENT101:2FA4",
+   "indent": [
+    true
+   ],
+   "en": "Don't ask the impossible!"
+  },
+  {
+   "id": "EVENT101:2FD3",
+   "indent": [
+    true
+   ],
+   "en": "Hmm, what a shame."
+  },
+  {
+   "id": "EVENT101:3025",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "HyoRyu! EnRyu!\n...As long as your names have \"Ryu\" (dragon),\nno \"dragon\" on your chests is a fatal flaw...!"
+  },
+  {
+   "id": "EVENT101:3095",
+   "indent": [
+    true
+   ],
+   "en": "......A flaw, sir?"
+  },
+  {
+   "id": "EVENT101:30C3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Indeed it is!\nLook at Baan Gaan. It has a splendid\n\"dragon\" right there on its chest!"
+  },
+  {
+   "id": "EVENT101:311E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "GaoGaiGar's got a \"lion\" on its chest,\nso isn't that good enough...?"
+  },
+  {
+   "id": "EVENT101:3166",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Hmm, a \"lion\", is it... What a shame.\nIf I may give my personal opinion,\nI prefer a \"tiger\" to a \"lion\"..."
+  },
+  {
+   "id": "EVENT101:31D8",
+   "indent": [
+    true
+   ],
+   "en": "And this from the Chief\nof all people......"
+  },
+  {
+   "id": "EVENT101:3213",
+   "indent": [
+    true
+   ],
+   "en": "Please don't treat the Braves\nlike your personal property!"
+  },
+  {
+   "id": "EVENT101:324C",
+   "indent": [
+    true
+   ],
+   "en": "Hmm, what a shame.",
+   "note": "Matches EVENT101:2FD3 word for word."
+  },
+  {
+   "id": "EVENT101:32EE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I wonder how EI-25 managed to\nturn back into a human on its own,\nwithout Mamoru's Purification...",
+   "note": "EI-25 = the Zonder, 'it'."
+  },
+  {
+   "id": "EVENT101:3342",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The host of EI-25 was a child,\nif I remember right?"
+  },
+  {
+   "id": "EVENT101:337C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That's right.\nThe child lost their father\nin an accident at sea.",
+   "note": "The EI-25 host child's gender is never stated here: kept neutral ('the child', 'their')."
+  },
+  {
+   "id": "EVENT101:33B3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But... apparently the mother told the child\nthat the father had \"gone to the world\nbetween the sky and the sea\"."
+  },
+  {
+   "id": "EVENT101:3406",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A world between the sea and the sky...?\nWhat's that supposed to mean...?"
+  },
+  {
+   "id": "EVENT101:343C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Little kids have a really hard time\nunderstanding what \"death\" means..."
+  },
+  {
+   "id": "EVENT101:347D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm sure... the child believed\ntheir mother's words all along..."
+  },
+  {
+   "id": "EVENT101:34B0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That if they went to \"the world between\nthe sky and the sea\", they'd see their\nfather again......"
+  },
+  {
+   "id": "EVENT101:34F1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Children hold an energy within them\nthat puts us adults to shame."
+  },
+  {
+   "id": "EVENT101:3531",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "When children grow up, they lose so much...!\nA pure heart, the will to believe,\na free imagination... Everyone loses them, bit by bit!"
+  },
+  {
+   "id": "EVENT101:359E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Maybe that's just what\nthe Zonderians had their eye on."
+  },
+  {
+   "id": "EVENT101:3630",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Children hold an energy within them\nthat puts us adults to shame.",
+   "note": "Repeats EVENT101:34F1 word for word (the script repeats Taiga's line)."
+  },
+  {
+   "id": "EVENT101:3670",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Maybe that's also why so many children\nform a bond of the heart with the Braves..."
+  },
+  {
+   "id": "EVENT101:36BD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Children are mysterious beings.\nEven though every one of us\nwas a child once..."
+  },
+  {
+   "id": "EVENT101:375F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ooh! This is splendid!\nHow incredibly cool it is...!",
+   "note": "Saejima is admiring Mic's support vehicle Baribarin (Mic thinks it is Mic himself). ＃ -> !"
+  },
+  {
+   "id": "EVENT101:379D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah~~~!\nMic's the best design, ya know~~~!"
+  },
+  {
+   "id": "EVENT101:37DD",
+   "indent": [
+    true
+   ],
+   "en": "...Indeed!"
+  },
+  {
+   "id": "EVENT101:37F2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "These jagged teeth! These triangle eyes!\nThis avant-garde color scheme!\n......It's perfect!"
+  },
+  {
+   "id": "EVENT101:3848",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "OH! NO...!\nThat's not Mic,\nthat's Baribarin, ya know~~~!"
+  },
+  {
+   "id": "EVENT101:38B4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "These jagged teeth! These triangle eyes!\nThis avant-garde color scheme!\n...Yes! Perfect, no matter how often I look!",
+   "note": "First two lines match EVENT101:37F2 word for word."
+  },
+  {
+   "id": "EVENT101:3913",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's not Mic,\nthat's Baribarin, ya know~~~!\nMic's a teeny bit shocked, ya know...",
+   "note": "First two lines match EVENT101:3848."
+  },
+  {
+   "id": "EVENT101:39DC",
+   "indent": [
+    true
+   ],
+   "en": "The only enemy left is\nDark Lord Bardot's clan..."
+  },
+  {
+   "id": "EVENT101:3A10",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I suppose so.\nBut without knowing the situation in the\nother areas, there's no way to judge......"
+  },
+  {
+   "id": "EVENT101:3A5C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Just the Zonders not showin' up anymore\nis an improvement...!"
+  },
+  {
+   "id": "EVENT101:3A99",
+   "indent": [
+    true
+   ],
+   "en": "I hope you're right...",
+   "note": "[unified with EVENT028:3C5C]"
+  }
+ ]
+}

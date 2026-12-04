@@ -1,0 +1,591 @@
+{
+ "file": "EVENT024.EVD",
+ "rows": [
+  {
+   "id": "EVENT024:00AE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I wonder why Shizuma\nsuddenly left the Ark."
+  },
+  {
+   "id": "EVENT024:00F6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "He said, \"There's something I have to do,\"\nbut...\nI don't know the details."
+  },
+  {
+   "id": "EVENT024:0135",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "He talked big, but he might\ncome back pretty soon!\nHe gets lonelier than he looks."
+  },
+  {
+   "id": "EVENT024:018E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...At this time of day, judging from\nShizuma's behavior patterns... he's doing\n1000 practice swings deep in some mountains!",
+   "note": "Long-Long guessing what Shizuma is doing now; row 01F0 finishes the thought. | review: accuracy: restored the subject of Long-Long's guess (Shizuma is doing the swings); line breaks reflowed to keep 3 lines."
+  },
+  {
+   "id": "EVENT024:01F0",
+   "indent": [
+    true
+   ],
+   "en": "...Or something like that?"
+  },
+  {
+   "id": "EVENT024:0242",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa whoa?!\nThe \"Itako Antenna\" is picking something up...!"
+  },
+  {
+   "id": "EVENT024:02F3",
+   "indent": [
+    true
+   ],
+   "en": "Wh-What...?!"
+  },
+  {
+   "id": "EVENT024:03C2",
+   "indent": [
+    true
+   ],
+   "en": "We're losing altitude...?!"
+  },
+  {
+   "id": "EVENT024:03F8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Found the cause...!{F6}\nThe enemy is on top of the Ark...!\n{F6}......Wait, AGAIN?!"
+  },
+  {
+   "id": "EVENT024:0490",
+   "indent": [
+    true
+   ],
+   "en": "On top...{F6} of this...?",
+   "note": "Shunpei's disbelief: 'on top of this (Ark)'. {F6} kept at the matching pause."
+  },
+  {
+   "id": "EVENT024:04B8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "How rude can you get!\nI'll put them on the monitor.\n...Who the heck are these guys!"
+  },
+  {
+   "id": "EVENT024:05A0",
+   "indent": [
+    true
+   ],
+   "en": "Oh no! The Ark is on fire!"
+  },
+  {
+   "id": "EVENT024:05C7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Geez!\nIt's always the small fry with the worst manners!\nNo smoking on deck......!"
+  },
+  {
+   "id": "EVENT024:0685",
+   "indent": [
+    true
+   ],
+   "en": "They're the reason we're losing altitude, too!"
+  },
+  {
+   "id": "EVENT024:06B0",
+   "indent": [
+    true
+   ],
+   "en": "W-we have to do something, fast...!"
+  },
+  {
+   "id": "EVENT024:06E4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't worry about the fire.\nThe firefighting team just headed out."
+  },
+  {
+   "id": "EVENT024:0722",
+   "indent": [
+    true
+   ],
+   "en": "Firefighting team...?"
+  },
+  {
+   "id": "EVENT024:07F5",
+   "indent": [
+    true
+   ],
+   "en": "Duke Fire!"
+  },
+  {
+   "id": "EVENT024:083C",
+   "indent": [
+    true
+   ],
+   "en": "And Guardion, too."
+  },
+  {
+   "id": "EVENT024:0884",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Even Guard Diver!\n......Awesome!"
+  },
+  {
+   "id": "EVENT024:08BF",
+   "indent": [
+    true
+   ],
+   "en": "You needn't worry about the flames!"
+  },
+  {
+   "id": "EVENT024:08F6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We'll take care of putting out the fire!\n...So, Shunpei, you...!",
+   "note": "Guard Diver tells Shunpei to go fight the enemy; trailing line kept unfinished."
+  },
+  {
+   "id": "EVENT024:0931",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I know!\nGood luck with the firefighting, everyone."
+  },
+  {
+   "id": "EVENT024:0972",
+   "indent": [
+    true
+   ],
+   "en": "Yes, leave it to us...!"
+  },
+  {
+   "id": "EVENT024:0A06",
+   "indent": [
+    true
+   ],
+   "en": "...There. Now the only problem left\nis the monsters."
+  },
+  {
+   "id": "EVENT024:0A3B",
+   "indent": [
+    true
+   ],
+   "en": "We've gotta beat them to a pulp!"
+  },
+  {
+   "id": "EVENT024:0A67",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You bet!\nStowaways with bad manners like that\nneed a really harsh punishment!"
+  },
+  {
+   "id": "EVENT024:0AB4",
+   "indent": [
+    true
+   ],
+   "en": "Shunpei...!"
+  },
+  {
+   "id": "EVENT024:0ADB",
+   "indent": [
+    true
+   ],
+   "en": "I know!"
+  },
+  {
+   "id": "EVENT024:0B0B",
+   "indent": [
+    true
+   ],
+   "en": "Baan, are you ready...?"
+  },
+  {
+   "id": "EVENT024:0B2A",
+   "indent": [
+    true
+   ],
+   "en": "Yeah."
+  },
+  {
+   "id": "EVENT024:0B4B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Here we go, then.\n...Brave!{F6} Chaaarge!"
+  },
+  {
+   "id": "EVENT024:0C2B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "All right, here I come...!\nYou monsters of Bardot!"
+  },
+  {
+   "id": "EVENT024:0D5A",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT024:0D7F",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT024:0DA4",
+   "indent": [
+    true
+   ],
+   "en": "Blast...!"
+  },
+  {
+   "id": "EVENT024:0DCD",
+   "indent": [
+    true
+   ],
+   "en": "Retreating for now!"
+  },
+  {
+   "id": "EVENT024:0DFD",
+   "indent": [
+    true
+   ],
+   "en": "...Forgive me, Lady!"
+  },
+  {
+   "id": "EVENT024:0E2E",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry...!"
+  },
+  {
+   "id": "EVENT024:0E4D",
+   "indent": [
+    true
+   ],
+   "en": "Sorry...!"
+  },
+  {
+   "id": "EVENT024:0E6D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Oh no!\nThe firefighting......!",
+   "note": "Shunpei's line when a firefighting unit falls (likely a lose condition); trails off as in the source."
+  },
+  {
+   "id": "EVENT024:0E9B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Looks like we managed to deal with them.\nGood work, everyone...!"
+  },
+  {
+   "id": "EVENT024:0F3E",
+   "indent": [
+    true
+   ],
+   "en": "Huh...?"
+  },
+  {
+   "id": "EVENT024:0FF9",
+   "indent": [
+    true
+   ],
+   "en": "Something just fell, didn't it?"
+  },
+  {
+   "id": "EVENT024:1043",
+   "indent": [
+    true
+   ],
+   "en": "Wasn't it a shooting star...?"
+  },
+  {
+   "id": "EVENT024:1070",
+   "indent": [
+    true
+   ],
+   "en": "A shooting star...?"
+  },
+  {
+   "id": "EVENT024:1095",
+   "indent": [
+    true
+   ],
+   "en": "'Cause it was super sparkly."
+  },
+  {
+   "id": "EVENT024:10D5",
+   "indent": [
+    true
+   ],
+   "en": "Bzzt! Totally wro~ong!"
+  },
+  {
+   "id": "EVENT024:1112",
+   "indent": [
+    true
+   ],
+   "en": "That...{F6} wasn't a shooting star?"
+  },
+  {
+   "id": "EVENT024:113E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hmm, I don't think shooting stars fall while\nsending out an ID code and a distress signal...",
+   "note": "Manami is speaking; the falling object sends an ID code and distress signal."
+  },
+  {
+   "id": "EVENT024:11A2",
+   "indent": [
+    true
+   ],
+   "en": "Then that was...!"
+  },
+  {
+   "id": "EVENT024:11E2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We have the right answer!\nThe mystery falling object is~~~?"
+  },
+  {
+   "id": "EVENT024:1228",
+   "indent": [
+    true
+   ],
+   "en": "Ultra Raker, of the Space Police Kaisers!"
+  },
+  {
+   "id": "EVENT024:125F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If there was a distress signal,\ndoes that mean Ultra Raker's hurt?!",
+   "note": "Ultra Raker has gender unknown: name repeated instead of he/she/it here and in rows 129D, 1325, 1364."
+  },
+  {
+   "id": "EVENT024:129D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We're going to bring Ultra Raker in, fast!\n...Shunpei!"
+  },
+  {
+   "id": "EVENT024:12D1",
+   "indent": [
+    true
+   ],
+   "en": "Roger...!"
+  },
+  {
+   "id": "EVENT024:12F3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, Manami...\nIs Ultra Raker going to be okay?"
+  },
+  {
+   "id": "EVENT024:1325",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes, Ultra Raker will be fine.\nThe internal damage wasn't\nas bad as I'd feared..."
+  },
+  {
+   "id": "EVENT024:1364",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And the body's back the way it was, see?\nUltra Raker will wake up soon..."
+  },
+  {
+   "id": "EVENT024:1405",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ah...!\nUltra Raker's eyes are lighting up...!"
+  },
+  {
+   "id": "EVENT024:1446",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Where am I...?\nWas I saved...?"
+  },
+  {
+   "id": "EVENT024:1490",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We were worried about you!\nYou were totally wrecked,\nUltra Raker!"
+  },
+  {
+   "id": "EVENT024:14D1",
+   "indent": [
+    true
+   ],
+   "en": "...You'll be all right now!"
+  },
+  {
+   "id": "EVENT024:14FF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey, Ultra Raker.\n...Who on earth did\nthis much damage to you?!"
+  },
+  {
+   "id": "EVENT024:1551",
+   "indent": [
+    true
+   ],
+   "en": "......The Space Pirate Geisters."
+  },
+  {
+   "id": "EVENT024:157F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What?!\nThe Geisters...!"
+  },
+  {
+   "id": "EVENT024:1682",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "When Bardot's clan attacked\nSpace Police Headquarters, the Geisters\ntook the chance to escape...!"
+  },
+  {
+   "id": "EVENT024:1751",
+   "indent": [
+    true
+   ],
+   "en": "And what of God Max...?",
+   "note": "Exkaiser asking after God Max; formal 'And what of' to match Exkaiser's serious voice."
+  },
+  {
+   "id": "EVENT024:1779",
+   "indent": [
+    true
+   ],
+   "en": "God Max is still pursuing the Geisters!"
+  },
+  {
+   "id": "EVENT024:17FF",
+   "indent": [
+    true
+   ],
+   "en": "......I see."
+  },
+  {
+   "id": "EVENT024:1822",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "They will surely come to Earth...\nTo settle the score with me..."
+  },
+  {
+   "id": "EVENT024:186C",
+   "indent": [
+    true
+   ],
+   "en": "...Yes, I think so too."
+  },
+  {
+   "id": "EVENT024:189F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'll fight alongside you again, too!\nPlease, help us arrest\nthe Space Pirate Geisters!",
+   "note": "Ultra Raker asks the group for help (direction: Ultra Raker -> the crew)."
+  },
+  {
+   "id": "EVENT024:18F8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Of course we will!\nWe're friends, after all!\nRight, Kouta?"
+  },
+  {
+   "id": "EVENT024:193C",
+   "indent": [
+    true
+   ],
+   "en": "Yeah!"
+  },
+  {
+   "id": "EVENT024:196C",
+   "indent": [
+    true
+   ],
+   "en": "Thank you, Shunpei!"
+  }
+ ]
+}

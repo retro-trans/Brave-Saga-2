@@ -1,0 +1,1410 @@
+{
+ "file": "EVENT135.EVD",
+ "rows": [
+  {
+   "id": "EVENT135:0053",
+   "indent": [
+    true
+   ],
+   "en": "The Battle Bomber handover went off\nwithout a hitch."
+  },
+  {
+   "id": "EVENT135:0094",
+   "indent": [
+    true
+   ],
+   "en": "And... was everyone doing well?"
+  },
+  {
+   "id": "EVENT135:00CC",
+   "indent": [
+    true
+   ],
+   "en": "Oh, yes, absolutely!"
+  },
+  {
+   "id": "EVENT135:0F56",
+   "indent": [
+    true
+   ],
+   "en": "...Ah!"
+  },
+  {
+   "id": "EVENT135:0F7B",
+   "indent": [
+    true
+   ],
+   "en": "Huh...?!"
+  },
+  {
+   "id": "EVENT135:1240",
+   "indent": [
+    true
+   ],
+   "en": "Sorry, are you okay...?"
+  },
+  {
+   "id": "EVENT135:1275",
+   "indent": [
+    true
+   ],
+   "en": "Y-yeah..."
+  },
+  {
+   "id": "EVENT135:12A5",
+   "indent": [
+    true
+   ],
+   "en": "Come on! Pull yourself together, Hamada!"
+  },
+  {
+   "id": "EVENT135:12DC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh?\nShe knows my name...?"
+  },
+  {
+   "id": "EVENT135:131F",
+   "indent": [
+    true
+   ],
+   "en": "...Oh, no!"
+  },
+  {
+   "id": "EVENT135:134D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm in a hurry right now... I'll come by\nlater to apologize properly.\nSee you...!"
+  },
+  {
+   "id": "EVENT135:1466",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's our part-timer, Runna Naito.\nShe begged me to let her work here,\nno matter what."
+  },
+  {
+   "id": "EVENT135:14BB",
+   "indent": [
+    true
+   ],
+   "en": "A part-timer...?"
+  },
+  {
+   "id": "EVENT135:14ED",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yep. An admirable girl, undaunted\neven by times as unstable as these.\nPlus she's bright, full of pep, a hard worker..."
+  },
+  {
+   "id": "EVENT135:1541",
+   "indent": [
+    true
+   ],
+   "en": "She'll make a fine wife someday."
+  },
+  {
+   "id": "EVENT135:156F",
+   "indent": [
+    true
+   ],
+   "en": "Whaaat?!"
+  },
+  {
+   "id": "EVENT135:176E",
+   "indent": [
+    true
+   ],
+   "en": "Ha~ma~da~!"
+  },
+  {
+   "id": "EVENT135:17CA",
+   "indent": [
+    true
+   ],
+   "en": "Whoa?!"
+  },
+  {
+   "id": "EVENT135:1A44",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Eat this!\n...To make up for the other day."
+  },
+  {
+   "id": "EVENT135:1A75",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh...?\nOh, you didn't have to apologize......"
+  },
+  {
+   "id": "EVENT135:1AAF",
+   "indent": [
+    true
+   ],
+   "en": "You like nikujaga stew, right?"
+  },
+  {
+   "id": "EVENT135:1AEE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh...?\n......How did you know that?"
+  },
+  {
+   "id": "EVENT135:1B28",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I know everything about you, Hamada.\nBorn August 10th, a Leo, blood type B,\ncurrently 16 years old. 165 cm, 60 kg."
+  },
+  {
+   "id": "EVENT135:1B91",
+   "indent": [
+    true
+   ],
+   "en": "...You look kind, not all skinny...\nI like that~"
+  },
+  {
+   "id": "EVENT135:1BB9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Special skill: schoolwork in general.\nDream for the future: to be a manga artist!"
+  },
+  {
+   "id": "EVENT135:1C01",
+   "indent": [
+    true
+   ],
+   "en": "How did you find all that out?"
+  },
+  {
+   "id": "EVENT135:1C42",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You never noticed at all, but\nI was always watching...... watching you."
+  },
+  {
+   "id": "EVENT135:1CF0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Oh!\nThis is me, isn't it...?"
+  },
+  {
+   "id": "EVENT135:1D39",
+   "indent": [
+    true
+   ],
+   "en": "Don't look!"
+  },
+  {
+   "id": "EVENT135:1D5B",
+   "indent": [
+    true
+   ],
+   "en": "Mmm~! Let me see it."
+  },
+  {
+   "id": "EVENT135:1D7D",
+   "indent": [
+    true
+   ],
+   "en": "...It's not finished yet......"
+  },
+  {
+   "id": "EVENT135:1DB4",
+   "indent": [
+    true
+   ],
+   "en": "...Next time, then!"
+  },
+  {
+   "id": "EVENT135:1E64",
+   "indent": [
+    true
+   ],
+   "en": "Make sure you eat that nikujaga!"
+  },
+  {
+   "id": "EVENT135:1E91",
+   "indent": [
+    true
+   ],
+   "en": "......S-sure!"
+  },
+  {
+   "id": "EVENT135:1EB8",
+   "indent": [
+    true
+   ],
+   "en": "For a boy, being full of energy\nis what matters most!"
+  },
+  {
+   "id": "EVENT135:1F62",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So... how was it?\nThe nikujaga from the other day..."
+  },
+  {
+   "id": "EVENT135:1F97",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Huh?\nOh... yeah, it was delicious."
+  },
+  {
+   "id": "EVENT135:1FCB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yaaay!\nAll that practice every day paid off!"
+  },
+  {
+   "id": "EVENT135:2019",
+   "indent": [
+    true
+   ],
+   "en": "...Huh? Practice...?"
+  },
+  {
+   "id": "EVENT135:2057",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Oh, no!\nThat was supposed to be a secret......"
+  },
+  {
+   "id": "EVENT135:208F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Well then,\nI'll have to thank you for that\ndelicious nikujaga."
+  },
+  {
+   "id": "EVENT135:20D0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh...?\nYou don't have to thank me..."
+  },
+  {
+   "id": "EVENT135:20FD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No, I do!\nI mean, it was super delicious."
+  },
+  {
+   "id": "EVENT135:2148",
+   "indent": [
+    true
+   ],
+   "en": "Really...?!"
+  },
+  {
+   "id": "EVENT135:2176",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Y-yeah.\nBut... even if I want to thank you,\nI can't really do anything all that big......"
+  },
+  {
+   "id": "EVENT135:220A",
+   "indent": [
+    true
+   ],
+   "en": "An amusement park...!"
+  },
+  {
+   "id": "EVENT135:224B",
+   "indent": [
+    true
+   ],
+   "en": "...An amusement park?"
+  },
+  {
+   "id": "EVENT135:2278",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes...!\nI'd love to go to an amusement park!\n...Together with you, Hamada......"
+  },
+  {
+   "id": "EVENT135:22C5",
+   "indent": [
+    true
+   ],
+   "en": "An amusement park, huh? Hmmm......"
+  },
+  {
+   "id": "EVENT135:22FA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It doesn't have to be right now!\nThere's no amusement park in this area anyway.\n...But someday, I want you to take me."
+  },
+  {
+   "id": "EVENT135:239D",
+   "indent": [
+    true
+   ],
+   "en": "You know... I've never been to\nan amusement park, not even once."
+  },
+  {
+   "id": "EVENT135:23EA",
+   "indent": [
+    true
+   ],
+   "en": "Really...?"
+  },
+  {
+   "id": "EVENT135:2414",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I've been to one in my dreams, though.\n......Lots of times!"
+  },
+  {
+   "id": "EVENT135:243F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Pretty silly, huh?\nAn amusement park being my dream..."
+  },
+  {
+   "id": "EVENT135:2471",
+   "indent": [
+    true
+   ],
+   "en": "Not at all."
+  },
+  {
+   "id": "EVENT135:2498",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Everyone ought to have\nthe right to dream, at least..."
+  },
+  {
+   "id": "EVENT135:2517",
+   "indent": [
+    true
+   ],
+   "en": "Maybe this world is just a dream......"
+  },
+  {
+   "id": "EVENT135:2540",
+   "indent": [
+    true
+   ],
+   "en": "......You're beautiful..."
+  },
+  {
+   "id": "EVENT135:2569",
+   "indent": [
+    true
+   ],
+   "en": "Huh...?"
+  },
+  {
+   "id": "EVENT135:258B",
+   "indent": [
+    true
+   ],
+   "en": "...Ah! Uh, I...!",
+   "note": "＃ after the exclamation -> '!'. Flustered fragment kept."
+  },
+  {
+   "id": "EVENT135:25D1",
+   "indent": [
+    true
+   ],
+   "en": "Let me see...!"
+  },
+  {
+   "id": "EVENT135:25F5",
+   "indent": [
+    true
+   ],
+   "en": "Not yet, you can't."
+  },
+  {
+   "id": "EVENT135:263B",
+   "indent": [
+    true
+   ],
+   "en": "Just let me see!"
+  },
+  {
+   "id": "EVENT135:2661",
+   "indent": [
+    true
+   ],
+   "en": "...Hmm~, you're good!"
+  },
+  {
+   "id": "EVENT135:267B",
+   "indent": [
+    true
+   ],
+   "en": "But... they're all unfinished."
+  },
+  {
+   "id": "EVENT135:26A6",
+   "indent": [
+    true
+   ],
+   "en": "Am I really that hard to draw?"
+  },
+  {
+   "id": "EVENT135:26D5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well...\nRunna, you're like a butterfly."
+  },
+  {
+   "id": "EVENT135:2727",
+   "indent": [
+    true
+   ],
+   "en": "A butterfly...?"
+  },
+  {
+   "id": "EVENT135:274C",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah."
+  },
+  {
+   "id": "EVENT135:2761",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I feel like I can draw you,\nbut whenever I try to catch you,\nyou suddenly flutter off somewhere."
+  },
+  {
+   "id": "EVENT135:27C6",
+   "indent": [
+    true
+   ],
+   "en": "...A butterfly, huh......"
+  },
+  {
+   "id": "EVENT135:27E7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, Hamada!\nCome here a sec...!"
+  },
+  {
+   "id": "EVENT135:2821",
+   "indent": [
+    true
+   ],
+   "en": "Oh, coming!"
+  },
+  {
+   "id": "EVENT135:2838",
+   "indent": [
+    true
+   ],
+   "en": "Sorry, I've got to go for a bit."
+  },
+  {
+   "id": "EVENT135:2862",
+   "indent": [
+    true
+   ],
+   "en": "...Okay."
+  },
+  {
+   "id": "EVENT135:2887",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I don't know when it'll be, but...\nlet's go to an amusement park together,\nRunna...!"
+  },
+  {
+   "id": "EVENT135:28DD",
+   "indent": [
+    true
+   ],
+   "en": "...Really? It's a promise!"
+  },
+  {
+   "id": "EVENT135:2903",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, I promise...!"
+  },
+  {
+   "id": "EVENT135:297C",
+   "indent": [
+    true
+   ],
+   "en": "Kocho, how goes thy work...?"
+  },
+  {
+   "id": "EVENT135:2B01",
+   "indent": [
+    true
+   ],
+   "en": "Regrettably, I have not yet been able\nto confirm it.",
+   "note": "'it' = the location of Might Gaine's base (per the next rows); kept as 'it' because Mifune states it two rows later."
+  },
+  {
+   "id": "EVENT135:2B32",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "To exploit the chaos of this world and restore\nJapan to its rightful form - that is our ideal!"
+  },
+  {
+   "id": "EVENT135:2B78",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "And for that...!\nNo matter what it takes,\nwe must defeat the accursed Might Gaine!"
+  },
+  {
+   "id": "EVENT135:2BBB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Your mission is to uncover Might Gaine's base.\nThat is why I sent you in.\nYou understand that, Kocho..."
+  },
+  {
+   "id": "EVENT135:2C1E",
+   "indent": [
+    true
+   ],
+   "en": "I humbly beg your forgiveness."
+  },
+  {
+   "id": "EVENT135:2C43",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...You are Kocho, the kunoichi\nin the service of Shogun Mifune!\nNever forget that."
+  },
+  {
+   "id": "EVENT135:2C9A",
+   "indent": [
+    true
+   ],
+   "en": ".........Yes, my lord!"
+  },
+  {
+   "id": "EVENT135:2CBC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Cast everything aside for the mission.\nThat is the fate in a kunoichi's blood.\nYou understand that, surely..."
+  },
+  {
+   "id": "EVENT135:2D0F",
+   "indent": [
+    true
+   ],
+   "en": "I understand full well......"
+  },
+  {
+   "id": "EVENT135:2D32",
+   "indent": [
+    true
+   ],
+   "en": "I shall await good news, Kocho!"
+  },
+  {
+   "id": "EVENT135:2D6D",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT135:2EB9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This is Might Gunner!\nWhat on earth happened to it...?"
+  },
+  {
+   "id": "EVENT135:2EFD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It suddenly turned up behind the factory...\nWe only just brought it in."
+  },
+  {
+   "id": "EVENT135:2FF7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Could that earthquake back then\nhave affected the flow of time, too...?"
+  },
+  {
+   "id": "EVENT135:3043",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Who knows...\nAnyway, fixing this thing comes first.\nRight, Hamada?"
+  },
+  {
+   "id": "EVENT135:3095",
+   "indent": [
+    true
+   ],
+   "en": "Yes...! I'll help too!"
+  },
+  {
+   "id": "EVENT135:3101",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The body's a little damaged, but other\nthan that, there's no major fault to speak of."
+  },
+  {
+   "id": "EVENT135:314C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yeah!\nThe Super AI is safe, and so is the power system!\nWe can fix damage like this in no time."
+  },
+  {
+   "id": "EVENT135:31C8",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(...That's one of the Brave Express team's robots!\nSo this really is Might Gaine's base...)",
+   "note": "review: editorial: 'a robot of the Brave Express team' -> natural possessive"
+  },
+  {
+   "id": "EVENT135:321C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The problem is... fixing Battle Bomber\nthe other day used up every last one\nof the spare parts we had in storage."
+  },
+  {
+   "id": "EVENT135:3287",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "In District RE-01,\nthe Brave Police has an underground factory."
+  },
+  {
+   "id": "EVENT135:32DA",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(Hamada...?!\n...What am I supposed to do......!)"
+  },
+  {
+   "id": "EVENT135:331C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ah... if I recall, that area had plenty of what\nthe Brave Police and the Brave Express team\nneed for repairs and development..."
+  },
+  {
+   "id": "EVENT135:3381",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Yes.\nSo let's ask Chief Designer Todo of the\nBrave Police to spare us some of what we need."
+  },
+  {
+   "id": "EVENT135:33E5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Right.\nLet's head out right away."
+  },
+  {
+   "id": "EVENT135:3422",
+   "indent": [
+    true
+   ],
+   "en": "Yes...!"
+  },
+  {
+   "id": "EVENT135:35AC",
+   "indent": [
+    true
+   ],
+   "en": "Well, Kocho? What did you learn...?"
+  },
+  {
+   "id": "EVENT135:35D9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Shogun Mifune, my lord...\n...the Aoto Factory has absolutely\nno connection to Might Gaine."
+  },
+  {
+   "id": "EVENT135:3627",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wh-wh-what?!\nIs that the truth...?!"
+  },
+  {
+   "id": "EVENT135:365D",
+   "indent": [
+    true
+   ],
+   "en": "......Yes."
+  },
+  {
+   "id": "EVENT135:36B1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Kocho...\nLead these men inside\nand search the Aoto Factory once more."
+  },
+  {
+   "id": "EVENT135:36F4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...And whether Might Gaine is there or not,\nblow the factory up."
+  },
+  {
+   "id": "EVENT135:3740",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......!\nBut...!"
+  },
+  {
+   "id": "EVENT135:3769",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A ninja has no use for mercy!\n......Consider this part of your training.\nIs that clear, Kocho...?"
+  },
+  {
+   "id": "EVENT135:37BA",
+   "indent": [
+    true
+   ],
+   "en": "......Yes, my lord!"
+  },
+  {
+   "id": "EVENT135:3846",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(If I cut this cord, the security won't activate.\n......And then,\ndestroying this factory will be easy...)"
+  },
+  {
+   "id": "EVENT135:389D",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(Right now, Hamada and Section Chief Osaka\nare at the other factory in RE-01.\nWe should be the only ones in here now.)"
+  },
+  {
+   "id": "EVENT135:38F9",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(......Why? Why do I hesitate?\nYou're a kunoichi. You can't defy the code...!\nHow long are you going to keep dreaming...!)"
+  },
+  {
+   "id": "EVENT135:39BE",
+   "indent": [
+    true
+   ],
+   "en": "Follow me!"
+  },
+  {
+   "id": "EVENT135:39E8",
+   "indent": [
+    true
+   ],
+   "en": "...Kocho!"
+  },
+  {
+   "id": "EVENT135:3A10",
+   "indent": [
+    true
+   ],
+   "en": "That's enough......"
+  },
+  {
+   "id": "EVENT135:3A78",
+   "indent": [
+    true
+   ],
+   "en": "Huh...?"
+  },
+  {
+   "id": "EVENT135:3A9E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Your part in this mission is done.\nLeave the rest to us...!"
+  },
+  {
+   "id": "EVENT135:3AF6",
+   "indent": [
+    true
+   ],
+   "en": "What...?!"
+  },
+  {
+   "id": "EVENT135:3B1C",
+   "indent": [
+    true
+   ],
+   "en": "Watch closely...!"
+  },
+  {
+   "id": "EVENT135:3B7B",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(Why am I being pushed aside...?\nDoes Shogun Mifune not see me\nas a full-fledged kunoichi yet...?)"
+  },
+  {
+   "id": "EVENT135:3BCA",
+   "indent": [
+    true
+   ],
+   "en": "Wh-whoaaa~!"
+  },
+  {
+   "id": "EVENT135:3C33",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(...That voice was Hamada!\nHe should be out with Section Chief Osaka...?!\nWhy is Hamada here...?!)"
+  },
+  {
+   "id": "EVENT135:3CA9",
+   "indent": [
+    true
+   ],
+   "en": "...Hamada!"
+  },
+  {
+   "id": "EVENT135:3D4F",
+   "indent": [
+    true
+   ],
+   "en": "Hamada...!"
+  },
+  {
+   "id": "EVENT135:3D89",
+   "indent": [
+    true
+   ],
+   "en": "...Runna!"
+  },
+  {
+   "id": "EVENT135:3DDE",
+   "indent": [
+    true
+   ],
+   "en": "......!"
+  },
+  {
+   "id": "EVENT135:3E15",
+   "indent": [
+    true
+   ],
+   "en": "Get away from Runna!"
+  },
+  {
+   "id": "EVENT135:3E6E",
+   "indent": [
+    true
+   ],
+   "en": "Waaaaaaagh!"
+  },
+  {
+   "id": "EVENT135:3E8C",
+   "indent": [
+    true
+   ],
+   "en": "Why, you brat...!"
+  },
+  {
+   "id": "EVENT135:3F29",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Fall back for now!\nWe'll regroup with the main force outside!"
+  },
+  {
+   "id": "EVENT135:3F64",
+   "indent": [
+    true
+   ],
+   "en": "......Aagh?!",
+   "note": "Grunt's cry, apparently hit by Hamada's charge (3E6E/3F29)."
+  },
+  {
+   "id": "EVENT135:3F85",
+   "indent": [
+    true
+   ],
+   "en": "Let Runna......go......!"
+  },
+  {
+   "id": "EVENT135:4000",
+   "indent": [
+    true
+   ],
+   "en": "Waaaagh!"
+  },
+  {
+   "id": "EVENT135:4021",
+   "indent": [
+    true
+   ],
+   "en": "You fooool!"
+  },
+  {
+   "id": "EVENT135:40B5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...This is Hamada...!\nArk, please respond......!"
+  },
+  {
+   "id": "EVENT135:40ED",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Kyaha~\nThat voice... it's Hamada, isn't it~!"
+  },
+  {
+   "id": "EVENT135:411D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Someone's broken into the factory......\nSend help, quickly......"
+  },
+  {
+   "id": "EVENT135:41EC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hamada...?!\nHello~! Hamada, come on!"
+  },
+  {
+   "id": "EVENT135:423A",
+   "indent": [
+    true
+   ],
+   "en": "......It got cut off."
+  },
+  {
+   "id": "EVENT135:42BA",
+   "indent": [
+    true
+   ],
+   "en": "What's wrong?"
+  },
+  {
+   "id": "EVENT135:42DF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I got a call from Hamada, but...\n...it got cut off."
+  },
+  {
+   "id": "EVENT135:4326",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I couldn't quite make it out, but...\nI think he said something like...\nthere's an intruder at the factory...",
+   "note": "Nanako refers to Hamada (male) - 'he said'."
+  },
+  {
+   "id": "EVENT135:4397",
+   "indent": [
+    true
+   ],
+   "en": "What did you say...?!"
+  },
+  {
+   "id": "EVENT135:4438",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Everyone's here!\nNow then, we begin the operation!"
+  },
+  {
+   "id": "EVENT135:4468",
+   "indent": [
+    true
+   ],
+   "en": "Yes......!"
+  },
+  {
+   "id": "EVENT135:44C7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I won't let you people...\ndo as you please anymore!"
+  },
+  {
+   "id": "EVENT135:4512",
+   "indent": [
+    true
+   ],
+   "en": "Kocho... what's the meaning of this?"
+  },
+  {
+   "id": "EVENT135:4537",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm not Kocho!\nI'm Runna Naito!"
+  },
+  {
+   "id": "EVENT135:4573",
+   "indent": [
+    true
+   ],
+   "en": "For a traitor, there is only death...!"
+  },
+  {
+   "id": "EVENT135:46B6",
+   "indent": [
+    true
+   ],
+   "en": "Hold it right there!"
+  },
+  {
+   "id": "EVENT135:46F3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You brazen lowlifes! In the name of the law!\nCome quietly and submit to the rope!"
+  },
+  {
+   "id": "EVENT135:472B",
+   "indent": [
+    true
+   ],
+   "en": "Wh-who are you...?!"
+  },
+  {
+   "id": "EVENT135:474D",
+   "indent": [
+    true
+   ],
+   "en": "...That's none of your damn business!"
+  },
+  {
+   "id": "EVENT135:4799",
+   "indent": [
+    true
+   ],
+   "en": "Well, call us champions of justice!"
+  },
+  {
+   "id": "EVENT135:47E7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Such brutal treatment of a young lady\nshall not be tolerated under any circumstances...!"
+  },
+  {
+   "id": "EVENT135:484C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Keep that up and no girl will ever like you!\nYou've gotta treat girls with more care!"
+  },
+  {
+   "id": "EVENT135:48B3",
+   "indent": [
+    true
+   ],
+   "en": "Now then! Are you prepared?"
+  },
+  {
+   "id": "EVENT135:48FD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "To think that scum like you\nare \"shinobi\" just as I am...\nIt makes me ashamed..."
+  },
+  {
+   "id": "EVENT135:4970",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Come on, come on!\nWe're the ones you'll be fightin'!\nNow get away from that young lady!"
+  },
+  {
+   "id": "EVENT135:49DD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "They may be \"ninja\" too,\nbut they're nothing like Ryuu-senpai!"
+  },
+  {
+   "id": "EVENT135:4A36",
+   "indent": [
+    true
+   ],
+   "en": "Alright! Here we go!"
+  },
+  {
+   "id": "EVENT135:4AA7",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!"
+  },
+  {
+   "id": "EVENT135:4ACE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Thank you, Hamada.\nYou gave me a wonderful dream...\nGoodbye...!",
+   "note": "Runna (Kocho) leaves after the battle; 'good dream' = the ordinary life she had at the factory with Hamada."
+  },
+  {
+   "id": "EVENT135:4B3B",
+   "indent": [
+    true
+   ],
+   "en": "Hamada...",
+   "note": "Rows 4B3B-4DC7 read as Hamada's dream (Osaka then says Runna has vanished); translated plainly, no framing added."
+  },
+  {
+   "id": "EVENT135:4B55",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, wake up.\nCome on, Hamada...!"
+  },
+  {
+   "id": "EVENT135:4BD3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Thank goodness.\nYou're safe, Runna..."
+  },
+  {
+   "id": "EVENT135:4C0C",
+   "indent": [
+    true
+   ],
+   "en": "It's... thanks to you, Hamada.",
+   "note": "review: proofread: ellipsis spacing consistent with the file"
+  },
+  {
+   "id": "EVENT135:4C33",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh, no, I didn't do anything...\nFar from saving you, Runna,\nI just ended up passing out anyway......"
+  },
+  {
+   "id": "EVENT135:4C9D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No!\nIt's my fault...!\nThe truth is, I'm......"
+  },
+  {
+   "id": "EVENT135:4CD5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You don't have to force yourself to say it.\nJust having you safe like this, Runna,\nis enough to make me happy..."
+  },
+  {
+   "id": "EVENT135:4D1E",
+   "indent": [
+    true
+   ],
+   "en": "You'll stay here with us from now on, won't you?"
+  },
+  {
+   "id": "EVENT135:4D60",
+   "indent": [
+    true
+   ],
+   "en": "Hamada... but......",
+   "note": "review: proofread: ellipsis spacing consistent with the file"
+  },
+  {
+   "id": "EVENT135:4D87",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We promised to go to the amusement park together.\n.........Right?"
+  },
+  {
+   "id": "EVENT135:4DC7",
+   "indent": [
+    true
+   ],
+   "en": "Thank you, Hamada!"
+  },
+  {
+   "id": "EVENT135:4E1A",
+   "indent": [
+    true
+   ],
+   "en": "Runna's gone missing, you say...?"
+  },
+  {
+   "id": "EVENT135:4E68",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yes.\nBy the time I noticed, she was already......"
+  },
+  {
+   "id": "EVENT135:4EA9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "She just drifted in, and drifted right out again.\n...She sure was a strange girl.\nWell, maybe she'll drift back in one of these days."
+  },
+  {
+   "id": "EVENT135:4F21",
+   "indent": [
+    false
+   ],
+   "en": "(Runna...)"
+  }
+ ]
+}

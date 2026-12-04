@@ -1,0 +1,32 @@
+{
+  "stats": {
+    "attack": "Attack",
+    "hit": "Hit",
+    "range": "Rng",
+    "elevation": "Elev",
+    "ep_cost": "EP Cost",
+    "area": "Area",
+    "penetration": "Pen",
+    "effect": "Effect"
+  },
+  "movement": ["Walk", "Land", "Air", "Hovr"],
+  "categories": {
+    "guts": "Guts Skill",
+    "special_guard": "Sp Guard",
+    "ability": "Ability"
+  },
+  "controls": {
+    "weapon": "Weapon",
+    "cancel": "Cancel"
+  },
+  "messages": {
+    "max_level": "Already at maximum level.",
+    "insufficient_cp": " CP needed. Insufficient CP.",
+    "confirm": " CP. Upgrade this weapon?",
+    "complete": "Upgraded.",
+    "learned_move": " learned a new%Nmove!",
+    "learned_guts": " learned a new%NGuts skill!",
+    "upgrade_id_error": "Upgrade ID error.",
+    "check_move": "%NCheck the move condition."
+  }
+}

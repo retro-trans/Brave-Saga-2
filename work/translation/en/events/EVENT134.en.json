@@ -1,0 +1,768 @@
+{
+ "file": "EVENT134.EVD",
+ "rows": [
+  {
+   "id": "EVENT134:0013",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "Wake up...",
+   "note": "??? is Fyana (Proto One) waking Ypsilon at his creation; speaker left as ???."
+  },
+  {
+   "id": "EVENT134:0029",
+   "speaker": "？？？",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Wake up.\nYpsilon, you must wake up.\nCome on, wake up..."
+  },
+  {
+   "id": "EVENT134:009A",
+   "indent": [
+    true
+   ],
+   "en": "So you're awake?"
+  },
+  {
+   "id": "EVENT134:00C6",
+   "indent": [
+    true
+   ],
+   "en": "You've only just been born into this world."
+  },
+  {
+   "id": "EVENT134:010D",
+   "indent": [
+    true
+   ],
+   "en": "I was... born......"
+  },
+  {
+   "id": "EVENT134:0132",
+   "indent": [
+    true
+   ],
+   "en": "Yes. Your name is Ypsilon."
+  },
+  {
+   "id": "EVENT134:015B",
+   "indent": [
+    true
+   ],
+   "en": "Yp......"
+  },
+  {
+   "id": "EVENT134:017C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...silon.\nThat's your name.\nAnd I am Fi......",
+   "note": "Fi...... = Fyana nearly says the name Chirico gave her, then corrects to Proto One (row 01B7). Kept the cut-off."
+  },
+  {
+   "id": "EVENT134:01B7",
+   "indent": [
+    true
+   ],
+   "en": "...Proto One."
+  },
+  {
+   "id": "EVENT134:01D8",
+   "indent": [
+    true
+   ],
+   "en": "Proto... One......"
+  },
+  {
+   "id": "EVENT134:01FE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's right, Ypsilon.\nCome with me. I'll show you the world."
+  },
+  {
+   "id": "EVENT134:026A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ah, wait...!\n......Wait for me!"
+  },
+  {
+   "id": "EVENT134:0313",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So his love for Proto One\nhas transcended his hatred......\nAs long as he's this soft, he's a failure as a PS.",
+   "note": "Godeath (gender unknown) observing Ypsilon's dream; no pronoun for Godeath. Read as Ypsilon's love for Proto One outweighing his hatred of Chirico."
+  },
+  {
+   "id": "EVENT134:038F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Chirico...!\nWhere are you? Come out!"
+  },
+  {
+   "id": "EVENT134:03E8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There you are, Chirico...\nToday, I'm going to destroy you!"
+  },
+  {
+   "id": "EVENT134:0421",
+   "indent": [
+    true
+   ],
+   "en": "Why are you so fixated on me...?"
+  },
+  {
+   "id": "EVENT134:0455",
+   "indent": [
+    true
+   ],
+   "en": "Because your existence gets in my way!"
+  },
+  {
+   "id": "EVENT134:0484",
+   "indent": [
+    true
+   ],
+   "en": "In your way...?"
+  },
+  {
+   "id": "EVENT134:04A2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That's right.\nProto One and I alone are the chosen ones.\nBut... Proto One chose you instead of me!"
+  },
+  {
+   "id": "EVENT134:04EF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I hate you.\nI hate you both...!"
+  },
+  {
+   "id": "EVENT134:055D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Proto One and I alone are of the same kind.\nThe only two of us..."
+  },
+  {
+   "id": "EVENT134:058E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "And our birth as PS should have\ndecided the future for the two of us.\nThrough taking pride in fighting..."
+  },
+  {
+   "id": "EVENT134:05E8",
+   "indent": [
+    true
+   ],
+   "en": "There's no pride in fighting."
+  },
+  {
+   "id": "EVENT134:060C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There is! I can have it, because I'm me!\nBecause I'm a Perfect Soldier!"
+  },
+  {
+   "id": "EVENT134:0646",
+   "indent": [
+    true
+   ],
+   "en": "You've only convinced yourself of that."
+  },
+  {
+   "id": "EVENT134:066D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wrong! Absolutely not...!\nI am a PS! I am special!"
+  },
+  {
+   "id": "EVENT134:06A5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You started out as an ordinary human.\nAll they did was remake you."
+  },
+  {
+   "id": "EVENT134:06DE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You don't understand.\nI am a being who has transcended humanity!"
+  },
+  {
+   "id": "EVENT134:071C",
+   "indent": [
+    true
+   ],
+   "en": "...How pitiful."
+  },
+  {
+   "id": "EVENT134:073C",
+   "indent": [
+    true
+   ],
+   "en": "What...?"
+  },
+  {
+   "id": "EVENT134:075B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You haven't transcended anything.\nWith part of your ability to think removed,\nyou're just a human with a sharper edge."
+  },
+  {
+   "id": "EVENT134:07B1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hah...!\nYou presume to criticize me?\nMe, the chosen one... you, a mere ordinary human!"
+  },
+  {
+   "id": "EVENT134:07FD",
+   "indent": [
+    true
+   ],
+   "en": "You're only clinging to meaningless pride."
+  },
+  {
+   "id": "EVENT134:082B",
+   "indent": [
+    true
+   ],
+   "en": "What did you say?!"
+  },
+  {
+   "id": "EVENT134:0841",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I am a PS...\nDestroying those who oppose me is\nmy greatest reason to live. It is my honor...!"
+  },
+  {
+   "id": "EVENT134:0887",
+   "indent": [
+    true
+   ],
+   "en": "There was just one thing...\none way in which you and I are strikingly alike."
+  },
+  {
+   "id": "EVENT134:08AF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Your fighting power is equal to mine, a PS's...\n...and in a sense, even greater.\nMost likely it's something you're not aware of..."
+  },
+  {
+   "id": "EVENT134:090B",
+   "indent": [
+    true
+   ],
+   "en": ".........",
+   "note": "……………… (6 x …) -> 9 dots."
+  },
+  {
+   "id": "EVENT134:092A",
+   "indent": [
+    true
+   ],
+   "en": "Chirico, I swear I will defeat you!"
+  },
+  {
+   "id": "EVENT134:0958",
+   "indent": [
+    true
+   ],
+   "en": "Yeah. I don't expect I can run from you."
+  },
+  {
+   "id": "EVENT134:0994",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You started out as an ordinary human.\nAll they did was remake you.",
+   "note": "Rows 0994-122A are branch repeats of 055D-0958; kept word-for-word identical."
+  },
+  {
+   "id": "EVENT134:09CD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You don't understand.\nI am a being who has transcended humanity!"
+  },
+  {
+   "id": "EVENT134:0A0B",
+   "indent": [
+    true
+   ],
+   "en": "...How pitiful."
+  },
+  {
+   "id": "EVENT134:0A2B",
+   "indent": [
+    true
+   ],
+   "en": "What...?"
+  },
+  {
+   "id": "EVENT134:0A4A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You haven't transcended anything.\nWith part of your ability to think removed,\nyou're just a human with a sharper edge."
+  },
+  {
+   "id": "EVENT134:0AA0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hah...!\nYou presume to criticize me?\nMe, the chosen one... you, a mere ordinary human!"
+  },
+  {
+   "id": "EVENT134:0AEC",
+   "indent": [
+    true
+   ],
+   "en": "You're only clinging to meaningless pride."
+  },
+  {
+   "id": "EVENT134:0B1A",
+   "indent": [
+    true
+   ],
+   "en": "What did you say?!"
+  },
+  {
+   "id": "EVENT134:0B30",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I am a PS...\nDestroying those who oppose me is\nmy greatest reason to live. It is my honor...!"
+  },
+  {
+   "id": "EVENT134:0B76",
+   "indent": [
+    true
+   ],
+   "en": "There was just one thing...\none way in which you and I are strikingly alike."
+  },
+  {
+   "id": "EVENT134:0B9E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Your fighting power is equal to mine, a PS's...\n...and in a sense, even greater.\nMost likely it's something you're not aware of..."
+  },
+  {
+   "id": "EVENT134:0BFA",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT134:0C19",
+   "indent": [
+    true
+   ],
+   "en": "Chirico, I swear I will defeat you!"
+  },
+  {
+   "id": "EVENT134:0C47",
+   "indent": [
+    true
+   ],
+   "en": "Yeah. I don't expect I can run from you."
+  },
+  {
+   "id": "EVENT134:0C83",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I am a PS...\nDestroying those who oppose me is\nmy greatest reason to live. It is my honor...!"
+  },
+  {
+   "id": "EVENT134:0CC9",
+   "indent": [
+    true
+   ],
+   "en": "There was just one thing...\none way in which you and I are strikingly alike."
+  },
+  {
+   "id": "EVENT134:0CF1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Your fighting power is equal to mine, a PS's...\n...and in a sense, even greater.\nMost likely it's something you're not aware of..."
+  },
+  {
+   "id": "EVENT134:0D4D",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT134:0D6C",
+   "indent": [
+    true
+   ],
+   "en": "Chirico, I swear I will defeat you!"
+  },
+  {
+   "id": "EVENT134:0D9A",
+   "indent": [
+    true
+   ],
+   "en": "Yeah. I don't expect I can run from you."
+  },
+  {
+   "id": "EVENT134:0DD8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Proto One and I alone are of the same kind.\nThe only two of us..."
+  },
+  {
+   "id": "EVENT134:0E09",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "And our birth as PS should have\ndecided the future for the two of us.\nThrough taking pride in fighting..."
+  },
+  {
+   "id": "EVENT134:0E63",
+   "indent": [
+    true
+   ],
+   "en": "There's no pride in fighting."
+  },
+  {
+   "id": "EVENT134:0E87",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There is! I can have it, because I'm me!\nBecause I'm a Perfect Soldier!"
+  },
+  {
+   "id": "EVENT134:0EC1",
+   "indent": [
+    true
+   ],
+   "en": "You've only convinced yourself of that."
+  },
+  {
+   "id": "EVENT134:0EE8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wrong! Absolutely not...!\nI am a PS! I am special!"
+  },
+  {
+   "id": "EVENT134:0F27",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You started out as an ordinary human.\nAll they did was remake you."
+  },
+  {
+   "id": "EVENT134:0F60",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You don't understand.\nI am a being who has transcended humanity!"
+  },
+  {
+   "id": "EVENT134:0F9E",
+   "indent": [
+    true
+   ],
+   "en": "...How pitiful."
+  },
+  {
+   "id": "EVENT134:0FBE",
+   "indent": [
+    true
+   ],
+   "en": "What...?"
+  },
+  {
+   "id": "EVENT134:0FDD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You haven't transcended anything.\nWith part of your ability to think removed,\nyou're just a human with a sharper edge."
+  },
+  {
+   "id": "EVENT134:1033",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hah...!\nYou presume to criticize me?\nMe, the chosen one... you, a mere ordinary human!"
+  },
+  {
+   "id": "EVENT134:107F",
+   "indent": [
+    true
+   ],
+   "en": "You're only clinging to meaningless pride."
+  },
+  {
+   "id": "EVENT134:10AD",
+   "indent": [
+    true
+   ],
+   "en": "What did you say?!"
+  },
+  {
+   "id": "EVENT134:10D3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I am a PS...\nDestroying those who oppose me is\nmy greatest reason to live. It is my honor...!"
+  },
+  {
+   "id": "EVENT134:112C",
+   "indent": [
+    true
+   ],
+   "en": "So this is as far as my fate goes......",
+   "note": "Chirico's defeat line in the branch: 'So this is as far as my fate goes......'."
+  },
+  {
+   "id": "EVENT134:1159",
+   "indent": [
+    true
+   ],
+   "en": "There was just one thing...\none way in which you and I are strikingly alike."
+  },
+  {
+   "id": "EVENT134:1181",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Your fighting power is equal to mine, a PS's...\n...and in a sense, even greater.\nMost likely it's something you're not aware of..."
+  },
+  {
+   "id": "EVENT134:11DD",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT134:11FC",
+   "indent": [
+    true
+   ],
+   "en": "Chirico, I swear I will defeat you!"
+  },
+  {
+   "id": "EVENT134:122A",
+   "indent": [
+    true
+   ],
+   "en": "Yeah. I don't expect I can run from you."
+  },
+  {
+   "id": "EVENT134:12D7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Chirico... you came back safe.\nSafe......"
+  },
+  {
+   "id": "EVENT134:1315",
+   "indent": [
+    true
+   ],
+   "en": "The fight isn't over..."
+  },
+  {
+   "id": "EVENT134:1356",
+   "indent": [
+    true
+   ],
+   "en": "Huh...?"
+  },
+  {
+   "id": "EVENT134:1379",
+   "indent": [
+    true
+   ],
+   "en": "Ypsilon will come again."
+  },
+  {
+   "id": "EVENT134:13D8",
+   "indent": [
+    true
+   ],
+   "en": "Stop... no more of this endless fighting."
+  },
+  {
+   "id": "EVENT134:140F",
+   "indent": [
+    true
+   ],
+   "en": "The fighting does end... when one of us loses."
+  },
+  {
+   "id": "EVENT134:145A",
+   "indent": [
+    true
+   ],
+   "en": "Chirico..."
+  },
+  {
+   "id": "EVENT134:1485",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'll fight.\nThere's nothing else I can do..."
+  },
+  {
+   "id": "EVENT134:14CA",
+   "indent": [
+    true
+   ],
+   "en": "No...!"
+  },
+  {
+   "id": "EVENT134:14F5",
+   "indent": [
+    true
+   ],
+   "en": "The next battle will probably be the last."
+  },
+  {
+   "id": "EVENT134:1559",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Chirico's going to fight\nthat Ypsilon guy again, isn't he?",
+   "note": "[unified with EVENT103:1E3B]"
+  },
+  {
+   "id": "EVENT134:159E",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah."
+  },
+  {
+   "id": "EVENT134:15C8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "He'll be fine...!\nThat guy will pull through.",
+   "note": "Todo (gender unknown) speaking about Chirico (male); no pronoun needed for Todo. [unified with EVENT103:1EE2]"
+  },
+  {
+   "id": "EVENT134:161C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Now this is unexpected!\nYpsilon's emotion index has dropped sharply,\njust as the moment to kill Chirico draws near."
+  },
+  {
+   "id": "EVENT134:1673",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......I see. It's hatred.\nTrue, complete hatred is\nno longer an emotion at all......"
+  },
+  {
+   "id": "EVENT134:16B7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It is the cold, relentless will\nto annihilate one's foe, in its purest form......"
+  },
+  {
+   "id": "EVENT134:1749",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "To drive Ypsilon that far...\nThat Chirico fellow is quite something..."
+  }
+ ]
+}

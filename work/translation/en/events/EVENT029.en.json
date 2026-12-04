@@ -1,0 +1,1131 @@
+{
+ "file": "EVENT029.EVD",
+ "rows": [
+  {
+   "id": "EVENT029:0021",
+   "indent": [
+    true
+   ],
+   "en": "We've arriiiiived!"
+  },
+  {
+   "id": "EVENT029:00A3",
+   "indent": [
+    true
+   ],
+   "en": "Intruders, you say...?"
+  },
+  {
+   "id": "EVENT029:00C9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes, sire...!\nIt appears those who call themselves \"Braves\"\nhave entered the kingdom without permission."
+  },
+  {
+   "id": "EVENT029:0111",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Whoever would despoil this paradise,\nI cannot forgive them, no matter who they are!\nAnd all the more so if they're \"Braves\"!"
+  },
+  {
+   "id": "EVENT029:0172",
+   "indent": [
+    true
+   ],
+   "en": "...Isn't that right, Your Majesty~"
+  },
+  {
+   "id": "EVENT029:019E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's exactly right, Claudia dear.\nThe \"Braves\" are our hated enemies!\nThe destroyers of this world...!",
+   "note": "Butcho's glossary note says Kansai dialect, but these lines are plain doting standard Japanese; kept plain."
+  },
+  {
+   "id": "EVENT029:01EB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "To protect my kingdom,\nthe time has come at last to rise up!"
+  },
+  {
+   "id": "EVENT029:0231",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Great King,\nleave this to me, Walter Walzac!"
+  },
+  {
+   "id": "EVENT029:02A3",
+   "indent": [
+    true
+   ],
+   "en": "Yahoooooooo!"
+  },
+  {
+   "id": "EVENT029:038E",
+   "indent": [
+    true
+   ],
+   "en": "Whoooaaa! It's so pretty!"
+  },
+  {
+   "id": "EVENT029:03CF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Lately, all we've seen\nis desert full of jagged rocks!"
+  },
+  {
+   "id": "EVENT029:0426",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A place like this is\nperfect for an adventure, y'know...\nIt just gets me all excited!"
+  },
+  {
+   "id": "EVENT029:048B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey...!\nLet's go take a look over there too!",
+   "note": "review: editorial: 'check out over there' was ungrammatical"
+  },
+  {
+   "id": "EVENT029:04CF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah...!\nLet's go! Let's go!"
+  },
+  {
+   "id": "EVENT029:0557",
+   "indent": [
+    true
+   ],
+   "en": "Hey! Don't go too far, okay?!"
+  },
+  {
+   "id": "EVENT029:057C",
+   "indent": [
+    true
+   ],
+   "en": "...Okaaay!"
+  },
+  {
+   "id": "EVENT029:0593",
+   "indent": [
+    true
+   ],
+   "en": "We know, we know!"
+  },
+  {
+   "id": "EVENT029:05AC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Geez, Seiji, you're such a worrywart!{F6}\n...Just kiddiiing!"
+  },
+  {
+   "id": "EVENT029:0603",
+   "indent": [
+    true
+   ],
+   "en": "Takuya and the guys are the same as ever..."
+  },
+  {
+   "id": "EVENT029:0643",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Totally!\nBold, fearless,\nlike little balls of pure energy..."
+  },
+  {
+   "id": "EVENT029:068F",
+   "indent": [
+    true
+   ],
+   "en": "They haven't changed one bit!"
+  },
+  {
+   "id": "EVENT029:06BF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Isn't that a good thing, though?\nI don't think the rest of us\nhave changed all that much either..."
+  },
+  {
+   "id": "EVENT029:070B",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, that's true."
+  },
+  {
+   "id": "EVENT029:073C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...But y'know,\nthis place really does look peaceful.\nIt feels like paradise itself!"
+  },
+  {
+   "id": "EVENT029:078C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah......{F6}\nThat's been bothering me too.\nAre there really enemies in a place like this...?"
+  },
+  {
+   "id": "EVENT029:07D6",
+   "indent": [
+    true
+   ],
+   "en": "If it's an enemy you want, I'm right here!"
+  },
+  {
+   "id": "EVENT029:0820",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\"Mekemeke Gang\", threat to the peace of paradise!\nYou are the true enemies of this kingdom...!"
+  },
+  {
+   "id": "EVENT029:0881",
+   "indent": [
+    true
+   ],
+   "en": "Y-you're...!"
+  },
+  {
+   "id": "EVENT029:08B7",
+   "indent": [
+    true
+   ],
+   "en": "Walter?!"
+  },
+  {
+   "id": "EVENT029:08DB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Grraaah!\nDon't you dare say my name so casually!"
+  },
+  {
+   "id": "EVENT029:091A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Even if you say that...\nWalter, you're still just Walter.",
+   "note": "Yuta: 'Walter-san is Walter-san' (they can't help calling him by name)."
+  },
+  {
+   "id": "EVENT029:095A",
+   "indent": [
+    true
+   ],
+   "en": "Wha...!"
+  },
+  {
+   "id": "EVENT029:0984",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What in the world happened to you,\nWalter...?!"
+  },
+  {
+   "id": "EVENT029:09BB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Did you eat something bad or what?\n...Right, Walter?"
+  },
+  {
+   "id": "EVENT029:09FA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Silence! Silence!\nSileeeeence!\nI told you not to say my name so casually!"
+  },
+  {
+   "id": "EVENT029:0B2D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yo! If it isn't Walter!\nHow ya been?"
+  },
+  {
+   "id": "EVENT029:0B76",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I thought I heard Walter's voice,\nand it really was the real deal..."
+  },
+  {
+   "id": "EVENT029:0BB5",
+   "indent": [
+    true
+   ],
+   "en": "I thought it was a pretty good impression."
+  },
+  {
+   "id": "EVENT029:0BFB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Cuuurse youuu!\nDo you dare mock a knight?!"
+  },
+  {
+   "id": "EVENT029:0C33",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A knight...?{F6}\nYou, Walter...?"
+  },
+  {
+   "id": "EVENT029:0C65",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Indeed! I am a proud knight!\nEven if you are the hated \"Braves\",\nI have no wish to rough up children."
+  },
+  {
+   "id": "EVENT029:0CBD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Leave this land at once!\nDo so, and I shall let you go."
+  },
+  {
+   "id": "EVENT029:0D04",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What kind of stupid talk is that?\nLike we could ever do that!"
+  },
+  {
+   "id": "EVENT029:0D66",
+   "indent": [
+    true
+   ],
+   "en": "Hey! What do you think you're doing?!",
+   "note": "Yanchar reacts to something Walter does between rows (row 0D8D/0DD3 imply Walter fired a gun at him)."
+  },
+  {
+   "id": "EVENT029:0D8D",
+   "indent": [
+    true
+   ],
+   "en": "I am telling you I have no wish to be rough."
+  },
+  {
+   "id": "EVENT029:0DD3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey, Walter!\nGuns are cheating!\nIf you're a knight, use a sword like one!"
+  },
+  {
+   "id": "EVENT029:0E1B",
+   "indent": [
+    true
+   ],
+   "en": "......Is that really the issue?",
+   "note": "review: proofread: ………… = 6 dots"
+  },
+  {
+   "id": "EVENT029:0E41",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now!\nWill you leave?! Or will you not?!"
+  },
+  {
+   "id": "EVENT029:0E7D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We can't do that!\nUntil we've turned this area back into \"Earth\",\nwe'll keep coming back, as many times as it takes!"
+  },
+  {
+   "id": "EVENT029:0ECA",
+   "indent": [
+    true
+   ],
+   "en": "I see. Then I have no choice."
+  },
+  {
+   "id": "EVENT029:0EFD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Come forth...!\nMy beloved machine, Walkion...!"
+  },
+  {
+   "id": "EVENT029:0FE2",
+   "indent": [
+    true
+   ],
+   "en": "H-he vanished...?!"
+  },
+  {
+   "id": "EVENT029:1017",
+   "indent": [
+    true
+   ],
+   "en": "No! He's over there...!"
+  },
+  {
+   "id": "EVENT029:1086",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "As of this moment, I designate you\nthe evil organization \"Mekemeke Gang\"!"
+  },
+  {
+   "id": "EVENT029:1133",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The evil organization \"Mekemeke Gang\"...\nYou mean us...?"
+  },
+  {
+   "id": "EVENT029:1172",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, probably..."
+  },
+  {
+   "id": "EVENT029:119C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But... why would Walter\nattack us?\nWe made up and became friends, didn't we?"
+  },
+  {
+   "id": "EVENT029:11F2",
+   "indent": [
+    true
+   ],
+   "en": "Good question..."
+  },
+  {
+   "id": "EVENT029:1212",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Well, this is Walter we're talking about.\nThe enemy probably hypnotized him or something.\n...That'd be my guess."
+  },
+  {
+   "id": "EVENT029:1271",
+   "indent": [
+    true
+   ],
+   "en": "How do you even break hypnosis?"
+  },
+  {
+   "id": "EVENT029:12A0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The surest way would be\nto get whoever cast it to undo it."
+  },
+  {
+   "id": "EVENT029:12E4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It might not work all that well,\nbut there's always shock therapy!"
+  },
+  {
+   "id": "EVENT029:1341",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "All right!\nGuess this time we'll\ngive shock therapy a shot!"
+  },
+  {
+   "id": "EVENT029:138D",
+   "indent": [
+    true
+   ],
+   "en": "Goldran! Move out...!"
+  },
+  {
+   "id": "EVENT029:1406",
+   "indent": [
+    true
+   ],
+   "en": "Goldran has arrived!"
+  },
+  {
+   "id": "EVENT029:143D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So you've appeared, evil Brave Goldran!\nI'll turn you back into a Power Stone\nand restore your heart of justice!"
+  },
+  {
+   "id": "EVENT029:15FE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That Walter jerk!\nSplitting into copies is cheating!"
+  },
+  {
+   "id": "EVENT029:1643",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Of course he's cheating.\nHe's gone back to being a villain."
+  },
+  {
+   "id": "EVENT029:167F",
+   "indent": [
+    true
+   ],
+   "en": "Good point."
+  },
+  {
+   "id": "EVENT029:1697",
+   "speaker": "？？？",
+   "indent": [
+    true
+   ],
+   "en": "Have no fear, my masters...!"
+  },
+  {
+   "id": "EVENT029:1775",
+   "indent": [
+    true
+   ],
+   "en": "Golden Ninja Sorakage! At your service!"
+  },
+  {
+   "id": "EVENT029:17B3",
+   "indent": [
+    true
+   ],
+   "en": "A Mekemeke Gang ninja...!"
+  },
+  {
+   "id": "EVENT029:17D7",
+   "indent": [
+    true
+   ],
+   "en": "The real one is there, I say!"
+  },
+  {
+   "id": "EVENT029:1841",
+   "indent": [
+    true
+   ],
+   "en": "Wh-whaaat...?!"
+  },
+  {
+   "id": "EVENT029:188B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I-I shall not forgive this!\nYou evil organization, \"Mekemeke Gang\"!\nTaste my sword of justice!"
+  },
+  {
+   "id": "EVENT029:1943",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ugh, enough already!\nMekemeke Gang, whatever, I don't care!\nLet's move out, Shunpei...!"
+  },
+  {
+   "id": "EVENT029:1988",
+   "indent": [
+    true
+   ],
+   "en": "...R-right!"
+  },
+  {
+   "id": "EVENT029:19FF",
+   "indent": [
+    true
+   ],
+   "en": "Oh! Is that not Sorakage?!"
+  },
+  {
+   "id": "EVENT029:1A2F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Sorakage...!\nI never thought you would come!",
+   "note": "God Silverion (gender unknown) addressing Sorakage; no pronouns needed."
+  },
+  {
+   "id": "EVENT029:1A69",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Without me, Goldran cannot fly.\nThat would be a problem, would it not...?"
+  },
+  {
+   "id": "EVENT029:1AA6",
+   "indent": [
+    true
+   ],
+   "en": "Yes, that's exactly right."
+  },
+  {
+   "id": "EVENT029:1ACF",
+   "indent": [
+    true
+   ],
+   "en": "At long last we meet, Lord Walter~"
+  },
+  {
+   "id": "EVENT029:1AFD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "S-stay back...!\nYou lady executive of the evil\norganization, the \"Mekemeke Gang\"!"
+  },
+  {
+   "id": "EVENT029:1B38",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Shara...?!\nLord Walter,\nwhat on earth is this \"Mekemeke Gang\"...?"
+  },
+  {
+   "id": "EVENT029:1B78",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Sharanla!\nWalter's being controlled by the enemy\nwith hypnosis!"
+  },
+  {
+   "id": "EVENT029:1BB4",
+   "indent": [
+    true
+   ],
+   "en": "Then... he doesn't remember me either...?"
+  },
+  {
+   "id": "EVENT029:1BDB",
+   "indent": [
+    true
+   ],
+   "en": "...Probably......"
+  },
+  {
+   "id": "EVENT029:1BFA",
+   "indent": [
+    true
+   ],
+   "en": "......So he doesn't even know who I am."
+  },
+  {
+   "id": "EVENT029:1C22",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Sharanla... has something she simply\nmust give to Lord Walter!\nIt hurts to fight Lord Walter, but......",
+   "note": "Sharanla speaks of herself in the third person here, as in EVENT019. The 'thing she must give' is the Captain's Power Stone (EVENT019:34BA)."
+  },
+  {
+   "id": "EVENT029:1C73",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "With the power of my love, I'll turn\nnaughty, naughty Lord Walter back into\nmy good old Walta-ta-taa~ Lord Walter!"
+  },
+  {
+   "id": "EVENT029:1D02",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......",
+   "note": "Probably Baan Gaan's defeat quote in battle."
+  },
+  {
+   "id": "EVENT029:1D2A",
+   "indent": [
+    true
+   ],
+   "en": "Dwaaaaaaah!"
+  },
+  {
+   "id": "EVENT029:1D87",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now then, Lord Walter.\nPlease remember me~"
+  },
+  {
+   "id": "EVENT029:1DDA",
+   "indent": [
+    true
+   ],
+   "en": "...S-stay back!"
+  },
+  {
+   "id": "EVENT029:1E05",
+   "indent": [
+    true
+   ],
+   "en": "Ufufu~ Sha-la-la-la-la~",
+   "note": "review: proofread: full-width space -> single space"
+  },
+  {
+   "id": "EVENT029:1E48",
+   "indent": [
+    true
+   ],
+   "en": "I told you to stay back, didn't I?!"
+  },
+  {
+   "id": "EVENT029:1E6F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ahh~n~\nOh, Lord Walter, you're such a shy boy!"
+  },
+  {
+   "id": "EVENT029:1EB8",
+   "indent": [
+    true
+   ],
+   "en": "S-stop iiiit!"
+  },
+  {
+   "id": "EVENT029:1EEA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Waaait~!\nMy... beloved, beloved Lord Walter!"
+  },
+  {
+   "id": "EVENT029:1F3D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Cur-ses-on-youuu!\nYou haven't heard the last of me,\nMekemeke Gang!"
+  },
+  {
+   "id": "EVENT029:1F84",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Lord Walter.\nSharanla's power of love still\nisn't enough, is it..."
+  },
+  {
+   "id": "EVENT029:2019",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I see.\nSo the surprise attack failed..."
+  },
+  {
+   "id": "EVENT029:2056",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes...!\nThey are an evil organization called\nthe \"Mekemeke Gang\", a despicable lot."
+  },
+  {
+   "id": "EVENT029:2095",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Their schemes are so vicious\nthat they gave even me, Walter Walzac,\na hard time!"
+  },
+  {
+   "id": "EVENT029:20E5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "At this rate...\nthey're gonna make a wreck of my kingdom!\nI gotta stop that, whatever it takes...!"
+  },
+  {
+   "id": "EVENT029:2143",
+   "indent": [
+    true
+   ],
+   "en": "...Let's think of our next move, Your Majesty~"
+  },
+  {
+   "id": "EVENT029:2178",
+   "indent": [
+    true
+   ],
+   "en": "Claudia..."
+  },
+  {
+   "id": "EVENT029:219E",
+   "indent": [
+    true
+   ],
+   "en": "I'll help you, too~"
+  },
+  {
+   "id": "EVENT029:220E",
+   "indent": [
+    true
+   ],
+   "en": "Something's wrong with Varion?"
+  },
+  {
+   "id": "EVENT029:2235",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yes.\nPlease take a look at this..."
+  },
+  {
+   "id": "EVENT029:228E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's its thought circuit, huh?\nThere's an awful lot of noise, though..."
+  },
+  {
+   "id": "EVENT029:22C9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes...\nThe reason we can't get Varion tuned\nis all down to this noise."
+  },
+  {
+   "id": "EVENT029:2319",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hang on a sec...!\nIsn't this noise growing, bit by bit?!"
+  },
+  {
+   "id": "EVENT029:2357",
+   "indent": [
+    true
+   ],
+   "en": "...It is."
+  },
+  {
+   "id": "EVENT029:237B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The thought circuit's the tough part.\nAs if Varion's system weren't\ncomplicated enough already..."
+  },
+  {
+   "id": "EVENT029:23D0",
+   "indent": [
+    true
+   ],
+   "en": "I just hope it doesn't come to the worst case."
+  },
+  {
+   "id": "EVENT029:2400",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Keep talking like such a wimp and\nShizuma's gonna stab you!",
+   "note": "review: editorial: 'Keep talking that wimpy' ungrammatical"
+  },
+  {
+   "id": "EVENT029:2448",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wha...?!\n...D-don't scare me like that, Manami!"
+  },
+  {
+   "id": "EVENT029:2485",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Anyway, we've gotta find the cause, fast.\nBefore it's all too late...!"
+  },
+  {
+   "id": "EVENT029:24D0",
+   "indent": [
+    true
+   ],
+   "en": "Right...!"
+  },
+  {
+   "id": "EVENT029:255D",
+   "indent": [
+    true
+   ],
+   "en": "Thank you, Todo."
+  },
+  {
+   "id": "EVENT029:257C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh!\nFrom the look of you, it got there safely."
+  },
+  {
+   "id": "EVENT029:25B8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah...!\nI got it, all right."
+  },
+  {
+   "id": "EVENT029:25E0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "To think it'd arrive so quickly...\nAsking Regina was the right call."
+  },
+  {
+   "id": "EVENT029:2621",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Huh?\nSpeaking of which, where's Regina?\nI don't see her anywhere..."
+  },
+  {
+   "id": "EVENT029:266B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Regina's in the maintenance room.\nI think she's setting up Deckerd and\nservicing Duke and the others while she's at it."
+  },
+  {
+   "id": "EVENT029:26BA",
+   "indent": [
+    true
+   ],
+   "en": "She should be just about done by now, right?"
+  },
+  {
+   "id": "EVENT029:26E7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Well then,\nsay hi to Manami for me."
+  },
+  {
+   "id": "EVENT029:271F",
+   "indent": [
+    true
+   ],
+   "en": "Su~re! Got it~!"
+  },
+  {
+   "id": "EVENT029:2742",
+   "indent": [
+    true
+   ],
+   "en": "Hang in there...!"
+  },
+  {
+   "id": "EVENT029:27DB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Deckerd's setup is all finished.\nAll that's left is to record this combination\ndata in Yuta's police notebook."
+  },
+  {
+   "id": "EVENT029:2840",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey...\n\"We found damage in the combination data again\"\n{F6}...you're not gonna say that, right?",
+   "note": "Quoted the feared statement so that {F6} stays at the start of line 3 as in the Japanese."
+  },
+  {
+   "id": "EVENT029:288A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Do you really think I'd be the type\nto make the same mistake twice...?"
+  },
+  {
+   "id": "EVENT029:28E1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "N-no way!\nI wasn't thinking that at all...!\nRight, Shunpei?!"
+  },
+  {
+   "id": "EVENT029:292C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Y-yeah...!{F6}\nOf course not!\nRight, Yuta...!"
+  },
+  {
+   "id": "EVENT029:296B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Don't worry!\nNot just Duke's, but Deckerd's\ncombination data is perfect too."
+  },
+  {
+   "id": "EVENT029:29B6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yay!\nThanks, Regina!"
+  },
+  {
+   "id": "EVENT029:29E2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Listen, Tomonaga.\nDuke and Deckerd are both\nmy precious comrades."
+  },
+  {
+   "id": "EVENT029:2A1C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "And I'm entrusting those precious comrades to you.\nSo you'd better start acting\nlike you know you're their Boss!"
+  },
+  {
+   "id": "EVENT029:2A6B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Got it?!\nIf you let them get Zonderized again,\nyou'll have me to answer to...!"
+  },
+  {
+   "id": "EVENT029:2AB1",
+   "indent": [
+    true
+   ],
+   "en": "...Y-yes, ma'am!"
+  },
+  {
+   "id": "EVENT029:2ADD",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(Whoa~~~!\nShe's as strict as ever...)"
+  }
+ ]
+}

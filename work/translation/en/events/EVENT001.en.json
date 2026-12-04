@@ -1,0 +1,1628 @@
+{
+ "file": "EVENT001.EVD",
+ "rows": [
+  {
+   "id": "EVENT001:002D",
+   "speaker": "",
+   "indent": [
+    false,
+    false,
+    false
+   ],
+   "en": "Months have passed since Grandark's invasion...\nand peaceful everyday life has returned to the world.\nPeople's hearts have room to breathe again,\nand the city grows livelier by the day.",
+   "head": true,
+   "note": "Prologue narration by an unnamed scientist (signed in row 10). 'Grandark' per glossary."
+  },
+  {
+   "id": "EVENT001:0091",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "But lately, I find myself wondering...\njust what is \"everyday life\"?",
+   "head": true
+  },
+  {
+   "id": "EVENT001:00BA",
+   "speaker": "",
+   "indent": [],
+   "en": "...These days, I have a bad feeling.",
+   "head": true
+  },
+  {
+   "id": "EVENT001:00D5",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "The city overflows with goods and people.\nBut in exchange,\nwe are losing something precious.",
+   "head": true
+  },
+  {
+   "id": "EVENT001:0110",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Something precious...\nIt may be the richness in our lives,\nor a sense of freedom... something precious.",
+   "head": true
+  },
+  {
+   "id": "EVENT001:014C",
+   "speaker": "",
+   "indent": [
+    false,
+    false,
+    false
+   ],
+   "en": "This peace of ours is a world of illusion,\nbuilt over a chaotic darkness\nwith only a thin sheet of paper in between.\nI can't shake that feeling.",
+   "head": true
+  },
+  {
+   "id": "EVENT001:019B",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Behind the daily life of this false peace,\nif a foe beyond our imagination\nbegan to move, what would become of humanity?",
+   "head": true
+  },
+  {
+   "id": "EVENT001:01EF",
+   "speaker": "",
+   "indent": [],
+   "en": "Back then...",
+   "head": true
+  },
+  {
+   "id": "EVENT001:01FF",
+   "speaker": "",
+   "indent": [
+    false,
+    false,
+    false
+   ],
+   "en": "That those who stood against that mighty evil\nwere the \"Braves\" and the \"boys\"...\nhow many people\nactually know that?",
+   "head": true
+  },
+  {
+   "id": "EVENT001:0253",
+   "speaker": "",
+   "indent": [
+    false,
+    false,
+    false
+   ],
+   "en": "And the joy we felt\nwhen the \"Braves\" triumphed...\nhow many people\nstill remember it?",
+   "head": true
+  },
+  {
+   "id": "EVENT001:0298",
+   "speaker": "",
+   "indent": [
+    false,
+    false,
+    true
+   ],
+   "en": "...But I believe.\nIn the comrades I once fought beside.\nAnd... in the \"Braves\"!\n        From the records of a certain scientist",
+   "head": true,
+   "note": "Signature line keeps leading spaces as right-alignment; adjust padding if the in-game layout differs."
+  },
+  {
+   "id": "EVENT001:06B1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "O weak-hearted ones,\nI shall bestow my power upon you!",
+   "note": "Pasder addresses the crowd/the people it Zonderizes; grandiose register."
+  },
+  {
+   "id": "EVENT001:0728",
+   "indent": [
+    true
+   ],
+   "en": "What is that?!"
+  },
+  {
+   "id": "EVENT001:0748",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Looks like it's building its body\nout of scrapped electrical appliances!"
+  },
+  {
+   "id": "EVENT001:07F0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Most likely,\nit's the same kind as the one\nthat appeared two years ago...",
+   "note": "3 lines vs 2 in JA (intended: 2 lines over 276px). 'The one two years ago' = EI-01 (GaoGaiGar backstory)."
+  },
+  {
+   "id": "EVENT001:082F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If we let that thing run loose,\nthe capital will be... destroyed!"
+  },
+  {
+   "id": "EVENT001:087E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "As of now,\nwe designate it EI-02!"
+  },
+  {
+   "id": "EVENT001:08F1",
+   "indent": [
+    true
+   ],
+   "en": "EI-02 is heading for Shinjuku."
+  },
+  {
+   "id": "EVENT001:0919",
+   "indent": [
+    true
+   ],
+   "en": "Evacuation advisory issued for a 10 km radius!"
+  },
+  {
+   "id": "EVENT001:0944",
+   "indent": [
+    true
+   ],
+   "en": "So it's after the Metropolitan Government Building!"
+  },
+  {
+   "id": "EVENT001:09B1",
+   "indent": [
+    true
+   ],
+   "en": "Hana!"
+  },
+  {
+   "id": "EVENT001:09CC",
+   "indent": [
+    true
+   ],
+   "en": "I'm not scared... I'm not scared..."
+  },
+  {
+   "id": "EVENT001:0A7F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "OH!\nLife signs confirmed at the rear of EI-02!"
+  },
+  {
+   "id": "EVENT001:0ABF",
+   "indent": [
+    true
+   ],
+   "en": "What?!"
+  },
+  {
+   "id": "EVENT001:0AEA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "From what we can see on the Satellite View feed,\nelementary schoolers on a field trip\nhave been absorbed, boat and all."
+  },
+  {
+   "id": "EVENT001:0B48",
+   "indent": [
+    true
+   ],
+   "en": "...Good heavens."
+  },
+  {
+   "id": "EVENT001:0B69",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey...!\nWith kids in there,\nwe can't just go attacking it!"
+  },
+  {
+   "id": "EVENT001:0BA5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The one who can slip through danger\nand rescue those children is..."
+  },
+  {
+   "id": "EVENT001:0BE6",
+   "indent": [
+    true
+   ],
+   "en": "Yup."
+  },
+  {
+   "id": "EVENT001:0C0D",
+   "indent": [
+    true
+   ],
+   "en": "Indeed."
+  },
+  {
+   "id": "EVENT001:0C2F",
+   "indent": [
+    true
+   ],
+   "en": "Utsugi, call Guy!"
+  },
+  {
+   "id": "EVENT001:0C61",
+   "indent": [
+    true
+   ],
+   "en": "Mobile Unit on standby, please respond!"
+  },
+  {
+   "id": "EVENT001:0C8D",
+   "indent": [
+    true
+   ],
+   "en": "I heard the whole thing."
+  },
+  {
+   "id": "EVENT001:0CBA",
+   "indent": [
+    true
+   ],
+   "en": "You kept me waiting way too long, Mikoto!"
+  },
+  {
+   "id": "EVENT001:0CDE",
+   "indent": [
+    true
+   ],
+   "en": "Sorry. Is your energy okay?"
+  },
+  {
+   "id": "EVENT001:0D02",
+   "indent": [
+    true
+   ],
+   "en": "OK, full tank."
+  },
+  {
+   "id": "EVENT001:0D1C",
+   "indent": [
+    true
+   ],
+   "en": "You know what to do."
+  },
+  {
+   "id": "EVENT001:0D37",
+   "indent": [
+    true
+   ],
+   "en": "Rescue the kids, right?"
+  },
+  {
+   "id": "EVENT001:0D55",
+   "indent": [
+    true
+   ],
+   "en": "I'm counting on you, Guy!"
+  },
+  {
+   "id": "EVENT001:0D70",
+   "indent": [
+    true
+   ],
+   "en": "Just leave it to me!"
+  },
+  {
+   "id": "EVENT001:0DE6",
+   "indent": [
+    true
+   ],
+   "en": "Nooooo!"
+  },
+  {
+   "id": "EVENT001:0E03",
+   "indent": [
+    true
+   ],
+   "en": "Take that! Take that!"
+  },
+  {
+   "id": "EVENT001:15AD",
+   "indent": [
+    true
+   ],
+   "en": "Wh... what?"
+  },
+  {
+   "id": "EVENT001:15D2",
+   "indent": [
+    true
+   ],
+   "en": "I've come to save you!"
+  },
+  {
+   "id": "EVENT001:1602",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa-ho!\nYou're so cool, old man!"
+  },
+  {
+   "id": "EVENT001:1637",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, hey, \"old man\"? Come on.\nI'm only twenty, believe it or not."
+  },
+  {
+   "id": "EVENT001:1676",
+   "indent": [
+    true
+   ],
+   "en": "All right! We're getting out of here!"
+  },
+  {
+   "id": "EVENT001:16A1",
+   "indent": [
+    true
+   ],
+   "en": "Okay!"
+  },
+  {
+   "id": "EVENT001:1704",
+   "indent": [
+    true
+   ],
+   "en": "Thanks, old man!"
+  },
+  {
+   "id": "EVENT001:172B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Quit calling me old man.\nI'm only twenty, believe it or not...!"
+  },
+  {
+   "id": "EVENT001:1771",
+   "indent": [
+    true
+   ],
+   "en": "Wh-what...?"
+  },
+  {
+   "id": "EVENT001:17CD",
+   "indent": [
+    true
+   ],
+   "en": "It's gonna smash the Government Building!"
+  },
+  {
+   "id": "EVENT001:1871",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It seems the children\nhave been rescued safely.\nBut at this rate..."
+  },
+  {
+   "id": "EVENT001:18BA",
+   "indent": [
+    true
+   ],
+   "en": "I know."
+  },
+  {
+   "id": "EVENT001:18DE",
+   "indent": [
+    true
+   ],
+   "en": "Doctor, what's the success rate for Fusion?"
+  },
+  {
+   "id": "EVENT001:190A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "99.9 percent in simulations.\nBut we've got no real combat data,\nso we won't know till we try."
+  },
+  {
+   "id": "EVENT001:1960",
+   "indent": [
+    true
+   ],
+   "en": "......Very well."
+  },
+  {
+   "id": "EVENT001:198B",
+   "indent": [
+    true
+   ],
+   "en": "Fusion approved!"
+  },
+  {
+   "id": "EVENT001:19D7",
+   "indent": [
+    true
+   ],
+   "en": "Guy, you're clear for Fusion!"
+  },
+  {
+   "id": "EVENT001:1A1B",
+   "indent": [
+    true
+   ],
+   "en": "I've been waiting for this!"
+  },
+  {
+   "id": "EVENT001:1A82",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "By Fusing with Galeon,\nCyborg Guy transforms\ninto the Mechanoid GaiGar!"
+  },
+  {
+   "id": "EVENT001:1ADB",
+   "indent": [
+    true
+   ],
+   "en": "Here I go!"
+  },
+  {
+   "id": "EVENT001:1B44",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "In one action turn, you can choose up to two things:\none move and one other action.\nNormally, moving and then attacking is a good bet."
+  },
+  {
+   "id": "EVENT001:1BB2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "When you attack, watch out for counterattacks.\nIf you get around to the enemy's side or back,\nyou should take fewer counterattacks!"
+  },
+  {
+   "id": "EVENT001:1C0E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If you choose \"Counter\" on your side too,\nyou can set how to react when attacked.\nCounterattack, or shore up your defense?"
+  },
+  {
+   "id": "EVENT001:1C65",
+   "indent": [
+    true
+   ],
+   "en": "...That's the part you have to think about."
+  },
+  {
+   "id": "EVENT001:1C84",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "\"Counter\" doesn't count as one of your choices,\nso you can change it as often as you like in a turn.\nTry different settings to suit the battle."
+  },
+  {
+   "id": "EVENT001:1CF0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The battlefield has high and low ground.\nWhether you're above or below the enemy can make\nsome of your weapons unusable. Watch out."
+  },
+  {
+   "id": "EVENT001:1D53",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Of course, the same goes for the enemy.\n...Use your head and you can block their attacks.\nMake good use of that."
+  },
+  {
+   "id": "EVENT001:1DA2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oops, I forgot to tell you.\nMost robots, GaiGar included, have a limit\non how high a step they can climb."
+  },
+  {
+   "id": "EVENT001:1DF1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "GaiGar can climb a step of up to 2 at a time.\nBe careful.",
+   "note": "Rows 70/71 are alternate versions (step limit 2 vs 1)."
+  },
+  {
+   "id": "EVENT001:1E26",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "GaiGar can climb a step of up to 1 at a time.\nBe careful."
+  },
+  {
+   "id": "EVENT001:1E5D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Once your Guts Points build up to a set level,\nyou can request Final Fusion.\n...Simply put, it means you can combine."
+  },
+  {
+   "id": "EVENT001:1EBC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Once you've built up enough Guts,\na \"Combine\" command is added to the menu.\nSend the request signal!"
+  },
+  {
+   "id": "EVENT001:1F10",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Ngh!\nAt this rate...!"
+  },
+  {
+   "id": "EVENT001:1F48",
+   "indent": [
+    true
+   ],
+   "en": "Now we're in real trouble!"
+  },
+  {
+   "id": "EVENT001:1F6B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "GaiGar is sending out\na signal\nrequesting Final Fusion!"
+  },
+  {
+   "id": "EVENT001:1FAA",
+   "indent": [
+    true
+   ],
+   "en": "Doctor!"
+  },
+  {
+   "id": "EVENT001:1FC7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "But... the success rate for Final Fusion\nis just about zero, y'know..."
+  },
+  {
+   "id": "EVENT001:2008",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A success rate is just a rough guide!\nWe'll make up the rest with courage!"
+  },
+  {
+   "id": "EVENT001:2052",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "At last, the true Brave we had long\nawaited was born. And its name...\nthe King of Braves, GaoGaiGar!"
+  },
+  {
+   "id": "EVENT001:20A3",
+   "indent": [
+    true
+   ],
+   "en": "Final Fusion complete!"
+  },
+  {
+   "id": "EVENT001:20C9",
+   "indent": [
+    true
+   ],
+   "en": "It's a miracle!"
+  },
+  {
+   "id": "EVENT001:20E9",
+   "indent": [
+    true
+   ],
+   "en": "We're counting on you, Brave!"
+  },
+  {
+   "id": "EVENT001:210B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Sorry to keep you waiting.\nNow, let's pick up where we left off!"
+  },
+  {
+   "id": "EVENT001:2146",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry... Mikoto!",
+   "note": "Guy apologises to Mikoto; reason not stated in the scene, kept literal."
+  },
+  {
+   "id": "EVENT001:21A1",
+   "indent": [
+    true
+   ],
+   "en": "Hngh...!"
+  },
+  {
+   "id": "EVENT001:220A",
+   "indent": [
+    true
+   ],
+   "en": "......Ah!"
+  },
+  {
+   "id": "EVENT001:228C",
+   "indent": [
+    true
+   ],
+   "en": "Stooooop!"
+  },
+  {
+   "id": "EVENT001:22D3",
+   "indent": [
+    true
+   ],
+   "en": "What?!"
+  },
+  {
+   "id": "EVENT001:22F9",
+   "indent": [
+    true
+   ],
+   "en": "You can't break thaaat!"
+  },
+  {
+   "id": "EVENT001:232F",
+   "indent": [
+    true
+   ],
+   "en": "Who is that boy?!"
+  },
+  {
+   "id": "EVENT001:238E",
+   "indent": [
+    true
+   ],
+   "en": "That's...!"
+  },
+  {
+   "id": "EVENT001:23AC",
+   "indent": [
+    true
+   ],
+   "en": "So that's the extraterrestrial lifeform..."
+  },
+  {
+   "id": "EVENT001:264D",
+   "indent": [
+    true
+   ],
+   "en": "Is that the true form of the\nextraterrestrial lifeform...?"
+  },
+  {
+   "id": "EVENT001:267C",
+   "indent": [
+    true
+   ],
+   "en": "No, that is without a doubt an Earthling."
+  },
+  {
+   "id": "EVENT001:2CCB",
+   "indent": [
+    true
+   ],
+   "en": "Ah... the boy...?!"
+  },
+  {
+   "id": "EVENT001:2D06",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It's no use.\nEven Satellite Search can't track him.\nHis energy reading has vanished, too.",
+   "note": "'him' = the boy (Mamoru), referent set by Taiga's 'that boy' and 'the boy'."
+  },
+  {
+   "id": "EVENT001:2D4F",
+   "indent": [
+    true
+   ],
+   "en": "It can't be helped..."
+  },
+  {
+   "id": "EVENT001:2D74",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hyuuma,\nkindly take the... human in GaoGaiGar's\npalm into custody."
+  },
+  {
+   "id": "EVENT001:2DBA",
+   "indent": [
+    true
+   ],
+   "en": "Got it."
+  },
+  {
+   "id": "EVENT001:2DDE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Hmmm,\nthere's still a lot we don't understand.\nPerhaps I should contact her after all..."
+  },
+  {
+   "id": "EVENT001:2E69",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...All preparations are complete.\nAll that remains is to bring about the\nrebirth of our homeland, Beltarne..."
+  },
+  {
+   "id": "EVENT001:3091",
+   "indent": [
+    true
+   ],
+   "en": "In the name of our true king, I command thee.",
+   "note": "Godeath's ritual speech given archaic 'thee/thyself' for a grandiose villain register."
+  },
+  {
+   "id": "EVENT001:30B6",
+   "indent": [
+    true
+   ],
+   "en": "Show us the way to our homeland, Beltarne!"
+  },
+  {
+   "id": "EVENT001:30EC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "O Beltarne, our homeland!\nCast off the ancient seal\nand reveal thyself!"
+  },
+  {
+   "id": "EVENT001:3709",
+   "indent": [
+    true
+   ],
+   "en": "Nanako!"
+  },
+  {
+   "id": "EVENT001:3741",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Manami...!\nShunpei's...\nShunpei's gone missing!"
+  },
+  {
+   "id": "EVENT001:3788",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shun is...?\n...He's gone missing?",
+   "note": "He = Shunpei (male per glossary)."
+  },
+  {
+   "id": "EVENT001:37BB",
+   "indent": [
+    true
+   ],
+   "en": "What do I do...?"
+  },
+  {
+   "id": "EVENT001:37E7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Anyway, it's dangerous here.\nLet's go...!"
+  },
+  {
+   "id": "EVENT001:3820",
+   "indent": [
+    true
+   ],
+   "en": "...O-okay!"
+  },
+  {
+   "id": "EVENT001:3899",
+   "indent": [
+    true
+   ],
+   "en": "A-an earthquake...!"
+  },
+  {
+   "id": "EVENT001:38EE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It's okay, Mario.\nIf you get too scared,\nExkaiser's gonna laugh at you.",
+   "note": "Mario = Kouta's pet (dog per later events); not in names.json."
+  },
+  {
+   "id": "EVENT001:3943",
+   "indent": [
+    false
+   ],
+   "en": "(I hope Kotomi and the others are okay...)"
+  },
+  {
+   "id": "EVENT001:39CE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Grandpa, what are you doing?!\nHurry up!"
+  },
+  {
+   "id": "EVENT001:39F8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Uggh~,\njust wait a little longer!"
+  },
+  {
+   "id": "EVENT001:3A57",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What're you doing?! If we don't get out\nnow, the lab's gonna collapse on us!"
+  },
+  {
+   "id": "EVENT001:3A8E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Doctor!\nIf you carry that much stuff...!"
+  },
+  {
+   "id": "EVENT001:3AB8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No!\nThis is my precious research data!\nI caaaan't leave it behind!"
+  },
+  {
+   "id": "EVENT001:3B12",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Jeez!\nGet it together, Gramps.\nBig Bro Katori isn't here right now!"
+  },
+  {
+   "id": "EVENT001:3B65",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Kenta!\nYou go on ahead and get outside.\nI'll get Grandpa out myself!"
+  },
+  {
+   "id": "EVENT001:3BBA",
+   "indent": [
+    true
+   ],
+   "en": "Got it!"
+  },
+  {
+   "id": "EVENT001:3C5B",
+   "indent": [
+    true
+   ],
+   "en": "...Wh-What?!"
+  },
+  {
+   "id": "EVENT001:3C83",
+   "indent": [
+    true
+   ],
+   "en": "Wh-whoaaaaah?!"
+  },
+  {
+   "id": "EVENT001:3F55",
+   "indent": [
+    true
+   ],
+   "en": "What's wrong, Hotaru...?"
+  },
+  {
+   "id": "EVENT001:3F91",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT001:3FC8",
+   "indent": [
+    true
+   ],
+   "en": "What're you doing? We've gotta get out..."
+  },
+  {
+   "id": "EVENT001:3FFD",
+   "indent": [
+    true
+   ],
+   "en": "Something is calling......"
+  },
+  {
+   "id": "EVENT001:4045",
+   "indent": [
+    true
+   ],
+   "en": "H... hey, Hotaru...?!"
+  },
+  {
+   "id": "EVENT001:407E",
+   "indent": [
+    true
+   ],
+   "en": "She vanished...?!",
+   "note": "Hotaru is female per glossary."
+  },
+  {
+   "id": "EVENT001:4099",
+   "indent": [
+    true
+   ],
+   "en": "Seijiiii!"
+  },
+  {
+   "id": "EVENT001:40EB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hikaru?!\nWhat are you doing in a place like this?!\nIt's dangerous!"
+  },
+  {
+   "id": "EVENT001:414A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Well, excuse me!\nI was worried about you guys, so I came\nall the way out here to look for you...!"
+  },
+  {
+   "id": "EVENT001:4193",
+   "indent": [
+    true
+   ],
+   "en": "Eek...!"
+  },
+  {
+   "id": "EVENT001:41D2",
+   "indent": [
+    true
+   ],
+   "en": "You okay?!"
+  },
+  {
+   "id": "EVENT001:41EE",
+   "indent": [
+    true
+   ],
+   "en": "Y-yeah..."
+  },
+  {
+   "id": "EVENT001:4217",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "H-hey, Seiji...\nDon't you think this earthquake is weird...?"
+  },
+  {
+   "id": "EVENT001:4257",
+   "indent": [
+    true
+   ],
+   "en": "I-It's fine... it's just an earthquake!"
+  },
+  {
+   "id": "EVENT001:428E",
+   "indent": [
+    true
+   ],
+   "en": "Really...?"
+  },
+  {
+   "id": "EVENT001:42B8",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah!"
+  },
+  {
+   "id": "EVENT001:432D",
+   "indent": [
+    true
+   ],
+   "en": "Deckerd!"
+  },
+  {
+   "id": "EVENT001:435B",
+   "indent": [
+    true
+   ],
+   "en": "Look out, Little Boss!"
+  },
+  {
+   "id": "EVENT001:44DD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shadow-Maru...!\nLook after Yuta... I'm counting on you...!"
+  },
+  {
+   "id": "EVENT001:453A",
+   "indent": [
+    true
+   ],
+   "en": "Deckerd!"
+  },
+  {
+   "id": "EVENT001:45BE",
+   "indent": [
+    true
+   ],
+   "en": "Looks like my time to shine has finally come!"
+  },
+  {
+   "id": "EVENT001:45F9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Time to shine......?\nWhat're you talking about?"
+  },
+  {
+   "id": "EVENT001:4634",
+   "indent": [
+    true
+   ],
+   "en": "Any way you look at it, this earthquake\nis a paranormal phenomenon!"
+  },
+  {
+   "id": "EVENT001:4689",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "H... hey, wait up, Maria!\nI said wait...!"
+  },
+  {
+   "id": "EVENT001:4723",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Waaah!\nMy precious treasures!"
+  },
+  {
+   "id": "EVENT001:475A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Who cares about that junk?!\nWe gotta get outside, quick!"
+  },
+  {
+   "id": "EVENT001:47A6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I refuse!\nI'm not leaving this place, I tell you!"
+  },
+  {
+   "id": "EVENT001:481A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shin! Yoku!\nWhat are you doing in an emergency like this?!"
+  },
+  {
+   "id": "EVENT001:485C",
+   "indent": [
+    true
+   ],
+   "en": "Uh-oh!"
+  },
+  {
+   "id": "EVENT001:488B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'll be all right, so please,\nShin, Kai, escape without me!",
+   "note": "Yoku asks Shin and Kai to escape without him."
+  },
+  {
+   "id": "EVENT001:48EF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I can't do that!\nAs chairman of the disciplinary committee,\nit's my duty to keep the students safe!"
+  },
+  {
+   "id": "EVENT001:4961",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hm...!\nThat scream's gotta be from a cutie!"
+  },
+  {
+   "id": "EVENT001:49CD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wait!\nI won't allow you to run off on your own, Shin!"
+  },
+  {
+   "id": "EVENT001:4A28",
+   "indent": [
+    true
+   ],
+   "en": "Ah, please wait!"
+  },
+  {
+   "id": "EVENT001:4A9A",
+   "indent": [
+    true
+   ],
+   "en": "........."
+  },
+  {
+   "id": "EVENT001:4CDC",
+   "indent": [
+    true
+   ],
+   "en": "You're late, Manami."
+  },
+  {
+   "id": "EVENT001:4D07",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Long-Long?!\nWhen did you get to Japan...?"
+  },
+  {
+   "id": "EVENT001:4D3D",
+   "indent": [
+    true
+   ],
+   "en": "I got an urgent call from a certain someone."
+  },
+  {
+   "id": "EVENT001:4D93",
+   "indent": [
+    true
+   ],
+   "en": "A certain someone...?"
+  },
+  {
+   "id": "EVENT001:4DBA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Someone you know really well, Manami.\nAnyway, you'll find out soon enough!"
+  },
+  {
+   "id": "EVENT001:4E00",
+   "indent": [
+    true
+   ],
+   "en": "Manami... who's this?"
+  },
+  {
+   "id": "EVENT001:4E3B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, right, you haven't met her yet, Nanako.\nLet me introduce you.",
+   "note": "review: editorial: 'this is your first time meeting' was unidiomatic."
+  },
+  {
+   "id": "EVENT001:4E80",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "She's Long-Long,\nthe head of development at VARS USA.\nShe's an old friend of mine."
+  },
+  {
+   "id": "EVENT001:4EDE",
+   "indent": [
+    true
+   ],
+   "en": "...N-Nice to meet you!"
+  },
+  {
+   "id": "EVENT001:4F0D",
+   "indent": [
+    true
+   ],
+   "en": "Nice to meet ya!"
+  },
+  {
+   "id": "EVENT001:4F53",
+   "indent": [
+    true
+   ],
+   "en": "...Whoa, oh no, I almost forgot!"
+  },
+  {
+   "id": "EVENT001:4F95",
+   "indent": [
+    true
+   ],
+   "en": "...Long-Long, what about my crew?"
+  },
+  {
+   "id": "EVENT001:4FD5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No good at a~ll!\nI've been trying to reach them again and again,\nbut there's no answer, nothing at all!"
+  },
+  {
+   "id": "EVENT001:502B",
+   "indent": [
+    true
+   ],
+   "en": "Let me have that...!"
+  },
+  {
+   "id": "EVENT001:50CD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hiromi...!\nAnswer me, Hiromi!"
+  },
+  {
+   "id": "EVENT001:5115",
+   "indent": [
+    true
+   ],
+   "en": "Masaru...!"
+  },
+  {
+   "id": "EVENT001:514D",
+   "indent": [
+    true
+   ],
+   "en": "Satoru...!"
+  },
+  {
+   "id": "EVENT001:5185",
+   "indent": [
+    true
+   ],
+   "en": "...Geez, somebody answer me!"
+  },
+  {
+   "id": "EVENT001:51EB",
+   "indent": [
+    true
+   ],
+   "en": "...Who's that?!"
+  },
+  {
+   "id": "EVENT001:5209",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...This is Maito.\nPlease respond......"
+  },
+  {
+   "id": "EVENT001:524F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Maito... wait!\nMaito?!"
+  },
+  {
+   "id": "EVENT001:527A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...This is...\nCome in......"
+  },
+  {
+   "id": "EVENT001:52B0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...What in the world\nis going on...?"
+  },
+  {
+   "id": "EVENT001:539C",
+   "indent": [
+    true
+   ],
+   "en": "...Phew."
+  },
+  {
+   "id": "EVENT001:53B8",
+   "indent": [
+    true
+   ],
+   "en": "Looks like the shaking has finally died down."
+  },
+  {
+   "id": "EVENT001:53E8",
+   "indent": [
+    true
+   ],
+   "en": "Check the extent of the damage at once!"
+  },
+  {
+   "id": "EVENT001:5413",
+   "indent": [
+    true
+   ],
+   "en": "Roger!"
+  },
+  {
+   "id": "EVENT001:5453",
+   "indent": [
+    true
+   ],
+   "en": "WHAT?!"
+  },
+  {
+   "id": "EVENT001:5474",
+   "indent": [
+    true
+   ],
+   "en": "What is it?"
+  },
+  {
+   "id": "EVENT001:5496",
+   "indent": [
+    true
+   ],
+   "en": "We have a data error!"
+  },
+  {
+   "id": "EVENT001:54B3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Between the current situation\nand our most recent past data,\nthere is a huge discrepancy!"
+  },
+  {
+   "id": "EVENT001:54FF",
+   "indent": [
+    true
+   ],
+   "en": "What on earth is going on...?"
+  },
+  {
+   "id": "EVENT001:5536",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Receiving Satellite View images.\nSwitching to the main screen."
+  },
+  {
+   "id": "EVENT001:55A9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......?!\nWhat... is this?!"
+  },
+  {
+   "id": "EVENT001:5633",
+   "indent": [
+    true
+   ],
+   "en": "How can this be...!"
+  },
+  {
+   "id": "EVENT001:567C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Argh, come on!\nThe emergency line to VARS USA is dead too!\nSatellite comms are almost all out!"
+  },
+  {
+   "id": "EVENT001:56D5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So the only place where we can check\nthe situation is around Japan... is that it?"
+  },
+  {
+   "id": "EVENT001:576D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Why...?\nWhy is \"that land\" alone beyond my rending?!\n...Could it be the power of the Sword Clan...?"
+  },
+  {
+   "id": "EVENT001:57B2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No...\nSomething else... some being unknown to us\nis exerting its influence on \"that land\"..."
+  },
+  {
+   "id": "EVENT001:57F8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The Rite of Rebirth must not fail.\nWhatever it takes, we must make\n\"that land\" our own...!"
+  },
+  {
+   "id": "EVENT001:5841",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey, geezer!\nLeave that job to the great me!\nHeh-heh~!"
+  },
+  {
+   "id": "EVENT001:58B9",
+   "indent": [
+    true
+   ],
+   "en": "You... Brea!"
+  },
+  {
+   "id": "EVENT001:58DB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A place your magic don't work on? Heh-heh~!\nNow ain't that interestin'! Heh-heh-hey!"
+  },
+  {
+   "id": "EVENT001:5918",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "As a paradise for the great Brea the Scorching,\nthis is the best spot there is!\nHey! I'm gettin' all fired up~!"
+  },
+  {
+   "id": "EVENT001:5964",
+   "indent": [
+    true
+   ],
+   "en": "Oho......"
+  },
+  {
+   "id": "EVENT001:5991",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "First prize goes to the great me, and that's that!\nYou'd better remember that real good!\nGeezer...!"
+  },
+  {
+   "id": "EVENT001:59F6",
+   "indent": [
+    true
+   ],
+   "en": "......That Brea..."
+  },
+  {
+   "id": "EVENT001:5A1B",
+   "indent": [
+    true
+   ],
+   "en": "Well, so be it..."
+  }
+ ]
+}

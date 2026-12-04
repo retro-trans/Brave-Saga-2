@@ -1,0 +1,1296 @@
+{
+ "file": "EVENT011.EVD",
+ "rows": [
+  {
+   "id": "EVENT011:001A",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "After taking down that punk Brea, we boarded\nthe \"Ark\" Manami had prepared\nand headed for the next area.",
+   "head": true,
+   "note": "Narrator of rows 001A-00F2 is unnamed (head rows); the voice (crude, lone-wolf, just fought Brea) fits Shizuma. Rendered in first person without naming anyone."
+  },
+  {
+   "id": "EVENT011:0069",
+   "speaker": "",
+   "indent": [],
+   "en": "The \"Ark\"... What a corny name.",
+   "head": true
+  },
+  {
+   "id": "EVENT011:0086",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "I don't know about the rest of them, but\nI'm no \"Brave\" chosen by God,\nand I'm no \"hope of the people\" either...",
+   "head": true
+  },
+  {
+   "id": "EVENT011:00D2",
+   "speaker": "",
+   "indent": [],
+   "en": "I'll take down Bardot's lot! ...That's all.",
+   "head": true
+  },
+  {
+   "id": "EVENT011:00F2",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "For that, I'll use anything I can get my hands on.\n...That's all there is to it.",
+   "head": true
+  },
+  {
+   "id": "EVENT011:0158",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The city of Uoodo is fading away...\nVanilla, Coconna, Gotho...\n......Fyana..."
+  },
+  {
+   "id": "EVENT011:0195",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't...\ndon't leave me alone..."
+  },
+  {
+   "id": "EVENT011:01BB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Where...?\nWhere is everyone...?"
+  },
+  {
+   "id": "EVENT011:0228",
+   "indent": [
+    true
+   ],
+   "en": "......!"
+  },
+  {
+   "id": "EVENT011:048E",
+   "indent": [
+    true
+   ],
+   "en": "Oh, you've come to?"
+  },
+  {
+   "id": "EVENT011:0507",
+   "indent": [
+    true
+   ],
+   "en": "Where... am I?"
+  },
+  {
+   "id": "EVENT011:0530",
+   "indent": [
+    true
+   ],
+   "en": "In a warehouse, as you can see."
+  },
+  {
+   "id": "EVENT011:057C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That's not what I mean.\nWhat I'm asking is..."
+  },
+  {
+   "id": "EVENT011:05CF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, that's what you meant.\nThis place... is called Earth."
+  },
+  {
+   "id": "EVENT011:0624",
+   "indent": [
+    true
+   ],
+   "en": "...Earth?"
+  },
+  {
+   "id": "EVENT011:0651",
+   "indent": [
+    true
+   ],
+   "en": "That's right..."
+  },
+  {
+   "id": "EVENT011:0678",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Though... after the recent earthquake,\nit seems to have changed a lot\nfrom the Earth I know..."
+  },
+  {
+   "id": "EVENT011:06E2",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(...That's right.\nI abandoned Uoodo as it burned\nand escaped into space. And then......)"
+  },
+  {
+   "id": "EVENT011:0734",
+   "indent": [
+    true
+   ],
+   "en": "My AT..."
+  },
+  {
+   "id": "EVENT011:0785",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "A-T?\n...Oh, if you mean that machine,\nI think it'll be delivered here any minute."
+  },
+  {
+   "id": "EVENT011:07E3",
+   "indent": [
+    true
+   ],
+   "en": "Delivered...?"
+  },
+  {
+   "id": "EVENT011:0814",
+   "indent": [
+    true
+   ],
+   "en": "Hey, give me a hand!"
+  },
+  {
+   "id": "EVENT011:0844",
+   "indent": [
+    true
+   ],
+   "en": "Coming!"
+  },
+  {
+   "id": "EVENT011:09A5",
+   "indent": [
+    true
+   ],
+   "en": "Looks like it's arrived."
+  },
+  {
+   "id": "EVENT011:09EF",
+   "indent": [
+    true
+   ],
+   "en": "Who was that just now...?"
+  },
+  {
+   "id": "EVENT011:0A16",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's Todo.\nA friend of mine, so don't worry."
+  },
+  {
+   "id": "EVENT011:0A5D",
+   "indent": [
+    true
+   ],
+   "en": "...A friend... huh."
+  },
+  {
+   "id": "EVENT011:0ACE",
+   "indent": [
+    true
+   ],
+   "en": "Its structure's surprisingly simple, isn't it?"
+  },
+  {
+   "id": "EVENT011:0B0A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah.\nIts power system's practically\nthe same as a living creature's."
+  },
+  {
+   "id": "EVENT011:0B76",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Give the artificial muscle fibers an electric jolt\nand they flex through a special fluid that\nstands in for blood. Each joint has its own set.",
+   "note": "Three source lines lightly condensed to fit 3 lines; all content kept (electrical stimulus, contraction via a blood-substitute fluid, placed independently at each joint)."
+  },
+  {
+   "id": "EVENT011:0BF7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I see!\nSo that's why there are almost no\nmechanically linked internal parts!"
+  },
+  {
+   "id": "EVENT011:0C5F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "But y'know...\nthis thing's built dangerously."
+  },
+  {
+   "id": "EVENT011:0CAA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It gives zero thought to whoever\nclimbs inside and pilots it."
+  },
+  {
+   "id": "EVENT011:0D03",
+   "indent": [
+    true
+   ],
+   "en": "There's no need for that."
+  },
+  {
+   "id": "EVENT011:0D4D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "An AT leaves life support\nto the pilot suit.\nAny extra equipment is unnecessary."
+  },
+  {
+   "id": "EVENT011:0DCE",
+   "indent": [
+    true
+   ],
+   "en": "So the rest comes down to\nthe pilot's luck and skill, huh?"
+  },
+  {
+   "id": "EVENT011:0E06",
+   "indent": [
+    true
+   ],
+   "en": "...That's right."
+  },
+  {
+   "id": "EVENT011:0E4D",
+   "indent": [
+    true
+   ],
+   "en": "Well, you sure seem to have the skill and luck."
+  },
+  {
+   "id": "EVENT011:0F1E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I mean, you made it through safely in\nsomething this lightly armored. Normally you'd\nhave burned up from friction on reentry."
+  },
+  {
+   "id": "EVENT011:0F8A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Is there some secret to this armor?\nIt's a material I've never seen before..."
+  },
+  {
+   "id": "EVENT011:0FF6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This stuff wasn't developed on Earth.\nNeither was the special fluid flowing in it."
+  },
+  {
+   "id": "EVENT011:1115",
+   "indent": [
+    true
+   ],
+   "en": "...Can't you fix it?"
+  },
+  {
+   "id": "EVENT011:1154",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Don't insult me!\nThere may be nothing exactly the same,\nbut even Earth has stuff that's darn close."
+  },
+  {
+   "id": "EVENT011:11C7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Well,\njust leave it to me, Shunsuke Todo,\nchief developer of the Brave Police!"
+  },
+  {
+   "id": "EVENT011:12E3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...C'mon,\nsave the chitchat for later and help me out!\nRight now, fixing this thing comes first!"
+  },
+  {
+   "id": "EVENT011:1341",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Come to think of it,\nI still haven't asked your name."
+  },
+  {
+   "id": "EVENT011:139B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...My name is Chirico.\nChirico Cuvie..."
+  },
+  {
+   "id": "EVENT011:13F0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Earth...?\n...I see.\nI thought I'd heard that name somewhere..."
+  },
+  {
+   "id": "EVENT011:1592",
+   "indent": [
+    true
+   ],
+   "en": "So this is Shunpei's planet..."
+  },
+  {
+   "id": "EVENT011:15C6",
+   "indent": [
+    true
+   ],
+   "en": "Did you say... Shunpei?!",
+   "note": "＄ -> ?!"
+  },
+  {
+   "id": "EVENT011:15E8",
+   "indent": [
+    true
+   ],
+   "en": "...That's it!"
+  },
+  {
+   "id": "EVENT011:164B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You must be Chirico!\nThe one who helped Shunpei in\nthe city of Uoodo on planet Melkia!",
+   "note": "＃ -> !"
+  },
+  {
+   "id": "EVENT011:16B6",
+   "indent": [
+    true
+   ],
+   "en": "How do you know about me...?"
+  },
+  {
+   "id": "EVENT011:16EE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Shunpei told us.\n\"Chirico taught me something important,\"\n...he said."
+  },
+  {
+   "id": "EVENT011:1743",
+   "indent": [
+    true
+   ],
+   "en": "Something important...?"
+  },
+  {
+   "id": "EVENT011:176F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That the real enemy is the weakness in your\nown heart... he said you taught him that.\nAnd he was all fired up."
+  },
+  {
+   "id": "EVENT011:17BD",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "\"I'm going to make a world without war,\" he said...\nHe didn't know if he could do it,\nbut he said he'd try..."
+  },
+  {
+   "id": "EVENT011:180F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So,\nwhere's Shunpei now...?"
+  },
+  {
+   "id": "EVENT011:1846",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's just it... we don't know.\nNot just Shunpei, we don't know where\nany of our other friends are either..."
+  },
+  {
+   "id": "EVENT011:189D",
+   "indent": [
+    true
+   ],
+   "en": "......I see."
+  },
+  {
+   "id": "EVENT011:18CB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "C'mon, c'mon,\nsave the chitchat for later and help me out!\nRight now, fixing this thing comes first!"
+  },
+  {
+   "id": "EVENT011:1925",
+   "indent": [
+    true
+   ],
+   "en": "Coming!"
+  },
+  {
+   "id": "EVENT011:1C48",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Melkia, in the Astragius Galaxy, huh...\n...I've never heard of\nany planet like that."
+  },
+  {
+   "id": "EVENT011:1C9F",
+   "indent": [
+    true
+   ],
+   "en": "...You ever heard of it?"
+  },
+  {
+   "id": "EVENT011:1CE2",
+   "indent": [
+    true
+   ],
+   "en": "No..."
+  },
+  {
+   "id": "EVENT011:1D0A",
+   "indent": [
+    true
+   ],
+   "en": "I see... So even you're stumped, huh."
+  },
+  {
+   "id": "EVENT011:1D4F",
+   "indent": [
+    true
+   ],
+   "en": "............"
+  },
+  {
+   "id": "EVENT011:1D84",
+   "indent": [
+    true
+   ],
+   "en": "...So."
+  },
+  {
+   "id": "EVENT011:1D9A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "On this planet called Melkia, you climbed\ninto this AT and fought in a war...\n...is that what you're telling us?"
+  },
+  {
+   "id": "EVENT011:1E05",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah."
+  },
+  {
+   "id": "EVENT011:1E3C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Man,\na war going on nonstop for 100 years...\nWhat a terrifying world."
+  },
+  {
+   "id": "EVENT011:1E90",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's not so different here right now.\n...It's hell all the same."
+  },
+  {
+   "id": "EVENT011:1EDD",
+   "indent": [
+    true
+   ],
+   "en": "Hmm... Now that you mention it, you're right."
+  },
+  {
+   "id": "EVENT011:1F1E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...And what a look in your eyes.\nThose are eyes that have completely\nforgotten how to trust people.",
+   "note": "Todo addresses Chirico directly ('your eyes'); Chirico answers in 1F71."
+  },
+  {
+   "id": "EVENT011:1F71",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Eyes that have forgotten how to trust...\nSomeone else told me the same thing once."
+  },
+  {
+   "id": "EVENT011:1FC0",
+   "indent": [
+    true
+   ],
+   "en": "...Oh?"
+  },
+  {
+   "id": "EVENT011:1FE3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I fought believing it was a secret enemy base.\nIn the army, orders were absolute.\nBut the ones I fought were my own side."
+  },
+  {
+   "id": "EVENT011:2037",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Without even realizing it,\nI had betrayed my own side."
+  },
+  {
+   "id": "EVENT011:2078",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...And after I learned\nthe army's top secrets,\nmy former comrades started hunting me."
+  },
+  {
+   "id": "EVENT011:20D1",
+   "indent": [
+    true
+   ],
+   "en": "How awful..."
+  },
+  {
+   "id": "EVENT011:20F8",
+   "indent": [
+    true
+   ],
+   "en": "It's... all over and done with now."
+  },
+  {
+   "id": "EVENT011:2268",
+   "indent": [
+    true
+   ],
+   "en": "The sensors are picking something up...!"
+  },
+  {
+   "id": "EVENT011:22A9",
+   "indent": [
+    true
+   ],
+   "en": "...Oh, great. They're back again, huh?"
+  },
+  {
+   "id": "EVENT011:22D9",
+   "indent": [
+    true
+   ],
+   "en": "Again...?"
+  },
+  {
+   "id": "EVENT011:2300",
+   "indent": [
+    true
+   ],
+   "en": "It's a battlefield up above us."
+  },
+  {
+   "id": "EVENT011:2347",
+   "indent": [
+    true
+   ],
+   "en": "A battlefield...?"
+  },
+  {
+   "id": "EVENT011:2391",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Mind you, when we say battlefield,\nit's not people fighting other people."
+  },
+  {
+   "id": "EVENT011:23C6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's monster-like robots,\ncoming at us in swarms."
+  },
+  {
+   "id": "EVENT011:240F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's why we set up sensors all around,\nso that whenever there's an intruder,\nan alarm goes off like this."
+  },
+  {
+   "id": "EVENT011:24AC",
+   "indent": [
+    true
+   ],
+   "en": "A war, then..."
+  },
+  {
+   "id": "EVENT011:24E5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa there!\nIf you think you're heading out in this,\nyou've got another thing coming.",
+   "note": "Todo stops Chirico from sortieing in his half-repaired AT."
+  },
+  {
+   "id": "EVENT011:2522",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The enemy is right in front of us,\nand you're telling me not to fight...?"
+  },
+  {
+   "id": "EVENT011:28D5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's not what I mean.\nEven if you don't go out there,\nwe've got someone else who'll fight."
+  },
+  {
+   "id": "EVENT011:2960",
+   "indent": [
+    true
+   ],
+   "en": "GunMax!"
+  },
+  {
+   "id": "EVENT011:2998",
+   "indent": [
+    true
+   ],
+   "en": "Hey, GunMax!"
+  },
+  {
+   "id": "EVENT011:29B7",
+   "indent": [
+    true
+   ],
+   "en": "I hear ya!"
+  },
+  {
+   "id": "EVENT011:29E5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If you can hear me,\nthen get moving already!"
+  },
+  {
+   "id": "EVENT011:2A15",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Geez.\nOld-timers sure love working\na robot to the bone. What a drag..."
+  },
+  {
+   "id": "EVENT011:2A76",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "With Boss Yuta away, I'm chief developer,\nso I'm the one giving the orders here.\nDid you forget that?",
+   "note": "Restructured into 'I'm chief developer... Did you forget that?' to fit 3 lines; full meaning kept."
+  },
+  {
+   "id": "EVENT011:2AD0",
+   "indent": [
+    true
+   ],
+   "en": "I know, I know!"
+  },
+  {
+   "id": "EVENT011:2B02",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Why, that...!\nHe hung up on me!",
+   "note": "'He' = GunMax (male)."
+  },
+  {
+   "id": "EVENT011:2B70",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, you!\nThat's enough fooling around!"
+  },
+  {
+   "id": "EVENT011:2BD4",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry... Boss!"
+  },
+  {
+   "id": "EVENT011:2C44",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Game set!\nI've cleaned up every last intruder!"
+  },
+  {
+   "id": "EVENT011:2C82",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You idiot!\nDon't let your guard down!\nThe intruder signals haven't gone yet!"
+  },
+  {
+   "id": "EVENT011:2D02",
+   "indent": [
+    true
+   ],
+   "en": "OH NO~!"
+  },
+  {
+   "id": "EVENT011:2D4C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "WHAT?!\nWhat the heck is that thing...?"
+  },
+  {
+   "id": "EVENT011:2DB7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "HEY!\nThere's one in there I've never seen before!"
+  },
+  {
+   "id": "EVENT011:2E0F",
+   "indent": [
+    true
+   ],
+   "en": "One you've never seen before...?"
+  },
+  {
+   "id": "EVENT011:2E30",
+   "indent": [
+    true
+   ],
+   "en": "It's like the one we picked up outside earlier!",
+   "note": "'The one we picked up outside' = Chirico's AT; the unknown enemy is the blue AT."
+  },
+  {
+   "id": "EVENT011:2E86",
+   "indent": [
+    true
+   ],
+   "en": "......"
+  },
+  {
+   "id": "EVENT011:2F2C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Ngh!\nBack-to-back fights are tough, even for me..."
+  },
+  {
+   "id": "EVENT011:2FB0",
+   "indent": [
+    true
+   ],
+   "en": "That blue one... it's one tough opponent."
+  },
+  {
+   "id": "EVENT011:2FE7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "GunMax is badly worn out\nfrom the first fight!\nJust as I feared......"
+  },
+  {
+   "id": "EVENT011:305F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...?!\nThat call tone...!"
+  },
+  {
+   "id": "EVENT011:308B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey!\nIf anyone's listening, answer me already!"
+  },
+  {
+   "id": "EVENT011:30EE",
+   "indent": [
+    true
+   ],
+   "en": "That voice... Manami?!"
+  },
+  {
+   "id": "EVENT011:310D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Satoru?!\n...When a call comes in,\nyou pick it up right away, got it?!"
+  },
+  {
+   "id": "EVENT011:3171",
+   "indent": [
+    true
+   ],
+   "en": "Y-yes...!"
+  },
+  {
+   "id": "EVENT011:31ED",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...But,\nManami...!\nYou're safe!"
+  },
+  {
+   "id": "EVENT011:324A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Of course I am.\nWho do you think I am?"
+  },
+  {
+   "id": "EVENT011:3275",
+   "indent": [
+    true
+   ],
+   "en": "Ah, I'm sorry!"
+  },
+  {
+   "id": "EVENT011:3304",
+   "indent": [
+    true
+   ],
+   "en": "GunMax!"
+  },
+  {
+   "id": "EVENT011:3320",
+   "indent": [
+    true
+   ],
+   "en": "That voice... it's the little guy!"
+  },
+  {
+   "id": "EVENT011:3381",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Geez!\nI told you to call me\n\"Boss\"!"
+  },
+  {
+   "id": "EVENT011:3412",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hahaha...!\nYou still get worked up in a flash, I see."
+  },
+  {
+   "id": "EVENT011:3447",
+   "indent": [
+    true
+   ],
+   "en": "GunMax...!"
+  },
+  {
+   "id": "EVENT011:34B0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Shadow-Maru!\nYou made it through too, huh!"
+  },
+  {
+   "id": "EVENT011:34E6",
+   "indent": [
+    true
+   ],
+   "en": "We've both got the devil's own luck, eh!"
+  },
+  {
+   "id": "EVENT011:3520",
+   "indent": [
+    true
+   ],
+   "en": "Good to see you safe, GunMax!"
+  },
+  {
+   "id": "EVENT011:3549",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Never thought I'd get to fight with you again!\n......Feels great, Boss!"
+  },
+  {
+   "id": "EVENT011:35A9",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!",
+   "note": "Shizuma's line appears to be a battle defeat/retreat quote; kept short. [unified with EVENT002:1BE4]"
+  },
+  {
+   "id": "EVENT011:365C",
+   "indent": [
+    true
+   ],
+   "en": "...I see."
+  },
+  {
+   "id": "EVENT011:3673",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So where Shunpei,\nHiromi and the others are...\neven you don't know, Manami......"
+  },
+  {
+   "id": "EVENT011:36DF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Right now, I'm completely stumped.\n...Well, they'll turn up sooner or later.\nJust like you did."
+  },
+  {
+   "id": "EVENT011:3734",
+   "indent": [
+    true
+   ],
+   "en": "I hope Hiromi's all right......"
+  },
+  {
+   "id": "EVENT011:3775",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That girl will be just fine, trust me.\nShe's way better at getting by than you are!"
+  },
+  {
+   "id": "EVENT011:37C4",
+   "indent": [
+    true
+   ],
+   "en": "Haha... You're right."
+  },
+  {
+   "id": "EVENT011:37EC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So then... Satoru,\nyou're coming with us, right?"
+  },
+  {
+   "id": "EVENT011:384B",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, of course I am."
+  },
+  {
+   "id": "EVENT011:3874",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You've been gone all this time,\nso I'm gonna work you hard to make up for it."
+  },
+  {
+   "id": "EVENT011:38CC",
+   "indent": [
+    true
+   ],
+   "en": "Y-yes..."
+  },
+  {
+   "id": "EVENT011:3911",
+   "indent": [
+    true
+   ],
+   "en": "Hey, Todo, come with us too!"
+  },
+  {
+   "id": "EVENT011:394E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Nope, I'm staying right here.\nThis place is my proper workplace now!"
+  },
+  {
+   "id": "EVENT011:3998",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...But,\nstaying behind somewhere this dangerous..."
+  },
+  {
+   "id": "EVENT011:39D7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Give it up, little guy.\nNothing you say'll get through this hard head."
+  },
+  {
+   "id": "EVENT011:3A3A",
+   "indent": [
+    true
+   ],
+   "en": "GunMax..."
+  },
+  {
+   "id": "EVENT011:3A65",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Well,\nif you get lonely, call me anytime.\nI'll at least keep an old-timer like you company!"
+  },
+  {
+   "id": "EVENT011:3AC7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hmph! If you wreck that prized body of yours\nin another reckless fight,\njust say the word, anytime!"
+  },
+  {
+   "id": "EVENT011:3B0B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We've got plenty of the supplies\nneeded to repair and develop\nthe Brave Police right here."
+  },
+  {
+   "id": "EVENT011:3B63",
+   "indent": [
+    true
+   ],
+   "en": "See? Now you get it, right?",
+   "note": "GunMax to Yuta: the base is well stocked, so Todo is fine staying."
+  },
+  {
+   "id": "EVENT011:3B9E",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah!"
+  },
+  {
+   "id": "EVENT011:3BE0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Chirico,\nwhat are you going to do?"
+  },
+  {
+   "id": "EVENT011:3C19",
+   "indent": [
+    true
+   ],
+   "en": "I......"
+  },
+  {
+   "id": "EVENT011:3C43",
+   "indent": [
+    true
+   ],
+   "en": "...You'll come with us, won't you?"
+  },
+  {
+   "id": "EVENT011:3C6F",
+   "indent": [
+    true
+   ],
+   "en": "You're worried about that blue AT, aren't you?"
+  },
+  {
+   "id": "EVENT011:3CE1",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT011:3CF7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That blue AT's reaction speed...\nno ordinary human could manage that.\nThe pilot is her, without a doubt."
+  },
+  {
+   "id": "EVENT011:3D65",
+   "indent": [
+    true
+   ],
+   "en": "Her...?"
+  },
+  {
+   "id": "EVENT011:3D99",
+   "indent": [
+    true
+   ],
+   "en": "......"
+  },
+  {
+   "id": "EVENT011:3DD8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Those Braves...\nThey come blundering in, never knowing\nthat place shall become their grave..."
+  },
+  {
+   "id": "EVENT011:3E18",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That land is a barren waste buried in machines.\n...It is no longer\neither \"Beltarne\" or \"Earth\".",
+   "note": "Godeath's gender is unknown; no pronouns used."
+  },
+  {
+   "id": "EVENT011:3EC3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I leave it to you,\n......Redlone."
+  },
+  {
+   "id": "EVENT011:3F06",
+   "indent": [
+    true
+   ],
+   "en": "......"
+  }
+ ]
+}

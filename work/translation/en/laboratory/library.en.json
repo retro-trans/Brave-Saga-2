@@ -1,0 +1,147 @@
+{
+  "digest": [
+    {
+      "series": "Brave Exkaiser",
+      "date": "February 1990",
+      "text": "The landmark first entry in the Brave series. Its influence on the shows that followed and on the people playing this game is immeasurable. Footage was scarce and hard to track down. Here's hoping the show gets a rerelease."
+    },
+    {
+      "series": "Brave Fighter of the Sun Fighbird",
+      "date": "February 1991",
+      "text": "Plenty of fans must have watched because they fell for Fighbird's human guise, Yutaro Katori. His endearing cluelessness about Earth may have brought out their protective side. Even now, some murmur 'Yutaro' when he comes on screen. He's back in action here."
+    },
+    {
+      "series": "Brave Fighter of Legend Da-Garn",
+      "date": "February 1992",
+      "text": "The hero's growth is beautifully handled, and the drama goes beyond Earth's environmental problems. In the last game, Seiji and Shunpei often sounded as if they'd fallen out. They're actually close friends. With Shunpei missing, no one is more worried than Seiji."
+    },
+    {
+      "series": "Brave Express Might Gaine",
+      "date": "January 1993",
+      "text": "Still one of the most popular Brave shows. The TV finale dropped a bombshell: Maito Senpuji was a video game hero all along. We cast him as a hero from another dimension. In Shunpei's world, he really is a hero from a game. For many fans, this was their first Brave series."
+    },
+    {
+      "series": "Brave Police J-Decker",
+      "date": "February 1994",
+      "text": "At its heart is the bond between Yuta Tomonaga and Deckerd, the Brave Police robot with a Super AI. The first TV episode had us bawling. Yuta is adorable. In the last game he showed Shunpei what courage means by example. Here, he's separated from Deckerd from the start."
+    },
+    {
+      "series": "Brave of Gold Goldran",
+      "date": "February 1995",
+      "text": "The funniest show in the series. Takuya, Kazuki, and Dai take center stage alongside Dran and the other Braves of Legendra. Walter is so popular he nearly steals the show from the heroes. There's no shortage of stories to tell. Which ones made it into the sequel? Stay tuned!"
+    },
+    {
+      "series": "Brave Command Dagwon",
+      "date": "February 1996",
+      "text": "The leads were much older this time, and the show was a hit with older female fans. Our rule for the game's combination scenes was 'all or nothing,' so we added the Dagtector movies missing from the first game. Look forward to seeing the whole team!"
+    },
+    {
+      "series": "The King of Braves GaoGaiGar",
+      "date": "February 1997",
+      "text": "The only Brave TV series absent from the last game, and still a fan favorite. It finally makes its Brave Saga debut here. Its theme song and drama both got anime fans talking. 'You don't have to tell me that!' Fair enough!"
+    },
+    {
+      "series": "Brave Crusade Baan Gaan",
+      "date": "December 17, 1998",
+      "text": "A Brave created for the original Brave Saga. Shunpei Serizawa cries easily and has a big heart. The Great Will Astral chose him as the source of courage. When Holy Brave Baan descended, Shunpei was drawn into battle against the evil Grandark. It was the first Brave crossover. Now Baan has fallen and Shunpei is in danger. Can Baan return?"
+    },
+    {
+      "series": "Armored Trooper VOTOMS",
+      "date": "",
+      "text": "A standout among director Ryosuke Takahashi's works, VOTOMS still has a devoted following. Chirico, Fyana, and Ypsilon appear this time, and there are more playable Armored Troopers."
+    },
+    {
+      "series": "Fang of the Sun Dougram",
+      "date": "",
+      "text": "Dougram was a guest in the last game. This time it joins the full lineup, including members of the Deloyer 7. Thanks for waiting, Dougram fans!"
+    },
+    {
+      "series": "Panzer World Galient",
+      "date": "",
+      "text": "The 1984 series follows Prince Jordy and the Iron Giant Galient through a world of medieval chivalry. One striking detail is that Jordy's enemy Marder has more to him than pure evil."
+    }
+  ],
+  "sound": [
+    "Title Theme",
+    "VARS Theme",
+    "World Map Theme",
+    "Main Computer Theme",
+    "Library",
+    "Unit Select Theme",
+    "GatherWay",
+    "Wings of the Sun",
+    "Toward the Wind's Future",
+    "Brave of the Storm",
+    "Heart to Heart",
+    "Our Adventure",
+    "Shine on, Dagwon!",
+    "Birth of the King of Braves",
+    "Destiny of the Flame",
+    "Galient World",
+    "Dougram Battle Theme",
+    "Baan Gaan Opening",
+    "Spherion's Theme",
+    "Secret Detective Theme",
+    "Cross Over",
+    "Flame's Roar (Dino Geist's Theme)",
+    "Our Town",
+    "Earthron",
+    "Firefly",
+    "Hallelujah Papaya",
+    "Legend of the Braves",
+    "Shogun Mifune",
+    "Ipponcha! Cha! Cha!",
+    "Ace Joe",
+    "Your Name",
+    "Shadowmaru's Theme",
+    "Drill Boy's Theme",
+    "Pirate Battleship Captain Shark",
+    "Where the Wind Blows",
+    "Prologue",
+    "Shizuma's Theme",
+    "Varion's Theme",
+    "Astral's Theme",
+    "Magna and Flash's Theme",
+    "Demon King Bardot's Theme",
+    "Godeath's Theme",
+    "Brea's Theme",
+    "Gaap's Theme",
+    "Doza's Theme",
+    "Seed's Theme",
+    "Azrael's Theme",
+    "Necro's Theme",
+    "Gouma's Theme",
+    "Battle Theme",
+    "Boss Theme",
+    "Warm and Fuzzy",
+    "Comical",
+    "Mischief",
+    "Awe",
+    "Time Limit",
+    "Fear",
+    "Destruction",
+    "Sadness",
+    "Anguish",
+    "Silence",
+    "Fun",
+    "Joy",
+    "The Future",
+    "Ending and Staff Credits",
+    "Saber Varion Combination",
+    "Victorion Combination",
+    "G. Victorion Transformation"
+  ],
+  "sort": {
+    "series": "By Series",
+    "kana": "By Kana",
+    "rows": ["A", "KA", "SA", "TA", "NA", "HA", "MA", "YA", "RA", "WA"]
+  },
+  "system": {
+    "rumble": "Rumble",
+    "messages": "Messages"
+  },
+  "world_map": {
+    "select": "Select",
+    "confirm": "Confirm"
+  }
+}

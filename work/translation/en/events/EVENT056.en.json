@@ -1,0 +1,86 @@
+{
+ "file": "EVENT056.EVD",
+ "rows": [
+  {
+   "id": "EVENT056:00B3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You shouldn't be here.\nThis is a bug.\nPlease report it properly."
+  },
+  {
+   "id": "EVENT056:0109",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "  Other\n  Main Ep. 6"
+  },
+  {
+   "id": "EVENT056:012E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "  Other\n  Main Ep. 31"
+  },
+  {
+   "id": "EVENT056:0154",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "  Other\n  Sub Ep. 1"
+  },
+  {
+   "id": "EVENT056:0178",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "  Other\n  Sub Ep. 13"
+  },
+  {
+   "id": "EVENT056:019D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "  Other\n  Sub Ep. 16"
+  },
+  {
+   "id": "EVENT056:01C2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "  Other\n  Sub Ep. 20"
+  },
+  {
+   "id": "EVENT056:01E7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "  Other\n  Sub Ep. 26"
+  },
+  {
+   "id": "EVENT056:020C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "  Other\n  Sub Ep. 32"
+  },
+  {
+   "id": "EVENT056:0231",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "  Other\n  Sub Ep. 39"
+  }
+ ]
+}

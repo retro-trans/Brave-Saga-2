@@ -1,0 +1,1579 @@
+{
+ "file": "EVENT037.EVD",
+ "rows": [
+  {
+   "id": "EVENT037:0070",
+   "indent": [
+    true
+   ],
+   "en": "The town's burning...!"
+  },
+  {
+   "id": "EVENT037:00F3",
+   "indent": [
+    true
+   ],
+   "en": "...This is their doing."
+  },
+  {
+   "id": "EVENT037:018F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Why...?!\nWhy would they destroy their own home?!"
+  },
+  {
+   "id": "EVENT037:01C8",
+   "indent": [
+    true
+   ],
+   "en": "Why are you so surprised now...?"
+  },
+  {
+   "id": "EVENT037:01FB",
+   "indent": [
+    true
+   ],
+   "en": "Huh...?"
+  },
+  {
+   "id": "EVENT037:022D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\"Slaughter,\" \"plunder,\" \"destruction\"...\nThat's all stuff they're good at, isn't it...?"
+  },
+  {
+   "id": "EVENT037:03A0",
+   "indent": [
+    true
+   ],
+   "en": "Anyway, we've got to beat those monsters!"
+  },
+  {
+   "id": "EVENT037:03DA",
+   "indent": [
+    true
+   ],
+   "en": "Damn right!"
+  },
+  {
+   "id": "EVENT037:0459",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I... can't just stand by and watch\nthe town get destroyed!\nThat's why I'm fighting...!"
+  },
+  {
+   "id": "EVENT037:0517",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......",
+   "note": "Baan / Baan Gaan defeat quote (also 053C, 13C6)."
+  },
+  {
+   "id": "EVENT037:053C",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT037:0561",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We did it...!\nThere's nothing left burning!"
+  },
+  {
+   "id": "EVENT037:059D",
+   "indent": [
+    true
+   ],
+   "en": "With this, the town's safe for now!"
+  },
+  {
+   "id": "EVENT037:05C7",
+   "indent": [
+    true
+   ],
+   "en": "With this, the town's safe for now!"
+  },
+  {
+   "id": "EVENT037:05F1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yeah!\nNow all that's left is to beat the monsters, Baan!"
+  },
+  {
+   "id": "EVENT037:0688",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Whew.\nLooks like the town came through okay."
+  },
+  {
+   "id": "EVENT037:06BF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "But...\nwhy would they suddenly attack the town?\nIt's not just Shun, it bugs me a little too."
+  },
+  {
+   "id": "EVENT037:077B",
+   "indent": [
+    true
+   ],
+   "en": "What's that light...?"
+  },
+  {
+   "id": "EVENT037:07CD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ju~ust a sec.\nAnalyzing it now......"
+  },
+  {
+   "id": "EVENT037:083F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I've got it, Big Sister...!\nThis is...{F6} a code that uses light!"
+  },
+  {
+   "id": "EVENT037:0881",
+   "indent": [
+    true
+   ],
+   "en": "A code...?"
+  },
+  {
+   "id": "EVENT037:08A2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes...!\nIt's that thing they're always using\nin detective movies!"
+  },
+  {
+   "id": "EVENT037:08E9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Morse code? That's a pretty primitive code.\n...Who on earth would even\nknow a method like this...?"
+  },
+  {
+   "id": "EVENT037:0958",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...The source is the castle up ahead!\nAnd I've figured out who the primitive guy is...!"
+  },
+  {
+   "id": "EVENT037:09BF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......That's...!\nThe Colonel......?!"
+  },
+  {
+   "id": "EVENT037:0A3D",
+   "indent": [
+    true
+   ],
+   "en": "...Somehow, that makes weird sense."
+  },
+  {
+   "id": "EVENT037:0A6F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Well, yeah...\nSince it wasn't smoke signals or flag semaphore,\nmaybe it even counts as modern..."
+  },
+  {
+   "id": "EVENT037:0AE8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So?\nWhat's he saying...?"
+  },
+  {
+   "id": "EVENT037:0B30",
+   "indent": [
+    true
+   ],
+   "en": "Uhh, let's see..."
+  },
+  {
+   "id": "EVENT037:0B57",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "S-O-S...,{F6}\n{F6}W-A-L-T-E-R{F6} N-O-T B-A-C-K.{F6}\n{F6}P-L-E-A-S-E{F6} H-E-L-P{F6} P-L-E-e-Z?"
+  },
+  {
+   "id": "EVENT037:0BFE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "So... Walter went off somewhere\nand never came back, so he wants us\nto help search for him too?"
+  },
+  {
+   "id": "EVENT037:0C61",
+   "indent": [
+    true
+   ],
+   "en": "I'm sure it's not that simple..."
+  },
+  {
+   "id": "EVENT037:0C93",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...What was under attack earlier\nwasn't the town, it was that castle."
+  },
+  {
+   "id": "EVENT037:0CD4",
+   "indent": [
+    true
+   ],
+   "en": "The castle...?"
+  },
+  {
+   "id": "EVENT037:0CF8",
+   "indent": [
+    true
+   ],
+   "en": "I'm taking us down by the castle, okay...?"
+  },
+  {
+   "id": "EVENT037:0D33",
+   "indent": [
+    true
+   ],
+   "en": "Please do, and hurry..."
+  },
+  {
+   "id": "EVENT037:0DD2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......So then,\nyou're saying Brother hasn't returned\nsince the last battle?"
+  },
+  {
+   "id": "EVENT037:0E28",
+   "indent": [
+    true
+   ],
+   "en": "Yes..."
+  },
+  {
+   "id": "EVENT037:0E4B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Jeez!\nWhere's Walter off dawdling?!"
+  },
+  {
+   "id": "EVENT037:0E87",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Didn't they teach him at school\nnot to dawdle on the way...?",
+   "note": "Dai: subject 'him' = Walter, from Kazuki's previous line."
+  },
+  {
+   "id": "EVENT037:0EC8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I suspect the young lord\nheaded for Master Seed's castle..."
+  },
+  {
+   "id": "EVENT037:0F1C",
+   "indent": [
+    true
+   ],
+   "en": "Seed's castle...?!"
+  },
+  {
+   "id": "EVENT037:0F52",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Colonel!\nWherever is it, may I ask...?!"
+  },
+  {
+   "id": "EVENT037:0F8B",
+   "indent": [
+    true
+   ],
+   "en": "Master Seed's castle lies beneath this town."
+  },
+  {
+   "id": "EVENT037:0FD2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Underground, so that means\nunder our......"
+  },
+  {
+   "id": "EVENT037:1008",
+   "indent": [
+    true
+   ],
+   "en": "Yes, directly beneath us."
+  },
+  {
+   "id": "EVENT037:1036",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......So this town was\ncamouflage to hide\nSeed's base, huh..."
+  },
+  {
+   "id": "EVENT037:1085",
+   "indent": [
+    true
+   ],
+   "en": "Anyway, let's go to Seed's castle!"
+  },
+  {
+   "id": "EVENT037:10B7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yes...!\nI'm sure Brother must be there!"
+  },
+  {
+   "id": "EVENT037:10F1",
+   "indent": [
+    true
+   ],
+   "en": "Please wait for me, Lord Walter!"
+  },
+  {
+   "id": "EVENT037:1134",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......I see.\nSo they've finally pushed their way in here..."
+  },
+  {
+   "id": "EVENT037:11C4",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Then I shall pull out all the stops\nto entertain my guests!\nAs befits the name \"Seed the Torrent\"!"
+  },
+  {
+   "id": "EVENT037:130C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Braves...!\nFor the crime of ravaging my paradise,\nyou shall atone with your blood!"
+  },
+  {
+   "id": "EVENT037:13C6",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT037:13F9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I cannot fall... {F6}not yet.\nMy...{F6} paradise......"
+  },
+  {
+   "id": "EVENT037:143F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Oh no!\nSeed's getting away...!"
+  },
+  {
+   "id": "EVENT037:147A",
+   "indent": [
+    true
+   ],
+   "en": "Don't worry, I'll go...!"
+  },
+  {
+   "id": "EVENT037:14A2",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma...!"
+  },
+  {
+   "id": "EVENT037:14CD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I cannot fall... {F6}not yet.\nMy...{F6} paradise......"
+  },
+  {
+   "id": "EVENT037:1513",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Oh no!\nSeed's getting away...!"
+  },
+  {
+   "id": "EVENT037:153F",
+   "indent": [
+    true
+   ],
+   "en": "Don't worry, I'll go...!"
+  },
+  {
+   "id": "EVENT037:1565",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma...!"
+  },
+  {
+   "id": "EVENT037:15D0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...I shall not fall.\nNever shall I fall...!\nNot until I build my paradise in \"Beltarne\"...!"
+  },
+  {
+   "id": "EVENT037:161A",
+   "indent": [
+    true
+   ],
+   "en": "...Sorry, but that's not happening!"
+  },
+  {
+   "id": "EVENT037:1657",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You wanna build a paradise,\nor build some tacky castle,\nthat's your business! Do whatever you like!"
+  },
+  {
+   "id": "EVENT037:16B8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...But y'know what!\nAll of that stuff, every last bit of it,\nyou can do after you give me my body back!"
+  },
+  {
+   "id": "EVENT037:173B",
+   "indent": [
+    true
+   ],
+   "en": "...My...{F6} paradise........."
+  },
+  {
+   "id": "EVENT037:18D5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......A paradise, huh?\nTo me, it just looks like a dead town..."
+  },
+  {
+   "id": "EVENT037:191C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\"Water Afeta\" recovered.\nWell done, Shizuma!"
+  },
+  {
+   "id": "EVENT037:195A",
+   "indent": [
+    true
+   ],
+   "en": "...That makes four."
+  },
+  {
+   "id": "EVENT037:1975",
+   "indent": [
+    true
+   ],
+   "en": "Two left, then......"
+  },
+  {
+   "id": "EVENT037:199A",
+   "indent": [
+    true
+   ],
+   "en": "...Yeah."
+  },
+  {
+   "id": "EVENT037:19F7",
+   "indent": [
+    true
+   ],
+   "en": "Lord Walter!"
+  },
+  {
+   "id": "EVENT037:1A30",
+   "indent": [
+    true
+   ],
+   "en": "Please hang on, Lord Walter!"
+  },
+  {
+   "id": "EVENT037:1A65",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No...!\nLord Walter!\nWaaah, waah, waah......"
+  },
+  {
+   "id": "EVENT037:1AB3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Owowowowowowow...!\nH-heavy~~~!"
+  },
+  {
+   "id": "EVENT037:1AEE",
+   "indent": [
+    true
+   ],
+   "en": "Shara...?!"
+  },
+  {
+   "id": "EVENT037:1B0D",
+   "indent": [
+    true
+   ],
+   "en": "Uhhh......"
+  },
+  {
+   "id": "EVENT037:1B4F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Huh...?\nWhere am I...?\nWho am I...?"
+  },
+  {
+   "id": "EVENT037:1BB0",
+   "indent": [
+    true
+   ],
+   "en": "Lord Walter?!"
+  },
+  {
+   "id": "EVENT037:1BD2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh?!\nSh-sh-sh-Sharanla...!"
+  },
+  {
+   "id": "EVENT037:1C05",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh my...~\nYou know who I am...!\nThe evil spell has been broken...!"
+  },
+  {
+   "id": "EVENT037:1C61",
+   "indent": [
+    true
+   ],
+   "en": "Lord Walteeer~"
+  },
+  {
+   "id": "EVENT037:1C8B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "H-hey!\nGet off me, Sharanla...!"
+  },
+  {
+   "id": "EVENT037:1CD9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Mmmm~ Ab-so-lute-ly not~\nNuzzle nuzzle nuzzle~~~"
+  },
+  {
+   "id": "EVENT037:1D0C",
+   "indent": [
+    true
+   ],
+   "en": "Sharanlaaaa~~~!"
+  },
+  {
+   "id": "EVENT037:1D30",
+   "indent": [
+    true
+   ],
+   "en": "Yeees, Lord Walter~?",
+   "note": "Sharanla deliberately answers Walter's exasperated shout as if he had called her; Walter's next line ('I wasn't calling you') depends on this."
+  },
+  {
+   "id": "EVENT037:1D4E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Nooo!\nI wasn't calling yooouuu!"
+  },
+  {
+   "id": "EVENT037:1DA3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ho ho ho!\nIt seems the young couple is busy\nwhispering sweet nothings.",
+   "note": "[unified with EVENT019:2EAE]"
+  },
+  {
+   "id": "EVENT037:1DD9",
+   "indent": [
+    true
+   ],
+   "en": "Looks like the old Cap'n is finally back!"
+  },
+  {
+   "id": "EVENT037:1E13",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yes.\nThat's Brother as he should be."
+  },
+  {
+   "id": "EVENT037:1E40",
+   "indent": [
+    true
+   ],
+   "en": "Ahhn! Lord Walteeer~"
+  },
+  {
+   "id": "EVENT037:1E60",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Gaaahhh~~~!\nSharanla!\nI'm begging you, let goooo~~~!"
+  },
+  {
+   "id": "EVENT037:1F4F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This is bad, Manami...!\nThe space is starting to collapse!"
+  },
+  {
+   "id": "EVENT037:1F9E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The energy that kept up the \"hyperspace\nbarrier\" is pouring out into this space\nin huge amounts!"
+  },
+  {
+   "id": "EVENT037:1FEC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Well, that's only natural.\nSeed's power, which controlled this space,\nis gone now, after all.",
+   "note": "review: proofread: …… = 3 dots."
+  },
+  {
+   "id": "EVENT037:2042",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Quit being so laid-back! We've gotta do\nsomething...! If the space keeps shrinking\nlike this... we'll get squashed flat?!"
+  },
+  {
+   "id": "EVENT037:20AB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No, no, no...!\n...Before we ever get squashed flat,\nthe runaway energy'll blow us sky-high!"
+  },
+  {
+   "id": "EVENT037:20FD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What do we do... Manamiii~!\nI don't wanna go like thaaat~~~!"
+  },
+  {
+   "id": "EVENT037:213B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I know, I know...!\nNo way am I going down\nwith this town either!"
+  },
+  {
+   "id": "EVENT037:217B",
+   "indent": [
+    true
+   ],
+   "en": "Then how are we gonna......?!"
+  },
+  {
+   "id": "EVENT037:21B4",
+   "indent": [
+    true
+   ],
+   "en": "Guess I'll just have to cut it..."
+  },
+  {
+   "id": "EVENT037:21F2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Just what I expected...!\nYou know exactly what I mean, Shizuma!"
+  },
+  {
+   "id": "EVENT037:2222",
+   "indent": [
+    true
+   ],
+   "en": "...Manami's a real slave driver."
+  },
+  {
+   "id": "EVENT037:22AB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Ohhh, I get it!\nIf Shizuma's \"Space Slash\" sends\nthe runaway energy off somewhere else...!"
+  },
+  {
+   "id": "EVENT037:230F",
+   "indent": [
+    true
+   ],
+   "en": "I'm counting on you, Shizuma...!"
+  },
+  {
+   "id": "EVENT037:232E",
+   "indent": [
+    true
+   ],
+   "en": ".........Hmph!",
+   "note": "review: proofread: ……………… (6) = 9 dots."
+  },
+  {
+   "id": "EVENT037:235A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "All riiight...!\nNow that that's settled,\nthis runaway energy doesn't scare me one bit!"
+  },
+  {
+   "id": "EVENT037:239A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shizuma...!\nHurry up and take care of it already!"
+  },
+  {
+   "id": "EVENT037:23EF",
+   "indent": [
+    true
+   ],
+   "en": "Wait, Sis...!"
+  },
+  {
+   "id": "EVENT037:244E",
+   "indent": [
+    true
+   ],
+   "en": "Walter and the others aren't back yet!"
+  },
+  {
+   "id": "EVENT037:2480",
+   "indent": [
+    true
+   ],
+   "en": "Walter...?"
+  },
+  {
+   "id": "EVENT037:24AC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Hmm,\nI can't imagine Walter could withstand\nthe shockwave when the barrier vanishes...",
+   "note": "Manami worries Walter won't survive the shockwave when the barrier vanishes (it hasn't happened yet). 'withstand' keeps the meaning without saying he dies."
+  },
+  {
+   "id": "EVENT037:250C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I took the Cap'n and the others aboard!\nSo don't you worry none...!"
+  },
+  {
+   "id": "EVENT037:2549",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Everyone,\nplease don't concern yourselves with us.\nGo ahead with your plan.",
+   "note": "review: proofread: …… = 3 dots."
+  },
+  {
+   "id": "EVENT037:25A6",
+   "indent": [
+    true
+   ],
+   "en": "Serious...?!"
+  },
+  {
+   "id": "EVENT037:25DA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Roger...!\nWe're leaving your end to you!"
+  },
+  {
+   "id": "EVENT037:2601",
+   "indent": [
+    true
+   ],
+   "en": "Aye aye, sir!"
+  },
+  {
+   "id": "EVENT037:2631",
+   "indent": [
+    true
+   ],
+   "en": "All riiight...!"
+  },
+  {
+   "id": "EVENT037:265C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "And now, \"Operation Ark Escape\"... no wait,\n\"Operation Dumb Space, Just Hurry and Vanish\"\n...STAAART!"
+  },
+  {
+   "id": "EVENT037:26F3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Shizuma!\nYou do get it, right...?",
+   "note": "review: proofread: …… = 3 dots."
+  },
+  {
+   "id": "EVENT037:271F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah...!\nI just slice open the top of the \"barrier\", right?"
+  },
+  {
+   "id": "EVENT037:2751",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's right!\nThrough that rift, we blast all the runaway\nenergy out into the outside world...!"
+  },
+  {
+   "id": "EVENT037:2799",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "To keep the damage the runaway energy\ndoes to the surroundings to a minimum,\nletting it out into the sky is quickest!"
+  },
+  {
+   "id": "EVENT037:27EE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...If it works,\nthis whole space will vanish on its own,\nso we won't even need to escape outside...!",
+   "note": "review: proofread: …… = 3 dots."
+  },
+  {
+   "id": "EVENT037:283C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The only one who can pull this off,\nwith the power to cut space and a tough body,\nis you...!"
+  },
+  {
+   "id": "EVENT037:288D",
+   "indent": [
+    true
+   ],
+   "en": "Got it...!"
+  },
+  {
+   "id": "EVENT037:28A5",
+   "indent": [
+    true
+   ],
+   "en": "Will you be all right alone, Shizuma...?"
+  },
+  {
+   "id": "EVENT037:28D0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Don't worry about it!\nTrust me a little, would ya!"
+  },
+  {
+   "id": "EVENT037:28FA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Understood.\nGive it your all...!",
+   "note": "review: proofread: ………… = 6 dots."
+  },
+  {
+   "id": "EVENT037:292B",
+   "indent": [
+    true
+   ],
+   "en": "......Let's get started.",
+   "note": "review: proofread: ………… = 6 dots."
+  },
+  {
+   "id": "EVENT037:2A13",
+   "indent": [
+    true
+   ],
+   "en": "It's way worse than when we got here!",
+   "note": "Long-Long doesn't say what is 'worse'; Shunpei asks 'What is?' and Manami answers 'This shaking!' The ambiguity is kept for that exchange."
+  },
+  {
+   "id": "EVENT037:2A63",
+   "indent": [
+    true
+   ],
+   "en": "What is...?"
+  },
+  {
+   "id": "EVENT037:2A85",
+   "indent": [
+    true
+   ],
+   "en": "...This shaking!",
+   "note": "review: proofread: …… = 3 dots."
+  },
+  {
+   "id": "EVENT037:2AAF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Heh...!\nIt's just like a stormy sea...!"
+  },
+  {
+   "id": "EVENT037:2AE0",
+   "indent": [
+    true
+   ],
+   "en": "Hang in there, Captain!"
+  },
+  {
+   "id": "EVENT037:2B08",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Don't you worry!\nThis here... next to a space storm,\nit's nothin' but a \"gentle breeze\"...!"
+  },
+  {
+   "id": "EVENT037:2BB3",
+   "indent": [
+    true
+   ],
+   "en": "Haaaaaaaaaaaaaaaaah!"
+  },
+  {
+   "id": "EVENT037:2D42",
+   "indent": [
+    true
+   ],
+   "en": "Confirmed: the \"hyperspace barrier\"\nhas completely vanished..."
+  },
+  {
+   "id": "EVENT037:2D8B",
+   "indent": [
+    true
+   ],
+   "en": "...Looks like we somehow pulled through.",
+   "note": "review: proofread: …… = 3 dots."
+  },
+  {
+   "id": "EVENT037:2DB8",
+   "indent": [
+    true
+   ],
+   "en": "Yaaay...!"
+  },
+  {
+   "id": "EVENT037:2E31",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Shizuma...?\nShizuma, hey, are you okay?"
+  },
+  {
+   "id": "EVENT037:2E65",
+   "indent": [
+    true
+   ],
+   "en": "......I'm fine. No problem."
+  },
+  {
+   "id": "EVENT037:2EFF",
+   "indent": [
+    true
+   ],
+   "en": "Damage to the Ark...?"
+  },
+  {
+   "id": "EVENT037:2F3E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The hull's damaged in a few places,\nbut we're okay.\nNone of it is a problem."
+  },
+  {
+   "id": "EVENT037:2FA0",
+   "indent": [
+    true
+   ],
+   "en": "What about Captain Shark...?"
+  },
+  {
+   "id": "EVENT037:2FD3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Hang on a sec.\nI'm searching right now......aaand.",
+   "note": "review: proofread: …… = 3 dots."
+  },
+  {
+   "id": "EVENT037:3028",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Uh-oh...?\nThey're nowhere to be found...!",
+   "note": "Subject is Captain Shark (the ship, with Walter's group aboard): 'They're' covers ship and crew."
+  },
+  {
+   "id": "EVENT037:306E",
+   "indent": [
+    true
+   ],
+   "en": "What did you say...?!",
+   "note": "review: proofread: restored the …… before ＄."
+  },
+  {
+   "id": "EVENT037:30C4",
+   "indent": [
+    true
+   ],
+   "en": "No radar contact within a 300-kilometer radius!"
+  },
+  {
+   "id": "EVENT037:3120",
+   "indent": [
+    true
+   ],
+   "en": "Widen the search area more...!"
+  },
+  {
+   "id": "EVENT037:3170",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No goood~~~!\nEven with a 500-kilometer radius,\nthere's no response at aaall!"
+  },
+  {
+   "id": "EVENT037:31CB",
+   "indent": [
+    true
+   ],
+   "en": "No way...!"
+  },
+  {
+   "id": "EVENT037:31FD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa-ho...!\nIf it's us you're lookin' for, we're right here!"
+  },
+  {
+   "id": "EVENT037:323F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hah! Earth's seas are my seas too!\nPirate battleship! Captain Shark!"
+  },
+  {
+   "id": "EVENT037:32D0",
+   "indent": [
+    true
+   ],
+   "en": "We are...!"
+  },
+  {
+   "id": "EVENT037:32FD",
+   "indent": [
+    true
+   ],
+   "en": "This planet, steeped in evil!",
+   "note": "The chant 156-157 is one sentence split over two speakers. Each row is a fragment so the cut matches the Japanese."
+  },
+  {
+   "id": "EVENT037:3327",
+   "indent": [
+    true
+   ],
+   "en": "To restore it to its true form!"
+  },
+  {
+   "id": "EVENT037:334F",
+   "indent": [
+    true
+   ],
+   "en": "Sent by the god of the great cosmos!",
+   "note": "review: editorial: 'god of the great cosmos' lowercase, as in the Izak intro EVENT034:1EA0."
+  },
+  {
+   "id": "EVENT037:338A",
+   "indent": [
+    true
+   ],
+   "en": "Heroes of justice!"
+  },
+  {
+   "id": "EVENT037:33B0",
+   "indent": [
+    true
+   ],
+   "en": "And our name is...!"
+  },
+  {
+   "id": "EVENT037:33EC",
+   "indent": [
+    true
+   ],
+   "en": "Space Pirates! The Izak Brothers, that's who!"
+  },
+  {
+   "id": "EVENT037:344C",
+   "indent": [
+    true
+   ],
+   "en": "And we.........!"
+  },
+  {
+   "id": "EVENT037:346B",
+   "indent": [
+    true
+   ],
+   "en": "...are here too~!"
+  },
+  {
+   "id": "EVENT037:34FB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Why are they dressed up as Captain Izak and co.?\nEveryone knows who they really are......"
+  },
+  {
+   "id": "EVENT037:3538",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Wha~~~t?\nWell, ya see, this getup just feels\nmore natural to me.........so I just sorta did."
+  },
+  {
+   "id": "EVENT037:3586",
+   "indent": [
+    true
+   ],
+   "en": "......Well, I don't care what getup you're in.",
+   "note": "Manami's aside; 'you' = the Walzac crew."
+  },
+  {
+   "id": "EVENT037:35F7",
+   "indent": [
+    true
+   ],
+   "en": "Take care of yourself, Seiji!"
+  },
+  {
+   "id": "EVENT037:362D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Yeah.\nAnd don't you push yourself too hard either, Dad!"
+  },
+  {
+   "id": "EVENT037:3668",
+   "indent": [
+    true
+   ],
+   "en": "Mm."
+  },
+  {
+   "id": "EVENT037:368A",
+   "indent": [
+    true
+   ],
+   "en": "......?!",
+   "note": "…………＄ -> '......?!' per the ＄ convention."
+  },
+  {
+   "id": "EVENT037:36AA",
+   "indent": [
+    true
+   ],
+   "en": "What's wrong, Seiji...?"
+  },
+  {
+   "id": "EVENT037:36D0",
+   "indent": [
+    true
+   ],
+   "en": "This feeling..."
+  },
+  {
+   "id": "EVENT037:3763",
+   "indent": [
+    true
+   ],
+   "en": "This rock is...!"
+  },
+  {
+   "id": "EVENT037:3791",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...When the blue light rose from the sea city,\nthe cliffs all around here collapsed...\nand that rock appeared from inside them."
+  },
+  {
+   "id": "EVENT037:380A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...It's Ga-Ohn!\nThere's no mistake, it's Ga-Ohn!"
+  },
+  {
+   "id": "EVENT037:3843",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Awaken...!\nO lion Brave who guarded the ancient earth!"
+  },
+  {
+   "id": "EVENT037:3885",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wake up and fight alongside us again!\nGa-Ohn...!"
+  },
+  {
+   "id": "EVENT037:3A8D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Ga-Ohn!\nIt's really... it's really the real Ga-Ohn, right?!\nThis isn't a dream, is it?!"
+  },
+  {
+   "id": "EVENT037:3ADE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Chief...?\nIs it really the real Chief...?"
+  },
+  {
+   "id": "EVENT037:3B0E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Of course it is...!\nWho else but me could give you orders?",
+   "note": "Seiji gender unknown: no he/she used anywhere in this slice."
+  },
+  {
+   "id": "EVENT037:3B5C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Ga-Ohn got to see Chief again.\nGa-Ohn is happy.",
+   "note": "Ga-Ohn refers to self in third person in the second line, so the dropped subject of the first line is restored as 'Ga-Ohn' too."
+  },
+  {
+   "id": "EVENT037:3B96",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Everyone's waiting...!\nCome on, let's go!\nGa-Ohn...!"
+  },
+  {
+   "id": "EVENT037:3BDE",
+   "indent": [
+    true
+   ],
+   "en": "Understood...!"
+  },
+  {
+   "id": "EVENT037:3C4C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Seiji,\nlooks like you managed to revive Ga-Ohn."
+  },
+  {
+   "id": "EVENT037:3C8B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This area, y'know,\nhad a we~irdly over-the-top crowd gathered in it.\nWas that just that Seed geezer's taste, I wonder?"
+  },
+  {
+   "id": "EVENT037:3CF2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Who knows.\nI haven't the faintest idea......"
+  },
+  {
+   "id": "EVENT037:3D39",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Well, whatever the case!\nWith this, our whole team's together again..."
+  },
+  {
+   "id": "EVENT037:3D78",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Huh? Wait.\nI feel like we're forgetting someone......",
+   "note": "The forgotten member is Masaru (next row), a running gag."
+  },
+  {
+   "id": "EVENT037:3DE5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Man, I've got some serious chills.\nWonder if I'm comin' down with a cold...",
+   "note": "Masaru's Kansai speech rendered as casual dropped-g speech; the chills = someone talking about/forgetting him."
+  },
+  {
+   "id": "EVENT037:3E79",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Oh well, never mind!\nWe're heading out for the next area!"
+  },
+  {
+   "id": "EVENT037:3EB6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Roger...!\nMoby......no, I mean,\nthe \"Ark\" is launching for the next area!"
+  },
+  {
+   "id": "EVENT037:3F36",
+   "speaker": "",
+   "indent": [],
+   "en": "Members newly confirmed this time:",
+   "head": true
+  },
+  {
+   "id": "EVENT037:3F55",
+   "speaker": "",
+   "indent": [
+    true,
+    false
+   ],
+   "en": "God Max, of the Space Police Kaisers.\n\nGa-Ohn, guardian of the Earth.",
+   "head": true,
+   "note": "Roll call format follows EVENT026:2978-2B38; blank middle line kept."
+  },
+  {
+   "id": "EVENT037:3F8B",
+   "speaker": "",
+   "indent": [
+    true,
+    false
+   ],
+   "en": "Battle Bomber, of the Brave Express team.\n\nSorakage, Brave of Legendra.",
+   "head": true
+  },
+  {
+   "id": "EVENT037:3FBF",
+   "speaker": "",
+   "indent": [
+    false,
+    false,
+    false
+   ],
+   "en": "Captain Shark, Brave of Legendra.\nSerious Walzac, master of the Legendra Brave.\nWalter Walzac, master of the Legendra Brave.\nColonel Sangross, his butler.",
+   "head": true
+  },
+  {
+   "id": "EVENT037:4028",
+   "speaker": "",
+   "indent": [
+    true,
+    false
+   ],
+   "en": "Hiromi Shiina, VARS comms operator.\n\nSpherion, Holy Brave.",
+   "head": true
+  },
+  {
+   "id": "EVENT037:4056",
+   "speaker": "",
+   "indent": [],
+   "en": "Victorion, affiliation unknown.",
+   "head": true
+  },
+  {
+   "id": "EVENT037:4074",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "\n  Slash Dog",
+   "note": "Unit intro box, format follows EVENT026:2B38. Slash Dog spelling from glossary (UNVERIFIED there)."
+  }
+ ]
+}

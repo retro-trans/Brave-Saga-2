@@ -1,0 +1,539 @@
+{
+ "file": "EVENT044.EVD",
+ "rows": [
+  {
+   "id": "EVENT044:0058",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "My servants, who writhe on this barren earth!\nObey my command, and rise again\nfrom the brink of death...!"
+  },
+  {
+   "id": "EVENT044:016A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Soon, the \"Braves\" will come.\nYour mission is to hold them back.\nYou understand, do you not......"
+  },
+  {
+   "id": "EVENT044:01CA",
+   "indent": [
+    true
+   ],
+   "en": "...Good."
+  },
+  {
+   "id": "EVENT044:027B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Energy readings, port bow!\nThey're Bardot's monsters...!"
+  },
+  {
+   "id": "EVENT044:02C7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There are...... um~,\num~m, well, a whole lot of them!"
+  },
+  {
+   "id": "EVENT044:0306",
+   "indent": [
+    true
+   ],
+   "en": "So this time they're attacking with numbers..."
+  },
+  {
+   "id": "EVENT044:034D",
+   "indent": [
+    true
+   ],
+   "en": "...Everyone, sortie!"
+  },
+  {
+   "id": "EVENT044:041D",
+   "indent": [
+    true
+   ],
+   "en": "Necro isn't here...!"
+  },
+  {
+   "id": "EVENT044:043F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Now I'm sure of it.\nNecro's goal is to hold us back!"
+  },
+  {
+   "id": "EVENT044:047A",
+   "indent": [
+    true
+   ],
+   "en": "Hold us back...?"
+  },
+  {
+   "id": "EVENT044:0495",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Shunpei! Don't let these guys give you a hard time!\nNo matter how many there are,\nthey're just small fry in the end...!"
+  },
+  {
+   "id": "EVENT044:04F0",
+   "indent": [
+    true
+   ],
+   "en": "Roger...!"
+  },
+  {
+   "id": "EVENT044:05F0",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......",
+   "note": "05F0/061A/0647: same line for each Baan form; read as Baan's apology when retreating/being shot down in battle (defeat quote). Not certain of the trigger. | review: editorial: same defeat line as EVENT043/045 neighbours ('I'm sorry, Shunpei......')"
+  },
+  {
+   "id": "EVENT044:061A",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......",
+   "note": "review: editorial: same defeat line as EVENT043/045 neighbours"
+  },
+  {
+   "id": "EVENT044:0647",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......",
+   "note": "review: editorial: same defeat line as EVENT042/043/045"
+  },
+  {
+   "id": "EVENT044:06A3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I bet it's Godeath's orders, but hey,\nyou really fine with just running away all the time...?"
+  },
+  {
+   "id": "EVENT044:07B9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Then again... I can't see a guy like you\njust meekly doing what\nthat old geezer tells you...!"
+  },
+  {
+   "id": "EVENT044:081A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That is none of your concern.\n...You will return to the Demon Lair."
+  },
+  {
+   "id": "EVENT044:085B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Huh?\nWhat kind of stupid crap is that, all of a sudden......"
+  },
+  {
+   "id": "EVENT044:088C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "\"That time\" is drawing near.\nYou will return to the Demon Lair\nto fulfill your role...!"
+  },
+  {
+   "id": "EVENT044:08E8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Tch...!\nLike I'd ever do what you say...!"
+  },
+  {
+   "id": "EVENT044:091A",
+   "indent": [
+    true
+   ],
+   "en": "...Defiance will not be permitted."
+  },
+  {
+   "id": "EVENT044:0B60",
+   "indent": [
+    true
+   ],
+   "en": "What are you doing...?!"
+  },
+  {
+   "id": "EVENT044:0B80",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "My body\nis connected to every space in existence.\n...It is a \"Gate\" of sorts."
+  },
+  {
+   "id": "EVENT044:0BC2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Through that \"Gate\",\nyou will return to the Demon Lair.\nRight now, this very instant...!"
+  },
+  {
+   "id": "EVENT044:0C0B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Ngh!\nYou bastard! You'll pay for this!"
+  },
+  {
+   "id": "EVENT044:0F9D",
+   "indent": [
+    true
+   ],
+   "en": "......Now then, let us resume our work."
+  },
+  {
+   "id": "EVENT044:0FF9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Does this scene trouble you?\n\"Source of the Holy Heart\"..."
+  },
+  {
+   "id": "EVENT044:1073",
+   "indent": [
+    true
+   ],
+   "en": "You're...!"
+  },
+  {
+   "id": "EVENT044:1091",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...This is a world of darkness that mirrors\nthe hearts of people.\nWhat have you seen in this world...?"
+  },
+  {
+   "id": "EVENT044:10E3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Please tell me!\nWhat on earth happened here...!\nWhat left the world in this state!"
+  },
+  {
+   "id": "EVENT044:1142",
+   "indent": [
+    true
+   ],
+   "en": "...Nothing has happened at all."
+  },
+  {
+   "id": "EVENT044:1173",
+   "indent": [
+    true
+   ],
+   "en": "Huh...?!"
+  },
+  {
+   "id": "EVENT044:118F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "This desolate world\nis the future of \"Earth\" made real.\nIt was none other than \"humans\" who destroyed it."
+  },
+  {
+   "id": "EVENT044:11F8",
+   "indent": [
+    true
+   ],
+   "en": "So you're not... the one who destroyed it?"
+  },
+  {
+   "id": "EVENT044:1223",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Even without my lifting a hand,\n\"humans\" and \"Earth\" will perish on their own.\nThrough their own foolishness..."
+  },
+  {
+   "id": "EVENT044:127B",
+   "indent": [
+    true
+   ],
+   "en": "That's not true...!"
+  },
+  {
+   "id": "EVENT044:129D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "To this planet, \"humans\" are\nnothing more than useless vermin."
+  },
+  {
+   "id": "EVENT044:12E9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...You're wrong!\nBecause everything... is one!"
+  },
+  {
+   "id": "EVENT044:1318",
+   "indent": [
+    true
+   ],
+   "en": "Everything... is one......"
+  },
+  {
+   "id": "EVENT044:1347",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Just like \"I\"\nam one single being among \"humans\",\n\"humans\" are a part of \"Earth\" too!"
+  },
+  {
+   "id": "EVENT044:1397",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And \"Earth\"\nexists as a part of \"the universe\"."
+  },
+  {
+   "id": "EVENT044:13CD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......So\neven human \"foolishness\" is a part of everything!"
+  },
+  {
+   "id": "EVENT044:140C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Even the deeds of \"humans\", which seem\nto do nothing but harm \"Earth\", are merely\na part of \"Earth\"... That is what you say?"
+  },
+  {
+   "id": "EVENT044:1476",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Since long, long ago, \"life\" has gone through\nbirth and death, again and again. Sometimes it\nwiped out other \"life\", sometimes it was wiped out!"
+  },
+  {
+   "id": "EVENT044:14CD",
+   "indent": [
+    true
+   ],
+   "en": "Because that's what \"living things\" are...!"
+  },
+  {
+   "id": "EVENT044:14F4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Then you should simply accept\nthe death we shall bring upon \"Earth\"...!"
+  },
+  {
+   "id": "EVENT044:1566",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No way...!\nEven if they told us \"the world ends tomorrow\",\nwe would never stop living!"
+  },
+  {
+   "id": "EVENT044:15B9",
+   "indent": [
+    true
+   ],
+   "en": "...So you will fight to the very end."
+  },
+  {
+   "id": "EVENT044:15EA",
+   "indent": [
+    true
+   ],
+   "en": "If it's a fight that has to be fought...!"
+  },
+  {
+   "id": "EVENT044:1613",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The \"time\" is not yet ripe,\nbut I have grown weary of running.\n...I shall face you!"
+  },
+  {
+   "id": "EVENT044:16AD",
+   "indent": [
+    true
+   ],
+   "en": ".........",
+   "note": "review: proofread: ……………… = 9 dots (was 18), as EVENT043:03C7"
+  },
+  {
+   "id": "EVENT044:1792",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Come...!\nNo need to hold back. Come at me with all your might!"
+  },
+  {
+   "id": "EVENT044:183F",
+   "indent": [
+    true
+   ],
+   "en": "How unlike me... It seems I lost my composure."
+  },
+  {
+   "id": "EVENT044:1867",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "But... I cannot fall yet.\nFarewell...!"
+  },
+  {
+   "id": "EVENT044:18A0",
+   "indent": [
+    true
+   ],
+   "en": "......No way!"
+  },
+  {
+   "id": "EVENT044:1909",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "No reading from the Afeta... huh.\nThen that means Necro's already......"
+  },
+  {
+   "id": "EVENT044:194F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That is correct.\nNecro is not present in this area."
+  },
+  {
+   "id": "EVENT044:1992",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...That said,\nthis is the last area left.\nWhere else could Necro run to...?"
+  },
+  {
+   "id": "EVENT044:19E4",
+   "indent": [
+    true
+   ],
+   "en": "......The Demon Lair."
+  },
+  {
+   "id": "EVENT044:1A21",
+   "indent": [
+    true
+   ],
+   "en": "The Demon Lair...?"
+  },
+  {
+   "id": "EVENT044:1A4C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It lies at the center of \"Beltarne\".\nIt is the castle of \"Dark Lord Bardot\"...",
+   "note": "Speaker Varion; formal tone kept."
+  },
+  {
+   "id": "EVENT044:1ADF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The center, huh... That's a nasty spot.\nHow are we supposed to get in......"
+  },
+  {
+   "id": "EVENT044:1B4B",
+   "indent": [
+    true
+   ],
+   "en": "......Ngh?!"
+  },
+  {
+   "id": "EVENT044:1B93",
+   "indent": [
+    true
+   ],
+   "en": "...It's calling me."
+  },
+  {
+   "id": "EVENT044:1BC0",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma......?"
+  },
+  {
+   "id": "EVENT044:1BE8",
+   "indent": [
+    true
+   ],
+   "en": "That thing... The \"Dark Sword\" is calling me!"
+  },
+  {
+   "id": "EVENT044:1C51",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hurry up and come to me, Shizuma...!\nSo that I can become complete...!",
+   "note": "Gouma, presumably speaking to himself / calling out to Shizuma from afar. | review: editorial: 'Hurry and come' unnatural"
+  }
+ ]
+}

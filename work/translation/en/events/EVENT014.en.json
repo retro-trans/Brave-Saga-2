@@ -1,0 +1,1416 @@
+{
+ "file": "EVENT014.EVD",
+ "rows": [
+  {
+   "id": "EVENT014:0059",
+   "indent": [
+    true
+   ],
+   "en": "It really is the actual Aoto Factory!"
+  },
+  {
+   "id": "EVENT014:007E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...So this is the place Maito and Geki\nwere fighting to protect..."
+  },
+  {
+   "id": "EVENT014:00E0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm a little surprised that\nNouvelle Tokio has merged\nwith our world, though..."
+  },
+  {
+   "id": "EVENT014:0162",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Um, excuse me,\nonly authorized personnel are allowed here......"
+  },
+  {
+   "id": "EVENT014:01B0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Kyaaaah!\nIt's the real Hamada and\nthe real Section Chief Osaka!"
+  },
+  {
+   "id": "EVENT014:0209",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm a huge fan of sweet-natured Hamada, who\ndoesn't get mad even when he's stood up for\n2 hours, and of the Chief's rugged charm!"
+  },
+  {
+   "id": "EVENT014:0283",
+   "indent": [
+    true
+   ],
+   "en": "Uh... uh-huh......"
+  },
+  {
+   "id": "EVENT014:02CF",
+   "indent": [
+    true
+   ],
+   "en": "Pardon me, but you are...?"
+  },
+  {
+   "id": "EVENT014:0303",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh...?\nHasn't Manami told you about me?"
+  },
+  {
+   "id": "EVENT014:0341",
+   "indent": [
+    true
+   ],
+   "en": "So you're a friend of Manami's?"
+  },
+  {
+   "id": "EVENT014:0379",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's right.\nI'm Long-Long!"
+  },
+  {
+   "id": "EVENT014:0398",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm Manami's best friend, and also\nthe head of development at VARS USA."
+  },
+  {
+   "id": "EVENT014:03E7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "VARS USA... You mean the people\nwho repaired Spherion?!"
+  },
+  {
+   "id": "EVENT014:043A",
+   "indent": [
+    true
+   ],
+   "en": "Oh, you know about that?"
+  },
+  {
+   "id": "EVENT014:0469",
+   "indent": [
+    true
+   ],
+   "en": "Yes...!"
+  },
+  {
+   "id": "EVENT014:0493",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That makes me so happy!\nIt's great when someone you admire\nactually knows who you are!"
+  },
+  {
+   "id": "EVENT014:0509",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Long-Long?!\nI wondered where you'd gone, and here you are!"
+  },
+  {
+   "id": "EVENT014:055F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oopsie!\nI got caught..."
+  },
+  {
+   "id": "EVENT014:05B9",
+   "indent": [
+    true
+   ],
+   "en": "Manami...!"
+  },
+  {
+   "id": "EVENT014:05E3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Section Chief Osaka!\nThis is Manami Serizawa, who developed VARS.\nI've told you about her before... right?"
+  },
+  {
+   "id": "EVENT014:065A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah.\nI've heard about her more times than I can count.\n...From Maito, too."
+  },
+  {
+   "id": "EVENT014:06C2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I'm Manami Serizawa.\n...Nice to meet you."
+  },
+  {
+   "id": "EVENT014:06EC",
+   "indent": [
+    true
+   ],
+   "en": "I'm Jiro Osaka."
+  },
+  {
+   "id": "EVENT014:071C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Also known as the Aoto factory chief!\nHe handles all the development and\nmaintenance for the Brave Express team."
+  },
+  {
+   "id": "EVENT014:077F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...We shouldn't stand around talking here.\nWhy don't we invite them inside...?"
+  },
+  {
+   "id": "EVENT014:07D4",
+   "indent": [
+    true
+   ],
+   "en": "Yeah, good idea."
+  },
+  {
+   "id": "EVENT014:080E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...That day, a record-breaking\nearthquake struck Nouvelle Tokio..."
+  },
+  {
+   "id": "EVENT014:09C7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Chief!\nWhat about Might Kaiser...?!"
+  },
+  {
+   "id": "EVENT014:09FF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...No good.\nIts maintenance isn't finished, and in a situation\nlike this... I can't let it sortie."
+  },
+  {
+   "id": "EVENT014:0A5D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Times like this are exactly when\nthe Brave Express team is supposed to\nprotect the peace of the world...!"
+  },
+  {
+   "id": "EVENT014:0B42",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Maito! It's dangerous out there!\nYou should stay here until the shaking stops...!"
+  },
+  {
+   "id": "EVENT014:0BDA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This is Maito!\n...What's wrong, Gaine?!"
+  },
+  {
+   "id": "EVENT014:0C16",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Maito, we're in trouble...!\nThe sky......"
+  },
+  {
+   "id": "EVENT014:0C48",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The sky...?!\nWhat's wrong with the sky?!"
+  },
+  {
+   "id": "EVENT014:0C71",
+   "indent": [
+    true
+   ],
+   "en": "...The sky is tearing apart......!"
+  },
+  {
+   "id": "EVENT014:0CCD",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Gaine!\n...Gaine!"
+  },
+  {
+   "id": "EVENT014:0D29",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Damn it!\nSomebody answer me!"
+  },
+  {
+   "id": "EVENT014:0D72",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...This is Maito.\nPlease respond......"
+  },
+  {
+   "id": "EVENT014:0DCB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Maito...? Wait!\nMaito, is that you?!"
+  },
+  {
+   "id": "EVENT014:0E74",
+   "indent": [
+    false
+   ],
+   "en": "(...That voice... was that Manami?!)"
+  },
+  {
+   "id": "EVENT014:0ED2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...This is Maito.\nManami, please respond!"
+  },
+  {
+   "id": "EVENT014:0F25",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...What on earth\nis going on...?"
+  },
+  {
+   "id": "EVENT014:0FC5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "When we came to... the only ones here\nwere me, Hamada... and the Chief.\nJust the three of us."
+  },
+  {
+   "id": "EVENT014:1032",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh, what about Geki...?\nHe was fighting alongside you, Maito."
+  },
+  {
+   "id": "EVENT014:107A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It seems Geki\nhad already arrived in this area\nbefore the rest of us."
+  },
+  {
+   "id": "EVENT014:113F",
+   "indent": [
+    true
+   ],
+   "en": "Wh-what the heck...?!"
+  },
+  {
+   "id": "EVENT014:11B4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Whoa?!\nWh-what the heck is this...!"
+  },
+  {
+   "id": "EVENT014:1254",
+   "indent": [
+    true
+   ],
+   "en": "I see, so that's what happened..."
+  },
+  {
+   "id": "EVENT014:1285",
+   "indent": [
+    true
+   ],
+   "en": "Bet that gave you a real shock, huh?",
+   "note": "Long-Long asking Maito/Hamada whether the experience shocked them; Maito answers next row."
+  },
+  {
+   "id": "EVENT014:12B5",
+   "indent": [
+    true
+   ],
+   "en": "Yes, a huge one!"
+  },
+  {
+   "id": "EVENT014:12E2",
+   "indent": [
+    true
+   ],
+   "en": "At first, I took him for an enemy spy.",
+   "note": "Osaka speaking (polite). Referent inferred as Geki (next row: 'But meeting Geki...'), so 'him'; Geki is male in glossary."
+  },
+  {
+   "id": "EVENT014:1315",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...But meeting Geki made us realize\nthat earthquake wasn't just\nan ordinary earthquake."
+  },
+  {
+   "id": "EVENT014:1364",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Last time the dimensional balance collapsed,\nspace was distorted, and that formed a tunnel\nlinking the 2nd and 3rd dimensions."
+  },
+  {
+   "id": "EVENT014:13CF",
+   "indent": [
+    true
+   ],
+   "en": "Right."
+  },
+  {
+   "id": "EVENT014:13E2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's what I used to build a machine\nthat leaps across time and space...\nthe Dimension Jump Device."
+  },
+  {
+   "id": "EVENT014:1432",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...But that tunnel was supposed\nto be only temporary.\nMerging two worlds of different dimensions..."
+  },
+  {
+   "id": "EVENT014:1493",
+   "indent": [
+    true
+   ],
+   "en": "So the dimensional balance has collapsed."
+  },
+  {
+   "id": "EVENT014:14CA",
+   "indent": [
+    true
+   ],
+   "en": "...Seems so."
+  },
+  {
+   "id": "EVENT014:14E1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The simplest explanation is that the quakes that\nhit across dimensions at the same moment were\ncaused by the dimensional balance collapsing."
+  },
+  {
+   "id": "EVENT014:155A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Since the message that came in during the quake,\nI haven't been able to reach Gaine and the others.\nWhere is everyone else right now...?"
+  },
+  {
+   "id": "EVENT014:15C1",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Maybe the space torn apart when\nthe dimensions were crossed\njust merged together as it was..."
+  },
+  {
+   "id": "EVENT014:1615",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Everyone else is probably somewhere\nin the areas cut off by the barriers.\n...That's just my hunch, though."
+  },
+  {
+   "id": "EVENT014:167B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The enemy's plan\nmay be far bigger\nthan we think."
+  },
+  {
+   "id": "EVENT014:16CC",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "No matter how huge the enemy is,\nI will never give up!\nBecause justice always wins!"
+  },
+  {
+   "id": "EVENT014:1721",
+   "indent": [
+    true
+   ],
+   "en": "That's the Maito I know!"
+  },
+  {
+   "id": "EVENT014:1755",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Just what I'd expect from\n\"the Nice Guy Who Calls the Storm!\nMaito Senpuuji\"...!"
+  },
+  {
+   "id": "EVENT014:17EB",
+   "indent": [
+    false,
+    true
+   ],
+   "en": "(I cannot back down like this.\nNot until I settle things with Da-Garn...)"
+  },
+  {
+   "id": "EVENT014:1841",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I am Redlone.\nDa-Garn, can you hear me?"
+  },
+  {
+   "id": "EVENT014:186A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "To settle the score with you,\nI swallowed my humiliation and\nlowered myself to serve Bardot."
+  },
+  {
+   "id": "EVENT014:18AF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If you have the will to accept my challenge,\ncome to Area ON-04."
+  },
+  {
+   "id": "EVENT014:1904",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I am not telling you to come alone.\nBring along as many comrades as you like."
+  },
+  {
+   "id": "EVENT014:195E",
+   "indent": [
+    true
+   ],
+   "en": "Redlone..."
+  },
+  {
+   "id": "EVENT014:1977",
+   "indent": [
+    true
+   ],
+   "en": "Seiji...!"
+  },
+  {
+   "id": "EVENT014:1A1B",
+   "indent": [
+    true
+   ],
+   "en": "What's up, Da-Garn?!"
+  },
+  {
+   "id": "EVENT014:1A3B",
+   "indent": [
+    true
+   ],
+   "en": "I just received a transmission from Redlone."
+  },
+  {
+   "id": "EVENT014:1A7F",
+   "indent": [
+    true
+   ],
+   "en": "What...?!"
+  },
+  {
+   "id": "EVENT014:1A9C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "He says he wants to settle\nthe score with me that was left unresolved...",
+   "note": "Da-Garn gender unknown; 'He' here refers to Redlone (male)."
+  },
+  {
+   "id": "EVENT014:1AEE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Got it...!\nLet's sortie right now, Da-Garn!"
+  },
+  {
+   "id": "EVENT014:1B80",
+   "indent": [
+    true
+   ],
+   "en": "Ah...!"
+  },
+  {
+   "id": "EVENT014:1BC2",
+   "indent": [
+    true
+   ],
+   "en": "Hey, wait a sec, Seiji!",
+   "note": "Hikaru calling after Seiji as he rushes off; honorific dropped."
+  },
+  {
+   "id": "EVENT014:1D7F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "What do we do...!\nManami and Long-Long aren't even here~!"
+  },
+  {
+   "id": "EVENT014:1DC2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Idiot...!\nQuit dithering and contact Manami, now!"
+  },
+  {
+   "id": "EVENT014:1E01",
+   "indent": [
+    true
+   ],
+   "en": "Y-yes...!"
+  },
+  {
+   "id": "EVENT014:1EA6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey, you!\nYou don't go calling a girl an idiot!\nAn idiot, of all things...!"
+  },
+  {
+   "id": "EVENT014:1EED",
+   "indent": [
+    true
+   ],
+   "en": "H-Hikaru!"
+  },
+  {
+   "id": "EVENT014:1F0D",
+   "indent": [
+    true
+   ],
+   "en": "......Just contact Manami, now! Got it!"
+  },
+  {
+   "id": "EVENT014:1F50",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Who does he think he is, bossing us around?!\nWe'll contact her right away without being told.\nBleeeh!"
+  },
+  {
+   "id": "EVENT014:2020",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I see, Seiji and Da-Garn...\nGot it, I'll be right back."
+  },
+  {
+   "id": "EVENT014:2070",
+   "indent": [
+    true
+   ],
+   "en": "So we're moving out."
+  },
+  {
+   "id": "EVENT014:20DF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Redlone, where are you!\nCome out, Redlone!"
+  },
+  {
+   "id": "EVENT014:2132",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...So you've shown yourself.\nI've been waiting for you, Da-Garn.\nToday I'll pay back every grudge I've piled up!"
+  },
+  {
+   "id": "EVENT014:2292",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!",
+   "note": "[unified with EVENT002:1BE4]"
+  },
+  {
+   "id": "EVENT014:22C2",
+   "indent": [
+    true
+   ],
+   "en": "Ngh......!"
+  },
+  {
+   "id": "EVENT014:22EB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It seems this match is mine!\nDa-Garn...!"
+  },
+  {
+   "id": "EVENT014:232A",
+   "indent": [
+    true
+   ],
+   "en": "Ngh......!"
+  },
+  {
+   "id": "EVENT014:2354",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It seems this match is mine!\nDa-Garn...!"
+  },
+  {
+   "id": "EVENT014:2392",
+   "indent": [
+    true
+   ],
+   "en": "I, of all people... am losing?!"
+  },
+  {
+   "id": "EVENT014:23C7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "As one who protects the Earth,\nI cannot afford to lose!"
+  },
+  {
+   "id": "EVENT014:2408",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "As one who protects the Earth,\nI cannot afford to lose!"
+  },
+  {
+   "id": "EVENT014:2452",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Well, so be it.\nMy long-held grudge against Da-Garn\nhas been settled, after all..."
+  },
+  {
+   "id": "EVENT014:251B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Redlone, once a subordinate of Orbos, was it...\nWhat a surprisingly abrupt end.\nI thought he'd be of a bit more use..."
+  },
+  {
+   "id": "EVENT014:2572",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "He couldn't even handle the Perfect Soldier\nI went to the trouble of giving him..."
+  },
+  {
+   "id": "EVENT014:25B6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well... he bought me some time, at least.\nI suppose I'll call that good enough..."
+  },
+  {
+   "id": "EVENT014:264C",
+   "indent": [
+    true
+   ],
+   "en": "I'm staying here with Section Chief Osaka."
+  },
+  {
+   "id": "EVENT014:2672",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It's not like I'd add any fighting strength...\nIf I stay here and do analysis and development,\nI think I'll be more use to everyone."
+  },
+  {
+   "id": "EVENT014:26E0",
+   "indent": [
+    true
+   ],
+   "en": "...Right, Section Chief Osaka?"
+  },
+  {
+   "id": "EVENT014:2713",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Me... I'd be glad to have you here, Hamada.\nIt'd be reassuring...\nBut are you really okay with that?"
+  },
+  {
+   "id": "EVENT014:2770",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yes.\nIf that's what Hamada wants,\nI have no objection at all!"
+  },
+  {
+   "id": "EVENT014:27B7",
+   "indent": [
+    true
+   ],
+   "en": "Take care, Maito!"
+  },
+  {
+   "id": "EVENT014:27E8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Why are you talking like this is goodbye,\nHamada...!"
+  },
+  {
+   "id": "EVENT014:281A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We're all on the same surface world now.\nWe can stay in touch,\nand I can come back whenever I feel like it!"
+  },
+  {
+   "id": "EVENT014:287B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah, of course! After all,\nthis is the Brave Express team's\nsecret base! Come back anytime!"
+  },
+  {
+   "id": "EVENT014:28E2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If Hamada and Section Chief Osaka aren't coming,\nthere's one person who'll be disappointed......"
+  },
+  {
+   "id": "EVENT014:297E",
+   "indent": [
+    true
+   ],
+   "en": "Why, why, whyyy~~~?!"
+  },
+  {
+   "id": "EVENT014:29E1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Come on, Long-Long!\nCalm down a little...!"
+  },
+  {
+   "id": "EVENT014:2A14",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Nooo, nooo~~~!\nIf Hamada and the others aren't coming,\nthen I'm staying here too~~~!"
+  },
+  {
+   "id": "EVENT014:2A6E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Please...!\nManami, hurry back here~!"
+  },
+  {
+   "id": "EVENT014:2ADC",
+   "indent": [
+    true
+   ],
+   "en": "I'm staying here toooo~~~!"
+  },
+  {
+   "id": "EVENT014:2B28",
+   "indent": [
+    true
+   ],
+   "en": "Good grief... Just as I thought."
+  },
+  {
+   "id": "EVENT014:2B77",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...In the end,\nthere was no \"Afeta\" in this area after all."
+  },
+  {
+   "id": "EVENT014:2BAE",
+   "indent": [
+    true
+   ],
+   "en": "This land was a trap set by Bardot..."
+  },
+  {
+   "id": "EVENT014:2BDE",
+   "indent": [
+    true
+   ],
+   "en": "We took one hell of a detour."
+  },
+  {
+   "id": "EVENT014:2C02",
+   "indent": [
+    true
+   ],
+   "en": "Come on, don't say that."
+  },
+  {
+   "id": "EVENT014:2C45",
+   "indent": [
+    true
+   ],
+   "en": "Oh, it's you..."
+  },
+  {
+   "id": "EVENT014:2C70",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's because we came to this area\nthat you met new comrades, isn't it?"
+  },
+  {
+   "id": "EVENT014:2CB1",
+   "indent": [
+    true
+   ],
+   "en": "Comrades... Things like that, I don't......"
+  },
+  {
+   "id": "EVENT014:2CE9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A time will come when you need them.\nEven if you don't think so now... someday, for sure."
+  },
+  {
+   "id": "EVENT014:2D94",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Ahh,\nfarewell, my idols..."
+  },
+  {
+   "id": "EVENT014:2DD9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Come on, quit moping around!\nWe're launching for the next area!"
+  },
+  {
+   "id": "EVENT014:2E2A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I knooow~~!\nThe Ark is setting sail for the next area~!"
+  },
+  {
+   "id": "EVENT014:2E9B",
+   "indent": [
+    true
+   ],
+   "en": "...Maito and the others are on the surface......?"
+  },
+  {
+   "id": "EVENT014:2EC4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The dimensional balance has collapsed,\nand the borders between spaces have vanished."
+  },
+  {
+   "id": "EVENT014:2F12",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I see...!\nIt's not only our world\nthat's in danger..."
+  },
+  {
+   "id": "EVENT014:2F4E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If our world collapses,\nMaito's world will disappear too!"
+  },
+  {
+   "id": "EVENT014:2F92",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Young one...\nDo you see what only you can do now?"
+  },
+  {
+   "id": "EVENT014:3007",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...What I can do now.\n...What only I can do now.\nIt's... to search for Baan!"
+  },
+  {
+   "id": "EVENT014:3053",
+   "indent": [
+    true
+   ],
+   "en": "Do you say that... having accepted Baan's death?"
+  },
+  {
+   "id": "EVENT014:309C",
+   "indent": [
+    true
+   ],
+   "en": "Yes!"
+  },
+  {
+   "id": "EVENT014:30C3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "In the last battle,\njust like Baan found me...\nthis time I'm going to find Baan!",
+   "note": "review: proofread: stray comma after ellipsis."
+  },
+  {
+   "id": "EVENT014:310D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "And then we'll fight together again!\nSo... please!\nLet me go join everyone!"
+  },
+  {
+   "id": "EVENT014:315A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I see a dazzling light of courage in your eyes.\nThe radiance of courage that rules\nover Baan's life and death..."
+  },
+  {
+   "id": "EVENT014:31B3",
+   "indent": [
+    true
+   ],
+   "en": "Then..."
+  },
+  {
+   "id": "EVENT014:31CF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...But, young one.\nWith your power alone,\neven surviving on the surface now will be hard..."
+  },
+  {
+   "id": "EVENT014:3213",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "For to the forces of evil,\nyour existence is nothing\nbut an obstacle in their way..."
+  },
+  {
+   "id": "EVENT014:3275",
+   "indent": [
+    true
+   ],
+   "en": "...No way!"
+  },
+  {
+   "id": "EVENT014:328F",
+   "indent": [
+    true
+   ],
+   "en": "What is to be done..."
+  },
+  {
+   "id": "EVENT014:32AD",
+   "indent": [
+    true
+   ],
+   "en": "Great Will, Astral...!"
+  },
+  {
+   "id": "EVENT014:32E0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Would you entrust\nthat duty to us...?!",
+   "note": "Flash's voice, very polite; formal register kept."
+  },
+  {
+   "id": "EVENT014:43F2",
+   "indent": [
+    true
+   ],
+   "en": "Who are you...?"
+  },
+  {
+   "id": "EVENT014:446E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We're disciples of Master Baan,\nthe Holy Brave who rules over \"Courage\"!\nApprentices, to put it simply!"
+  },
+  {
+   "id": "EVENT014:44CC",
+   "indent": [
+    true
+   ],
+   "en": "Baan's disciples?"
+  },
+  {
+   "id": "EVENT014:4549",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Indeed.\nThe two of us are Teacher Baan's disciples.\nMy name is Flash..."
+  },
+  {
+   "id": "EVENT014:45EE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I-I'm... Shunpei Serizawa!\nNice to meet you...!"
+  },
+  {
+   "id": "EVENT014:467D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm Magna.\nThis one's older twin brother. Nice to meetcha!\nI've heard about you from Master."
+  },
+  {
+   "id": "EVENT014:46F0",
+   "indent": [
+    true
+   ],
+   "en": "From Baan...?"
+  },
+  {
+   "id": "EVENT014:476C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Yeah.\nMaster said you're a total crybaby,\nbut your \"radiance of courage\" is the real deal!",
+   "note": "Magna quoting Baan; 'Master said' avoids a pronoun for Baan (gender unknown in glossary)."
+  },
+  {
+   "id": "EVENT014:47AE",
+   "indent": [
+    true
+   ],
+   "en": "My... radiance of courage..."
+  },
+  {
+   "id": "EVENT014:47D1",
+   "indent": [
+    true
+   ],
+   "en": "...All is as fate guides it..."
+  },
+  {
+   "id": "EVENT014:47F6",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Magna... and Flash.\nGo with the boy who is the \"Source of Courage\",\nfor the revival of the Holy Brave of \"Courage\"..."
+  },
+  {
+   "id": "EVENT014:48B8",
+   "indent": [
+    true
+   ],
+   "en": "Understoood!"
+  },
+  {
+   "id": "EVENT014:4934",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We shall guard Shunpei\nmost diligently!\nAnd we will surely bring back Teacher Baan...!"
+  },
+  {
+   "id": "EVENT014:498D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I'm in your care!\nMagna!\nFlash!"
+  },
+  {
+   "id": "EVENT014:4A22",
+   "indent": [
+    true
+   ],
+   "en": "No need to be so formal. Flash is fine, Shunpei!"
+  },
+  {
+   "id": "EVENT014:4AA9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Just Magna's fine for me too!\nLet's go full throttle, Shunpei!"
+  },
+  {
+   "id": "EVENT014:4AD7",
+   "indent": [
+    true
+   ],
+   "en": "Now, go forth... my children."
+  },
+  {
+   "id": "EVENT014:4B0F",
+   "indent": [
+    true
+   ],
+   "en": "Um, Astral...!"
+  },
+  {
+   "id": "EVENT014:4B28",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "You didn't just save me...\nYou taught me so many things, too.\n...Thank you."
+  },
+  {
+   "id": "EVENT014:4B6C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The revival of \"Courage\" rests upon you.\nBut you need not fear.\nBelieve in yourself, in your own \"Courage\"...!"
+  },
+  {
+   "id": "EVENT014:4BD3",
+   "indent": [
+    true
+   ],
+   "en": "...Yes!"
+  },
+  {
+   "id": "EVENT014:4C09",
+   "speaker": "",
+   "indent": [],
+   "en": "Members newly confirmed this time:",
+   "head": true
+  },
+  {
+   "id": "EVENT014:4C2A",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Maito Senpuuji, of the Brave Express team.\nHis friend, Mitsuhiko Hamada.\nJiro Osaka, Aoto Factory chief, Senpuuji H.I.",
+   "head": true
+  },
+  {
+   "id": "EVENT014:4C83",
+   "speaker": "",
+   "indent": [
+    true,
+    false
+   ],
+   "en": "GunMax, of the Brave Police.\n\nShunsuke Todo, Brave Police chief developer.",
+   "head": true,
+   "note": "Blank middle line kept as in JA."
+  },
+  {
+   "id": "EVENT014:4CC5",
+   "speaker": "",
+   "indent": [
+    true,
+    false
+   ],
+   "en": "Azuki Tomonaga, eldest Tomonaga daughter.\n\nKurumi Tomonaga, second Tomonaga daughter.",
+   "head": true,
+   "note": "Blank middle line kept as in JA."
+  },
+  {
+   "id": "EVENT014:4CFC",
+   "speaker": "",
+   "indent": [],
+   "en": "Advenger, Brave of Legendra.",
+   "head": true
+  },
+  {
+   "id": "EVENT014:4D19",
+   "speaker": "",
+   "indent": [],
+   "en": "Geki Kuroiwa, of Space Police Organization Dagwon.",
+   "head": true
+  },
+  {
+   "id": "EVENT014:4D3F",
+   "speaker": "",
+   "indent": [],
+   "en": "Chirico Cuvie, ex-Melkian Army Red Shoulder unit.",
+   "head": true
+  },
+  {
+   "id": "EVENT014:4D67",
+   "speaker": "",
+   "indent": [],
+   "en": "Satoru Moriyama, of the VARS maintenance crew.",
+   "head": true
+  }
+ ]
+}

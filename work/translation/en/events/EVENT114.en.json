@@ -1,0 +1,544 @@
+{
+ "file": "EVENT114.EVD",
+ "rows": [
+  {
+   "id": "EVENT114:026C",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Shizuma."
+  },
+  {
+   "id": "EVENT114:0294",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That's rare,\nyou coming here on your own.\nGot a question or something...?"
+  },
+  {
+   "id": "EVENT114:02FD",
+   "indent": [
+    true
+   ],
+   "en": "Where are we headed next?"
+  },
+  {
+   "id": "EVENT114:0345",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey!\nAfter we went and saved you,\nisn't that a pretty rude way to ask?!"
+  },
+  {
+   "id": "EVENT114:03A0",
+   "indent": [
+    true
+   ],
+   "en": "I don't remember askin' you to."
+  },
+  {
+   "id": "EVENT114:03DB",
+   "indent": [
+    true
+   ],
+   "en": "What did you say?!"
+  },
+  {
+   "id": "EVENT114:0402",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Now, now, Nanako.\n...The Moby Dick is about to head out\nand explore this area."
+  },
+  {
+   "id": "EVENT114:0478",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Explore...?\n...I don't want to drag my feet."
+  },
+  {
+   "id": "EVENT114:04B3",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We still don't know who the enemy is\nor what they want. What's going on in this area?\nWhat happened to the people who vanished?"
+  },
+  {
+   "id": "EVENT114:0502",
+   "indent": [
+    true
+   ],
+   "en": "We need to find that out."
+  },
+  {
+   "id": "EVENT114:054B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "You may want to hurry, but right now\nwe don't even know where the enemy will show up."
+  },
+  {
+   "id": "EVENT114:0595",
+   "indent": [
+    true
+   ],
+   "en": "...Hmph!"
+  },
+  {
+   "id": "EVENT114:07DD",
+   "indent": [
+    true
+   ],
+   "en": "What's with him...!"
+  },
+  {
+   "id": "EVENT114:080B",
+   "indent": [
+    true
+   ],
+   "en": "We've got a rough road ahead."
+  },
+  {
+   "id": "EVENT114:0836",
+   "indent": [
+    true
+   ],
+   "en": "Where are we headed next?"
+  },
+  {
+   "id": "EVENT114:087E",
+   "indent": [
+    true
+   ],
+   "en": "We'll keep exploring the area."
+  },
+  {
+   "id": "EVENT114:08AF",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Our own enemy, Bardot's army, is one thing,\nbut GGG's enemy, the extraterrestrial\nintelligence, is getting more active too."
+  },
+  {
+   "id": "EVENT114:08FE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If they ask us for it,\nwe may end up needing to help them out."
+  },
+  {
+   "id": "EVENT114:093A",
+   "indent": [
+    true
+   ],
+   "en": "...I......"
+  },
+  {
+   "id": "EVENT114:0968",
+   "indent": [
+    true
+   ],
+   "en": "You \"don't want to drag your feet,\" right?"
+  },
+  {
+   "id": "EVENT114:0997",
+   "indent": [
+    true
+   ],
+   "en": "Hmph!"
+  },
+  {
+   "id": "EVENT114:0BDF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...I know.\nYou're not the only one who hates dragging\ntheir feet."
+  },
+  {
+   "id": "EVENT114:0C2D",
+   "indent": [
+    false
+   ],
+   "en": "(Manami...)"
+  },
+  {
+   "id": "EVENT114:0C5D",
+   "indent": [
+    true
+   ],
+   "en": "We're going after the Zonder that got away?"
+  },
+  {
+   "id": "EVENT114:0CAD",
+   "indent": [
+    true
+   ],
+   "en": "Oh, you catch on quick!"
+  },
+  {
+   "id": "EVENT114:0CE0",
+   "indent": [
+    true
+   ],
+   "en": "Since a certain somebody's such a busybody."
+  },
+  {
+   "id": "EVENT114:0D42",
+   "indent": [
+    true
+   ],
+   "en": "Hey! Shizuma!"
+  },
+  {
+   "id": "EVENT114:0D7F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If you're cracking jokes now,\nmaybe you're getting used to it around here?"
+  },
+  {
+   "id": "EVENT114:0DC5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "That wasn't a joke, it was sarcasm.\n...Forget it.\nCall me if you need me."
+  },
+  {
+   "id": "EVENT114:101F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Our target is the Space Development\nCorporation Tower.\nLong-Long, get ready for launch."
+  },
+  {
+   "id": "EVENT114:108B",
+   "indent": [
+    true
+   ],
+   "en": "OK!"
+  },
+  {
+   "id": "EVENT114:10B4",
+   "indent": [
+    true
+   ],
+   "en": "Those Zonder things or whatever,\nthey're a real pain in the neck."
+  },
+  {
+   "id": "EVENT114:1103",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Normal attacks barely work on them!\nAnd they pop up out of nowhere."
+  },
+  {
+   "id": "EVENT114:1152",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Still...\none thing's for sure: they use humans as cores."
+  },
+  {
+   "id": "EVENT114:117D",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Humans to serve as hosts for the cores,\nan invasion goal, and popping up anywhere...\nThat means big cities over the countryside...?"
+  },
+  {
+   "id": "EVENT114:11F9",
+   "indent": [
+    true
+   ],
+   "en": "Maybe we should check around Tokyo\na little more..."
+  },
+  {
+   "id": "EVENT114:1256",
+   "indent": [
+    true
+   ],
+   "en": "That bastard Brea... ran off on me."
+  },
+  {
+   "id": "EVENT114:128F",
+   "indent": [
+    true
+   ],
+   "en": "Sorry to keep you waiting... Let's give chase."
+  },
+  {
+   "id": "EVENT114:12C4",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah, I'll knock Brea flat...\nand take back my body and the \"Afeta\"!"
+  },
+  {
+   "id": "EVENT114:130C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "With the recovery of the Afeta, this area\nis projected to revert from \"Beltarne\"\nto \"Earth\"."
+  },
+  {
+   "id": "EVENT114:1389",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So that means Da-Garn and the others\nwill go back to normal too, right?"
+  },
+  {
+   "id": "EVENT114:13E7",
+   "indent": [
+    true
+   ],
+   "en": "That's right! Here we gooo~!"
+  },
+  {
+   "id": "EVENT114:144D",
+   "indent": [
+    true
+   ],
+   "en": "Manami, Mt. Asama! Hurry...!"
+  },
+  {
+   "id": "EVENT114:148A",
+   "indent": [
+    true
+   ],
+   "en": "I know, I know!"
+  },
+  {
+   "id": "EVENT114:14B5",
+   "indent": [
+    true
+   ],
+   "en": "Ogre or serpent, who knows what'll\ncrawl out..."
+  },
+  {
+   "id": "EVENT114:1513",
+   "indent": [
+    true
+   ],
+   "en": "Varion, any idea where Brea is?"
+  },
+  {
+   "id": "EVENT114:153E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Brea holds the \"Afeta of Fire\".\nIts base is presumed to be a place\nconnected with fire."
+  },
+  {
+   "id": "EVENT114:15B3",
+   "indent": [
+    true
+   ],
+   "en": "A volcano, a place connected with fire..."
+  },
+  {
+   "id": "EVENT114:1601",
+   "indent": [
+    true
+   ],
+   "en": "That leaves only one place."
+  },
+  {
+   "id": "EVENT114:1655",
+   "indent": [
+    true
+   ],
+   "en": "You're not planning any detours, are you?"
+  },
+  {
+   "id": "EVENT114:16A7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Hey!\nAfter we went and saved you,\nisn't that a pretty rude way to ask?!",
+   "note": "review: editorial: repeat of 0345, kept word for word"
+  },
+  {
+   "id": "EVENT114:1702",
+   "indent": [
+    true
+   ],
+   "en": "I don't remember askin' you to."
+  },
+  {
+   "id": "EVENT114:173D",
+   "indent": [
+    true
+   ],
+   "en": "What did you say?!"
+  },
+  {
+   "id": "EVENT114:1764",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now, now, Nanako.\nBut... hmm, let's see..."
+  },
+  {
+   "id": "EVENT114:17C4",
+   "indent": [
+    true
+   ],
+   "en": "...What?"
+  },
+  {
+   "id": "EVENT114:17FF",
+   "indent": [
+    true
+   ],
+   "en": "A detour might be fun, too."
+  },
+  {
+   "id": "EVENT114:183E",
+   "indent": [
+    true
+   ],
+   "en": "What...?!"
+  },
+  {
+   "id": "EVENT114:1881",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "True, for now\nwe don't know what the enemy's after,\nso gathering info here and there could be good."
+  },
+  {
+   "id": "EVENT114:18CC",
+   "indent": [
+    true
+   ],
+   "en": "...Like the Space Development Corporation\nTower, where GGG is."
+  },
+  {
+   "id": "EVENT114:1902",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Going back to the VARS Second Lab\nwouldn't be bad either."
+  },
+  {
+   "id": "EVENT114:1945",
+   "indent": [
+    true
+   ],
+   "en": "...Enough already!"
+  },
+  {
+   "id": "EVENT114:1B98",
+   "indent": [
+    true
+   ],
+   "en": "...You two are something else..."
+  },
+  {
+   "id": "EVENT114:1BCF",
+   "indent": [
+    true
+   ],
+   "en": "You're not planning any detours, are you?"
+  },
+  {
+   "id": "EVENT114:1C2A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We don't have time for that right now.\nWe have to think about teaming up with GGG, too."
+  },
+  {
+   "id": "EVENT114:1C7F",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Then again, from where Shizuma stands,\nchasing the Zonders at all\nis kind of a detour itself, huh."
+  },
+  {
+   "id": "EVENT114:1CD1",
+   "indent": [
+    true
+   ],
+   "en": "Pretty much."
+  },
+  {
+   "id": "EVENT114:1D20",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "We took care of the Zonder.\nBrea's shown up, too.\n...So don't go taking any detours."
+  },
+  {
+   "id": "EVENT114:1D6D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yes, right now, instead of detours,\nwe'd better stay hot on the trail."
+  },
+  {
+   "id": "EVENT114:1DD0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "A railway gun?\nBrea's got some nerve, pulling a stunt like that!"
+  },
+  {
+   "id": "EVENT114:1E22",
+   "indent": [
+    true
+   ],
+   "en": "But it's a good thing Seia told us about it,\nisn't it?"
+  },
+  {
+   "id": "EVENT114:1E80",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We owe her one.\nIt wouldn't be bad to head back to Tokyo\nonce before the final battle."
+  }
+ ]
+}

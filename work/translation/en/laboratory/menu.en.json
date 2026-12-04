@@ -1,0 +1,54 @@
+{
+  "laboratory": {
+    "command": "Command Room",
+    "data": "Data Room",
+    "weapons": "Custom Weapon",
+    "maintenance": "Maintenance Room",
+    "training": "Training Room",
+    "computer": "Main Computer",
+    "library": "Library",
+    "system": "System",
+    "launch": "Launch Bay"
+  },
+  "library": {
+    "series": "Series Summaries",
+    "characters": "Character List",
+    "units": "Unit List",
+    "sound": "Sound List",
+    "movies": "Movie List",
+    "art": "Art Gallery",
+    "eyecatches": "Eyecatches",
+    "exit": "Exit"
+  },
+  "controls": {
+    "select": "Select",
+    "ok": "OK",
+    "back": "Back",
+    "allocate": "Allocate Points",
+    "stat": "Select Stat",
+    "unit": "Change Unit",
+    "move": "Move",
+    "confirm": "Confirm",
+    "exit": "Exit"
+  },
+  "computer": {
+    "save": "Save Data",
+    "load": "Load Data"
+  },
+  "gaogaigar": "GaoGaiGar",
+  "messages": {
+    "maintenance_empty": "No eligible units",
+    "yes": "Yes",
+    "no": "No",
+    "save_confirm": "Save?",
+    "load_confirm": "Load?",
+    "progress": "Cleared",
+    "series": "Summaries",
+    "characters": "Cast",
+    "units": "Unit List",
+    "sound": "Sound",
+    "movies": "Movies",
+    "art": "Gallery",
+    "eyecatches": "Eyecatch"
+  }
+}

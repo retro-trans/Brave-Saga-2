@@ -1,0 +1,712 @@
+{
+ "file": "EVENT111.EVD",
+ "rows": [
+  {
+   "id": "EVENT111:002B",
+   "speaker": "",
+   "indent": [],
+   "en": "You shouldn't be able to get in here!",
+   "head": true,
+   "note": "Stray head row repeated at the start of EVENT107-112; matched EVENT107's rendering word for word."
+  },
+  {
+   "id": "EVENT111:0084",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Controlled or not, I still went and\ncaused Seiji and Shunpei\nan awful lotta trouble......"
+  },
+  {
+   "id": "EVENT111:00CD",
+   "indent": [
+    true
+   ],
+   "en": "......I'm real sorry."
+  },
+  {
+   "id": "EVENT111:00F5",
+   "indent": [
+    true
+   ],
+   "en": "It's fine. It's all over and done with..."
+  },
+  {
+   "id": "EVENT111:0128",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Butcho, you were only trying to protect\nthis island from bad guys, right?"
+  },
+  {
+   "id": "EVENT111:0160",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Seed's spell made you believe\nthe \"Braves\" were \"evil,\"\nso we ended up fighting you, but..."
+  },
+  {
+   "id": "EVENT111:01AF",
+   "indent": [
+    true
+   ],
+   "en": "The real bad guy is Seed, after all!"
+  },
+  {
+   "id": "EVENT111:01DC",
+   "indent": [
+    true
+   ],
+   "en": "Shunpei......"
+  },
+  {
+   "id": "EVENT111:01F6",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "There's just one favor I'd like ta ask ya.\nWould that be all right......?"
+  },
+  {
+   "id": "EVENT111:023B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...A favor?\nSure, go ahead......"
+  },
+  {
+   "id": "EVENT111:026C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Walter got carried off\nby Seed... Would ya\ngo and rescue him for me?"
+  },
+  {
+   "id": "EVENT111:02A5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Walter ain't a bad fella\ndeep down, see...\nHe's just bein' controlled by Seed, same as me."
+  },
+  {
+   "id": "EVENT111:02FB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Huh, is that all?\nConsider it done...!"
+  },
+  {
+   "id": "EVENT111:0335",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Walter's one of our dear friends!\nWe'll rescue him, I promise!"
+  },
+  {
+   "id": "EVENT111:0373",
+   "indent": [
+    true
+   ],
+   "en": "Right, Seiji...!"
+  },
+  {
+   "id": "EVENT111:03A1",
+   "indent": [
+    true
+   ],
+   "en": "Yeah...!"
+  },
+  {
+   "id": "EVENT111:03BC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "We'll beat that jerk Seed\nto a pulp for you!"
+  },
+  {
+   "id": "EVENT111:03F7",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Seed's a terrifyin' monster.\nYou be careful, Seiji...!"
+  },
+  {
+   "id": "EVENT111:043A",
+   "indent": [
+    true
+   ],
+   "en": "Yeah...!"
+  },
+  {
+   "id": "EVENT111:0465",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The spell on Walter\nain't broken yet...\nHe's prob'ly gonna come attackin' again..."
+  },
+  {
+   "id": "EVENT111:04B0",
+   "indent": [
+    true
+   ],
+   "en": "......I hate this kinda fight."
+  },
+  {
+   "id": "EVENT111:04DA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It'll be okay!\nBelieve in us...!"
+  },
+  {
+   "id": "EVENT111:050C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Walter's one of our dear friends!\nWe'll rescue him, I swear!"
+  },
+  {
+   "id": "EVENT111:0555",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Seed's a terrifyin' monster.\nYou be careful, Seiji...!",
+   "note": "Repeat of 03F7/043A (branch): matched word for word (also 0598)."
+  },
+  {
+   "id": "EVENT111:0598",
+   "indent": [
+    true
+   ],
+   "en": "Yeah...!"
+  },
+  {
+   "id": "EVENT111:062E",
+   "indent": [
+    true
+   ],
+   "en": "Oh, Satoru."
+  },
+  {
+   "id": "EVENT111:0685",
+   "indent": [
+    true
+   ],
+   "en": "Um, uh...{F6}Hiromi?"
+  },
+  {
+   "id": "EVENT111:06B0",
+   "indent": [
+    true
+   ],
+   "en": "Yes?"
+  },
+  {
+   "id": "EVENT111:06D0",
+   "indent": [
+    true
+   ],
+   "en": "...Well, um......"
+  },
+  {
+   "id": "EVENT111:06F2",
+   "indent": [
+    true
+   ],
+   "en": "......?"
+  },
+  {
+   "id": "EVENT111:0714",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Um... King Butcho...\n......what kind of person was he...?"
+  },
+  {
+   "id": "EVENT111:0754",
+   "indent": [
+    true
+   ],
+   "en": "He's a wonderful person.",
+   "note": "review: accuracy: subject restored (pro-drop); King Butcho is male per glossary, Satoru's question set the referent."
+  },
+  {
+   "id": "EVENT111:0834",
+   "indent": [
+    true
+   ],
+   "en": "Whaa?!"
+  },
+  {
+   "id": "EVENT111:0857",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "He was kind, strong, fun, so human,\ndevoted to his retainers and his people,\nand he made a great team with Walter too...",
+   "note": "Butcho male per glossary."
+  },
+  {
+   "id": "EVENT111:08AA",
+   "indent": [
+    true
+   ],
+   "en": "I think he was a wonderful king."
+  },
+  {
+   "id": "EVENT111:08D8",
+   "indent": [
+    true
+   ],
+   "en": "O-oh, I see..."
+  },
+  {
+   "id": "EVENT111:08FC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Oh, I know!\nWait here a sec."
+  },
+  {
+   "id": "EVENT111:0987",
+   "indent": [
+    true
+   ],
+   "en": "Ta-daa!"
+  },
+  {
+   "id": "EVENT111:09A9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Th...{F6}thanks,\nthat's a really...{F6}pretty dress, yeah...\nR-really, thank you......"
+  },
+  {
+   "id": "EVENT111:09F3",
+   "indent": [
+    true
+   ],
+   "en": "I'm so glad."
+  },
+  {
+   "id": "EVENT111:0A26",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......I know!\nWhy don't we go see the castle I used to live in?"
+  },
+  {
+   "id": "EVENT111:0A67",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whaa?!\nW-with me...?!"
+  },
+  {
+   "id": "EVENT111:0A98",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yes, of course!\n{F6}...Or is it a bad time?"
+  },
+  {
+   "id": "EVENT111:0AE0",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Nuh-uh...!{F6}\nNot at all...!{F6} Not one bit...!{F6}\nYeah, I'm totally free...!"
+  },
+  {
+   "id": "EVENT111:0B29",
+   "indent": [
+    true
+   ],
+   "en": "Then let's go right away."
+  },
+  {
+   "id": "EVENT111:0BA9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Y'know, that totally\nproves she's into you, Satoru."
+  },
+  {
+   "id": "EVENT111:0BE8",
+   "indent": [
+    true
+   ],
+   "en": "N-no waaay~!"
+  },
+  {
+   "id": "EVENT111:0C0F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Gotta have guts!\nTime to make your move!"
+  },
+  {
+   "id": "EVENT111:0C57",
+   "indent": [
+    true
+   ],
+   "en": "B-b-but I can't~!"
+  },
+  {
+   "id": "EVENT111:0C9A",
+   "indent": [
+    true
+   ],
+   "en": "Then I guess I'll make a move on her myself~!"
+  },
+  {
+   "id": "EVENT111:0CD4",
+   "indent": [
+    true
+   ],
+   "en": "N-no, you can't~!"
+  },
+  {
+   "id": "EVENT111:0D5B",
+   "indent": [
+    false,
+    true,
+    true
+   ],
+   "en": "(...So this is the castle Hiromi lived in.\nI figured it'd look more European,\nbut it's nothing like I pictured...)"
+  },
+  {
+   "id": "EVENT111:0DD5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Well...?\nIsn't it a lovely castle...?"
+  },
+  {
+   "id": "EVENT111:0E08",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah."
+  },
+  {
+   "id": "EVENT111:0E2C",
+   "indent": [
+    true
+   ],
+   "en": "I'm glad you like it."
+  },
+  {
+   "id": "EVENT111:0E94",
+   "indent": [
+    true
+   ],
+   "en": "Thanks for...{F6}um, everything today."
+  },
+  {
+   "id": "EVENT111:0EC7",
+   "indent": [
+    true
+   ],
+   "en": "Oh, no. I had fun too."
+  },
+  {
+   "id": "EVENT111:0EF2",
+   "indent": [
+    true
+   ],
+   "en": "......See you."
+  },
+  {
+   "id": "EVENT111:0F16",
+   "indent": [
+    true
+   ],
+   "en": "Okay."
+  },
+  {
+   "id": "EVENT111:0FA2",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Huh...?\nWhat's up, Satoru?\nStanding outside Hiromi's room..."
+  },
+  {
+   "id": "EVENT111:0FE6",
+   "indent": [
+    true
+   ],
+   "en": "Shiiin~!",
+   "note": "Satoru wailing Shin's name (fled from Hiromi's room door); kun dropped."
+  },
+  {
+   "id": "EVENT111:10EE",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Wowww~!\nThis place is amazing...!\nLook at all these rare plants and animals!"
+  },
+  {
+   "id": "EVENT111:11A8",
+   "indent": [
+    true
+   ],
+   "en": "Hi there! Hello...!"
+  },
+  {
+   "id": "EVENT111:11F7",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I've never seen a creature like this...\nDid it come from another dimension...?\nOr maybe even from outer space...?"
+  },
+  {
+   "id": "EVENT111:1261",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, Yoku...!\nTime to head back...!"
+  },
+  {
+   "id": "EVENT111:1294",
+   "indent": [
+    true
+   ],
+   "en": "Wait! Just a little longer...!"
+  },
+  {
+   "id": "EVENT111:12D1",
+   "indent": [
+    true
+   ],
+   "en": "Hey, Yoku...!"
+  },
+  {
+   "id": "EVENT111:12F5",
+   "indent": [
+    true
+   ],
+   "en": "Just a tiny bit longer...!"
+  },
+  {
+   "id": "EVENT111:131E",
+   "indent": [
+    true
+   ],
+   "en": "Geez, what's so fun about this, anyway......"
+  },
+  {
+   "id": "EVENT111:1363",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "I've decided...!\nStarting today, I'm going to live here!"
+  },
+  {
+   "id": "EVENT111:13AF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Whoa, whoa!\nThere's no way you can do that!"
+  },
+  {
+   "id": "EVENT111:13F3",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Why not...?\nI don't mind living on my own."
+  },
+  {
+   "id": "EVENT111:142F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's not the point!\nWe're in the middle of a big battle right now!"
+  },
+  {
+   "id": "EVENT111:1474",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Now that you mention it, we are.\nI completely forgot!"
+  },
+  {
+   "id": "EVENT111:14AE",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Anyway, let's go back to the Ark.\n......Okay?"
+  },
+  {
+   "id": "EVENT111:14F3",
+   "indent": [
+    true
+   ],
+   "en": "......I suppose it can't be helped."
+  },
+  {
+   "id": "EVENT111:1517",
+   "indent": [
+    true
+   ],
+   "en": "Farewell, my paradise......"
+  },
+  {
+   "id": "EVENT111:160C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Wowww~!\nThis place really is amazing!"
+  },
+  {
+   "id": "EVENT111:1651",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Man, if I had to come here anyway,\nI wish it'd been with some hot older babe\nwith a killer body..."
+  },
+  {
+   "id": "EVENT111:1691",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oh no, you don't!\nWhen you're with a girl, Shin,\nyou're forbidden to set foot in here...!"
+  },
+  {
+   "id": "EVENT111:16E2",
+   "indent": [
+    true
+   ],
+   "en": "What's that supposed to mean?!"
+  },
+  {
+   "id": "EVENT111:1708",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It's because I don't want anyone\nentering my paradise with impure intentions!"
+  },
+  {
+   "id": "EVENT111:175D",
+   "indent": [
+    true
+   ],
+   "en": "Well, excuse me for being impure!"
+  },
+  {
+   "id": "EVENT111:1793",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "My cute little creatures!\nHave you been well...?"
+  },
+  {
+   "id": "EVENT111:17D9",
+   "indent": [
+    true
+   ],
+   "en": "Hi there...!"
+  },
+  {
+   "id": "EVENT111:181C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, Yoku...!\nTime to head back...!",
+   "note": "181C-18A0 repeat 1261-12F5 word for word; 18C9 = 131E plus an extra line; 1930/195C are variants of 14F3/1517."
+  },
+  {
+   "id": "EVENT111:184F",
+   "indent": [
+    true
+   ],
+   "en": "Wait! Just a little longer...!"
+  },
+  {
+   "id": "EVENT111:187C",
+   "indent": [
+    true
+   ],
+   "en": "Hey, Yoku...!"
+  },
+  {
+   "id": "EVENT111:18A0",
+   "indent": [
+    true
+   ],
+   "en": "Just a tiny bit longer...!"
+  },
+  {
+   "id": "EVENT111:18C9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Geez, what's so fun about this, anyway......\nHey! I'm heading back now...!"
+  },
+  {
+   "id": "EVENT111:1930",
+   "indent": [
+    true
+   ],
+   "en": "Sigh......I suppose it can't be helped."
+  },
+  {
+   "id": "EVENT111:195C",
+   "indent": [
+    true
+   ],
+   "en": "Farewell, my paradise......{F6}I'll be back, okay?"
+  }
+ ]
+}

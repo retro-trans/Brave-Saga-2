@@ -1,0 +1,1075 @@
+{
+ "file": "EVENT046.EVD",
+ "rows": [
+  {
+   "id": "EVENT046:0024",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "At the beginning of all things,\nthe world was wrapped in chaos.\nHeaven and earth, light and dark, holy and evil......\nA world where all things were melted together.",
+   "head": true,
+   "note": "Head row: 4 lines used for the 3-line source (allowed for head rows). Opening legend lines 0024-0202 and 0361/03E3 exist only in EVENT046."
+  },
+  {
+   "id": "EVENT046:0075",
+   "speaker": "",
+   "indent": [],
+   "en": "It was what is called the Age of Nothingness.",
+   "head": true
+  },
+  {
+   "id": "EVENT046:008D",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "In time, two ripples arose in the world of chaos.\nIt was the birth of the holy will, Astral,\nand of the absolute evil, Grandark.",
+   "head": true
+  },
+  {
+   "id": "EVENT046:00DC",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Astral and Grandark......\nThese two wills,\nby their very natures, clashed time and again.",
+   "head": true
+  },
+  {
+   "id": "EVENT046:011E",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "To bring stability to the world in its turmoil,\nAstral, aided by the disciples called the Holy Braves,\nsealed away Grandark and created the universe.",
+   "head": true,
+   "note": "review: editorial: 'aided by disciples, the Holy Braves' read awkwardly; rephrased without a pronoun (Astral gender unknown)."
+  },
+  {
+   "id": "EVENT046:017B",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "This is called the \"Big Bang of Life\".\nThe universe was wrapped in boundless willpower\nand came to be filled with countless lives......",
+   "head": true
+  },
+  {
+   "id": "EVENT046:01C6",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "......And then,\nin that universe, a single planet was born......",
+   "head": true
+  },
+  {
+   "id": "EVENT046:0202",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "The planet's name was \"Beltarne\".\nIts ruler was called \"Dark Lord Bardot\".",
+   "head": true
+  },
+  {
+   "id": "EVENT046:0237",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "All the many lives on \"Beltarne\" were\nunder the rule of \"Dark Lord Bardot\".",
+   "head": true
+  },
+  {
+   "id": "EVENT046:0270",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "Those that fly through the sky...\nThose that run across the land...\nThose that swim in the sea...",
+   "head": true,
+   "note": "Identical source to EVENT003:0E47; copied word for word."
+  },
+  {
+   "id": "EVENT046:029E",
+   "speaker": "",
+   "indent": [
+    false
+   ],
+   "en": "...Yes,\n\"humans\" too......",
+   "head": true,
+   "note": "Identical source to EVENT003:0E75; copied word for word."
+  },
+  {
+   "id": "EVENT046:02BA",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "But \"the Ruled\" possessed\na single power that \"Dark Lord Bardot\"\nand the clan did not have.",
+   "head": true
+  },
+  {
+   "id": "EVENT046:02FE",
+   "speaker": "",
+   "indent": [],
+   "en": "It was \"growth\" and \"evolution\".",
+   "head": true,
+   "note": "Identical to EVENT003:0F34; copied."
+  },
+  {
+   "id": "EVENT046:0318",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "After countless \"rebellions\",\n\"the Ruled\" at last\ndefeated \"the Rulers\".",
+   "head": true,
+   "note": "Identical to EVENT003:0F4E; copied."
+  },
+  {
+   "id": "EVENT046:0361",
+   "speaker": "",
+   "indent": [],
+   "en": "At last, \"the Ruled\" had won their \"freedom\"......",
+   "head": true
+  },
+  {
+   "id": "EVENT046:03AD",
+   "speaker": "",
+   "indent": [
+    false,
+    false
+   ],
+   "en": "...And from that moment on,\n\"Beltarne\"\n\"evolved\" into \"Earth\".",
+   "head": true,
+   "note": "Identical to EVENT003:101B; copied."
+  },
+  {
+   "id": "EVENT046:03E3",
+   "speaker": "",
+   "indent": [],
+   "en": "Into an \"Earth\" with many timelines......",
+   "head": true
+  },
+  {
+   "id": "EVENT046:0451",
+   "indent": [
+    true
+   ],
+   "en": "So this is the Demon Lair......"
+  },
+  {
+   "id": "EVENT046:0471",
+   "indent": [
+    true
+   ],
+   "en": "What's this? You scared...?"
+  },
+  {
+   "id": "EVENT046:04C3",
+   "indent": [
+    true
+   ],
+   "en": "......!"
+  },
+  {
+   "id": "EVENT046:04EA",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Whoa there...!\nI ain't lookin' to fight you here and now.\n...I've already sized up how strong you are now!"
+  },
+  {
+   "id": "EVENT046:053B",
+   "indent": [
+    true
+   ],
+   "en": "......What'd you say?!"
+  },
+  {
+   "id": "EVENT046:0565",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Relax...!\nSounds like they're the ones\nwho'll be takin' you lot on...!"
+  },
+  {
+   "id": "EVENT046:05A7",
+   "indent": [
+    true
+   ],
+   "en": "......?!"
+  },
+  {
+   "id": "EVENT046:0693",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......Tell ya what,\nif you beat Necro......\nthen you and me'll settle it one-on-one!"
+  },
+  {
+   "id": "EVENT046:06E1",
+   "indent": [
+    true
+   ],
+   "en": "If I win, you're giving that body... back to me!"
+  },
+  {
+   "id": "EVENT046:071C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yeah, sure...!\nI got no use for a thing like this anyway!"
+  },
+  {
+   "id": "EVENT046:0753",
+   "indent": [
+    true
+   ],
+   "en": "Don't you forget those words...!"
+  },
+  {
+   "id": "EVENT046:0784",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Well, do your best to stay alive\nand finish the \"Final Blade\"...!"
+  },
+  {
+   "id": "EVENT046:07E1",
+   "indent": [
+    true
+   ],
+   "en": "......I swear I'll take it back!"
+  },
+  {
+   "id": "EVENT046:0817",
+   "indent": [
+    true
+   ],
+   "en": "Let's go, Varion......!"
+  },
+  {
+   "id": "EVENT046:0839",
+   "indent": [
+    true
+   ],
+   "en": "Right...!"
+  },
+  {
+   "id": "EVENT046:0900",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "My business is with your boss!\nAnyone who gets in my way\ngets no mercy from me!"
+  },
+  {
+   "id": "EVENT046:0A84",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......",
+   "note": "Defeat quotes 0A84/0AAE/0ADB: same rendering as EVENT045:2180 etc."
+  },
+  {
+   "id": "EVENT046:0AAE",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT046:0ADB",
+   "indent": [
+    true
+   ],
+   "en": "I'm sorry, Shunpei......"
+  },
+  {
+   "id": "EVENT046:0B0C",
+   "indent": [
+    true
+   ],
+   "en": "Tch! Is this as far as I go...?!",
+   "note": "Defeat quote; same rendering as EVENT045:2208. [unified with EVENT002:1BE4]"
+  },
+  {
+   "id": "EVENT046:0B2F",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma...!"
+  },
+  {
+   "id": "EVENT046:0B55",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......You just wait, Necro! Gouma!\nEverything you bastards took from me...\nI'm coming to take it all back......!"
+  },
+  {
+   "id": "EVENT046:0BDC",
+   "indent": [
+    true
+   ],
+   "en": "Gouma, is it......"
+  },
+  {
+   "id": "EVENT046:0C23",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "They'll be here soon!\nTo take the \"Afeta of Darkness\" back from you\nand complete the \"Final Blade\"...!"
+  },
+  {
+   "id": "EVENT046:0C80",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "......What are you saying?\nThe one who led them to this land\nwas none other than you...",
+   "note": "Necro: the one who led the heroes here is Gouma himself."
+  },
+  {
+   "id": "EVENT046:0CC2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Am I wrong,\n\"Dark Sword\"......?"
+  },
+  {
+   "id": "EVENT046:0CFB",
+   "indent": [
+    true
+   ],
+   "en": "...Hmph!"
+  },
+  {
+   "id": "EVENT046:0D17",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Do you mean to tell me to return\nthe \"Afeta of Darkness\" I hold\nto them...?"
+  },
+  {
+   "id": "EVENT046:0D5A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Nah, I ain't thinkin' anything like that!\nEither way,\nyou're doomed to get taken down anyhow!"
+  },
+  {
+   "id": "EVENT046:0DAB",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "So run around all you can\nand buy yourself a little time!"
+  },
+  {
+   "id": "EVENT046:0E0A",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The \"Dark Sword\" and the \"Final Blade\"\n......and then,\nthe revival of \"Dark Lord Bardot\"... is it......"
+  },
+  {
+   "id": "EVENT046:0EAB",
+   "indent": [
+    true
+   ],
+   "en": "We're pushing on, deeper inside...!"
+  },
+  {
+   "id": "EVENT046:0EDF",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That Shizuma!\nIsn't he being wa~y too hasty?!",
+   "note": "＄ -> ?!."
+  },
+  {
+   "id": "EVENT046:0F21",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Never mind that!\nFor now, just let Shizuma do what he wants!\nHe's... probably picked up on something..."
+  },
+  {
+   "id": "EVENT046:0F80",
+   "indent": [
+    true
+   ],
+   "en": "We've got to hurry......!"
+  },
+  {
+   "id": "EVENT046:0FAB",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "I se~e...!\nYou mean how wild animals are\nreally good at sensing danger... that thing!"
+  },
+  {
+   "id": "EVENT046:1004",
+   "indent": [
+    true
+   ],
+   "en": "Hiromi...!"
+  },
+  {
+   "id": "EVENT046:102F",
+   "indent": [
+    true
+   ],
+   "en": "I know, Big Sister...!"
+  },
+  {
+   "id": "EVENT046:10CF",
+   "indent": [
+    true
+   ],
+   "en": "......So you have come."
+  },
+  {
+   "id": "EVENT046:110C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Necro...!\nToday I'm taking back the \"Afeta of Darkness\"!\nPrepare yourself...!"
+  },
+  {
+   "id": "EVENT046:115E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Very well.\nIf you truly can defeat me...!"
+  },
+  {
+   "id": "EVENT046:12C5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now...!\nLike you promised, hand over\nthe \"Afeta of Darkness\"!"
+  },
+  {
+   "id": "EVENT046:1315",
+   "indent": [
+    true
+   ],
+   "en": "At last, the time has......"
+  },
+  {
+   "id": "EVENT046:1353",
+   "indent": [
+    true
+   ],
+   "en": "\"Afeta of Darkness\" recovery complete."
+  },
+  {
+   "id": "EVENT046:13C1",
+   "indent": [
+    true
+   ],
+   "en": "O last life of the clan\nthat guards the \"Final Blade\"......"
+  },
+  {
+   "id": "EVENT046:1400",
+   "indent": [
+    true
+   ],
+   "en": "What?! You're still alive...?!"
+  },
+  {
+   "id": "EVENT046:1427",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The \"Final Blade\"\nawakens when all the \"Afeta\" dwelling in it\nare stolen away......"
+  },
+  {
+   "id": "EVENT046:146F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And by taking back the stolen \"Afeta\"\nonce more, it draws closer\nto its \"Complete Form\"."
+  },
+  {
+   "id": "EVENT046:14A9",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The \"Dark Sword\"\nawakens by temporarily absorbing\nthe \"Afeta\" of the \"Final Blade\"......"
+  },
+  {
+   "id": "EVENT046:14F5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "And by losing the \"Afeta\" it absorbed\nonce more, it draws closer\nto its \"Complete Form\"."
+  },
+  {
+   "id": "EVENT046:1530",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......In other words,\nthe very moment of the \"Final Blade's\"\n\"Complete Awakening\"......",
+   "note": "Necro's sentence is completed by Gouma's voice in 156D; split kept at the row boundary."
+  },
+  {
+   "id": "EVENT046:156D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...is when the \"Dark Sword\"\nreaches its \"Complete Awakening\"...!"
+  },
+  {
+   "id": "EVENT046:15D0",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Now then, Shizuma...!\nLike we promised, let's settle this!"
+  },
+  {
+   "id": "EVENT046:1610",
+   "indent": [
+    true
+   ],
+   "en": "......Bring it on!"
+  },
+  {
+   "id": "EVENT046:1670",
+   "indent": [
+    true
+   ],
+   "en": "I'm taking it back! My body......!"
+  },
+  {
+   "id": "EVENT046:16CC",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hang on to dead weight like \"heart\" and \"feelings\"\nas if they're precious, and you'll never\nbeat me...!",
+   "note": "2 Japanese lines -> 3 English lines to fit; meaning: cherish 'heart'/'feelings' and you can't beat me. | review: editorial: three 'like's in a row; same meaning (clinging to heart/feelings, you can't beat me)."
+  },
+  {
+   "id": "EVENT046:1717",
+   "indent": [
+    true
+   ],
+   "en": "......So this is as far as I go.",
+   "note": "review: accuracy: same speaker and Japanese as 34AC; both unified (repeated line must match)."
+  },
+  {
+   "id": "EVENT046:1738",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma...!"
+  },
+  {
+   "id": "EVENT046:175F",
+   "indent": [
+    true
+   ],
+   "en": "This can't be...!"
+  },
+  {
+   "id": "EVENT046:179E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Why... why did I lose...?\nI was supposed to have reached\nmy \"Complete Form\"......"
+  },
+  {
+   "id": "EVENT046:17DB",
+   "indent": [
+    true
+   ],
+   "en": "...What a naive fool you are."
+  },
+  {
+   "id": "EVENT046:1817",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That voice... it's you, geezer......!\nQuit hidin' and come on out!"
+  },
+  {
+   "id": "EVENT046:184B",
+   "indent": [
+    true
+   ],
+   "en": "...It is you who will come to me.",
+   "note": "Godeath pulls Gouma to them (next row Gouma: 'What are you...?!')."
+  },
+  {
+   "id": "EVENT046:1A78",
+   "indent": [
+    true
+   ],
+   "en": "What are you doing...?!",
+   "note": "Gouma is being pulled to Godeath (Godeath's Voice: 'you will come to me'); trailing question kept. [unified with EVENT044:0B60]"
+  },
+  {
+   "id": "EVENT046:21B8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Hey, geezer!\nLet me outta here!"
+  },
+  {
+   "id": "EVENT046:21FA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...What do you think\nI gave you that body for...?"
+  },
+  {
+   "id": "EVENT046:2242",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "This body is my............\nYou gave it to me as a sheath\nfor the \"Dark Sword\"...!"
+  },
+  {
+   "id": "EVENT046:227E",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "As long as it stays in its sheath,\neven the keenest sword\nis nothing but an ornament."
+  },
+  {
+   "id": "EVENT046:22CA",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Then that's why I lost...?!\nGeezer! You set me up!"
+  },
+  {
+   "id": "EVENT046:2302",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The time has come...\nThe body of the \"Final Blade's\" guardian...\nhas served its purpose more than well..."
+  },
+  {
+   "id": "EVENT046:2360",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Dark Sword...!\nCast off your sheath and be one with me!"
+  },
+  {
+   "id": "EVENT046:2588",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "...Don't you... think...\na mere geezer like you\ncan master... this power... of mine......"
+  },
+  {
+   "id": "EVENT046:29D5",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "If this body... is left behind,\nit may invite unwanted calamity...\n......I'd best dispose of it."
+  },
+  {
+   "id": "EVENT046:2A1F",
+   "indent": [
+    true
+   ],
+   "en": "Like hell I'll let you!"
+  },
+  {
+   "id": "EVENT046:2A60",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "That's my body!\nDon't you dare do as you please with it!"
+  },
+  {
+   "id": "EVENT046:2A97",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Tch...!\nYou've already made it this far...!"
+  },
+  {
+   "id": "EVENT046:2AD1",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Dark Sword!\nNow is the time! Grant me your power...!"
+  },
+  {
+   "id": "EVENT046:2B2A",
+   "indent": [
+    true
+   ],
+   "en": "Where the hell'd you disappear to...?!"
+  },
+  {
+   "id": "EVENT046:2B4A",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Where are you looking?\nI'm right here...!"
+  },
+  {
+   "id": "EVENT046:2BC5",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...What's the matter?\nAren't you going to come at me...?"
+  },
+  {
+   "id": "EVENT046:2C2D",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Damn it!\nThat old geezer's getting way too cocky!"
+  },
+  {
+   "id": "EVENT046:2C5E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Shizuma! Return to your true body...!\nThen you will be able to release\nall of your \"Afeta\"..."
+  },
+  {
+   "id": "EVENT046:2CB8",
+   "indent": [
+    true
+   ],
+   "en": "Release my \"Afeta\"...?"
+  },
+  {
+   "id": "EVENT046:2CD9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "Yes...!\nThat is when the power of the\n\"Final Blade\" will be released!"
+  },
+  {
+   "id": "EVENT046:2D1D",
+   "indent": [
+    true
+   ],
+   "en": "......Got it."
+  },
+  {
+   "id": "EVENT046:2D4F",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "The \"Final Blade\" is\n\"final,\" and yet not \"final.\""
+  },
+  {
+   "id": "EVENT046:2DAD",
+   "indent": [
+    true
+   ],
+   "en": "With a soul within, it shall become \"the strongest.\"",
+   "note": "Creed continuation, matches EVENT030:295A."
+  },
+  {
+   "id": "EVENT046:3157",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "It forms a pair with the \"Dark Sword,\"\nand what can stand against the \"Dark Sword\"\nis...",
+   "note": "Echoes EVENT003:10D0 'It forms a pair with the \"Dark Sword\"'; Shizuma completes the sentence in the next row."
+  },
+  {
+   "id": "EVENT046:31B9",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...the power of the human \"heart\"\nthat dwells within the \"Final Blade\"...!"
+  },
+  {
+   "id": "EVENT046:328C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Oho...!\nSo you've finally achieved \"Complete Awakening\"...\nBut can you beat this \"Dark Sword\"...?"
+  },
+  {
+   "id": "EVENT046:34AC",
+   "indent": [
+    true
+   ],
+   "en": "......So this is as far as I go.",
+   "note": "Same Japanese as EVENT046:1717 (prev slice, not mine): must match word for word; I used '......So this is it.' | review: accuracy: unified with 1717 (identical Japanese, same speaker)."
+  },
+  {
+   "id": "EVENT046:34CD",
+   "indent": [
+    true
+   ],
+   "en": "Shizuma...!"
+  },
+  {
+   "id": "EVENT046:34F2",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "......Th-that's impossible!\nThe \"Dark Sword\" defeated...!"
+  },
+  {
+   "id": "EVENT046:352C",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Even the mightiest weapon\nis worthless if you can't handle it...!\nAin't that exactly the state you're in now...?"
+  },
+  {
+   "id": "EVENT046:3583",
+   "indent": [
+    true
+   ],
+   "en": "Ngh......!"
+  },
+  {
+   "id": "EVENT046:365D",
+   "indent": [
+    true
+   ],
+   "en": "It's starting to collapse...!"
+  },
+  {
+   "id": "EVENT046:368B",
+   "indent": [
+    true
+   ],
+   "en": "Not agaaain~~~?!"
+  },
+  {
+   "id": "EVENT046:36B8",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "The \"Demon Lair\" that formed \"Beltarne\"\nis collapsing...\nand the restoration of \"Earth\" has begun!"
+  },
+  {
+   "id": "EVENT046:371B",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "If we don't escape quickly,\nwe'll be trapped underground!"
+  },
+  {
+   "id": "EVENT046:379C",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...A power too great for me to handle...?\nThat's absurd......"
+  },
+  {
+   "id": "EVENT046:37E8",
+   "indent": [
+    true,
+    true
+   ],
+   "en": "...Th-this \"Dark Sword\"\nis the sword I finally perfected......!"
+  },
+  {
+   "id": "EVENT046:3839",
+   "indent": [
+    true
+   ],
+   "en": "...Th-that's... impossible......!"
+  },
+  {
+   "id": "EVENT046:3F00",
+   "indent": [
+    true
+   ],
+   "en": "What?! That light just now...!"
+  },
+  {
+   "id": "EVENT046:3F23",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "It's the \"Dark Sword\"...!\nIt cut through space and flew out of here!\nHurry, go after it...!"
+  },
+  {
+   "id": "EVENT046:3F70",
+   "indent": [
+    true
+   ],
+   "en": "Where it's headed......"
+  },
+  {
+   "id": "EVENT046:3FAB",
+   "indent": [
+    true
+   ],
+   "en": "Where it's headed...?"
+  },
+  {
+   "id": "EVENT046:3FD0",
+   "indent": [
+    true
+   ],
+   "en": "...is where \"Dark Lord Bardot\" is, right?!"
+  },
+  {
+   "id": "EVENT046:401A",
+   "indent": [
+    true
+   ],
+   "en": "......Yeah, probably."
+  },
+  {
+   "id": "EVENT046:4039",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Got it...\nAnyway, let's get out of here.\nAnd you, where are you right now......?"
+  },
+  {
+   "id": "EVENT046:407A",
+   "indent": [
+    true
+   ],
+   "en": "On deck. We're chasing it just like this...!"
+  },
+  {
+   "id": "EVENT046:409E",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "What kind of nonsense is that?!\nYou're back in your real body, aren't you!\nIf you do that, you'll die!"
+  },
+  {
+   "id": "EVENT046:40F6",
+   "indent": [
+    true
+   ],
+   "en": "Oh... right......"
+  },
+  {
+   "id": "EVENT046:419B",
+   "indent": [
+    true,
+    true,
+    true
+   ],
+   "en": "Don't just stand out there, get inside, quick!\nLuckily, the \"Dark Sword\"\nleft us a great big hole!"
+  },
+  {
+   "id": "EVENT046:41E8",
+   "indent": [
+    true
+   ],
+   "en": "We'll use it to get out...!"
+  },
+  {
+   "id": "EVENT046:4209",
+   "indent": [
+    true
+   ],
+   "en": "......Got it."
+  },
+  {
+   "id": "EVENT046:427A",
+   "indent": [
+    true
+   ],
+   "en": "Quick, through there......!"
+  }
+ ]
+}
