@@ -21,8 +21,13 @@ animation to skip it.
 
 ### Apply
 
-Use DeltaPatcher or xdelta3 with the raw 2352-byte-sector BINs from your
-Japanese discs. For CHD dumps, extract each disc to BIN/CUE first.
+In Retro Trans, open **Automatic**, click **Refresh catalog**, and select
+the BIN for Disc 1 from your Japanese dump. Choose **Latest** and patch it,
+then repeat for Disc 2. Keep each Japanese CUE beside its BIN so Automatic
+can write a matching English CUE. [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest)
+
+For manual patching, use DeltaPatcher or xdelta3 with raw 2352-byte-sector
+BINs. Extract CHD dumps to BIN/CUE first.
 [DeltaPatcher](https://github.com/marco-calautti/DeltaPatcher)
 
 | Japanese source | Release patch |

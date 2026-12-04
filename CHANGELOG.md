@@ -5,6 +5,7 @@
 - Published two full Xdelta patches for the original Japanese PlayStation discs.
 - Included the dialogue, subtitles, menus, Library profiles, and battle and movie skip features from the v0.1.26 local build.
 - Updated the title credit on both discs to `github.com/retro-trans v0.8.0`.
+- Registered both discs in the Retro Trans Automatic catalog. Verified both public downloads, patched BINs, and generated CUE sheets with the v0.5.24 patcher.
 
 ## 0.1.26 (2026-12-05, local build)
 
